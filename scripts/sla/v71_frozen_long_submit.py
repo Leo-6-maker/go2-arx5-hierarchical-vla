@@ -89,6 +89,7 @@ def submit(stage,producer,output,end,execution_commit):
         script=output/"job.pbs";script.open("x").write("\n".join(lines)+"\n");subprocess.run(["bash","-n",str(script)],check=True)
         intent=dict(scope=SCOPE,plan=REVIEW,name=name,formal_updates=end-start,engineering_updates=0,
             prior_formal_updates=5100+start,prior_engineering_updates=26,prior_upper_gpu_s=prior,budget_seconds=budget,
+            prior_formal_updates_are_conditional_producer_prefix_reservations=True,
             binding_sha256=sha(output/"BINDING.json"),program_sha256=sha(script),inputs_sha256=sha(output/"INPUTS.sha256"),
             source_execution_commit=execution_commit,expected_end_step=end,dependency_afterok=job)
         identifier=admit(output,intent,script,name,budget,grant)
