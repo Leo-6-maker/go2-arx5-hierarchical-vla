@@ -17,7 +17,7 @@ from v7_frozen_expert_optimizer import SCOPE, make_frozen_expert_adamw
 from v7_frozen_expert_checkpoint import save, validate_optimizer_clock, validate_parameters
 
 
-REVIEW = "8e6ffa192d3e6c0adce7e2f89ca97e8ea20f461a"
+REVIEW = "694cd1a20b1eca96afb12000f921ab1ba79e0a6a"
 QUALIFICATION = "V7_FROZEN_SHARED_EXPERT_FULL_MODEL_QUALIFICATION_V1"
 CONTROL = "V7_B6_SHARED_L2SP_MATCHED_V1"
 END = 250
@@ -158,14 +158,15 @@ def train(capsule,binding,allocation):
 
 
 def main(capsule):
-    import jax
     import shutil
-    from v4_main250_hopper import allocation
-    from v62_source_admission import award
-
+    require(not (capsule/"START.json").exists() and not (capsule/"FROZEN_SHARED_EXPERT").exists(),
+            "Existing or unknown formal run must be reconciled, never restarted")
     binding = read(capsule/"BINDING.json")
     admission(binding)
     require(shutil.disk_usage(capsule).free > 3*binding["checkpoint_bytes"],"Full endpoint reserve unavailable")
+    import jax
+    from v4_main250_hopper import allocation
+    from v62_source_admission import award
     with closing(OwnerLock(capsule/"OWNER.lock")):
         current = allocation()
         require(jax.default_backend() == "gpu" and len(jax.local_devices()) == 1
