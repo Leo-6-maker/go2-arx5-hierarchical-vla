@@ -1,0 +1,79 @@
+{
+  "scope": "V7_FROZEN_SHARED_EXPERT_FULL_MODEL_QUALIFICATION_V1",
+  "status": "FULL_MODEL_GPU_QUALIFIED",
+  "qualification_review_scope": "V71_FE_FIXED_PLAN_POSTRUN_INVARIANT_REVIEW_V1",
+  "qualification_review_manifest_sha256": "396c1f31f8e493e3689812c3ea9bff56f797620d0668f19f5504687c75fc78cb",
+  "reviewed_plan": "694cd1a20b1eca96afb12000f921ab1ba79e0a6a",
+  "original_GPU_program_status": "GPU_QUALIFICATION_FAILED_PRESERVED",
+  "original_gpu_terminal_sha256": "b3231ddbf7dc3a46e496468cb0e6429996fd8c411b63d6bd00e54b0e062e85c8",
+  "actual_engineering_model_updates": 2,
+  "formal_updates": 0,
+  "finite_real_component_gradients": true,
+  "initial_three_paths_unchanged": true,
+  "shared_parameters_and_adam_exactly_frozen": true,
+  "private_clip_and_Adam_semantics_verified": true,
+  "original_private_clip_and_adam_oracle_equal": false,
+  "numerical_equation_check_status": "ORIGINAL_FOUR_ULP_REJECTION_RETAINED_AS_DIAGNOSTIC",
+  "four_ULP_threshold_is_not_a_pinned_plan_scientific_gate": true,
+  "exact_failed_equation_subcomponent": "MISSING_ORIGINAL_RECEIPT",
+  "numerical_root_cause_proven": false,
+  "qualification_criteria": "Pinned_plan_actual_finite_updates_frozen_values_counts_three_paths_complete_restore_and_next_arrays",
+  "data_bank_sha256": "a8fde923b6453be823fd8097b8440a7ad8780d6d484bc3d882df8a5b070e64ff",
+  "initial_shared_expert_sha256": "c580e4d945c78e8ab46ab60fc48c4b6e639fb804faf959b419c9d7751fa013c4",
+  "original_frozen_values_sha256": "b0e3d60d86ec6f4d116194dcf770bfb1b2bf9f356ead78a6ab3896639ece3f07",
+  "independent_Core_restore_complete": true,
+  "next_input_and_noise_equal": true,
+  "new_optimizer_invocations": 0,
+  "new_model_updates": 0,
+  "qualification_is_not_formal_parent": true,
+  "evidence": {
+    "original_terminal": {
+      "path": "/var/tmp/sla-interface-v1-e0.zR0vKd/v62-science-first-20261127-01/v71-fe-postrun-review.ee1srkcg/EVIDENCE/original_terminal.json",
+      "sha256": "b3231ddbf7dc3a46e496468cb0e6429996fd8c411b63d6bd00e54b0e062e85c8"
+    },
+    "initial_paths": {
+      "path": "/var/tmp/sla-interface-v1-e0.zR0vKd/v62-science-first-20261127-01/v71-fe-postrun-review.ee1srkcg/EVIDENCE/initial_paths.json",
+      "sha256": "60e22e4e8ec1fb8c0dd1a5075f55bc640de968f5cf79d80de7e3da697e9a137a"
+    },
+    "applied1": {
+      "path": "/var/tmp/sla-interface-v1-e0.zR0vKd/v62-science-first-20261127-01/v71-fe-postrun-review.ee1srkcg/EVIDENCE/applied1.json",
+      "sha256": "078bd3e880a041db159a684b8d10ddd6aa019c3d839404f1065721997254df7d"
+    },
+    "applied2": {
+      "path": "/var/tmp/sla-interface-v1-e0.zR0vKd/v62-science-first-20261127-01/v71-fe-postrun-review.ee1srkcg/EVIDENCE/applied2.json",
+      "sha256": "ab0b5514741ec4161abb6eb0bb243c28acfda5e377e3bca66d594c41484c26b6"
+    },
+    "closed_usage": {
+      "path": "/var/tmp/sla-interface-v1-e0.zR0vKd/v62-science-first-20261127-01/v71-fe-postrun-review.ee1srkcg/EVIDENCE/closed_usage.json",
+      "sha256": "fb6aa1c634dad034ff70d3f6d840d9929e6fcf3869ecee1c362f99e140d044d4"
+    },
+    "Core_state": {
+      "path": "/var/tmp/sla-interface-v1-e0.zR0vKd/v62-science-first-20261127-01/v71-fe-postrun-review.ee1srkcg/EVIDENCE/Core_state.json",
+      "sha256": "bcaf0f6033a7b24fbd17158881dcf5251c70caed66f47e5f8c95944809634c68"
+    },
+    "Core_next": {
+      "path": "/var/tmp/sla-interface-v1-e0.zR0vKd/v62-science-first-20261127-01/v71-fe-postrun-review.ee1srkcg/EVIDENCE/Core_next.json",
+      "sha256": "637e20c0b06d7e613e70278b712461cfa7db4eb427261619babb45ef4ac2e0bf"
+    },
+    "Core_CUDA": {
+      "path": "/var/tmp/sla-interface-v1-e0.zR0vKd/v62-science-first-20261127-01/v71-fe-postrun-review.ee1srkcg/EVIDENCE/Core_CUDA.json",
+      "sha256": "16ba74c381866c59cd668cf60c80a8e0dcc42be1e5cffb6ad00f966fbdd993da"
+    },
+    "Hopper_restore": {
+      "path": "/var/tmp/sla-interface-v1-e0.zR0vKd/v62-science-first-20261127-01/v71-fe-postrun-review.ee1srkcg/EVIDENCE/Hopper_restore.json",
+      "sha256": "b93d76f817c35f33153cc08ec22491ee236543892fd543d0b6c8975ec229aee3"
+    },
+    "Hopper_next": {
+      "path": "/var/tmp/sla-interface-v1-e0.zR0vKd/v62-science-first-20261127-01/v71-fe-postrun-review.ee1srkcg/EVIDENCE/Hopper_next.json",
+      "sha256": "719beacbb0ff3e67d0c0de00fdf216b1949b0cf42e36fa1a1eb15b620093ad38"
+    },
+    "Hopper_restore_PBS": {
+      "path": "/var/tmp/sla-interface-v1-e0.zR0vKd/v62-science-first-20261127-01/v71-fe-postrun-review.ee1srkcg/EVIDENCE/Hopper_restore_PBS.json",
+      "sha256": "f578d9be1c2c0e30086d7946b2d812ecfbb8fc17174034ef6318f91e9123d9e1"
+    },
+    "control_reuse": {
+      "path": "/var/tmp/sla-interface-v1-e0.zR0vKd/v62-science-first-20261127-01/v71-fe-postrun-review.ee1srkcg/EVIDENCE/control_reuse.json",
+      "sha256": "b9a4fc975f5c7ba3bb65e242b1b908e750223795f9f81e4a70b4f446d30f1880"
+    }
+  }
+}

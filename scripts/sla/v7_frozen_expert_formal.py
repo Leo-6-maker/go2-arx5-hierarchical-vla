@@ -34,13 +34,21 @@ def admission(binding):
             and binding["engineering_updates"] == 0, "Require the single finite registered candidate")
     qualification = read(checked(binding["gpu_qualification"]))
     restored = read(checked(binding["independent_core_restore"]))
+    if qualification.get("qualification_review_scope"):
+        from v71_frozen_qualification_review import evaluate
+        reviewed=evaluate(checked(binding["qualification_review_manifest"]),
+            read(checked(binding["qualification_review_transport"])) if "qualification_review_transport" in binding else None)
+        require(reviewed==qualification,"Post-run qualification differs from the complete actual fixed-plan review")
+        private_verified=qualification["private_clip_and_Adam_semantics_verified"]
+    else:
+        private_verified=qualification["original_private_clip_and_adam_oracle_equal"]
     require(qualification.get("scope") == restored.get("scope") == QUALIFICATION
             and qualification["status"] == "FULL_MODEL_GPU_QUALIFIED"
             and qualification["actual_engineering_model_updates"] >= 2
             and qualification["finite_real_component_gradients"]
             and qualification["initial_three_paths_unchanged"]
             and qualification["shared_parameters_and_adam_exactly_frozen"]
-            and qualification["original_private_clip_and_adam_oracle_equal"]
+            and private_verified
             and restored["gpu_qualification_sha256"] == binding["gpu_qualification"]["sha256"]
             and restored["independent_complete_restore_equal"]
             and restored["next_input_and_noise_equal"],

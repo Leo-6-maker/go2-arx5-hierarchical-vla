@@ -1,0 +1,58 @@
+{
+  "scope": "V71_FE_CLOSED_STEP2_ZERO_UPDATE_RESTORE_V1",
+  "status": "ZERO_UPDATE_H200_COMPLETE_RESTORE_AND_NEXT_INPUT_PASS",
+  "source_terminal_sha256": "b3231ddbf7dc3a46e496468cb0e6429996fd8c411b63d6bd00e54b0e062e85c8",
+  "source_binding_sha256": "ed564a0d83ac96903b3ea92319cab55599a9d1f0d23d7a50c984cc94fbeb4c8c",
+  "checkpoint_seal_sha256": "e9bb6e541926a61a695de1f90b089c1fbe978494e44354d5e24e701124fef181",
+  "restore": {
+    "step": 2,
+    "adam_counts": {
+      "libero": 2,
+      "robodojo": 2,
+      "shared": 0,
+      "target": 2
+    },
+    "full_snapshot_equal": true,
+    "next_lr": 5.088642497493673e-08,
+    "next_domain_cursors": {
+      "target": 192,
+      "robodojo": 32,
+      "libero": 32
+    }
+  },
+  "next_input_sha256": "719beacbb0ff3e67d0c0de00fdf216b1949b0cf42e36fa1a1eb15b620093ad38",
+  "runtime_code": {
+    "v4_long_engine": {
+      "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/v7-aq-input.lw6uhx/v4_long_engine.py",
+      "sha256": "bb9a12ea3d7418e166b7c6c9140ced1048fa40492f041a33098e5865b91dba91"
+    },
+    "v4_long_probe": {
+      "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/source-v61-20261127-01/v4-local/v4_long_probe.py",
+      "sha256": "7eff2104ee0a4cdca94b8c7906962f2d5ab7f402f7dd76cd2284978daab00819"
+    },
+    "v65_recovery_worker": {
+      "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/recovery-adapt-v65-quota-20261127-01/code/v65_recovery_worker.py",
+      "sha256": "49a546a8b98012326dc0f75be05630fc7d9d9883f773733640fec9752821a5df"
+    },
+    "v7_frozen_expert_checkpoint": {
+      "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/v71-fe-qual-code.909ljils/v7_frozen_expert_checkpoint.py",
+      "sha256": "010388961a5d997a9eab5f306b6070de0433dae07a755513adb54cc1efbf976c"
+    },
+    "v7_frozen_expert_optimizer": {
+      "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/v71-fe-qual-code.909ljils/v7_frozen_expert_optimizer.py",
+      "sha256": "2dd14f6fb112b1ca62e44f004a8c5884f1717f09d5dd106989535356676a407d"
+    },
+    "v7_full_model_paths": {
+      "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/v7-aq-input.lw6uhx/v7_full_model_paths.py",
+      "sha256": "3ee7d61f40f61ccfb0639891b43f42b8dbdc620dc438b1f0b4ad4610f046301a"
+    }
+  },
+  "optimizer_invocations": 0,
+  "new_engineering_updates": 0,
+  "new_formal_updates": 0,
+  "model_forward_calls": 0,
+  "physics_integrations": 0,
+  "original_failure_preserved": true,
+  "qualification_promoted": false,
+  "formal250_admitted": false
+}
