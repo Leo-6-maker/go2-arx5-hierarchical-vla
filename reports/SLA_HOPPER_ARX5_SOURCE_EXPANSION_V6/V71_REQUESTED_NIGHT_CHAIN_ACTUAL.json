@@ -1,0 +1,280 @@
+{
+  "scope": "V71_FE_REQUESTED_1K_5K_EXPOSURE_EXTENSION_V1",
+  "status": "ACTUAL_PBS_DEPENDENCY_CHAIN_ACCEPTED_FORMAL_PRODUCER_RUNNING",
+  "checked_sgt": "2026-11-29T03:44:21.163077+08:00",
+  "execution_commit": "e5a8010aa37152575cb7581f4362392ff6eb88fa",
+  "producer250": {
+    "stage": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/v71-fe-formal.kepqxa88",
+    "output": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/v71-fe-formal.kepqxa88/FORMAL-0250",
+    "execution_commit": "490615492a0ee5d1350dc78a43200241d3c29083",
+    "state": "PBS_ACCEPTED_RELEASED",
+    "job": "739394.hopper-m-02",
+    "capsule": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/v71-fe-formal.kepqxa88/FORMAL-0250",
+    "binding_sha256": "620d56979e0c97b490d7065aed780c0549d7251b56c963d6998ee572b90949f7",
+    "formal_updates_reserved": 250,
+    "engineering_updates": 0,
+    "save_steps": [
+      100,
+      250
+    ]
+  },
+  "continuations": [
+    {
+      "job": "739399.hopper-m-02",
+      "capsule": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/v71-fe-night-chain.uzfc7uow/SEGMENT-1000",
+      "binding_sha256": "8171ae485deee91ac1dbbeaa4db10965ff3ffdc03d2ad9d97c8a80effcc69897",
+      "start_step": 250,
+      "end_step": 1000,
+      "formal_updates_reserved": 750,
+      "afterok": "739394.hopper-m-02",
+      "engineering_updates": 0,
+      "PBS_state": "H",
+      "PBS_dependency": "afterok:739394.hopper-m-02@hopper-m-02.cm.cluster"
+    },
+    {
+      "job": "739400.hopper-m-02",
+      "capsule": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/v71-fe-night-chain.uzfc7uow/SEGMENT-5000",
+      "binding_sha256": "cc0669216a540f29248a099c6f0399ad5be5e21c025df2e6df158ee4dfc0a986",
+      "start_step": 1000,
+      "end_step": 5000,
+      "formal_updates_reserved": 4000,
+      "afterok": "739399.hopper-m-02",
+      "engineering_updates": 0,
+      "PBS_state": "H",
+      "PBS_dependency": "afterok:739399.hopper-m-02@hopper-m-02.cm.cluster"
+    }
+  ],
+  "actual_PBS": {
+    "producer": {
+      "job": "739394.hopper-m-02",
+      "pbs": {
+        "Job_Name": "slav71fe250",
+        "Job_Owner": "e1192548@hopper-l-01.cm.cluster",
+        "job_state": "R",
+        "Hold_Types": "n",
+        "depend": "beforeok:739399.hopper-m-02@hopper-m-02.cm.cluster",
+        "Resource_List": {
+          "am_job_cache": "{\"job.ngpus\": 1.0, \"job.walltime\": 7200, \"job.ncpus\": 12.0, \"job.queue_charge_rate\": 1.0, \"am_cloud_enabled\": false}",
+          "mem": "225gb",
+          "ncpus": 12,
+          "ngpus": 1,
+          "nodect": 1,
+          "nodes": 1,
+          "place": "free",
+          "queue_charge_rate": 1,
+          "select": "1:ngpus=1:gpu_model=H200:ncpus=12:mem=225GB",
+          "walltime": "02:00:00"
+        },
+        "resources_used": {
+          "cpupercent": 118,
+          "cput": "00:12:58",
+          "mem": "15363044kb",
+          "ncpus": 12,
+          "vmem": "73582644kb",
+          "walltime": "00:12:03"
+        },
+        "stime": "Sun Nov 29 03:32:03 2026",
+        "Exit_status": null
+      },
+      "binding_sha256": "620d56979e0c97b490d7065aed780c0549d7251b56c963d6998ee572b90949f7",
+      "resource_ledger": {
+        "engineering_actual": 26,
+        "engineering_cap": 26,
+        "formal_actual": 5100,
+        "formal_cap": 8000,
+        "formal_reserved": 250,
+        "new_engineering_updates": 0,
+        "reservation_scope": "ORIGINAL_FE250_ONLY_NO_LONG_EXTENSION_IMPLIED",
+        "unknown_active_jobs": false
+      },
+      "storage": {
+        "account_df_available_bytes": 113565499392,
+        "checkpoint_bytes": 7131860173,
+        "reserved_bytes": 21395580519,
+        "write_probe_bytes": 67108864
+      },
+      "actual_updates": 91,
+      "latest_update": {
+        "step": 91,
+        "lr": 8.325793350498941e-07,
+        "global_gradient_norm": 0.31205886602401733,
+        "components": {
+          "target": {
+            "loss": 0.01609869860112667,
+            "visits": 96,
+            "visit_sha256": "5d25d69c3e8ccc7696f7147280b5b00e647a86bfad489cba7eb40d572e4365b8",
+            "seconds": 3.5212814868427813,
+            "gradient_l2": 0.07151178270578384
+          },
+          "auxiliary": {
+            "loss": 0.03388950228691101,
+            "visits": 4,
+            "slots": [
+              0,
+              1,
+              48,
+              49
+            ],
+            "seconds": 0.2936918120831251,
+            "gradient_l2": 1.4657833576202393
+          },
+          "robodojo": {
+            "loss": 0.007382640615105629,
+            "visits": 16,
+            "visit_sha256": "fef52bfef861c5c1220f4fe399b06cf886549bf9207f36bf9068649d50c97cf8",
+            "seconds": 0.6486395276151597,
+            "gradient_l2": 0.04435707628726959
+          },
+          "libero": {
+            "loss": 0.020775435492396355,
+            "visits": 16,
+            "visit_sha256": "66b146cd6d376c3e82cd8ada6c8b18ac1d5e3472bfd9a94c9393cc2533ff7524",
+            "seconds": 0.6401683110743761,
+            "gradient_l2": 0.1474064439535141
+          }
+        },
+        "seconds": 5.148024321999401,
+        "noise": {
+          "target": [
+            "1d1c6e832ad8dfc8484539820e6a0e6322647ab01877239b2270bb9c3af90cac",
+            "bebb379d3dc3e6dbb7bafddbe49ae71923e3dbdd81386a14742665b9f77d2ff9"
+          ],
+          "auxiliary": [
+            "2955be801e8d921e01c6f32bedcd9205442522fbe157fd3c7a75a6c5e4f4c1b8"
+          ],
+          "robodojo": [
+            "843f6316c0e751062cf35bc29f90dbe217fd5071bece8e7300e9e9034972c05a",
+            "6dba6cc6f5334790ce107e5ab97dad72ac19d4c956963f4cd0ee94802849e19b"
+          ],
+          "libero": [
+            "83ab5edcaa1f1a51783a93fc4444ecc46a5ab7a9a85c507ad090c7f91da14637",
+            "687ceed67d2ee6b0f23d7379b2ecb6f768ac782ba17be5a09a3bb3579e798229"
+          ]
+        },
+        "go2": {
+          "old": 48,
+          "new": 46,
+          "recovery": 2
+        },
+        "adam_counts": {
+          "libero": 91,
+          "robodojo": 91,
+          "shared": 0,
+          "target": 91
+        },
+        "clip_scope": "PRIVATE_IO_ONLY_ORIGINAL_CLIP_NORM",
+        "shared_optimizer_invoked": false
+      },
+      "complete_checkpoint_seals": {}
+    },
+    "1000": {
+      "job": "739399.hopper-m-02",
+      "pbs": {
+        "Job_Name": "slav71fe1k",
+        "Job_Owner": "e1192548@hopper-l-01.cm.cluster",
+        "job_state": "H",
+        "Hold_Types": "s",
+        "depend": "afterok:739394.hopper-m-02@hopper-m-02.cm.cluster,beforeok:739400.hopper-m-02@hopper-m-02.cm.cluster",
+        "Resource_List": {
+          "am_job_cache": "{\"job.ngpus\": 1.0, \"job.walltime\": 10800, \"job.ncpus\": 12.0, \"job.queue_charge_rate\": 1.0, \"formula_constants\": \"\", \"am_cloud_enabled\": false}",
+          "mem": "225gb",
+          "ncpus": 12,
+          "ngpus": 1,
+          "nodect": 1,
+          "nodes": 1,
+          "place": "free",
+          "queue_charge_rate": 1,
+          "select": "1:ngpus=1:gpu_model=H200:ncpus=12:mem=225GB",
+          "walltime": "03:00:00"
+        },
+        "resources_used": null,
+        "stime": null,
+        "Exit_status": null
+      },
+      "binding_sha256": "8171ae485deee91ac1dbbeaa4db10965ff3ffdc03d2ad9d97c8a80effcc69897",
+      "resource_ledger": {
+        "effective_formal_cap": 10100,
+        "engineering_actual": 26,
+        "engineering_cap": 26,
+        "maximum_total_formal_after_segment": 6100,
+        "new_engineering_updates": 0,
+        "only_native_PBS_afterok": true,
+        "original250_reserved": 250,
+        "prior_FE_prefix_reserved": 250,
+        "prior_complete_formal_updates": 5100,
+        "scientific_parent_unfinished_at_submission": true,
+        "this_segment_reserved": 750
+      },
+      "storage": {
+        "account_df_available_bytes": 116538212352,
+        "all_inflight_checkpoint_slots": 6,
+        "checkpoint_bytes": 7131860173,
+        "planned_bytes": 42791161038,
+        "write_probe_bytes": 67108864
+      },
+      "complete_checkpoint_seals": {}
+    },
+    "5000": {
+      "job": "739400.hopper-m-02",
+      "pbs": {
+        "Job_Name": "slav71fe5k",
+        "Job_Owner": "e1192548@hopper-l-01.cm.cluster",
+        "job_state": "H",
+        "Hold_Types": "s",
+        "depend": "afterok:739399.hopper-m-02@hopper-m-02.cm.cluster",
+        "Resource_List": {
+          "am_job_cache": "{\"job.ngpus\": 1.0, \"job.walltime\": 32400, \"job.ncpus\": 12.0, \"job.queue_charge_rate\": 1.0, \"formula_constants\": \"\", \"am_cloud_enabled\": false}",
+          "mem": "225gb",
+          "ncpus": 12,
+          "ngpus": 1,
+          "nodect": 1,
+          "nodes": 1,
+          "place": "free",
+          "queue_charge_rate": 1,
+          "select": "1:ngpus=1:gpu_model=H200:ncpus=12:mem=225GB",
+          "walltime": "09:00:00"
+        },
+        "resources_used": null,
+        "stime": null,
+        "Exit_status": null
+      },
+      "binding_sha256": "cc0669216a540f29248a099c6f0399ad5be5e21c025df2e6df158ee4dfc0a986",
+      "resource_ledger": {
+        "effective_formal_cap": 10100,
+        "engineering_actual": 26,
+        "engineering_cap": 26,
+        "maximum_total_formal_after_segment": 10100,
+        "new_engineering_updates": 0,
+        "only_native_PBS_afterok": true,
+        "original250_reserved": 250,
+        "prior_FE_prefix_reserved": 1000,
+        "prior_complete_formal_updates": 5100,
+        "scientific_parent_unfinished_at_submission": true,
+        "this_segment_reserved": 4000
+      },
+      "storage": {
+        "account_df_available_bytes": 116538212352,
+        "all_inflight_checkpoint_slots": 11,
+        "checkpoint_bytes": 7131860173,
+        "planned_bytes": 78450461903,
+        "write_probe_bytes": 67108864
+      },
+      "complete_checkpoint_seals": {}
+    }
+  },
+  "parent_start_step": 0,
+  "cumulative_FE_endpoint": 5000,
+  "new_continuation_updates": 4750,
+  "engineering_actual": 26,
+  "engineering_cap": 26,
+  "historical_formal_actual": 5100,
+  "FE_actual_updates_at_check": 91,
+  "total_formal_actual_at_check": 5191,
+  "effective_formal_cap_for_new_requested_scope": 10100,
+  "other_scientific_allocations_unchanged": true,
+  "physics_integrations": 0,
+  "night_queue_mechanism": "NATIVE_PBS_AFTEROK_EXISTING_JOURNAL_NO_NEW_SCHEDULER",
+  "autonomous_task_success_claimed": false,
+  "independent_native_evaluation": "PENDING_CORE_EVALUATION_AFTER_ENDPOINT_RECOVERY",
+  "original250_comparison_retained": true
+}
