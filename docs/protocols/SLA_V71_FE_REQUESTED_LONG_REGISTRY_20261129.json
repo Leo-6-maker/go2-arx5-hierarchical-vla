@@ -1,0 +1,88 @@
+{
+  "scope": "V71_FE_REQUESTED_1K_5K_EXPOSURE_EXTENSION_V1",
+  "date_sgt": "2026-11-29",
+  "status": "REGISTERED_BY_LATEST_USER_REQUEST_NO_LONG_UPDATES_YET",
+  "base_plan": "694cd1a20b1eca96afb12000f921ab1ba79e0a6a",
+  "original250_producer": {
+    "job": "739394.hopper-m-02",
+    "binding_sha256": "620d56979e0c97b490d7065aed780c0549d7251b56c963d6998ee572b90949f7"
+  },
+  "authorization": {
+    "source": "CURRENT_USER_MESSAGES",
+    "message_id": null,
+    "message_id_availability": "Not exposed by chat; exact text and SHA retained at dispatch",
+    "messages": [
+      "hopper的长程任务挂载到pbs后台让它利用晚间时间继续跑多个权重，我们明天早上可以来验证效果",
+      "可以多挂载一些长程的训练任务，比如1k,5k等"
+    ],
+    "cumulative_FE_step_cap": 5000,
+    "extra_continuation_updates_above_original250": 4750,
+    "previous_formal_cap": 8000,
+    "effective_formal_cap": 10100,
+    "cap_derivation": "5100 historical formal + 5000 cumulative FE, including the currently reserved250",
+    "engineering_cap": 26,
+    "new_engineering_updates": 0,
+    "other_scientific_allocations_unchanged": true
+  },
+  "segments": [
+    {
+      "start": 250,
+      "end": 1000,
+      "new_formal_updates": 750,
+      "PBS_wall_seconds": 10800,
+      "afterok": "739394.hopper-m-02"
+    },
+    {
+      "start": 1000,
+      "end": 5000,
+      "new_formal_updates": 4000,
+      "PBS_wall_seconds": 32400,
+      "afterok": "ACTUAL_1K_JOB_ID_ON_ACCEPTANCE"
+    }
+  ],
+  "save_steps": [
+    100,
+    250,
+    500,
+    1000,
+    2000,
+    3000,
+    4000,
+    5000
+  ],
+  "bank_cpu_receipt_sha256": "cce4bcc6edb0db16ecf9d68c981a75231dc17835d57f958e0ee2fa59300123dd",
+  "bank_sha256": "3a500d0f885620c19c5991f0a382f7d1bb3aaaaa38454fa91364945957035d27",
+  "data": "Original A93 + Recovery3, RoboDojo200+107, LIBERO TRAIN; no new data/codec/mask",
+  "batch": {
+    "target": 96,
+    "robodojo": 16,
+    "libero": 16
+  },
+  "target_parts": {
+    "old": 48,
+    "new": 46,
+    "recovery": 2
+  },
+  "aux_count": 4,
+  "aux_coefficient": 0.375,
+  "workers": 4,
+  "prefetch_batches": 2,
+  "schedule": "Original500 mother prefix through250; cosine from actual250 LR to .1 original peak at5000; no rewarmup",
+  "new_schedule_after250": true,
+  "first500_sample_rows_unchanged": true,
+  "first250_original_comparison_unchanged": true,
+  "formal250_parent": "fresh R4",
+  "long_parent": "complete actual FE250 then FE1K; original Adam/RNG/global cursors restored",
+  "scientific_limit": "Post250 endpoints are exposure-extension candidates; no matched long Dense control and no capability/deployment promotion before native evaluation",
+  "original_failure_and_four_ULP_diagnostic_retained": true,
+  "stop_rules": [
+    "Unhealthy/unknown parent -> no child model start",
+    "Any nonfinite/clock/input/frozen invariant failure -> save and fail, dependent afterok never starts",
+    "STOP or deadline reserve -> save finite endpoint, no automatic unknown retry"
+  ],
+  "WBC_L1_safety_frozen": true,
+  "physics_integrations": 0,
+  "GPU_hour_cap": 320,
+  "deadline_sgt": "2026-12-05T12:41:52+08:00",
+  "deferred_until_morning": "Offline and original native evaluation; no native task gate waived"
+}

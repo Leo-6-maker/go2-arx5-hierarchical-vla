@@ -1,0 +1,58 @@
+{
+  "scope": "V71_FE_REQUESTED_1K_5K_EXPOSURE_EXTENSION_V1",
+  "status": "CPU_SEALED_REQUESTED_LONG_COURSE_NO_TRAINING",
+  "code_sha256": "0822eb10c6820bb3589de560d8b07ef099ebe60106bb944cebb52621d75a31b2",
+  "original_bank_sha256": "a8fde923b6453be823fd8097b8440a7ad8780d6d484bc3d882df8a5b070e64ff",
+  "original_manifest_sha256": "ec5e7436b839e8452b61fc137f4fe6f659af2aabb522165c7604413b12d20024",
+  "public_bank_sha256": "e50448ef8603957218882ecb04ccaaf032fc2a98c1888bce84a9f035b1bc1f03",
+  "public_receipt_sha256": "1ba0092a0c982c51e785849b86332bfc9c3db636bad6a82cab97548bed027891",
+  "target_reader_order_sha256": "b7f620856691a19668668bc0b15cdf37fbc19465cc2a4c59e52cbec1e07486f5",
+  "steps": 5000,
+  "bank_sha256": "3a500d0f885620c19c5991f0a382f7d1bb3aaaaa38454fa91364945957035d27",
+  "first500_sample_and_aux_rows_unchanged": true,
+  "first250_LR_and_comparison_unchanged": true,
+  "original500_LR_not_claimed_after250": true,
+  "extension_schedule": "Cosine_from_actual250_LR_to_0.1_original_peak_at5000_no_rewarmup",
+  "LR_at250_251_1000_5000": [
+    5.327314078402072e-07,
+    5.327313588562742e-07,
+    5.057383070034254e-07,
+    8.481070829156122e-08
+  ],
+  "append_target_seed": 529715000,
+  "public_extension_sampling": "Existing_sealed_SOURCE_EARLY_5K_Libero_and_fixed8plus8_of40plus40_Robo",
+  "MODEL_NOISE_SEED": 529202611,
+  "random_cursors": "Global_step_times_original_domain_batch_no_reset",
+  "batch": {
+    "target": 96,
+    "robodojo": 16,
+    "libero": 16
+  },
+  "parts": {
+    "old": 48,
+    "new": 46,
+    "recovery": 2
+  },
+  "aux_count": 4,
+  "aux_coefficient": 0.375,
+  "total_FM_visits": 640000,
+  "total_Go2_visits": 480000,
+  "total_Recovery_visits": 10000,
+  "total_aux_visits": 20000,
+  "recovery_episode_visits": {
+    "V64_RECOVERY_TRAIN_02": 3333,
+    "V64_RECOVERY_TRAIN_04": 3334,
+    "V64_RECOVERY_TRAIN_06": 3333
+  },
+  "recovery_phase_visits": {
+    "CARRY": 2499,
+    "LOWER": 2502,
+    "OPEN": 2501,
+    "WITHDRAW": 2498
+  },
+  "new_data_or_masks_or_codecs": false,
+  "new_optimizer_updates": 0,
+  "new_model_forwards": 0,
+  "new_physics_integrations": 0,
+  "deployment_or_native_admission": false
+}
