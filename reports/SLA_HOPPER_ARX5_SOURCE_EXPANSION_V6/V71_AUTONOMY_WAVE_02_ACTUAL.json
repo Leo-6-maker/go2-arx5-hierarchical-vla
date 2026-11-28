@@ -1,0 +1,89 @@
+{
+  "schema": "SLA_V71_UNATTENDED_WAVE_V1",
+  "id": "V71_AUTONOMY_WAVE_02",
+  "plan_commit": "694cd1a20b1eca96afb12000f921ab1ba79e0a6a",
+  "inherited_plan": "c4364780327924a0db71f84082b7c6b4a54f3bb8",
+  "execution_commit": "fa1de36e037165c58845594f98072210d603f744",
+  "checked_sgt": "2026-11-29T02:51:02.779084+08:00",
+  "dispatch_mode": "EXISTING_PBS_JOURNAL_ASYNCHRONOUS_EVENT_DRIVEN",
+  "job": "739325.hopper-m-02",
+  "capsule": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/v71-fe-qual-code.909ljils/V71-FROZEN-EXPERT-QUAL-01",
+  "binding_sha256": "ed564a0d83ac96903b3ea92319cab55599a9d1f0d23d7a50c984cc94fbeb4c8c",
+  "status": "REAL_H200_AWARDED_QUALIFICATION_RUNNING_NOT_A_PASS",
+  "gpu": "NVIDIA H200, 143771 MiB",
+  "PBS": {
+    "project": "CFP04-CF-007",
+    "state": "R",
+    "start": "Sun Nov 29 02:48:23 2026",
+    "resource": {
+      "am_job_cache": "{\"job.ngpus\": 1.0, \"job.walltime\": 3600, \"job.ncpus\": 12.0, \"job.queue_charge_rate\": 1.0, \"am_cloud_enabled\": false}",
+      "mem": "225gb",
+      "ncpus": 12,
+      "ngpus": 1,
+      "nodect": 1,
+      "nodes": 1,
+      "place": "free",
+      "queue_charge_rate": 1,
+      "select": "1:ngpus=1:gpu_model=H200:ncpus=12:mem=225GB",
+      "walltime": "01:00:00"
+    },
+    "award": {
+      "job": "739325.hopper-m-02",
+      "queue_rate": 1.0,
+      "project": "CFP04-CF-007",
+      "billing_cache_verified": true,
+      "authority": "HOPPER_AMGR_MEMBERSHIP_BALANCE_AND_CLUSTER_FORMULA"
+    }
+  },
+  "budget": {
+    "engineering_actual_at_prelaunch": 24,
+    "engineering_cap": 26,
+    "engineering_reserved": 2,
+    "engineering_reservation_scope": "FE_TWO_STEP_QUALIFICATION_ONLY",
+    "formal_actual": 5100,
+    "formal_cap": 8000,
+    "new_formal_updates": 0,
+    "student_actual": 46,
+    "student_cap": 50,
+    "Recovery_actual": 17,
+    "Recovery_cap": 20,
+    "Recovery_reserved_for_new_student": 2,
+    "prior_upper_gpu_s": 471600,
+    "new_reserved_gpu_s": 3600,
+    "gpu_hour_cap": 320
+  },
+  "authority": {
+    "user_reply": "批准仅追加这2次工程更新",
+    "questionItemId": "[\"request_user_input_async\",\"call_89bd13ca295d49b697c0b98c5bee60e9\",0]",
+    "allocation_sha256": "c165a8d4fe6530f79475c645006efce6de05460c7e3c16d46b1d5b5aea8c7ab2",
+    "receipt_sha256": "f2d615de2ae06b006ee8174dcd86dfb8b7ebc1b6e976a9eaba23a23f91a6df1a"
+  },
+  "qualification_complete": false,
+  "independent_core_restore_complete": false,
+  "formal_250_started": false,
+  "qualification_endpoint_is_not_formal_parent": true,
+  "core_ready_work": [
+    "FULL_RESTORE_TRANSPORT_PREPARATION",
+    "INDEPENDENT_EVALUATION_INPUTS",
+    "CONDITION_INTERFACE_DEPLOYMENT_VALIDITY"
+  ],
+  "CPU_actual_receipts": {
+    "V71_A2_S2_REAL8245_INPUTS_ACTUAL.json": "81ea50499f7126aedf9f96bba6a327cb4b65da5f53b0af1d2bc4ab7f9ca3dd37",
+    "V71_A2_S2_REAL_HOST_GROUP_READBACK_ACTUAL.json": "131770b66dd219e93ff3f084f971e28b0dfd633423d1b2309cc194e2ccc717f1",
+    "V71_L0_THREE_ACTUAL_BATCH_INPUTS_ACTUAL.json": "9cea9cf53eac378a2f0547fd491842fddad0f87b317ea041febfe2a7c87dfde2",
+    "V71_FORMAL_ADMISSION_CPU_ACTUAL.json": "1757e62df8160cccef15e623635ef44e318609f2c82bdecf2c15c84528b6bbad"
+  },
+  "site_receipt_sha256": {
+    "BINDING.json": "ed564a0d83ac96903b3ea92319cab55599a9d1f0d23d7a50c984cc94fbeb4c8c",
+    "INTENT.json": "b80484de6b527d37490b16109fc0a26d9020c172f9b33223d7dcbad9f8c6d510",
+    "ADMITTED.json": "edf724e04584b0661e131eaa864d943ff538312d55a797a3e7f82f9fee3f04bd",
+    "RELEASE.json": "edf724e04584b0661e131eaa864d943ff538312d55a797a3e7f82f9fee3f04bd",
+    "GRANT.json": "7f2b826dbf86528638f8c4a07371942b3d179217db1daa95fce9cb76cd86462c",
+    "RESOURCE_LEDGER.json": "f2d615de2ae06b006ee8174dcd86dfb8b7ebc1b6e976a9eaba23a23f91a6df1a",
+    "ENGINEERING_ALLOCATION.json": "c165a8d4fe6530f79475c645006efce6de05460c7e3c16d46b1d5b5aea8c7ab2",
+    "WRITE_CAPACITY.json": "5d82e56518fe2e26a2c92ad6c04c5b636285a1ba1ea15e39a36e1e59e27827b2",
+    "START.json": "ed7864e3f7153bf82e913e8101db3af039a3431c6f66fa536cce5117f73ec5bd"
+  },
+  "WBC_L1_safety_changed": false,
+  "new_physics_integrations": 0
+}
