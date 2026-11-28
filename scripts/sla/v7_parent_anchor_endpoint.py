@@ -38,12 +38,22 @@ def ledger_chain(capsule, binding, terminal, arm, history):
     return ledger_chain(previous, prior, old, arm, history) + current
 
 
-def export(endpoint, parent, destination, seal, proof):
+def export(endpoint, parent, destination, seal, proof, *, role="V7_B6_SHARED_PARENT_ANCHOR"):
     import jax
     import orbax.checkpoint as ocp
     from flax.traverse_util import flatten_dict
     from v65_recovery_endpoint import r4_provider
 
+    if role == "V71_FROZEN_SHARED_EXPERT":
+        require(proof["complete_training_state_restored"] and proof["shared_R4_exact"]
+                and proof["shared_Adam_zero"] and seal["step"] >= 250,
+                "FE export requires the independent complete formal-state readback")
+        identity_fields = dict(fe_model_id=proof["model_id"],
+            fe_scope="V7_R4_FROZEN_SHARED_EXPERT_ADAMW_V1",fe_shared_expert_frozen=True,
+            fe_core_readback_sha256=proof["core_readback_sha256"])
+    else:
+        require(role == "V7_B6_SHARED_PARENT_ANCHOR", "Unknown neutral-provider export role")
+        identity_fields = dict(b6_arm=proof["arm"])
     original, rows, inherited, digest = r4_provider(parent)
     require(digest == seal["lora_sha256"], "Inherited frozen LoRA changed")
     with ocp.PyTreeCheckpointer() as reader:
@@ -74,7 +84,7 @@ def export(endpoint, parent, destination, seal, proof):
         exported.append(dict(row, sha256=sha(path)))
     identity = hashlib.sha256(json.dumps([r["sha256"] for r in exported], separators=(",", ":")).encode()).hexdigest()
     write(destination / "CHECKPOINT.json", dict(original, arrays=exported, checkpoint_sha256=identity,
-          role="V7_B6_SHARED_PARENT_ANCHOR", phase=seal["step"], b6_arm=proof["arm"],
+          role=role, phase=seal["step"], **identity_fields,
           training_receipt_sha256=proof["endpoint_sha256"], training_contract_sha256=proof["contract_sha256"],
           parent_lora_sha256=digest, formal_inference_eligible=False, native_admission=False,
           hardware_allowed=False, physics=False))

@@ -1,0 +1,38 @@
+{
+  "stage": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/v71-fe-night-repair.iy5odsq1",
+  "execution_commit": "cd909b2f69d5073e394ec837deb2f03d71c353dc",
+  "state": "PBS_ACCEPTED_NATIVE_DEPENDENCY_VERIFIED",
+  "producer250": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/v71-fe-formal.kepqxa88/FORMAL-0250",
+  "old_closed_jobs": [
+    "739399.hopper-m-02",
+    "739400.hopper-m-02"
+  ],
+  "jobs": [
+    {
+      "job": "739422.hopper-m-02",
+      "capsule": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/v71-fe-night-repair.iy5odsq1/SEGMENT-1000",
+      "binding_sha256": "e51fbea4d5bd2a13c3cba537f167177b342c658fcb7dba1975348341b5463c64",
+      "start_step": 250,
+      "end_step": 1000,
+      "formal_updates_reserved": 750,
+      "afterok": "739394.hopper-m-02",
+      "engineering_updates": 0,
+      "PBS_state": "Q",
+      "PBS_dependency": "afterok:739394.hopper-m-02@hopper-m-02.cm.cluster"
+    },
+    {
+      "job": "739423.hopper-m-02",
+      "capsule": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/v71-fe-night-repair.iy5odsq1/SEGMENT-5000",
+      "binding_sha256": "c20c1aa0fea23b4807aee8cb9c97ef0044a52d7e5dc00036ff193b8f4006305a",
+      "start_step": 1000,
+      "end_step": 5000,
+      "formal_updates_reserved": 4000,
+      "afterok": "739422.hopper-m-02",
+      "engineering_updates": 0,
+      "PBS_state": "H",
+      "PBS_dependency": "afterok:739422.hopper-m-02@hopper-m-02.cm.cluster"
+    }
+  ],
+  "pending_endpoint": null,
+  "pending_output": null
+}
