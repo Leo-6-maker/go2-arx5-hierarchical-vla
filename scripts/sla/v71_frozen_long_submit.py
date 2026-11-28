@@ -42,6 +42,11 @@ def submit(stage,producer,output,end,execution_commit):
         active=subprocess.check_output([str(PBS/"qselect"),"-q",f"@{SERVER}","-u",os.environ["USER"]],text=True,timeout=45).split()
         require(set(active)<=set(allowed),"Unrelated active owner or unknown task; do not duplicate")
         prior=read(producer/"INTENT.json")["prior_upper_gpu_s"]+release["reserved_s"]
+        repair=read(stage/"CUDA_VISIBILITY_REPAIR_ACTUAL.json")
+        require(repair["all_previous_jobs_terminal"]and repair["actual_new_training_updates"]==0
+            and repair["source250_complete"]and repair["known_working_host"]=="hopper-15",
+            "Reconcile the zero-update interruption before any replacement")
+        prior=max(prior,repair["conservative_prior_upper_gpu_s"])
         require(prior+budget<=320*3600 and time.time()+budget+900<DEADLINE,"Original GPU/deadline ceiling")
         bank=read(stage/"LONG_BANK_ACTUAL.json")
         require(bank["scope"]==SCOPE and sha(stage/"LONG_BANK.npz")==bank["bank_sha256"]
@@ -67,6 +72,7 @@ def submit(stage,producer,output,end,execution_commit):
             long_bank=ref(stage/"LONG_BANK.npz"),long_bank_receipt=ref(stage/"LONG_BANK_ACTUAL.json"),
             long_authorization=ref(stage/"LONG_AUTHORIZATION.json"),site_grant=ref(output/"GRANT.json"),
             checkpoint_bytes=bound,source_execution_commit=execution_commit,budget_seconds=budget)
+        binding.update(execution_host="hopper-15",placement_repair=ref(stage/"CUDA_VISIBILITY_REPAIR_ACTUAL.json"))
         write_once(output/"BINDING.json",binding)
         files=set(p for p in stage.rglob("*")if p.is_file()and output not in p.parents
             and not any(x.name.startswith("SEGMENT-")for x in p.parents if x!=stage))
@@ -75,6 +81,7 @@ def submit(stage,producer,output,end,execution_commit):
         lines=(producer/"job.pbs").read_text().splitlines()
         lines=[line for line in lines if not line.startswith("#PBS -W depend=")]
         for prefix,value in {"#PBS -N ":f"#PBS -N {name}","#PBS -l walltime=":f"#PBS -l walltime={budget//3600:02d}:00:00",
+            "#PBS -l select=":"#PBS -l select=1:ngpus=1:gpu_model=H200:ncpus=12:mem=225GB:host=hopper-15",
             "#PBS -o ":f"#PBS -o {output/'stdout.log'}","#PBS -e ":f"#PBS -e {output/'stderr.log'}",
             "cd ":"cd "+shlex.quote(str(output))}.items():
             i,=[i for i,line in enumerate(lines)if line.startswith(prefix)];lines[i]=value
@@ -92,7 +99,9 @@ def submit(stage,producer,output,end,execution_commit):
             prior_formal_updates_are_conditional_producer_prefix_reservations=True,
             binding_sha256=sha(output/"BINDING.json"),program_sha256=sha(script),inputs_sha256=sha(output/"INPUTS.sha256"),
             source_execution_commit=execution_commit,expected_end_step=end,dependency_afterok=job)
-        identifier=admit(output,intent,script,name,budget,grant)
+        from v71_hopper_host_contract import selected_host_contract
+        with selected_host_contract(binding["execution_host"]):
+            identifier=admit(output,intent,script,name,budget,grant)
         actual=native(identifier)
         require("afterok:"+job in actual.get("depend",""),"PBS must retain the real registered parent dependency")
         print(json.dumps(dict(job=identifier,capsule=str(output),binding_sha256=sha(output/"BINDING.json"),

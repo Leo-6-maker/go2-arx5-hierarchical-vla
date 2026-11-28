@@ -66,7 +66,19 @@ def main(capsule):
     from v7_full_model_qualification import input_evidence,bytes_hash
     from v65_recovery_course import BATCH,MICRO,PARTS,demographics
     with closing(OwnerLock(capsule/"OWNER.lock")):
-        site=allocation();site["project_award"]=award(binding,capsule,site)
+        import os,subprocess
+        from v71_hopper_host_contract import selected_host_contract
+        site=allocation()
+        require(os.uname().nodename.split(".")[0]==binding["execution_host"],"Actual host differs from registered placement")
+        with selected_host_contract(binding["execution_host"]):
+            site["project_award"]=award(binding,capsule,site)
+        visible=os.environ["CUDA_VISIBLE_DEVICES"]
+        observed=subprocess.run(["nvidia-smi","-i",visible,"--query-gpu=uuid,driver_version,mig.mode.current",
+            "--format=csv,noheader"],capture_output=True,text=True,timeout=20)
+        write(capsule/"PRE_GPU_SITE.json",dict(site,actual_host=os.uname().nodename,
+            CUDA_VISIBLE_DEVICES=visible,NVIDIA_VISIBLE_DEVICES=os.environ.get("NVIDIA_VISIBLE_DEVICES"),
+            assigned_device_NVML=observed.stdout.strip(),NVML_returncode=observed.returncode,
+            visible_mask_modified=False,optimizer_invocations=0))
         require(jax.default_backend()=="gpu"and len(jax.local_devices())==1
             and"H200"in jax.local_devices()[0].device_kind,"Use only the allocated H200")
         write(capsule/"START.json",dict(site,scope=SCOPE,start_step=binding["start_step"],end_step=binding["end_step"]))
