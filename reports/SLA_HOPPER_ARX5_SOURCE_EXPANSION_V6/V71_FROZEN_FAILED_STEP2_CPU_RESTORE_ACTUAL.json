@@ -1,0 +1,74 @@
+{
+  "status": "FAILED_FE_STEP2_COMPLETE_PAYLOAD_CPU_RESTORED_NOT_MODEL_QUALIFICATION",
+  "code_sha256": "f52d19c7e552a8d0f889009a1ed1f3bf6dacf3b3df8f48f55c1aef191de69054",
+  "gpu_terminal_sha256": "b3231ddbf7dc3a46e496468cb0e6429996fd8c411b63d6bd00e54b0e062e85c8",
+  "checkpoint_seal_sha256": "e9bb6e541926a61a695de1f90b089c1fbe978494e44354d5e24e701124fef181",
+  "actual_complete_payload_readable": true,
+  "checkpoint_members": 13,
+  "parameter_counts": {
+    "libero": 2165792,
+    "robodojo": 2165792,
+    "shared": 427932672,
+    "target": 2166816
+  },
+  "actual_saved_shared_fingerprint": "c580e4d945c78e8ab46ab60fc48c4b6e639fb804faf959b419c9d7751fa013c4",
+  "shared_equal_initial_R4": true,
+  "actual_shared_Adam_moments_exact_zero": true,
+  "adam_counts": {
+    "libero": 2,
+    "robodojo": 2,
+    "shared": 0,
+    "target": 2
+  },
+  "neutral_previous_command_projection_exact_zero": true,
+  "all_saved_values_finite": true,
+  "actual_recorded_two_gradient_sets_finite": true,
+  "original_step0_three_paths_exact": true,
+  "original_GPU_terminal_flags_are_combined_validation_flags_not_individual_drift_findings": true,
+  "original_failed_equation_subcomponent": "MISSING_NOT_RECORDED_BEFORE_EXCEPTION",
+  "actual_second_step_before_state_and_gradient_vectors": "NOT_SAVED_CANNOT_RETROACTIVELY_VERIFY_ORACLE",
+  "bias_correction_expressions": {
+    "beta1": {
+      "python_constant": 0.18999999999999995,
+      "rounded_python_constant": 0.1899999976158142,
+      "actual_JAX_count_expression": 0.19000005722045898
+    },
+    "beta2": {
+      "python_constant": 0.09750000000000003,
+      "rounded_python_constant": 0.09749999642372131,
+      "actual_JAX_count_expression": 0.0975000262260437
+    }
+  },
+  "saved_private_moment_direction_diagnostic": {
+    "target": {
+      "elements": 2166816,
+      "nonidentical_elements": 2118068,
+      "maximum_absolute_difference": 3.5762786865234375e-07,
+      "maximum_relative_difference": 4.6283702204164e-07
+    },
+    "robodojo": {
+      "elements": 2165792,
+      "nonidentical_elements": 2121510,
+      "maximum_absolute_difference": 3.5762786865234375e-07,
+      "maximum_relative_difference": 4.702793319211196e-07
+    },
+    "libero": {
+      "elements": 2165792,
+      "nonidentical_elements": 2116118,
+      "maximum_absolute_difference": 3.5762786865234375e-07,
+      "maximum_relative_difference": 4.790892944583902e-07
+    }
+  },
+  "bias_correction_source_sha256": "4e7c765de9f4b2e15efe59ea63813ea5b3b5946860e4e095d152d9e188fb4ff9",
+  "optax_version": "0.2.4",
+  "jax_version": "0.5.3",
+  "numerical_expression_difference_is_cause_proven": false,
+  "qualification_status": "FAILED_UNCHANGED",
+  "full_model_next_input_noise_tau_aux_LR_restored": false,
+  "next_input_witness": "MISSING",
+  "actual_model_forward_calls": 0,
+  "optimizer_invocations": 0,
+  "new_model_updates": 0,
+  "physics_integrations": 0,
+  "formal250_admitted": false
+}
