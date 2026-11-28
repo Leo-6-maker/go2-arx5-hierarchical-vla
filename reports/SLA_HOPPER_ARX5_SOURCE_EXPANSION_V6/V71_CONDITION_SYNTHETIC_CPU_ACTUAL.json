@@ -1,0 +1,161 @@
+{
+  "status": "SYNTHETIC_CPU_CONDITION_CONTRACT_PASS",
+  "checks": [
+    "A2_dimension_six_plus_valid",
+    "neutral_Control_all_zero",
+    "shared_state_dropout_masks_features_and_validity",
+    "valid_zero_residual_differs_from_absent",
+    "S2_dimension_seven_plus_valid",
+    "A2_S2_have_separate_identity_keys",
+    "synthetic_9mm_same_token_example_remains_distinct",
+    "fixed_scale_is_unclipped",
+    "explicit_missing_row_is_zero",
+    "nonfinite_available_feature_rejected",
+    "wrong_units_rejected",
+    "public_source_cannot_use_Go2_branch",
+    "public_neutral_bookkeeping_has_no_condition",
+    "bad_physical_scale_rejected",
+    "mutable_physical_scale_rejected",
+    "S2_fraction_misdeclared_as_metres_rejected",
+    "cross_episode_rejected_even_in_Control",
+    "cross_frame_rejected_even_in_Control",
+    "future_observation_rejected_even_in_Control",
+    "stale_observation_rejected_even_in_Control",
+    "future_reference_rejected_even_in_Control",
+    "stale_reference_rejected_even_in_Control",
+    "future_receiver_observation_rejected_even_in_Control",
+    "future_bound_start_rejected_even_in_Control",
+    "partial_consumption_rejected_even_in_Control",
+    "inexact_knot_rejected_even_in_Control",
+    "wrong_preceding_interval_rejected_even_in_Control",
+    "wrong_consumed_wire_rejected_even_in_Control",
+    "rigid_identity_frame_residual_is_9mm",
+    "nonrigid_frame_rejected",
+    "zero_projection_preserves_all_token_values",
+    "nonzero_injection_changes_visible_and_preserves_dropped",
+    "constant_valid_feature_is_not_a_learned_bias",
+    "public_domain_model_wrapper_rejected",
+    "synthetic_projection_roundtrip_not_model_checkpoint",
+    "synthetic_projection_gradient_finite_nonzero",
+    "synthetic_translation_and_rotation_features_have_gradient"
+  ],
+  "number_of_checks": 37,
+  "A2_fixture_spec": {
+    "kind": "A2",
+    "features": [
+      "accepted_minus_actual_x",
+      "accepted_minus_actual_y",
+      "accepted_minus_actual_z",
+      "accepted_minus_actual_rotvec_x",
+      "accepted_minus_actual_rotvec_y",
+      "accepted_minus_actual_rotvec_z",
+      "visible_valid"
+    ],
+    "units": [
+      "m",
+      "m",
+      "m",
+      "rad",
+      "rad",
+      "rad",
+      "boolean"
+    ],
+    "scale": [
+      0.05,
+      0.05,
+      0.05,
+      0.1,
+      0.1,
+      0.1
+    ],
+    "center": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "source_train_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "frame_convention": "episode_fixed_mount",
+    "unclipped": true,
+    "projection_key": "accepted_tracking_residual_projection",
+    "projection_shape": [
+      7,
+      1024
+    ],
+    "state_tokens_changed": false,
+    "action_statistics_changed": false
+  },
+  "S2_fixture_spec": {
+    "kind": "S2",
+    "features": [
+      "measured_x",
+      "measured_y",
+      "measured_z",
+      "measured_rotvec_x",
+      "measured_rotvec_y",
+      "measured_rotvec_z",
+      "measured_jaw_width",
+      "visible_valid"
+    ],
+    "units": [
+      "m",
+      "m",
+      "m",
+      "rad",
+      "rad",
+      "rad",
+      "m",
+      "boolean"
+    ],
+    "scale": [
+      0.1,
+      0.1,
+      0.1,
+      0.2,
+      0.2,
+      0.2,
+      0.044
+    ],
+    "center": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "source_train_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "frame_convention": "episode_fixed_mount",
+    "unclipped": true,
+    "projection_key": "continuous_physical_state_projection",
+    "projection_shape": [
+      8,
+      1024
+    ],
+    "state_tokens_changed": false,
+    "action_statistics_changed": false
+  },
+  "fixture_scales_are_not_registered_real_TRAIN_scales": true,
+  "jax_cpu": {
+    "executed": true,
+    "backend": "cpu",
+    "gradient_norm": 0.3613247871398926,
+    "optimizer_updates": 0,
+    "scope": "TOY_TOKEN_PROJECTION_NOT_REAL_FM_DEPLOYMENT_AUX_MODEL"
+  },
+  "unchanged_original_modules": true,
+  "actual_reader_integration": false,
+  "real_model_three_path_qualification": false,
+  "real_model_forwards": 0,
+  "optimizer_updates": 0,
+  "physics_integrations": 0,
+  "native_admission": false,
+  "code_sha256": {
+    "v71_condition_cpu_check.py": "2c404a8d67683ef22574b82d2353b392dafdece14ec70f8f803c57fcb2572428",
+    "v71_condition_input.py": "11d381c8e246eee48f9a04f2c28c7b2b2e97abdff83b9adec23a97c826609618",
+    "v71_condition_model_paths.py": "dae73edbdc6f64f7bf90d1d1c841f6ccac0228debcb646d3ac610e7de41cc3e0"
+  }
+}

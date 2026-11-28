@@ -1,0 +1,166 @@
+{
+  "schema": "SLA_V71_UNATTENDED_WAVE_V1",
+  "id": "V71_AUTONOMY_WAVE_01",
+  "date_sgt": "2026-11-29",
+  "plan_commit": "694cd1a20b1eca96afb12000f921ab1ba79e0a6a",
+  "inherited_plan": "c4364780327924a0db71f84082b7c6b4a54f3bb8",
+  "execution_parent": "07c433dd24ad359933a0b4c7381a10e12373abf2",
+  "dispatch_mode": "ASYNCHRONOUS_EVENT_DRIVEN_EXISTING_PBS_NO_DUPLICATE_SCHEDULER",
+  "known_hopper_queue_checked_sgt": "2026-11-29T02:25:20+08:00",
+  "own_jobs_at_check": [],
+  "new_PBS_Job_ID": null,
+  "gpu_hour_balance": "UNKNOWN_EXPIRED_AMGR_SESSION",
+  "code_sha256": {
+    "v71_archived_batch_inputs.py": "5e718e0b00dabae1d3646ee1b7ee1b73ed408ceb0055701d5654bc81b5ce4f72",
+    "v71_c1_combined_reader.py": "17c9dbc28a352b9eda701c38adfdc775808488e522de1405d751d6d5b73c555e",
+    "v71_c1_host_readback.py": "b13eff9be9036e086fbc15845099f5dae7cf1dafa29db9e5b6e36d2ab9d10eec",
+    "v71_c2_matched_sampling.py": "4bf3f6d8ed119d46644e1004911fdc1e05ce97053ebebe587c725caab9cae446",
+    "v71_c2_sampling_cpu_check.py": "4b7c098ff49ce1fd6e1dd7e1269f8e81c966cdb427415bd967acee8a378d1c17",
+    "v71_condition_cpu_check.py": "2c404a8d67683ef22574b82d2353b392dafdece14ec70f8f803c57fcb2572428",
+    "v71_condition_input.py": "11d381c8e246eee48f9a04f2c28c7b2b2e97abdff83b9adec23a97c826609618",
+    "v71_condition_model_paths.py": "dae73edbdc6f64f7bf90d1d1c841f6ccac0228debcb646d3ac610e7de41cc3e0",
+    "v71_context_bank_readback.py": "f0c1706f469be76d463e92db5c30de738e72c5ce232f5382352633823bdac962",
+    "v71_early_tracking_context.py": "e75af0658738ed694e3a7f906f7ac74bbc9e044ee5dfc65048d114397dc45668",
+    "v71_frozen_qual_admission.py": "9a0a0ed47812254dc304d668c892cecce4c7650d4acc4d8eb9f73251a649f9fe",
+    "v71_frozen_qual_admission_cpu_check.py": "d1c46c053c54f2e17d18ecc1e4a060c41cc8799f5c777151bd881f11c9ec4c96",
+    "v71_frozen_qual_worker.py": "c9545678c9247d74d01812ec99aa5f5ce68f6969cd6d8f449d83b01fd1a69a14",
+    "v71_gradient_roster.py": "f3440690ebb2d127fd55f17b3c961d741975b954efb1ff61840ef797f1e98666",
+    "v71_gradient_roster_cpu_check.py": "ea2007a061817f0e46587f5be57778b5c86001f831c876b6fa7d030f8cf70268",
+    "v71_panel_cpu_check.py": "7ce49b80a7f44d0fed8bd1d054b2aba59fd03284042a27c1c849d3d13b26d98d",
+    "v71_panel_prepare.py": "251c62eb35d0e1fd96e25dc747e4f4a404bd93728830dc53645e735e8ba09578",
+    "v71_panel_readback.py": "8266e32035963436416fd1c9dcdff69711c76211a1672b2d879a50087451e2d2",
+    "v71_postreset_metrics.py": "271eb6eacad6609625201eec15a445f124fb6b690fef5dbedf1c2bfab17d122e",
+    "v71_wholebody_archive.py": "32cd61e115ea418a7097d93df69081ccdab94e67bebad581cdd80820c315674a"
+  },
+  "tasks": [
+    {
+      "id": "Q-FE",
+      "state": "BLOCKED_AUTH",
+      "engineering_remaining": 0,
+      "minimum_extra_updates_needed": 2,
+      "CPU_admission_negative_checks": 15,
+      "actual_GPU_qualification": false
+    },
+    {
+      "id": "FE250",
+      "state": "BLOCKED_DEPENDENCY",
+      "depends": [
+        "Q-FE_REAL_GPU_AND_CORE_RESTORE",
+        "FULL_MATCHED_CONTROL_REUSE",
+        "LIVE_SITE_RESOURCES"
+      ],
+      "formal_new_updates": 0
+    },
+    {
+      "id": "C1-READER",
+      "state": "CPU_VERIFIED",
+      "actual_target_rows": 8245,
+      "episodes": 98,
+      "unique_real_sample_reads": 7088,
+      "all_new214": true,
+      "all250_common94_hash_equal": true,
+      "actual_full_host_group_steps": [
+        1,
+        125,
+        250
+      ],
+      "actual_CUDA_or_source_domain_training_qualified": false
+    },
+    {
+      "id": "PANEL",
+      "state": "SEALED",
+      "additional_states": 12,
+      "scene_families": 4,
+      "original37_episode_overlap": 0,
+      "protected_scene_overlap": 0,
+      "CUDA_noise_bytes": "MISSING",
+      "new_forwards": 0
+    },
+    {
+      "id": "C2-PREP",
+      "state": "CPU_VERIFIED",
+      "planned_tiers": [
+        25,
+        75,
+        400
+      ],
+      "actual_training_visits": 0,
+      "original_C1_bank_unchanged": true
+    },
+    {
+      "id": "WB",
+      "state": "CPU_VERIFIED",
+      "closed_cases": [
+        15,
+        17,
+        19
+      ],
+      "assisted_successes": 2,
+      "student_autonomous_successes": 0,
+      "selected_reference_direct": "MISSING",
+      "not_dynamic_causal_intervention": true
+    },
+    {
+      "id": "A2-S2",
+      "state": "PREPARED",
+      "CPU_fixture": "PASS",
+      "actual_full_model_three_path_qualification": false,
+      "next_action": "Bind_real_TRAIN_population_and_fixed_scales"
+    },
+    {
+      "id": "L0",
+      "state": "PREPARED",
+      "next_action": "Seal_actual100_250_500_adjacent_input_records_with_explicit_missing_noise_and_ledger_seal"
+    }
+  ],
+  "budget_actual": {
+    "formal": 5100,
+    "engineering": 24,
+    "student": 46,
+    "recovery": 17
+  },
+  "budget_caps": {
+    "formal": 8000,
+    "engineering": 24,
+    "student": 50,
+    "recovery": 20
+  },
+  "new_effects": {
+    "model_forwards": 0,
+    "model_updates": 0,
+    "physics_integrations": 0,
+    "native_starts": 0,
+    "PBS": 0,
+    "asset_deletions": 0
+  },
+  "new_authority": false,
+  "background_checks_minutes_if_job_exists": [
+    10,
+    20
+  ],
+  "key_events": [
+    "PBS_JOB_ID",
+    "GPU_ALLOCATED",
+    "FIRST_REAL_UPDATE",
+    "CHECKPOINT_SEALED",
+    "ABNORMAL_TERMINAL"
+  ],
+  "unknown_job_never_resubmitted": true,
+  "Vanda": "PAUSED",
+  "WBC_L1_safety_unchanged": true,
+  "goal_achieved": false,
+  "next_actions": [
+    "A2_S2_REAL_INPUT_PREPARATION",
+    "L0_ACTUAL_BATCH_ROSTER",
+    "AUTHORIZED_ASYNC_QFE_ONLY_AFTER_REAL_ALLOCATION"
+  ],
+  "receipts": {
+    "V71_C1_COMBINED_REAL_READER_ACTUAL.json": "247e1a4112e4b669e8e811e81ca6f4dedbc4da244626021a1c301b0304f621a5",
+    "V71_ADDITIONAL_TRAIN_PANEL_ACTUAL.json": "235c4ed4088a52c9f13d47554e8ec8a53b724593c26c03a58f5ec0d5e8efb8bb",
+    "V71_ADDITIONAL_TRAIN_PANEL_READBACK_ACTUAL.json": "1e59dc8dbf3f12e34ed7cd327c663d9d151a8f4191e00bed2119b1ac00697a0c",
+    "V71_C2_STRATIFIED_BANK_CPU_ACTUAL.json": "4fd5881cd384a3eab0b84a40c7501bc8b70d4968032d4c7186bec256d7ec0de5",
+    "V71_WHOLEBODY_RED_BLUE_STAGE_ACTUAL.json": "8621fbe9d4f02a9a93d01945820419c654fa1ffe774f02ca840c484ed761d1c0",
+    "V71_CONDITION_SYNTHETIC_CPU_ACTUAL.json": "bbddc305e517aa50c7a2c09c623b20c989c6697c1f5041191e6dc1c3b21d733d",
+    "V71_FROZEN_QUAL_ADMISSION_SYNTHETIC_ACTUAL.json": "ab3b8722e283b26e925da72d4e2b27c99af0c38d87af6618e178610324fb0029"
+  }
+}

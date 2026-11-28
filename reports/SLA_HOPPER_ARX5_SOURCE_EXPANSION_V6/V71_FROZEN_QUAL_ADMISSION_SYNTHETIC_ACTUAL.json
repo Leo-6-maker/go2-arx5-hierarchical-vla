@@ -1,0 +1,30 @@
+{
+  "status": "SYNTHETIC_ADMISSION_RECORD_CPU_CHECK_PASS_NOT_AUTHORITY_OR_GPU_QUALIFICATION",
+  "negative_checks": [
+    "exhausted24",
+    "plan_is_not_auth",
+    "CPU_receipt_is_not_auth",
+    "wrong_scope",
+    "other_run",
+    "no_reservation",
+    "overbooked",
+    "unknown_job",
+    "unreconciled_update",
+    "three_updates",
+    "changed_bank",
+    "formal_parent_from_qual",
+    "expired",
+    "silent_new_tolerance",
+    "actual_worker_CLI_missing_authority_rejected_before_model_import_or_effect"
+  ],
+  "real_allocations": 0,
+  "model_loads": 0,
+  "optimizer_updates": 0,
+  "code_sha256": {
+    "v71_frozen_qual_admission.py": "9a0a0ed47812254dc304d668c892cecce4c7650d4acc4d8eb9f73251a649f9fe",
+    "v71_frozen_qual_admission_cpu_check.py": "d1c46c053c54f2e17d18ecc1e4a060c41cc8799f5c777151bd881f11c9ec4c96",
+    "v71_frozen_qual_worker.py": "c9545678c9247d74d01812ec99aa5f5ce68f6969cd6d8f449d83b01fd1a69a14"
+  },
+  "physics_integrations": 0,
+  "new_PBS_jobs": 0
+}

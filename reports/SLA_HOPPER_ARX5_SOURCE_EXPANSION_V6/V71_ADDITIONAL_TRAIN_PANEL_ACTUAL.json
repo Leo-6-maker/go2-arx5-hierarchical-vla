@@ -1,0 +1,994 @@
+{
+  "status": "CPU_ADDITIONAL_TRAIN_12_REAL_INPUTS_SEALED_CUDA_NOISE_AND_FORWARD_NOT_RUN",
+  "split": "TRAIN_DIAGNOSTIC_NOT_HELDOUT_TRAINING_DATA",
+  "code_sha256": "251c62eb35d0e1fd96e25dc747e4f4a404bd93728830dc53645e735e8ba09578",
+  "source_index_sha256": "9d9396b503064b9fc94646db1e38c0c3a3ca1a1a24b254310644bd21fca43f56",
+  "original37_panel_sha256": "a52c72a1d0c14ac4823f084ab51f5dd0a67c5ad80fa0433285e39a3a3afb0afd",
+  "full_physical_replay_reused_sha256": "f7f332d0ec16edbd711e838064d6d4a45813260d5807caf5ba09fc13d48f6da4",
+  "protected_population_sha256": "a1dfa32f329cb91d474e20488cbeeafa3dc41858f32dacd6cd593dbed61bbb26",
+  "selection": "Sort unseen-to-original37 scenes first, then scene hash and episode; first episode per scene before deterministic fallback; middle full-H40 query in each phase",
+  "candidate_episodes": [
+    {
+      "episode": "CHV1-TRAIN-F1-PLACE-red-right-02",
+      "scene": "ba55a65ce2d5a57917ec4f1d49ee38af15c4e495d10a5b8781d06ce6e787f723",
+      "anchors": {
+        "CLOSE": 54,
+        "LIFT": 60,
+        "OPEN": 108
+      },
+      "native_result_sha256": "db511275bcd165a6e135601cbe06f7f6c841e12d0a54a3ae453b41e0da5cfcc8",
+      "original_case": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F1-PLACE-red-right-02"
+    },
+    {
+      "episode": "CHV1-TRAIN-F1-PLACE-red-right-03",
+      "scene": "30ddc30db168df862036b38e72dc0ec1af8188a47d26aa4e0757679a0f1e2e13",
+      "anchors": {
+        "CLOSE": 50,
+        "LIFT": 56,
+        "OPEN": 104
+      },
+      "native_result_sha256": "b89d9aafedcade38564f7b1944a115c4a8f5524d3c1f2d4182d4a7b9d7f11d5d",
+      "original_case": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F1-PLACE-red-right-03"
+    },
+    {
+      "episode": "CHV1-TRAIN-F1-PLACE-red-right-04",
+      "scene": "7ecd8a6d5767271ac361d6f392a4cef136b1a380c7581e9ebbd5921c64354a19",
+      "anchors": {
+        "CLOSE": 58,
+        "LIFT": 65,
+        "OPEN": 110
+      },
+      "native_result_sha256": "f342661c48e58c66f167d441505f2e0a9ea0b1c1078b5de3173c2812c8de75dd",
+      "original_case": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F1-PLACE-red-right-04"
+    },
+    {
+      "episode": "CHV1-TRAIN-F1-PLACE-red-right-05",
+      "scene": "76196c90890b1d1884d7486e5f8595592e2574fa5bbfb5c337575a34f3fbb796",
+      "anchors": {
+        "CLOSE": 55,
+        "LIFT": 61,
+        "OPEN": 111
+      },
+      "native_result_sha256": "9b78ed657006cbec9299181cb71028779216f297d9c641bf4d2fb6286c9bb28c",
+      "original_case": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F1-PLACE-red-right-05"
+    },
+    {
+      "episode": "CHV1-TRAIN-F1-PLACE-red-right-06",
+      "scene": "0f591381579875522d97e4ef0815854f43b9b5431911afcd113021111af6cddd",
+      "anchors": {
+        "CLOSE": 55,
+        "LIFT": 61,
+        "OPEN": 110
+      },
+      "native_result_sha256": "ffb62563742e690a4f7f0ba64a347656a3095b6081c86b5352b5a895cb5eaa9b",
+      "original_case": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F1-PLACE-red-right-06"
+    },
+    {
+      "episode": "CHV1-TRAIN-F1-PLACE-red-right-07",
+      "scene": "6b1a6736b55341f14ffad2891fc73d1c9dbd4e71e803001624cdc6993efc2f30",
+      "anchors": {
+        "CLOSE": 55,
+        "LIFT": 61,
+        "OPEN": 113
+      },
+      "native_result_sha256": "d9ffbda6456f79f4da29881bbef89e242fa7c78c1e35cb542588a31ee5ab7bb3",
+      "original_case": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F1-PLACE-red-right-07"
+    },
+    {
+      "episode": "CHV1-TRAIN-F1-PLACE-red-right-08",
+      "scene": "4f22c580878829addc725a9d52a28a56088d313d1039014e12c5bc4a59a3a240",
+      "anchors": {
+        "CLOSE": 51,
+        "LIFT": 57,
+        "OPEN": 109
+      },
+      "native_result_sha256": "40b0ee6ef6f7371ce41831f469aecf26ba40be081842e0aeeecd20f8721c047b",
+      "original_case": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F1-PLACE-red-right-08"
+    },
+    {
+      "episode": "CHV1-TRAIN-F1-PLACE-red-right-09",
+      "scene": "6fcc02551dd6f9fcf891a07cf353c88cf402edfb72bd8f99e9a52569f4a80e3d",
+      "anchors": {
+        "CLOSE": 56,
+        "LIFT": 62,
+        "OPEN": 111
+      },
+      "native_result_sha256": "36a1cd6b79abaa8719335160f895bf5f795737850926a130f01055798b2bcc0b",
+      "original_case": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F1-PLACE-red-right-09"
+    },
+    {
+      "episode": "CHV1-TRAIN-F1-PLACE-red-right-10",
+      "scene": "6d0f40c2832023b3aca3c2f70f69d344509fe39be470c71396643fbd690e347e",
+      "anchors": {
+        "CLOSE": 55,
+        "LIFT": 61,
+        "OPEN": 110
+      },
+      "native_result_sha256": "74aaade811733a237b50cb6bc9a591b9cc6537a490b7485a63ecf2ceefb52832",
+      "original_case": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F1-PLACE-red-right-10"
+    },
+    {
+      "episode": "CHV1-TRAIN-F1-PLACE-red-right-11",
+      "scene": "572f2e6e77152e65a9f36f35623e151f65a1d7b980a2189f02e293ef89a56c37",
+      "anchors": {
+        "CLOSE": 57,
+        "LIFT": 61,
+        "OPEN": 104
+      },
+      "native_result_sha256": "6abf7a8fb33e6e4333e7c6171ad6c27029c1c90994e63de0d6a75de81bb6268d",
+      "original_case": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F1-PLACE-red-right-11"
+    },
+    {
+      "episode": "CHV1-TRAIN-F1-PLACE-red-right-12",
+      "scene": "dc26671d12b16289de195139e6ad03c4d407b2b9e94fc4ac341a94e8644f3677",
+      "anchors": {
+        "CLOSE": 49,
+        "LIFT": 55,
+        "OPEN": 111
+      },
+      "native_result_sha256": "f8e3d2c5117587e19f3da15bd3240d9135933b355019413fc019f130207e8e46",
+      "original_case": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F1-PLACE-red-right-12"
+    },
+    {
+      "episode": "CHV1-TRAIN-F1-PLACE-red-right-13",
+      "scene": "d8a52d7f2c42ac5d7cee9f12dacea91e1546b523722d61c4cc579bd4cf0efe0c",
+      "anchors": {
+        "CLOSE": 53,
+        "LIFT": 59,
+        "OPEN": 107
+      },
+      "native_result_sha256": "f582310316b0d662a0b8d6bfd37503cb69c9a44fc2b91242bd13d242c5bb6d67",
+      "original_case": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F1-PLACE-red-right-13"
+    },
+    {
+      "episode": "CHV1-TRAIN-F1-PLACE-red-right-14",
+      "scene": "4ba28975a3580275bf69c32273d670ed57c43b07251c03c96b771a90523ab382",
+      "anchors": {
+        "CLOSE": 52,
+        "LIFT": 58,
+        "OPEN": 112
+      },
+      "native_result_sha256": "8d552fc403ca3dade24e7b561aa232b1ad917660441dcb79e2388273c4564f8e",
+      "original_case": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F1-PLACE-red-right-14"
+    },
+    {
+      "episode": "CHV1-TRAIN-F1-PLACE-red-right-15",
+      "scene": "57dea50e96c5de4d1b6f3d980394625c26333372c70e00fde9efb0664b4ecc30",
+      "anchors": {
+        "CLOSE": 56,
+        "LIFT": 62,
+        "OPEN": 112
+      },
+      "native_result_sha256": "784bcf06a28680d0ee92e166abf37b46101b20f93524b3d8e2948ecdc0e12fe6",
+      "original_case": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F1-PLACE-red-right-15"
+    },
+    {
+      "episode": "CHV1-TRAIN-F1-PLACE-red-right-16",
+      "scene": "447778ec3e6a38eed924a12961ea0cf18563ecb36ceb6fcfdc5f000a42f9e156",
+      "anchors": {
+        "CLOSE": 52,
+        "LIFT": 58,
+        "OPEN": 107
+      },
+      "native_result_sha256": "cbeb7f3b40b1216fee01acbd7a2acbc78522c16d81b70fc05dfb913f7e05f5fb",
+      "original_case": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F1-PLACE-red-right-16"
+    },
+    {
+      "episode": "CHV1-TRAIN-F1-PLACE-red-right-17",
+      "scene": "ac848be74e5e82e5e3d73cf4e8f026504f39bea5ea688fe7d9cba1a628ac4948",
+      "anchors": {
+        "CLOSE": 57,
+        "LIFT": 63,
+        "OPEN": 112
+      },
+      "native_result_sha256": "6e10bd150bd05c339cbdf2ca8508e4a90d8413651e4147b0e24214ff341b1ce5",
+      "original_case": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F1-PLACE-red-right-17"
+    },
+    {
+      "episode": "CHV1-TRAIN-F2-PLACE-blue-right-02",
+      "scene": "9bf333de0c825720de884e965781f525bb431bf24ee222341a9af3c58e84ca07",
+      "anchors": {
+        "CLOSE": 60,
+        "LIFT": 66,
+        "OPEN": 155
+      },
+      "native_result_sha256": "cc98103d647c1b5273b9a1f05fc0a143cd685d2fe084b880b4bbca52aa474d85",
+      "original_case": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-blue-right-pilot-20261121-01/cases/CHV1-TRAIN-F2-PLACE-blue-right-02"
+    },
+    {
+      "episode": "MEV1-TRAIN-F1-NEAR_NEG-00-PLACE-red-right",
+      "scene": "dc12d0a8e3d013ecfb76f4a962399404551d40189eaec54307271e7492745bc8",
+      "anchors": {
+        "CLOSE": 51,
+        "LIFT": 57,
+        "OPEN": 110
+      },
+      "native_result_sha256": "025f1a3a4b6125d99ee34e9d3ffd8bacc8cc573217430074f424c174c9f5f97c",
+      "original_case": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-multienv-wave-a-20261122-02/cases/MEV1-TRAIN-F1-NEAR_NEG-00-PLACE-red-right"
+    },
+    {
+      "episode": "MEV1-TRAIN-F1-NEAR_NEG-01-PLACE-blue-left",
+      "scene": "0cb262f32873f66f90869105bbb71b64cd2b44c8de56129a457f31851468fc76",
+      "anchors": {
+        "CLOSE": 57,
+        "LIFT": 63,
+        "OPEN": 116
+      },
+      "native_result_sha256": "01de852ffe760653e6f9116334e8fe0bdbd106cae742e7eede84893f5ae16769",
+      "original_case": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-multienv-wave-a-20261122-02/cases/MEV1-TRAIN-F1-NEAR_NEG-01-PLACE-blue-left"
+    },
+    {
+      "episode": "MEV1-TRAIN-F1-NEAR_NEG-01-PLACE-red-right",
+      "scene": "0cb262f32873f66f90869105bbb71b64cd2b44c8de56129a457f31851468fc76",
+      "anchors": {
+        "CLOSE": 52,
+        "LIFT": 58,
+        "OPEN": 111
+      },
+      "native_result_sha256": "e88be44ed6d0e4eda27f5cbad3489bf236ce1343995bee7fd29f833d7ba39471",
+      "original_case": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-multienv-wave-a-20261122-02/cases/MEV1-TRAIN-F1-NEAR_NEG-01-PLACE-red-right"
+    },
+    {
+      "episode": "MEV1-TRAIN-F1-NEAR_POS-00-PLACE-blue-left",
+      "scene": "fe31eb62bf57216a2357c142a41ef84dffa162b884eafacc62a04b193904a1c6",
+      "anchors": {
+        "CLOSE": 55,
+        "LIFT": 61,
+        "OPEN": 111
+      },
+      "native_result_sha256": "36e831b664d759c21f02c39a82de03c9eecb0195ff02cde55a922f05c051d82d",
+      "original_case": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-multienv-wave-a-cold-20261122-03/cases/MEV1-TRAIN-F1-NEAR_POS-00-PLACE-blue-left"
+    },
+    {
+      "episode": "CHV1-TRAIN-F2-PLACE-red-left-02",
+      "scene": "9bf333de0c825720de884e965781f525bb431bf24ee222341a9af3c58e84ca07",
+      "anchors": {
+        "CLOSE": 73,
+        "LIFT": 79,
+        "OPEN": 129
+      },
+      "native_result_sha256": "cf96a0731eb67657bde623a9b111ad2891a49e24450e53066e380f77330a927f",
+      "original_case": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-red-place-pair-20261121-01/cases/CHV1-TRAIN-F2-PLACE-red-left-02"
+    },
+    {
+      "episode": "EF5_DIVERSE_PLACE_003",
+      "scene": "93b9746d9d3f0a437e44d471be4c26f43a5258de1e4b4196341960a91a639a1c",
+      "anchors": {
+        "CLOSE": 52,
+        "LIFT": 58,
+        "OPEN": 105
+      },
+      "native_result_sha256": "07fd55f959d5331cbcd1f1fdfbf3290caa7568f1be5ad41d0e2445ea2f2996ee",
+      "original_case": "/var/tmp/sla-interface-v1-e0.zR0vKd/v62-science-first-20261127-01/DIVERSE-PLACE-TRAIN-02/cases/EF5_DIVERSE_PLACE_003"
+    },
+    {
+      "episode": "EF5_DIVERSE_PLACE_005",
+      "scene": "0f3ac19b357cb43d2b4404635bf9e086fb25d1be2ee786b4fe59a923cd05e092",
+      "anchors": {
+        "CLOSE": 60,
+        "LIFT": 66,
+        "OPEN": 114
+      },
+      "native_result_sha256": "811522f382060bc59a4f473cf9950180425b8e7ed7bb5b6de1c1dd5c004dcc7e",
+      "original_case": "/var/tmp/sla-interface-v1-e0.zR0vKd/v62-science-first-20261127-01/DIVERSE-PLACE-TRAIN-03/cases/EF5_DIVERSE_PLACE_005"
+    },
+    {
+      "episode": "EF5_DIVERSE_PLACE_007",
+      "scene": "757057ac33cbc61f5ce30b7b41fd3537844a869b694dfee531baeb811a270eb0",
+      "anchors": {
+        "CLOSE": 58,
+        "LIFT": 64,
+        "OPEN": 110
+      },
+      "native_result_sha256": "9c7fb8302faa548272888937676a09be68d21ee639c273e0b6983520a1eb1165",
+      "original_case": "/var/tmp/sla-interface-v1-e0.zR0vKd/v62-science-first-20261127-01/DIVERSE-PLACE-TRAIN-04/cases/EF5_DIVERSE_PLACE_007"
+    },
+    {
+      "episode": "EF5_DIVERSE_PLACE_008",
+      "scene": "c6c2a295e65bad1753623fb2e2f1bc6ce4f2a640d1fe3ace7926fa89297087fa",
+      "anchors": {
+        "CLOSE": 52,
+        "LIFT": 58,
+        "OPEN": 111
+      },
+      "native_result_sha256": "3d1b506dc8a78297dba60547ba67041419c0bc07a352e4f3208b37595747acf0",
+      "original_case": "/var/tmp/sla-interface-v1-e0.zR0vKd/v62-science-first-20261127-01/DIVERSE-PLACE-TRAIN-04/cases/EF5_DIVERSE_PLACE_008"
+    },
+    {
+      "episode": "EF5_DIVERSE_PLACE_010",
+      "scene": "50847feb39ae92f9571a0c0ed7b425f81e926cd098be817036c265402fcee042",
+      "anchors": {
+        "CLOSE": 53,
+        "LIFT": 59,
+        "OPEN": 108
+      },
+      "native_result_sha256": "9925170439298abc600b25ebaaacfad331b245a3b42ba845353f6310ef6f42a6",
+      "original_case": "/var/tmp/sla-interface-v1-e0.zR0vKd/v62-science-first-20261127-01/DIVERSE-PLACE-TRAIN-05/cases/EF5_DIVERSE_PLACE_010"
+    },
+    {
+      "episode": "EF5_DIVERSE_PLACE_012",
+      "scene": "0dc6a1dbec2ebda4259330fe819cad006b8849b160d1abb31aeb7aedfb57fb45",
+      "anchors": {
+        "CLOSE": 56,
+        "LIFT": 62,
+        "OPEN": 112
+      },
+      "native_result_sha256": "0962676d1bab1bd68cf122820f72d0342a05b695daec0f354f1494b5efe3059d",
+      "original_case": "/var/tmp/sla-interface-v1-e0.zR0vKd/v62-science-first-20261127-01/DIVERSE-PLACE-TRAIN-06/cases/EF5_DIVERSE_PLACE_012"
+    },
+    {
+      "episode": "EF5_DIVERSE_PLACE_013",
+      "scene": "d3ae299b6441a40cba3b4e02028ebbb69cdc97dd813dd109908233895faf9b38",
+      "anchors": {
+        "CLOSE": 60,
+        "LIFT": 66,
+        "OPEN": 110
+      },
+      "native_result_sha256": "ec7bd3b90eb3d38b50581220b590761431b4a540db3a3ed0d9158cfa11c022a1",
+      "original_case": "/var/tmp/sla-interface-v1-e0.zR0vKd/v62-science-first-20261127-01/DIVERSE-PLACE-TRAIN-07/cases/EF5_DIVERSE_PLACE_013"
+    }
+  ],
+  "excluded_episodes": [
+    {
+      "episode": "CHV1-TRAIN-F2-HOLD-blue-00",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "CHV1-TRAIN-F2-HOLD-blue-01",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "CHV1-TRAIN-F1-HOLD-blue-02",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "CHV1-TRAIN-F1-HOLD-red-02",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "CHV1-TRAIN-F2-HOLD-blue-02",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "CHV1-TRAIN-F1-HOLD-blue-03",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "CHV1-TRAIN-F1-HOLD-red-03",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "CHV1-TRAIN-F2-HOLD-blue-03",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "CHV1-TRAIN-F1-HOLD-red-04",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "CHV1-TRAIN-F1-HOLD-blue-05",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "CHV1-TRAIN-F1-HOLD-red-05",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "CHV1-TRAIN-F2-HOLD-blue-05",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "CHV1-TRAIN-F1-HOLD-blue-06",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "CHV1-TRAIN-F1-HOLD-red-06",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "CHV1-TRAIN-F1-HOLD-red-07",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "CHV1-TRAIN-F2-HOLD-blue-07",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "CHV1-TRAIN-F1-HOLD-red-08",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "CHV1-TRAIN-F2-HOLD-blue-08",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "CHV1-TRAIN-F1-HOLD-blue-09",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "CHV1-TRAIN-F1-HOLD-red-09",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "CHV1-TRAIN-F2-HOLD-blue-09",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "CHV1-TRAIN-F1-HOLD-red-10",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "CHV1-TRAIN-F1-HOLD-red-11",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "CHV1-TRAIN-F2-HOLD-blue-11",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "CHV1-TRAIN-F1-HOLD-red-12",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "CHV1-TRAIN-F2-HOLD-blue-12",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "CHV1-TRAIN-F1-HOLD-red-13",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "CHV1-TRAIN-F2-HOLD-blue-13",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "CHV1-TRAIN-F1-HOLD-red-14",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "CHV1-TRAIN-F2-HOLD-blue-14",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "CHV1-TRAIN-F1-HOLD-red-15",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "CHV1-TRAIN-F2-HOLD-blue-15",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "CHV1-TRAIN-F1-HOLD-red-16",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "CHV1-TRAIN-F2-HOLD-blue-16",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "CHV1-TRAIN-F1-HOLD-red-17",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "CHV1-TRAIN-F1-HOLD-red-18",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "CHV1-TRAIN-F2-HOLD-red-02",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "MEV1-TRAIN-F1-NEAR_NEG-00-HOLD-blue",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "MEV1-TRAIN-F1-NEAR_NEG-00-HOLD-red",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "MEV1-TRAIN-F2-NEAR_NEG-00-HOLD-blue",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "MEV1-TRAIN-F1-NEAR_NEG-00-PLACE-blue-left",
+      "reason": "EPISODE_ALREADY_IN_ORIGINAL37"
+    },
+    {
+      "episode": "MEV1-TRAIN-F1-NEAR_NEG-01-HOLD-blue",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "MEV1-TRAIN-F1-NEAR_NEG-01-HOLD-red",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "MEV1-TRAIN-F2-NEAR_NEG-01-HOLD-blue",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "MEV1-TRAIN-F1-NEAR_POS-00-HOLD-red",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "MEV1-TRAIN-F2-NEAR_POS-00-HOLD-blue",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "CHV1-TRAIN-F1-HOLD-red-19",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "EF5_T_MOBILE_01",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "EF5_T_MOBILE_03",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "EF5_T_MOBILE_07",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "EF5_DIVERSE_PLACE_001",
+      "reason": "EPISODE_ALREADY_IN_ORIGINAL37"
+    },
+    {
+      "episode": "EF5_T_MOBILE_09",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "EF5_T_MOBILE_10",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "EF5_T_MOBILE_11",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "EF5_T_MOBILE_12",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "EF5_T_MOBILE_13",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "EF5_T_REACH_01",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "EF5_T_REACH_02",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "EF5_T_REACH_03",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "EF5_T_REACH_04",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "EF5_T_REACH_05",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "EF5_T_REACH_06",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "EF5_T_REACH_07",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "EF5_T_REACH_08",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "V64_RECOVERY_TRAIN_02",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "V64_RECOVERY_TRAIN_04",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    },
+    {
+      "episode": "V64_RECOVERY_TRAIN_06",
+      "reason": "NOT_ORDINARY_COMPLETE_PLACE_TRAIN"
+    }
+  ],
+  "selected_episodes": [
+    {
+      "episode": "MEV1-TRAIN-F1-NEAR_NEG-01-PLACE-blue-left",
+      "scene": "0cb262f32873f66f90869105bbb71b64cd2b44c8de56129a457f31851468fc76",
+      "anchors": {
+        "CLOSE": 57,
+        "LIFT": 63,
+        "OPEN": 116
+      },
+      "native_result_sha256": "01de852ffe760653e6f9116334e8fe0bdbd106cae742e7eede84893f5ae16769",
+      "original_case": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-multienv-wave-a-20261122-02/cases/MEV1-TRAIN-F1-NEAR_NEG-01-PLACE-blue-left"
+    },
+    {
+      "episode": "EF5_DIVERSE_PLACE_012",
+      "scene": "0dc6a1dbec2ebda4259330fe819cad006b8849b160d1abb31aeb7aedfb57fb45",
+      "anchors": {
+        "CLOSE": 56,
+        "LIFT": 62,
+        "OPEN": 112
+      },
+      "native_result_sha256": "0962676d1bab1bd68cf122820f72d0342a05b695daec0f354f1494b5efe3059d",
+      "original_case": "/var/tmp/sla-interface-v1-e0.zR0vKd/v62-science-first-20261127-01/DIVERSE-PLACE-TRAIN-06/cases/EF5_DIVERSE_PLACE_012"
+    },
+    {
+      "episode": "EF5_DIVERSE_PLACE_005",
+      "scene": "0f3ac19b357cb43d2b4404635bf9e086fb25d1be2ee786b4fe59a923cd05e092",
+      "anchors": {
+        "CLOSE": 60,
+        "LIFT": 66,
+        "OPEN": 114
+      },
+      "native_result_sha256": "811522f382060bc59a4f473cf9950180425b8e7ed7bb5b6de1c1dd5c004dcc7e",
+      "original_case": "/var/tmp/sla-interface-v1-e0.zR0vKd/v62-science-first-20261127-01/DIVERSE-PLACE-TRAIN-03/cases/EF5_DIVERSE_PLACE_005"
+    },
+    {
+      "episode": "CHV1-TRAIN-F1-PLACE-red-right-06",
+      "scene": "0f591381579875522d97e4ef0815854f43b9b5431911afcd113021111af6cddd",
+      "anchors": {
+        "CLOSE": 55,
+        "LIFT": 61,
+        "OPEN": 110
+      },
+      "native_result_sha256": "ffb62563742e690a4f7f0ba64a347656a3095b6081c86b5352b5a895cb5eaa9b",
+      "original_case": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F1-PLACE-red-right-06"
+    }
+  ],
+  "selected_scene_count": 4,
+  "all_selected_scenes_absent_from_original37": true,
+  "original37_episode_overlap": [],
+  "protected_scene_overlap": [],
+  "frames": [
+    {
+      "id": "ADDITIONAL-0-CLOSE",
+      "episode": "MEV1-TRAIN-F1-NEAR_NEG-01-PLACE-blue-left",
+      "scene_group_sha256": "0cb262f32873f66f90869105bbb71b64cd2b44c8de56129a457f31851468fc76",
+      "phase": "CLOSE",
+      "query": 58,
+      "zero_based_anchor": 57,
+      "native_step": 19953,
+      "input": {
+        "path": "/var/tmp/sla-interface-v1-e0.zR0vKd/v62-science-first-20261127-01/V71-ADDITIONAL-TRAIN-PANEL-01/ADDITIONAL-0-CLOSE.npz",
+        "sha256": "e69e1acb933703d72af075ae060b998a5de4100997426317ff89193b91552fd9"
+      },
+      "language": "Grasp the blue cube, lift it, carry it to the left region, release it, and move the gripper clear.",
+      "noise_ids": [
+        529710,
+        529711,
+        529712
+      ],
+      "actual_CUDA_noise_sha256": null,
+      "has_real_teacher_label": true,
+      "previous_command": {
+        "width_m": 0.03884308828124999,
+        "query_native_s": 39.906,
+        "source_native_s": 39.856
+      }
+    },
+    {
+      "id": "ADDITIONAL-0-LIFT",
+      "episode": "MEV1-TRAIN-F1-NEAR_NEG-01-PLACE-blue-left",
+      "scene_group_sha256": "0cb262f32873f66f90869105bbb71b64cd2b44c8de56129a457f31851468fc76",
+      "phase": "LIFT",
+      "query": 64,
+      "zero_based_anchor": 63,
+      "native_step": 21453,
+      "input": {
+        "path": "/var/tmp/sla-interface-v1-e0.zR0vKd/v62-science-first-20261127-01/V71-ADDITIONAL-TRAIN-PANEL-01/ADDITIONAL-0-LIFT.npz",
+        "sha256": "de154ae9be9fdb98af87eeac2ea2b399f31315ccd063bf562121cd32e2f30bef"
+      },
+      "language": "Grasp the blue cube, lift it, carry it to the left region, release it, and move the gripper clear.",
+      "noise_ids": [
+        529710,
+        529711,
+        529712
+      ],
+      "actual_CUDA_noise_sha256": null,
+      "has_real_teacher_label": true,
+      "previous_command": {
+        "width_m": 0.002,
+        "query_native_s": 42.906,
+        "source_native_s": 42.856
+      }
+    },
+    {
+      "id": "ADDITIONAL-0-OPEN",
+      "episode": "MEV1-TRAIN-F1-NEAR_NEG-01-PLACE-blue-left",
+      "scene_group_sha256": "0cb262f32873f66f90869105bbb71b64cd2b44c8de56129a457f31851468fc76",
+      "phase": "OPEN",
+      "query": 117,
+      "zero_based_anchor": 116,
+      "native_step": 34703,
+      "input": {
+        "path": "/var/tmp/sla-interface-v1-e0.zR0vKd/v62-science-first-20261127-01/V71-ADDITIONAL-TRAIN-PANEL-01/ADDITIONAL-0-OPEN.npz",
+        "sha256": "d229ed031f18cee83d923338c15b13dda9cdb888ea602f6fee3320f43ff5846e"
+      },
+      "language": "Grasp the blue cube, lift it, carry it to the left region, release it, and move the gripper clear.",
+      "noise_ids": [
+        529710,
+        529711,
+        529712
+      ],
+      "actual_CUDA_noise_sha256": null,
+      "has_real_teacher_label": true,
+      "previous_command": {
+        "width_m": 0.020128122656249997,
+        "query_native_s": 69.406,
+        "source_native_s": 69.356
+      }
+    },
+    {
+      "id": "ADDITIONAL-1-CLOSE",
+      "episode": "EF5_DIVERSE_PLACE_012",
+      "scene_group_sha256": "0dc6a1dbec2ebda4259330fe819cad006b8849b160d1abb31aeb7aedfb57fb45",
+      "phase": "CLOSE",
+      "query": 57,
+      "zero_based_anchor": 56,
+      "native_step": 19703,
+      "input": {
+        "path": "/var/tmp/sla-interface-v1-e0.zR0vKd/v62-science-first-20261127-01/V71-ADDITIONAL-TRAIN-PANEL-01/ADDITIONAL-1-CLOSE.npz",
+        "sha256": "e4d9aa986ddeb601846ae8efbd99d28d263a3f94a0d8099cecaa36a2ee409354"
+      },
+      "language": "Grasp the red cube, lift it, carry it to the right region, release it, and move the gripper clear.",
+      "noise_ids": [
+        529710,
+        529711,
+        529712
+      ],
+      "actual_CUDA_noise_sha256": null,
+      "has_real_teacher_label": true,
+      "previous_command": {
+        "width_m": 0.03884308828124999,
+        "query_native_s": 39.406,
+        "source_native_s": 39.356
+      }
+    },
+    {
+      "id": "ADDITIONAL-1-LIFT",
+      "episode": "EF5_DIVERSE_PLACE_012",
+      "scene_group_sha256": "0dc6a1dbec2ebda4259330fe819cad006b8849b160d1abb31aeb7aedfb57fb45",
+      "phase": "LIFT",
+      "query": 63,
+      "zero_based_anchor": 62,
+      "native_step": 21203,
+      "input": {
+        "path": "/var/tmp/sla-interface-v1-e0.zR0vKd/v62-science-first-20261127-01/V71-ADDITIONAL-TRAIN-PANEL-01/ADDITIONAL-1-LIFT.npz",
+        "sha256": "34830562340e59256b9a6c63f807784de968021e720b31d8a143fa556fb2d478"
+      },
+      "language": "Grasp the red cube, lift it, carry it to the right region, release it, and move the gripper clear.",
+      "noise_ids": [
+        529710,
+        529711,
+        529712
+      ],
+      "actual_CUDA_noise_sha256": null,
+      "has_real_teacher_label": true,
+      "previous_command": {
+        "width_m": 0.002,
+        "query_native_s": 42.406,
+        "source_native_s": 42.356
+      }
+    },
+    {
+      "id": "ADDITIONAL-1-OPEN",
+      "episode": "EF5_DIVERSE_PLACE_012",
+      "scene_group_sha256": "0dc6a1dbec2ebda4259330fe819cad006b8849b160d1abb31aeb7aedfb57fb45",
+      "phase": "OPEN",
+      "query": 113,
+      "zero_based_anchor": 112,
+      "native_step": 33703,
+      "input": {
+        "path": "/var/tmp/sla-interface-v1-e0.zR0vKd/v62-science-first-20261127-01/V71-ADDITIONAL-TRAIN-PANEL-01/ADDITIONAL-1-OPEN.npz",
+        "sha256": "8ca8113871f7d30e43be132c39cab40f3e0ab6f2898c44f8d52ff701b6f53e04"
+      },
+      "language": "Grasp the red cube, lift it, carry it to the right region, release it, and move the gripper clear.",
+      "noise_ids": [
+        529710,
+        529711,
+        529712
+      ],
+      "actual_CUDA_noise_sha256": null,
+      "has_real_teacher_label": true,
+      "previous_command": {
+        "width_m": 0.020128122656249997,
+        "query_native_s": 67.406,
+        "source_native_s": 67.356
+      }
+    },
+    {
+      "id": "ADDITIONAL-2-CLOSE",
+      "episode": "EF5_DIVERSE_PLACE_005",
+      "scene_group_sha256": "0f3ac19b357cb43d2b4404635bf9e086fb25d1be2ee786b4fe59a923cd05e092",
+      "phase": "CLOSE",
+      "query": 61,
+      "zero_based_anchor": 60,
+      "native_step": 20703,
+      "input": {
+        "path": "/var/tmp/sla-interface-v1-e0.zR0vKd/v62-science-first-20261127-01/V71-ADDITIONAL-TRAIN-PANEL-01/ADDITIONAL-2-CLOSE.npz",
+        "sha256": "3ca7f9e044de5f2b6a84181ea3275f01b5033daeb1389a114f3a2ff1f358a9dc"
+      },
+      "language": "Grasp the blue cube, lift it, carry it to the left region, release it, and move the gripper clear.",
+      "noise_ids": [
+        529710,
+        529711,
+        529712
+      ],
+      "actual_CUDA_noise_sha256": null,
+      "has_real_teacher_label": true,
+      "previous_command": {
+        "width_m": 0.03884308828124999,
+        "query_native_s": 41.406,
+        "source_native_s": 41.356
+      }
+    },
+    {
+      "id": "ADDITIONAL-2-LIFT",
+      "episode": "EF5_DIVERSE_PLACE_005",
+      "scene_group_sha256": "0f3ac19b357cb43d2b4404635bf9e086fb25d1be2ee786b4fe59a923cd05e092",
+      "phase": "LIFT",
+      "query": 67,
+      "zero_based_anchor": 66,
+      "native_step": 22203,
+      "input": {
+        "path": "/var/tmp/sla-interface-v1-e0.zR0vKd/v62-science-first-20261127-01/V71-ADDITIONAL-TRAIN-PANEL-01/ADDITIONAL-2-LIFT.npz",
+        "sha256": "f88bbad07b2f0b4827c5e3dd620b93040ea28883cd33c02b70fee4e88ec9dd72"
+      },
+      "language": "Grasp the blue cube, lift it, carry it to the left region, release it, and move the gripper clear.",
+      "noise_ids": [
+        529710,
+        529711,
+        529712
+      ],
+      "actual_CUDA_noise_sha256": null,
+      "has_real_teacher_label": true,
+      "previous_command": {
+        "width_m": 0.002,
+        "query_native_s": 44.406,
+        "source_native_s": 44.356
+      }
+    },
+    {
+      "id": "ADDITIONAL-2-OPEN",
+      "episode": "EF5_DIVERSE_PLACE_005",
+      "scene_group_sha256": "0f3ac19b357cb43d2b4404635bf9e086fb25d1be2ee786b4fe59a923cd05e092",
+      "phase": "OPEN",
+      "query": 115,
+      "zero_based_anchor": 114,
+      "native_step": 34203,
+      "input": {
+        "path": "/var/tmp/sla-interface-v1-e0.zR0vKd/v62-science-first-20261127-01/V71-ADDITIONAL-TRAIN-PANEL-01/ADDITIONAL-2-OPEN.npz",
+        "sha256": "8ebc05bac35775b300bff3f0acd5f5d76715d42fff791e434c98afc4184e3ce4"
+      },
+      "language": "Grasp the blue cube, lift it, carry it to the left region, release it, and move the gripper clear.",
+      "noise_ids": [
+        529710,
+        529711,
+        529712
+      ],
+      "actual_CUDA_noise_sha256": null,
+      "has_real_teacher_label": true,
+      "previous_command": {
+        "width_m": 0.020128122656249997,
+        "query_native_s": 68.406,
+        "source_native_s": 68.356
+      }
+    },
+    {
+      "id": "ADDITIONAL-3-CLOSE",
+      "episode": "CHV1-TRAIN-F1-PLACE-red-right-06",
+      "scene_group_sha256": "0f591381579875522d97e4ef0815854f43b9b5431911afcd113021111af6cddd",
+      "phase": "CLOSE",
+      "query": 56,
+      "zero_based_anchor": 55,
+      "native_step": 19453,
+      "input": {
+        "path": "/var/tmp/sla-interface-v1-e0.zR0vKd/v62-science-first-20261127-01/V71-ADDITIONAL-TRAIN-PANEL-01/ADDITIONAL-3-CLOSE.npz",
+        "sha256": "85354650ae7175bbf06b87c58ffcd607575fd92b6f91939237485d2a21b6cc1c"
+      },
+      "language": "Grasp the red cube, lift it, carry it to the right region, release it, and move the gripper clear.",
+      "noise_ids": [
+        529710,
+        529711,
+        529712
+      ],
+      "actual_CUDA_noise_sha256": null,
+      "has_real_teacher_label": true,
+      "previous_command": {
+        "width_m": 0.03884308828124999,
+        "query_native_s": 38.906,
+        "source_native_s": 38.856
+      }
+    },
+    {
+      "id": "ADDITIONAL-3-LIFT",
+      "episode": "CHV1-TRAIN-F1-PLACE-red-right-06",
+      "scene_group_sha256": "0f591381579875522d97e4ef0815854f43b9b5431911afcd113021111af6cddd",
+      "phase": "LIFT",
+      "query": 62,
+      "zero_based_anchor": 61,
+      "native_step": 20953,
+      "input": {
+        "path": "/var/tmp/sla-interface-v1-e0.zR0vKd/v62-science-first-20261127-01/V71-ADDITIONAL-TRAIN-PANEL-01/ADDITIONAL-3-LIFT.npz",
+        "sha256": "916ca0200e7cadb02417a06288f8d98fc1c09851f09850617c438a095784a4b3"
+      },
+      "language": "Grasp the red cube, lift it, carry it to the right region, release it, and move the gripper clear.",
+      "noise_ids": [
+        529710,
+        529711,
+        529712
+      ],
+      "actual_CUDA_noise_sha256": null,
+      "has_real_teacher_label": true,
+      "previous_command": {
+        "width_m": 0.002,
+        "query_native_s": 41.906,
+        "source_native_s": 41.856
+      }
+    },
+    {
+      "id": "ADDITIONAL-3-OPEN",
+      "episode": "CHV1-TRAIN-F1-PLACE-red-right-06",
+      "scene_group_sha256": "0f591381579875522d97e4ef0815854f43b9b5431911afcd113021111af6cddd",
+      "phase": "OPEN",
+      "query": 111,
+      "zero_based_anchor": 110,
+      "native_step": 33203,
+      "input": {
+        "path": "/var/tmp/sla-interface-v1-e0.zR0vKd/v62-science-first-20261127-01/V71-ADDITIONAL-TRAIN-PANEL-01/ADDITIONAL-3-OPEN.npz",
+        "sha256": "ad87293381b15a1da135eff39c1e237a604df22164ff996a1f88cba9f6d13cd0"
+      },
+      "language": "Grasp the red cube, lift it, carry it to the right region, release it, and move the gripper clear.",
+      "noise_ids": [
+        529710,
+        529711,
+        529712
+      ],
+      "actual_CUDA_noise_sha256": null,
+      "has_real_teacher_label": true,
+      "previous_command": {
+        "width_m": 0.020128122656249997,
+        "query_native_s": 66.406,
+        "source_native_s": 66.356
+      }
+    }
+  ],
+  "noise_ids": [
+    529710,
+    529711,
+    529712
+  ],
+  "independent_noise_draws_per_state": 3,
+  "actual_CUDA_noise_materialized": false,
+  "actual_noise_identity_status": "MISSING_NOT_CPU_SUBSTITUTED",
+  "proposed_models": [
+    "R4",
+    "NEW_QUALIFIED_FROZEN_EXPERT_ENDPOINT"
+  ],
+  "maximum_proposed_model_forwards": 72,
+  "newly_allocated_forwards": 0,
+  "actual_model_forwards": 0,
+  "actual_model_loads": 0,
+  "audit_geometry": {
+    "path": "/var/tmp/sla-interface-v1-e0.zR0vKd/v62-science-first-20261127-01/V71-ADDITIONAL-TRAIN-PANEL-01/GEOMETRY_AUDIT.private.json",
+    "sha256": "30a8f14d96196abc4068e10e2403734d8f32073b561f577bf647388a90bde2ec",
+    "passed_to_model": false
+  },
+  "original_six_field_input_ABI_verified": true,
+  "packet_construction_source": "Same six arrays as scripts/sla/v7_parent_anchor_train_panel.py:freeze at execution07c433dd; original whole-panel function is not called because it would regenerate the old37",
+  "original37_forward_repeated": false,
+  "full96_physical_replay_repeated": false,
+  "model_candidate_outputs_used_for_selection": false,
+  "native_integrations": 0,
+  "optimizer_updates": 0,
+  "native_admission": false
+}

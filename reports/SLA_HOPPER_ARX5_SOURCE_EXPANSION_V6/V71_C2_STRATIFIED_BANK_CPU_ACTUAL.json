@@ -1,0 +1,4660 @@
+{
+  "schema": "V71_C2_TIME_STRATIFIED_MATCHED_BANK_CPU_V1",
+  "code_sha256": "4bf3f6d8ed119d46644e1004911fdc1e05ce97053ebebe587c725caab9cae446",
+  "source_c1_receipt_sha256": "b0e286e212c2e5cfc2b9b65d9b4bea7fad210510c4999d502fbe89f07c43e67d",
+  "source_c1_bank_sha256": "14ffa20aecb55753fc3b8c315699595f2ceeb1e931d9e01027c529ec26251a11",
+  "source_c1_previous_command_sha256": "e8937bd193216db09290ff12b9ff53f6cdd29137d456826d116e03ad94aad37a",
+  "reader_order_sha256": "4a0efaa0b011d8cf0e23fc38785460bb8c696854b626848181543cb439786781",
+  "seed": 529112902,
+  "sampling_algorithm": "PYTHON_RANDOM_MT19937_WITH_FIXED_PHASE_MAXFLOW_ALLOCATION_V1",
+  "C2_control": "UNCHANGED_C1_TREATMENT",
+  "original_C1_ordinary_teacher_control_not_repurposed": true,
+  "intended_total_tier_visits": {
+    "HANDOFF": 25,
+    "EARLY_0_2S_EXCLUSIVE": 75,
+    "LATER_EARLY_PATH": 400
+  },
+  "intended_per_reset_tier_visits": [
+    {
+      "HANDOFF": 13,
+      "EARLY_0_2S_EXCLUSIVE": 37,
+      "LATER_EARLY_PATH": 200
+    },
+    {
+      "HANDOFF": 12,
+      "EARLY_0_2S_EXCLUSIVE": 38,
+      "LATER_EARLY_PATH": 200
+    }
+  ],
+  "episodes": [
+    {
+      "episode": "V7_D1_EARLY_TRAIN_15",
+      "reset": 1339192566,
+      "planned_visits": 250,
+      "tier_visits": {
+        "EARLY_0_2S_EXCLUSIVE": 37,
+        "LATER_EARLY_PATH": 200,
+        "HANDOFF": 13
+      },
+      "unique_selected_windows": 43,
+      "maximum_single_window_repeats": 22,
+      "capacity": {
+        "required": 250,
+        "placed": 250,
+        "original_phase_slots": {
+          "PREGRASP": 63,
+          "DESCEND": 63,
+          "CLOSE": 62,
+          "LIFT": 62
+        },
+        "requested_tiers": {
+          "HANDOFF": 13,
+          "EARLY_0_2S_EXCLUSIVE": 37,
+          "LATER_EARLY_PATH": 200
+        },
+        "unmet_tiers": {
+          "HANDOFF": 0,
+          "EARLY_0_2S_EXCLUSIVE": 0,
+          "LATER_EARLY_PATH": 0
+        },
+        "candidate_unique_rows": {
+          "HANDOFF": {
+            "PREGRASP": 1,
+            "DESCEND": 0,
+            "CLOSE": 0,
+            "LIFT": 0
+          },
+          "EARLY_0_2S_EXCLUSIVE": {
+            "PREGRASP": 4,
+            "DESCEND": 0,
+            "CLOSE": 0,
+            "LIFT": 0
+          },
+          "LATER_EARLY_PATH": {
+            "PREGRASP": 8,
+            "DESCEND": 20,
+            "CLOSE": 3,
+            "LIFT": 9
+          }
+        }
+      }
+    },
+    {
+      "episode": "V7_D1_EARLY_TRAIN_19",
+      "reset": 932461869,
+      "planned_visits": 250,
+      "tier_visits": {
+        "LATER_EARLY_PATH": 200,
+        "EARLY_0_2S_EXCLUSIVE": 38,
+        "HANDOFF": 12
+      },
+      "unique_selected_windows": 47,
+      "maximum_single_window_repeats": 26,
+      "capacity": {
+        "required": 250,
+        "placed": 250,
+        "original_phase_slots": {
+          "PREGRASP": 62,
+          "DESCEND": 63,
+          "CLOSE": 63,
+          "LIFT": 62
+        },
+        "requested_tiers": {
+          "HANDOFF": 12,
+          "EARLY_0_2S_EXCLUSIVE": 38,
+          "LATER_EARLY_PATH": 200
+        },
+        "unmet_tiers": {
+          "HANDOFF": 0,
+          "EARLY_0_2S_EXCLUSIVE": 0,
+          "LATER_EARLY_PATH": 0
+        },
+        "candidate_unique_rows": {
+          "HANDOFF": {
+            "PREGRASP": 1,
+            "DESCEND": 0,
+            "CLOSE": 0,
+            "LIFT": 0
+          },
+          "EARLY_0_2S_EXCLUSIVE": {
+            "PREGRASP": 4,
+            "DESCEND": 0,
+            "CLOSE": 0,
+            "LIFT": 0
+          },
+          "LATER_EARLY_PATH": {
+            "PREGRASP": 15,
+            "DESCEND": 23,
+            "CLOSE": 3,
+            "LIFT": 9
+          }
+        }
+      }
+    }
+  ],
+  "infeasible": [],
+  "original_c1_bank_modified": false,
+  "actual_training_visits": 0,
+  "model_forwards": 0,
+  "physics_integrations": 0,
+  "optimizer_updates": 0,
+  "combined_RGB_training_reader_or_GPU_qualified": false,
+  "formal_control_reuse_admitted": false,
+  "status": "CPU_C2_25_75_400_EXACT_PHASE_MATCHED_BANK_PREPARED_NOT_TRAINING_ADMITTED",
+  "bank_created": true,
+  "bank_sha256": "997a648aafe8e13000caf4c74707fb126dbc049f389405611ec0c900b1fc2930",
+  "changes": [
+    {
+      "step": 1,
+      "logical_slot": 94,
+      "before": 8037,
+      "after": 8032,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 0.5
+    },
+    {
+      "step": 2,
+      "logical_slot": 94,
+      "before": 8061,
+      "after": 8056,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 12.5
+    },
+    {
+      "step": 3,
+      "logical_slot": 94,
+      "before": 8065,
+      "after": 8064,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 16.5
+    },
+    {
+      "step": 4,
+      "logical_slot": 94,
+      "before": 8067,
+      "after": 8069,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 19.0
+    },
+    {
+      "step": 5,
+      "logical_slot": 94,
+      "before": 8039,
+      "after": 8036,
+      "phase": "PREGRASP",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 2.5
+    },
+    {
+      "step": 6,
+      "logical_slot": 94,
+      "before": 8045,
+      "after": 8046,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 7.5
+    },
+    {
+      "step": 7,
+      "logical_slot": 94,
+      "before": 8065,
+      "after": 8064,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 16.5
+    },
+    {
+      "step": 8,
+      "logical_slot": 94,
+      "before": 8069,
+      "after": 8070,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 19.5
+    },
+    {
+      "step": 9,
+      "logical_slot": 94,
+      "before": 8037,
+      "after": 8036,
+      "phase": "PREGRASP",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 2.5
+    },
+    {
+      "step": 10,
+      "logical_slot": 94,
+      "before": 8060,
+      "after": 8056,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 12.5
+    },
+    {
+      "step": 11,
+      "logical_slot": 94,
+      "before": 8066,
+      "after": 8065,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 17.0
+    },
+    {
+      "step": 12,
+      "logical_slot": 94,
+      "before": 8075,
+      "after": 8069,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 19.0
+    },
+    {
+      "step": 13,
+      "logical_slot": 94,
+      "before": 8042,
+      "after": 8035,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 2.0
+    },
+    {
+      "step": 14,
+      "logical_slot": 94,
+      "before": 8054,
+      "after": 8050,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 9.5
+    },
+    {
+      "step": 15,
+      "logical_slot": 94,
+      "before": 8065,
+      "after": 8066,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 17.5
+    },
+    {
+      "step": 16,
+      "logical_slot": 94,
+      "before": 8069,
+      "after": 8075,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 22.0
+    },
+    {
+      "step": 17,
+      "logical_slot": 94,
+      "before": 8038,
+      "after": 8031,
+      "phase": "PREGRASP",
+      "tier": "HANDOFF",
+      "seconds_since_handoff": 0.0
+    },
+    {
+      "step": 18,
+      "logical_slot": 94,
+      "before": 8056,
+      "after": 8053,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 11.0
+    },
+    {
+      "step": 19,
+      "logical_slot": 94,
+      "before": 8065,
+      "after": 8066,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 17.5
+    },
+    {
+      "step": 20,
+      "logical_slot": 94,
+      "before": 8071,
+      "after": 8073,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 21.0
+    },
+    {
+      "step": 21,
+      "logical_slot": 94,
+      "before": 8033,
+      "after": 8042,
+      "phase": "PREGRASP",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 5.5
+    },
+    {
+      "step": 22,
+      "logical_slot": 94,
+      "before": 8054,
+      "after": 8063,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 16.0
+    },
+    {
+      "step": 23,
+      "logical_slot": 94,
+      "before": 8066,
+      "after": 8066,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 17.5
+    },
+    {
+      "step": 24,
+      "logical_slot": 94,
+      "before": 8070,
+      "after": 8070,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 19.5
+    },
+    {
+      "step": 25,
+      "logical_slot": 94,
+      "before": 8042,
+      "after": 8033,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 1.0
+    },
+    {
+      "step": 26,
+      "logical_slot": 94,
+      "before": 8046,
+      "after": 8045,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 7.0
+    },
+    {
+      "step": 27,
+      "logical_slot": 94,
+      "before": 8064,
+      "after": 8066,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 17.5
+    },
+    {
+      "step": 28,
+      "logical_slot": 94,
+      "before": 8072,
+      "after": 8071,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 20.0
+    },
+    {
+      "step": 29,
+      "logical_slot": 94,
+      "before": 8032,
+      "after": 8033,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 1.0
+    },
+    {
+      "step": 30,
+      "logical_slot": 94,
+      "before": 8061,
+      "after": 8054,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 11.5
+    },
+    {
+      "step": 31,
+      "logical_slot": 94,
+      "before": 8064,
+      "after": 8064,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 16.5
+    },
+    {
+      "step": 32,
+      "logical_slot": 94,
+      "before": 8074,
+      "after": 8074,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 21.5
+    },
+    {
+      "step": 33,
+      "logical_slot": 94,
+      "before": 8040,
+      "after": 8031,
+      "phase": "PREGRASP",
+      "tier": "HANDOFF",
+      "seconds_since_handoff": 0.0
+    },
+    {
+      "step": 34,
+      "logical_slot": 94,
+      "before": 8050,
+      "after": 8061,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 15.0
+    },
+    {
+      "step": 35,
+      "logical_slot": 94,
+      "before": 8065,
+      "after": 8064,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 16.5
+    },
+    {
+      "step": 36,
+      "logical_slot": 94,
+      "before": 8070,
+      "after": 8075,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 22.0
+    },
+    {
+      "step": 37,
+      "logical_slot": 94,
+      "before": 8033,
+      "after": 8031,
+      "phase": "PREGRASP",
+      "tier": "HANDOFF",
+      "seconds_since_handoff": 0.0
+    },
+    {
+      "step": 38,
+      "logical_slot": 94,
+      "before": 8047,
+      "after": 8062,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 15.5
+    },
+    {
+      "step": 39,
+      "logical_slot": 94,
+      "before": 8066,
+      "after": 8066,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 17.5
+    },
+    {
+      "step": 40,
+      "logical_slot": 94,
+      "before": 8070,
+      "after": 8067,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 18.0
+    },
+    {
+      "step": 41,
+      "logical_slot": 94,
+      "before": 8040,
+      "after": 8033,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 1.0
+    },
+    {
+      "step": 42,
+      "logical_slot": 94,
+      "before": 8062,
+      "after": 8062,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 15.5
+    },
+    {
+      "step": 43,
+      "logical_slot": 94,
+      "before": 8064,
+      "after": 8065,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 17.0
+    },
+    {
+      "step": 44,
+      "logical_slot": 94,
+      "before": 8075,
+      "after": 8075,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 22.0
+    },
+    {
+      "step": 45,
+      "logical_slot": 94,
+      "before": 8042,
+      "after": 8032,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 0.5
+    },
+    {
+      "step": 46,
+      "logical_slot": 94,
+      "before": 8057,
+      "after": 8059,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 14.0
+    },
+    {
+      "step": 47,
+      "logical_slot": 94,
+      "before": 8064,
+      "after": 8066,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 17.5
+    },
+    {
+      "step": 48,
+      "logical_slot": 94,
+      "before": 8074,
+      "after": 8074,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 21.5
+    },
+    {
+      "step": 49,
+      "logical_slot": 94,
+      "before": 8037,
+      "after": 8034,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 1.5
+    },
+    {
+      "step": 50,
+      "logical_slot": 94,
+      "before": 8048,
+      "after": 8049,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 9.0
+    },
+    {
+      "step": 51,
+      "logical_slot": 94,
+      "before": 8064,
+      "after": 8064,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 16.5
+    },
+    {
+      "step": 52,
+      "logical_slot": 94,
+      "before": 8073,
+      "after": 8068,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 18.5
+    },
+    {
+      "step": 53,
+      "logical_slot": 94,
+      "before": 8033,
+      "after": 8038,
+      "phase": "PREGRASP",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 3.5
+    },
+    {
+      "step": 54,
+      "logical_slot": 94,
+      "before": 8048,
+      "after": 8055,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 12.0
+    },
+    {
+      "step": 55,
+      "logical_slot": 94,
+      "before": 8066,
+      "after": 8065,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 17.0
+    },
+    {
+      "step": 56,
+      "logical_slot": 94,
+      "before": 8075,
+      "after": 8074,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 21.5
+    },
+    {
+      "step": 57,
+      "logical_slot": 94,
+      "before": 8033,
+      "after": 8032,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 0.5
+    },
+    {
+      "step": 58,
+      "logical_slot": 94,
+      "before": 8049,
+      "after": 8047,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 8.0
+    },
+    {
+      "step": 59,
+      "logical_slot": 94,
+      "before": 8064,
+      "after": 8066,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 17.5
+    },
+    {
+      "step": 60,
+      "logical_slot": 94,
+      "before": 8070,
+      "after": 8072,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 20.5
+    },
+    {
+      "step": 61,
+      "logical_slot": 94,
+      "before": 8039,
+      "after": 8031,
+      "phase": "PREGRASP",
+      "tier": "HANDOFF",
+      "seconds_since_handoff": 0.0
+    },
+    {
+      "step": 62,
+      "logical_slot": 94,
+      "before": 8048,
+      "after": 8044,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 6.5
+    },
+    {
+      "step": 63,
+      "logical_slot": 94,
+      "before": 8066,
+      "after": 8065,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 17.0
+    },
+    {
+      "step": 64,
+      "logical_slot": 94,
+      "before": 8068,
+      "after": 8072,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 20.5
+    },
+    {
+      "step": 65,
+      "logical_slot": 94,
+      "before": 8036,
+      "after": 8035,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 2.0
+    },
+    {
+      "step": 66,
+      "logical_slot": 94,
+      "before": 8044,
+      "after": 8061,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 15.0
+    },
+    {
+      "step": 67,
+      "logical_slot": 94,
+      "before": 8066,
+      "after": 8065,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 17.0
+    },
+    {
+      "step": 68,
+      "logical_slot": 94,
+      "before": 8074,
+      "after": 8069,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 19.0
+    },
+    {
+      "step": 69,
+      "logical_slot": 94,
+      "before": 8036,
+      "after": 8035,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 2.0
+    },
+    {
+      "step": 70,
+      "logical_slot": 94,
+      "before": 8058,
+      "after": 8046,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 7.5
+    },
+    {
+      "step": 71,
+      "logical_slot": 94,
+      "before": 8066,
+      "after": 8065,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 17.0
+    },
+    {
+      "step": 72,
+      "logical_slot": 94,
+      "before": 8067,
+      "after": 8075,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 22.0
+    },
+    {
+      "step": 73,
+      "logical_slot": 94,
+      "before": 8042,
+      "after": 8033,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 1.0
+    },
+    {
+      "step": 74,
+      "logical_slot": 94,
+      "before": 8056,
+      "after": 8061,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 15.0
+    },
+    {
+      "step": 75,
+      "logical_slot": 94,
+      "before": 8064,
+      "after": 8066,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 17.5
+    },
+    {
+      "step": 76,
+      "logical_slot": 94,
+      "before": 8073,
+      "after": 8075,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 22.0
+    },
+    {
+      "step": 77,
+      "logical_slot": 94,
+      "before": 8041,
+      "after": 8034,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 1.5
+    },
+    {
+      "step": 78,
+      "logical_slot": 94,
+      "before": 8045,
+      "after": 8050,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 9.5
+    },
+    {
+      "step": 79,
+      "logical_slot": 94,
+      "before": 8064,
+      "after": 8065,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 17.0
+    },
+    {
+      "step": 80,
+      "logical_slot": 94,
+      "before": 8073,
+      "after": 8072,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 20.5
+    },
+    {
+      "step": 81,
+      "logical_slot": 94,
+      "before": 8033,
+      "after": 8034,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 1.5
+    },
+    {
+      "step": 82,
+      "logical_slot": 94,
+      "before": 8045,
+      "after": 8059,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 14.0
+    },
+    {
+      "step": 83,
+      "logical_slot": 94,
+      "before": 8064,
+      "after": 8065,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 17.0
+    },
+    {
+      "step": 84,
+      "logical_slot": 94,
+      "before": 8075,
+      "after": 8074,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 21.5
+    },
+    {
+      "step": 85,
+      "logical_slot": 94,
+      "before": 8040,
+      "after": 8035,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 2.0
+    },
+    {
+      "step": 86,
+      "logical_slot": 94,
+      "before": 8055,
+      "after": 8055,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 12.0
+    },
+    {
+      "step": 87,
+      "logical_slot": 94,
+      "before": 8064,
+      "after": 8065,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 17.0
+    },
+    {
+      "step": 88,
+      "logical_slot": 94,
+      "before": 8071,
+      "after": 8074,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 21.5
+    },
+    {
+      "step": 89,
+      "logical_slot": 94,
+      "before": 8035,
+      "after": 8039,
+      "phase": "PREGRASP",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 4.0
+    },
+    {
+      "step": 90,
+      "logical_slot": 94,
+      "before": 8059,
+      "after": 8045,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 7.0
+    },
+    {
+      "step": 91,
+      "logical_slot": 94,
+      "before": 8065,
+      "after": 8066,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 17.5
+    },
+    {
+      "step": 92,
+      "logical_slot": 94,
+      "before": 8074,
+      "after": 8068,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 18.5
+    },
+    {
+      "step": 93,
+      "logical_slot": 94,
+      "before": 8034,
+      "after": 8031,
+      "phase": "PREGRASP",
+      "tier": "HANDOFF",
+      "seconds_since_handoff": 0.0
+    },
+    {
+      "step": 94,
+      "logical_slot": 94,
+      "before": 8051,
+      "after": 8044,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 6.5
+    },
+    {
+      "step": 95,
+      "logical_slot": 94,
+      "before": 8064,
+      "after": 8066,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 17.5
+    },
+    {
+      "step": 96,
+      "logical_slot": 94,
+      "before": 8068,
+      "after": 8072,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 20.5
+    },
+    {
+      "step": 97,
+      "logical_slot": 94,
+      "before": 8031,
+      "after": 8031,
+      "phase": "PREGRASP",
+      "tier": "HANDOFF",
+      "seconds_since_handoff": 0.0
+    },
+    {
+      "step": 98,
+      "logical_slot": 94,
+      "before": 8061,
+      "after": 8063,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 16.0
+    },
+    {
+      "step": 99,
+      "logical_slot": 94,
+      "before": 8065,
+      "after": 8066,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 17.5
+    },
+    {
+      "step": 100,
+      "logical_slot": 94,
+      "before": 8069,
+      "after": 8070,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 19.5
+    },
+    {
+      "step": 101,
+      "logical_slot": 94,
+      "before": 8039,
+      "after": 8033,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 1.0
+    },
+    {
+      "step": 102,
+      "logical_slot": 94,
+      "before": 8057,
+      "after": 8048,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 8.5
+    },
+    {
+      "step": 103,
+      "logical_slot": 94,
+      "before": 8066,
+      "after": 8064,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 16.5
+    },
+    {
+      "step": 104,
+      "logical_slot": 94,
+      "before": 8072,
+      "after": 8070,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 19.5
+    },
+    {
+      "step": 105,
+      "logical_slot": 94,
+      "before": 8041,
+      "after": 8032,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 0.5
+    },
+    {
+      "step": 106,
+      "logical_slot": 94,
+      "before": 8058,
+      "after": 8054,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 11.5
+    },
+    {
+      "step": 107,
+      "logical_slot": 94,
+      "before": 8064,
+      "after": 8066,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 17.5
+    },
+    {
+      "step": 108,
+      "logical_slot": 94,
+      "before": 8068,
+      "after": 8074,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 21.5
+    },
+    {
+      "step": 109,
+      "logical_slot": 94,
+      "before": 8040,
+      "after": 8035,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 2.0
+    },
+    {
+      "step": 110,
+      "logical_slot": 94,
+      "before": 8049,
+      "after": 8050,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 9.5
+    },
+    {
+      "step": 111,
+      "logical_slot": 94,
+      "before": 8064,
+      "after": 8066,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 17.5
+    },
+    {
+      "step": 112,
+      "logical_slot": 94,
+      "before": 8067,
+      "after": 8070,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 19.5
+    },
+    {
+      "step": 113,
+      "logical_slot": 94,
+      "before": 8040,
+      "after": 8031,
+      "phase": "PREGRASP",
+      "tier": "HANDOFF",
+      "seconds_since_handoff": 0.0
+    },
+    {
+      "step": 114,
+      "logical_slot": 94,
+      "before": 8048,
+      "after": 8063,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 16.0
+    },
+    {
+      "step": 115,
+      "logical_slot": 94,
+      "before": 8066,
+      "after": 8064,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 16.5
+    },
+    {
+      "step": 116,
+      "logical_slot": 94,
+      "before": 8072,
+      "after": 8071,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 20.0
+    },
+    {
+      "step": 117,
+      "logical_slot": 94,
+      "before": 8033,
+      "after": 8031,
+      "phase": "PREGRASP",
+      "tier": "HANDOFF",
+      "seconds_since_handoff": 0.0
+    },
+    {
+      "step": 118,
+      "logical_slot": 94,
+      "before": 8049,
+      "after": 8045,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 7.0
+    },
+    {
+      "step": 119,
+      "logical_slot": 94,
+      "before": 8065,
+      "after": 8065,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 17.0
+    },
+    {
+      "step": 120,
+      "logical_slot": 94,
+      "before": 8073,
+      "after": 8072,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 20.5
+    },
+    {
+      "step": 121,
+      "logical_slot": 94,
+      "before": 8042,
+      "after": 8035,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 2.0
+    },
+    {
+      "step": 122,
+      "logical_slot": 94,
+      "before": 8046,
+      "after": 8054,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 11.5
+    },
+    {
+      "step": 123,
+      "logical_slot": 94,
+      "before": 8066,
+      "after": 8064,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 16.5
+    },
+    {
+      "step": 124,
+      "logical_slot": 94,
+      "before": 8070,
+      "after": 8068,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 18.5
+    },
+    {
+      "step": 125,
+      "logical_slot": 94,
+      "before": 8035,
+      "after": 8035,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 2.0
+    },
+    {
+      "step": 126,
+      "logical_slot": 94,
+      "before": 8049,
+      "after": 8045,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 7.0
+    },
+    {
+      "step": 127,
+      "logical_slot": 94,
+      "before": 8066,
+      "after": 8065,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 17.0
+    },
+    {
+      "step": 128,
+      "logical_slot": 94,
+      "before": 8068,
+      "after": 8072,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 20.5
+    },
+    {
+      "step": 129,
+      "logical_slot": 94,
+      "before": 8031,
+      "after": 8043,
+      "phase": "PREGRASP",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 6.0
+    },
+    {
+      "step": 130,
+      "logical_slot": 94,
+      "before": 8056,
+      "after": 8063,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 16.0
+    },
+    {
+      "step": 131,
+      "logical_slot": 94,
+      "before": 8066,
+      "after": 8065,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 17.0
+    },
+    {
+      "step": 132,
+      "logical_slot": 94,
+      "before": 8072,
+      "after": 8075,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 22.0
+    },
+    {
+      "step": 133,
+      "logical_slot": 94,
+      "before": 8031,
+      "after": 8032,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 0.5
+    },
+    {
+      "step": 134,
+      "logical_slot": 94,
+      "before": 8061,
+      "after": 8051,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 10.0
+    },
+    {
+      "step": 135,
+      "logical_slot": 94,
+      "before": 8066,
+      "after": 8066,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 17.5
+    },
+    {
+      "step": 136,
+      "logical_slot": 94,
+      "before": 8075,
+      "after": 8073,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 21.0
+    },
+    {
+      "step": 137,
+      "logical_slot": 94,
+      "before": 8042,
+      "after": 8035,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 2.0
+    },
+    {
+      "step": 138,
+      "logical_slot": 94,
+      "before": 8059,
+      "after": 8045,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 7.0
+    },
+    {
+      "step": 139,
+      "logical_slot": 94,
+      "before": 8066,
+      "after": 8064,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 16.5
+    },
+    {
+      "step": 140,
+      "logical_slot": 94,
+      "before": 8070,
+      "after": 8073,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 21.0
+    },
+    {
+      "step": 141,
+      "logical_slot": 94,
+      "before": 8031,
+      "after": 8035,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 2.0
+    },
+    {
+      "step": 142,
+      "logical_slot": 94,
+      "before": 8048,
+      "after": 8061,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 15.0
+    },
+    {
+      "step": 143,
+      "logical_slot": 94,
+      "before": 8064,
+      "after": 8066,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 17.5
+    },
+    {
+      "step": 144,
+      "logical_slot": 94,
+      "before": 8070,
+      "after": 8074,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 21.5
+    },
+    {
+      "step": 145,
+      "logical_slot": 94,
+      "before": 8037,
+      "after": 8032,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 0.5
+    },
+    {
+      "step": 146,
+      "logical_slot": 94,
+      "before": 8046,
+      "after": 8058,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 13.5
+    },
+    {
+      "step": 147,
+      "logical_slot": 94,
+      "before": 8066,
+      "after": 8065,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 17.0
+    },
+    {
+      "step": 148,
+      "logical_slot": 94,
+      "before": 8074,
+      "after": 8071,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 20.0
+    },
+    {
+      "step": 149,
+      "logical_slot": 94,
+      "before": 8040,
+      "after": 8034,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 1.5
+    },
+    {
+      "step": 150,
+      "logical_slot": 94,
+      "before": 8059,
+      "after": 8057,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 13.0
+    },
+    {
+      "step": 151,
+      "logical_slot": 94,
+      "before": 8065,
+      "after": 8066,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 17.5
+    },
+    {
+      "step": 152,
+      "logical_slot": 94,
+      "before": 8069,
+      "after": 8068,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 18.5
+    },
+    {
+      "step": 153,
+      "logical_slot": 94,
+      "before": 8041,
+      "after": 8032,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 0.5
+    },
+    {
+      "step": 154,
+      "logical_slot": 94,
+      "before": 8048,
+      "after": 8059,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 14.0
+    },
+    {
+      "step": 155,
+      "logical_slot": 94,
+      "before": 8065,
+      "after": 8065,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 17.0
+    },
+    {
+      "step": 156,
+      "logical_slot": 94,
+      "before": 8069,
+      "after": 8074,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 21.5
+    },
+    {
+      "step": 157,
+      "logical_slot": 94,
+      "before": 8033,
+      "after": 8035,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 2.0
+    },
+    {
+      "step": 158,
+      "logical_slot": 94,
+      "before": 8045,
+      "after": 8053,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 11.0
+    },
+    {
+      "step": 159,
+      "logical_slot": 94,
+      "before": 8066,
+      "after": 8065,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 17.0
+    },
+    {
+      "step": 160,
+      "logical_slot": 94,
+      "before": 8069,
+      "after": 8068,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 18.5
+    },
+    {
+      "step": 161,
+      "logical_slot": 94,
+      "before": 8041,
+      "after": 8038,
+      "phase": "PREGRASP",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 3.5
+    },
+    {
+      "step": 162,
+      "logical_slot": 94,
+      "before": 8055,
+      "after": 8049,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 9.0
+    },
+    {
+      "step": 163,
+      "logical_slot": 94,
+      "before": 8066,
+      "after": 8064,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 16.5
+    },
+    {
+      "step": 164,
+      "logical_slot": 94,
+      "before": 8075,
+      "after": 8075,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 22.0
+    },
+    {
+      "step": 165,
+      "logical_slot": 94,
+      "before": 8039,
+      "after": 8033,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 1.0
+    },
+    {
+      "step": 166,
+      "logical_slot": 94,
+      "before": 8046,
+      "after": 8049,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 9.0
+    },
+    {
+      "step": 167,
+      "logical_slot": 94,
+      "before": 8066,
+      "after": 8064,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 16.5
+    },
+    {
+      "step": 168,
+      "logical_slot": 94,
+      "before": 8072,
+      "after": 8074,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 21.5
+    },
+    {
+      "step": 169,
+      "logical_slot": 94,
+      "before": 8043,
+      "after": 8035,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 2.0
+    },
+    {
+      "step": 170,
+      "logical_slot": 94,
+      "before": 8052,
+      "after": 8055,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 12.0
+    },
+    {
+      "step": 171,
+      "logical_slot": 94,
+      "before": 8064,
+      "after": 8064,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 16.5
+    },
+    {
+      "step": 172,
+      "logical_slot": 94,
+      "before": 8070,
+      "after": 8075,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 22.0
+    },
+    {
+      "step": 173,
+      "logical_slot": 94,
+      "before": 8036,
+      "after": 8037,
+      "phase": "PREGRASP",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 3.0
+    },
+    {
+      "step": 174,
+      "logical_slot": 94,
+      "before": 8055,
+      "after": 8045,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 7.0
+    },
+    {
+      "step": 175,
+      "logical_slot": 94,
+      "before": 8065,
+      "after": 8065,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 17.0
+    },
+    {
+      "step": 176,
+      "logical_slot": 94,
+      "before": 8073,
+      "after": 8074,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 21.5
+    },
+    {
+      "step": 177,
+      "logical_slot": 94,
+      "before": 8035,
+      "after": 8034,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 1.5
+    },
+    {
+      "step": 178,
+      "logical_slot": 94,
+      "before": 8058,
+      "after": 8058,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 13.5
+    },
+    {
+      "step": 179,
+      "logical_slot": 94,
+      "before": 8065,
+      "after": 8065,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 17.0
+    },
+    {
+      "step": 180,
+      "logical_slot": 94,
+      "before": 8071,
+      "after": 8073,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 21.0
+    },
+    {
+      "step": 181,
+      "logical_slot": 94,
+      "before": 8034,
+      "after": 8034,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 1.5
+    },
+    {
+      "step": 182,
+      "logical_slot": 94,
+      "before": 8055,
+      "after": 8045,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 7.0
+    },
+    {
+      "step": 183,
+      "logical_slot": 94,
+      "before": 8066,
+      "after": 8066,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 17.5
+    },
+    {
+      "step": 184,
+      "logical_slot": 94,
+      "before": 8070,
+      "after": 8067,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 18.0
+    },
+    {
+      "step": 185,
+      "logical_slot": 94,
+      "before": 8041,
+      "after": 8032,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 0.5
+    },
+    {
+      "step": 186,
+      "logical_slot": 94,
+      "before": 8046,
+      "after": 8045,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 7.0
+    },
+    {
+      "step": 187,
+      "logical_slot": 94,
+      "before": 8066,
+      "after": 8066,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 17.5
+    },
+    {
+      "step": 188,
+      "logical_slot": 94,
+      "before": 8067,
+      "after": 8075,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 22.0
+    },
+    {
+      "step": 189,
+      "logical_slot": 94,
+      "before": 8041,
+      "after": 8037,
+      "phase": "PREGRASP",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 3.0
+    },
+    {
+      "step": 190,
+      "logical_slot": 94,
+      "before": 8057,
+      "after": 8063,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 16.0
+    },
+    {
+      "step": 191,
+      "logical_slot": 94,
+      "before": 8064,
+      "after": 8066,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 17.5
+    },
+    {
+      "step": 192,
+      "logical_slot": 94,
+      "before": 8070,
+      "after": 8070,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 19.5
+    },
+    {
+      "step": 193,
+      "logical_slot": 94,
+      "before": 8043,
+      "after": 8031,
+      "phase": "PREGRASP",
+      "tier": "HANDOFF",
+      "seconds_since_handoff": 0.0
+    },
+    {
+      "step": 194,
+      "logical_slot": 94,
+      "before": 8061,
+      "after": 8049,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 9.0
+    },
+    {
+      "step": 195,
+      "logical_slot": 94,
+      "before": 8065,
+      "after": 8065,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 17.0
+    },
+    {
+      "step": 196,
+      "logical_slot": 94,
+      "before": 8073,
+      "after": 8074,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 21.5
+    },
+    {
+      "step": 197,
+      "logical_slot": 94,
+      "before": 8031,
+      "after": 8038,
+      "phase": "PREGRASP",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 3.5
+    },
+    {
+      "step": 198,
+      "logical_slot": 94,
+      "before": 8048,
+      "after": 8046,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 7.5
+    },
+    {
+      "step": 199,
+      "logical_slot": 94,
+      "before": 8065,
+      "after": 8064,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 16.5
+    },
+    {
+      "step": 200,
+      "logical_slot": 94,
+      "before": 8075,
+      "after": 8068,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 18.5
+    },
+    {
+      "step": 201,
+      "logical_slot": 94,
+      "before": 8032,
+      "after": 8033,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 1.0
+    },
+    {
+      "step": 202,
+      "logical_slot": 94,
+      "before": 8047,
+      "after": 8048,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 8.5
+    },
+    {
+      "step": 203,
+      "logical_slot": 94,
+      "before": 8066,
+      "after": 8064,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 16.5
+    },
+    {
+      "step": 204,
+      "logical_slot": 94,
+      "before": 8075,
+      "after": 8071,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 20.0
+    },
+    {
+      "step": 205,
+      "logical_slot": 94,
+      "before": 8039,
+      "after": 8032,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 0.5
+    },
+    {
+      "step": 206,
+      "logical_slot": 94,
+      "before": 8057,
+      "after": 8054,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 11.5
+    },
+    {
+      "step": 207,
+      "logical_slot": 94,
+      "before": 8065,
+      "after": 8065,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 17.0
+    },
+    {
+      "step": 208,
+      "logical_slot": 94,
+      "before": 8068,
+      "after": 8074,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 21.5
+    },
+    {
+      "step": 209,
+      "logical_slot": 94,
+      "before": 8033,
+      "after": 8031,
+      "phase": "PREGRASP",
+      "tier": "HANDOFF",
+      "seconds_since_handoff": 0.0
+    },
+    {
+      "step": 210,
+      "logical_slot": 94,
+      "before": 8056,
+      "after": 8052,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 10.5
+    },
+    {
+      "step": 211,
+      "logical_slot": 94,
+      "before": 8066,
+      "after": 8064,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 16.5
+    },
+    {
+      "step": 212,
+      "logical_slot": 94,
+      "before": 8068,
+      "after": 8074,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 21.5
+    },
+    {
+      "step": 213,
+      "logical_slot": 94,
+      "before": 8043,
+      "after": 8037,
+      "phase": "PREGRASP",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 3.0
+    },
+    {
+      "step": 214,
+      "logical_slot": 94,
+      "before": 8052,
+      "after": 8051,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 10.0
+    },
+    {
+      "step": 215,
+      "logical_slot": 94,
+      "before": 8064,
+      "after": 8064,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 16.5
+    },
+    {
+      "step": 216,
+      "logical_slot": 94,
+      "before": 8068,
+      "after": 8069,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 19.0
+    },
+    {
+      "step": 217,
+      "logical_slot": 94,
+      "before": 8040,
+      "after": 8032,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 0.5
+    },
+    {
+      "step": 218,
+      "logical_slot": 94,
+      "before": 8061,
+      "after": 8058,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 13.5
+    },
+    {
+      "step": 219,
+      "logical_slot": 94,
+      "before": 8066,
+      "after": 8064,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 16.5
+    },
+    {
+      "step": 220,
+      "logical_slot": 94,
+      "before": 8067,
+      "after": 8070,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 19.5
+    },
+    {
+      "step": 221,
+      "logical_slot": 94,
+      "before": 8039,
+      "after": 8031,
+      "phase": "PREGRASP",
+      "tier": "HANDOFF",
+      "seconds_since_handoff": 0.0
+    },
+    {
+      "step": 222,
+      "logical_slot": 94,
+      "before": 8048,
+      "after": 8060,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 14.5
+    },
+    {
+      "step": 223,
+      "logical_slot": 94,
+      "before": 8066,
+      "after": 8066,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 17.5
+    },
+    {
+      "step": 224,
+      "logical_slot": 94,
+      "before": 8067,
+      "after": 8073,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 21.0
+    },
+    {
+      "step": 225,
+      "logical_slot": 94,
+      "before": 8039,
+      "after": 8033,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 1.0
+    },
+    {
+      "step": 226,
+      "logical_slot": 94,
+      "before": 8060,
+      "after": 8054,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 11.5
+    },
+    {
+      "step": 227,
+      "logical_slot": 94,
+      "before": 8064,
+      "after": 8064,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 16.5
+    },
+    {
+      "step": 228,
+      "logical_slot": 94,
+      "before": 8074,
+      "after": 8069,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 19.0
+    },
+    {
+      "step": 229,
+      "logical_slot": 94,
+      "before": 8041,
+      "after": 8031,
+      "phase": "PREGRASP",
+      "tier": "HANDOFF",
+      "seconds_since_handoff": 0.0
+    },
+    {
+      "step": 230,
+      "logical_slot": 94,
+      "before": 8048,
+      "after": 8047,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 8.0
+    },
+    {
+      "step": 231,
+      "logical_slot": 94,
+      "before": 8065,
+      "after": 8065,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 17.0
+    },
+    {
+      "step": 232,
+      "logical_slot": 94,
+      "before": 8070,
+      "after": 8075,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 22.0
+    },
+    {
+      "step": 233,
+      "logical_slot": 94,
+      "before": 8035,
+      "after": 8031,
+      "phase": "PREGRASP",
+      "tier": "HANDOFF",
+      "seconds_since_handoff": 0.0
+    },
+    {
+      "step": 234,
+      "logical_slot": 94,
+      "before": 8060,
+      "after": 8055,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 12.0
+    },
+    {
+      "step": 235,
+      "logical_slot": 94,
+      "before": 8065,
+      "after": 8065,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 17.0
+    },
+    {
+      "step": 236,
+      "logical_slot": 94,
+      "before": 8068,
+      "after": 8069,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 19.0
+    },
+    {
+      "step": 237,
+      "logical_slot": 94,
+      "before": 8037,
+      "after": 8035,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 2.0
+    },
+    {
+      "step": 238,
+      "logical_slot": 94,
+      "before": 8051,
+      "after": 8050,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 9.5
+    },
+    {
+      "step": 239,
+      "logical_slot": 94,
+      "before": 8066,
+      "after": 8064,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 16.5
+    },
+    {
+      "step": 240,
+      "logical_slot": 94,
+      "before": 8069,
+      "after": 8074,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 21.5
+    },
+    {
+      "step": 241,
+      "logical_slot": 94,
+      "before": 8039,
+      "after": 8039,
+      "phase": "PREGRASP",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 4.0
+    },
+    {
+      "step": 242,
+      "logical_slot": 94,
+      "before": 8044,
+      "after": 8049,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 9.0
+    },
+    {
+      "step": 243,
+      "logical_slot": 94,
+      "before": 8064,
+      "after": 8064,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 16.5
+    },
+    {
+      "step": 244,
+      "logical_slot": 94,
+      "before": 8074,
+      "after": 8073,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 21.0
+    },
+    {
+      "step": 245,
+      "logical_slot": 94,
+      "before": 8039,
+      "after": 8037,
+      "phase": "PREGRASP",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 3.0
+    },
+    {
+      "step": 246,
+      "logical_slot": 94,
+      "before": 8044,
+      "after": 8061,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 15.0
+    },
+    {
+      "step": 247,
+      "logical_slot": 94,
+      "before": 8064,
+      "after": 8065,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 17.0
+    },
+    {
+      "step": 248,
+      "logical_slot": 94,
+      "before": 8070,
+      "after": 8069,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 19.0
+    },
+    {
+      "step": 249,
+      "logical_slot": 94,
+      "before": 8031,
+      "after": 8034,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 1.5
+    },
+    {
+      "step": 250,
+      "logical_slot": 94,
+      "before": 8054,
+      "after": 8055,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 12.0
+    },
+    {
+      "step": 1,
+      "logical_slot": 95,
+      "before": 8168,
+      "after": 8173,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 21.0
+    },
+    {
+      "step": 2,
+      "logical_slot": 95,
+      "before": 8175,
+      "after": 8174,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 21.5
+    },
+    {
+      "step": 3,
+      "logical_slot": 95,
+      "before": 8177,
+      "after": 8181,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 25.0
+    },
+    {
+      "step": 4,
+      "logical_slot": 95,
+      "before": 8141,
+      "after": 8132,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 0.5
+    },
+    {
+      "step": 5,
+      "logical_slot": 95,
+      "before": 8157,
+      "after": 8172,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 20.5
+    },
+    {
+      "step": 6,
+      "logical_slot": 95,
+      "before": 8175,
+      "after": 8176,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 22.5
+    },
+    {
+      "step": 7,
+      "logical_slot": 95,
+      "before": 8178,
+      "after": 8177,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 23.0
+    },
+    {
+      "step": 8,
+      "logical_slot": 95,
+      "before": 8131,
+      "after": 8132,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 0.5
+    },
+    {
+      "step": 9,
+      "logical_slot": 95,
+      "before": 8156,
+      "after": 8171,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 20.0
+    },
+    {
+      "step": 10,
+      "logical_slot": 95,
+      "before": 8175,
+      "after": 8175,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 22.0
+    },
+    {
+      "step": 11,
+      "logical_slot": 95,
+      "before": 8184,
+      "after": 8185,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 27.0
+    },
+    {
+      "step": 12,
+      "logical_slot": 95,
+      "before": 8143,
+      "after": 8134,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 1.5
+    },
+    {
+      "step": 13,
+      "logical_slot": 95,
+      "before": 8168,
+      "after": 8160,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 14.5
+    },
+    {
+      "step": 14,
+      "logical_slot": 95,
+      "before": 8175,
+      "after": 8174,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 21.5
+    },
+    {
+      "step": 15,
+      "logical_slot": 95,
+      "before": 8181,
+      "after": 8185,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 27.0
+    },
+    {
+      "step": 16,
+      "logical_slot": 95,
+      "before": 8139,
+      "after": 8133,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 1.0
+    },
+    {
+      "step": 17,
+      "logical_slot": 95,
+      "before": 8173,
+      "after": 8166,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 17.5
+    },
+    {
+      "step": 18,
+      "logical_slot": 95,
+      "before": 8174,
+      "after": 8175,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 22.0
+    },
+    {
+      "step": 19,
+      "logical_slot": 95,
+      "before": 8178,
+      "after": 8182,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 25.5
+    },
+    {
+      "step": 20,
+      "logical_slot": 95,
+      "before": 8148,
+      "after": 8134,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 1.5
+    },
+    {
+      "step": 21,
+      "logical_slot": 95,
+      "before": 8164,
+      "after": 8154,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 11.5
+    },
+    {
+      "step": 22,
+      "logical_slot": 95,
+      "before": 8174,
+      "after": 8175,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 22.0
+    },
+    {
+      "step": 23,
+      "logical_slot": 95,
+      "before": 8180,
+      "after": 8179,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 24.0
+    },
+    {
+      "step": 24,
+      "logical_slot": 95,
+      "before": 8131,
+      "after": 8134,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 1.5
+    },
+    {
+      "step": 25,
+      "logical_slot": 95,
+      "before": 8170,
+      "after": 8173,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 21.0
+    },
+    {
+      "step": 26,
+      "logical_slot": 95,
+      "before": 8176,
+      "after": 8176,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 22.5
+    },
+    {
+      "step": 27,
+      "logical_slot": 95,
+      "before": 8182,
+      "after": 8180,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 24.5
+    },
+    {
+      "step": 28,
+      "logical_slot": 95,
+      "before": 8136,
+      "after": 8133,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 1.0
+    },
+    {
+      "step": 29,
+      "logical_slot": 95,
+      "before": 8172,
+      "after": 8158,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 13.5
+    },
+    {
+      "step": 30,
+      "logical_slot": 95,
+      "before": 8174,
+      "after": 8175,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 22.0
+    },
+    {
+      "step": 31,
+      "logical_slot": 95,
+      "before": 8181,
+      "after": 8181,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 25.0
+    },
+    {
+      "step": 32,
+      "logical_slot": 95,
+      "before": 8149,
+      "after": 8135,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 2.0
+    },
+    {
+      "step": 33,
+      "logical_slot": 95,
+      "before": 8152,
+      "after": 8163,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 16.0
+    },
+    {
+      "step": 34,
+      "logical_slot": 95,
+      "before": 8176,
+      "after": 8174,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 21.5
+    },
+    {
+      "step": 35,
+      "logical_slot": 95,
+      "before": 8177,
+      "after": 8184,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 26.5
+    },
+    {
+      "step": 36,
+      "logical_slot": 95,
+      "before": 8146,
+      "after": 8131,
+      "phase": "PREGRASP",
+      "tier": "HANDOFF",
+      "seconds_since_handoff": 0.0
+    },
+    {
+      "step": 37,
+      "logical_slot": 95,
+      "before": 8158,
+      "after": 8172,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 20.5
+    },
+    {
+      "step": 38,
+      "logical_slot": 95,
+      "before": 8174,
+      "after": 8176,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 22.5
+    },
+    {
+      "step": 39,
+      "logical_slot": 95,
+      "before": 8184,
+      "after": 8179,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 24.0
+    },
+    {
+      "step": 40,
+      "logical_slot": 95,
+      "before": 8150,
+      "after": 8149,
+      "phase": "PREGRASP",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 9.0
+    },
+    {
+      "step": 41,
+      "logical_slot": 95,
+      "before": 8157,
+      "after": 8165,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 17.0
+    },
+    {
+      "step": 42,
+      "logical_slot": 95,
+      "before": 8175,
+      "after": 8176,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 22.5
+    },
+    {
+      "step": 43,
+      "logical_slot": 95,
+      "before": 8179,
+      "after": 8185,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 27.0
+    },
+    {
+      "step": 44,
+      "logical_slot": 95,
+      "before": 8142,
+      "after": 8148,
+      "phase": "PREGRASP",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 8.5
+    },
+    {
+      "step": 45,
+      "logical_slot": 95,
+      "before": 8157,
+      "after": 8157,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 13.0
+    },
+    {
+      "step": 46,
+      "logical_slot": 95,
+      "before": 8176,
+      "after": 8175,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 22.0
+    },
+    {
+      "step": 47,
+      "logical_slot": 95,
+      "before": 8185,
+      "after": 8185,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 27.0
+    },
+    {
+      "step": 48,
+      "logical_slot": 95,
+      "before": 8143,
+      "after": 8131,
+      "phase": "PREGRASP",
+      "tier": "HANDOFF",
+      "seconds_since_handoff": 0.0
+    },
+    {
+      "step": 49,
+      "logical_slot": 95,
+      "before": 8162,
+      "after": 8156,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 12.5
+    },
+    {
+      "step": 50,
+      "logical_slot": 95,
+      "before": 8176,
+      "after": 8176,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 22.5
+    },
+    {
+      "step": 51,
+      "logical_slot": 95,
+      "before": 8179,
+      "after": 8183,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 26.0
+    },
+    {
+      "step": 52,
+      "logical_slot": 95,
+      "before": 8148,
+      "after": 8136,
+      "phase": "PREGRASP",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 2.5
+    },
+    {
+      "step": 53,
+      "logical_slot": 95,
+      "before": 8160,
+      "after": 8165,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 17.0
+    },
+    {
+      "step": 54,
+      "logical_slot": 95,
+      "before": 8174,
+      "after": 8176,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 22.5
+    },
+    {
+      "step": 55,
+      "logical_slot": 95,
+      "before": 8177,
+      "after": 8181,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 25.0
+    },
+    {
+      "step": 56,
+      "logical_slot": 95,
+      "before": 8149,
+      "after": 8131,
+      "phase": "PREGRASP",
+      "tier": "HANDOFF",
+      "seconds_since_handoff": 0.0
+    },
+    {
+      "step": 57,
+      "logical_slot": 95,
+      "before": 8152,
+      "after": 8153,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 11.0
+    },
+    {
+      "step": 58,
+      "logical_slot": 95,
+      "before": 8175,
+      "after": 8175,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 22.0
+    },
+    {
+      "step": 59,
+      "logical_slot": 95,
+      "before": 8184,
+      "after": 8185,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 27.0
+    },
+    {
+      "step": 60,
+      "logical_slot": 95,
+      "before": 8143,
+      "after": 8149,
+      "phase": "PREGRASP",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 9.0
+    },
+    {
+      "step": 61,
+      "logical_slot": 95,
+      "before": 8169,
+      "after": 8151,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 10.0
+    },
+    {
+      "step": 62,
+      "logical_slot": 95,
+      "before": 8175,
+      "after": 8174,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 21.5
+    },
+    {
+      "step": 63,
+      "logical_slot": 95,
+      "before": 8183,
+      "after": 8177,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 23.0
+    },
+    {
+      "step": 64,
+      "logical_slot": 95,
+      "before": 8140,
+      "after": 8131,
+      "phase": "PREGRASP",
+      "tier": "HANDOFF",
+      "seconds_since_handoff": 0.0
+    },
+    {
+      "step": 65,
+      "logical_slot": 95,
+      "before": 8151,
+      "after": 8171,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 20.0
+    },
+    {
+      "step": 66,
+      "logical_slot": 95,
+      "before": 8175,
+      "after": 8175,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 22.0
+    },
+    {
+      "step": 67,
+      "logical_slot": 95,
+      "before": 8183,
+      "after": 8182,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 25.5
+    },
+    {
+      "step": 68,
+      "logical_slot": 95,
+      "before": 8134,
+      "after": 8131,
+      "phase": "PREGRASP",
+      "tier": "HANDOFF",
+      "seconds_since_handoff": 0.0
+    },
+    {
+      "step": 69,
+      "logical_slot": 95,
+      "before": 8162,
+      "after": 8153,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 11.0
+    },
+    {
+      "step": 70,
+      "logical_slot": 95,
+      "before": 8176,
+      "after": 8176,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 22.5
+    },
+    {
+      "step": 71,
+      "logical_slot": 95,
+      "before": 8177,
+      "after": 8185,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 27.0
+    },
+    {
+      "step": 72,
+      "logical_slot": 95,
+      "before": 8141,
+      "after": 8135,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 2.0
+    },
+    {
+      "step": 73,
+      "logical_slot": 95,
+      "before": 8157,
+      "after": 8161,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 15.0
+    },
+    {
+      "step": 74,
+      "logical_slot": 95,
+      "before": 8176,
+      "after": 8176,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 22.5
+    },
+    {
+      "step": 75,
+      "logical_slot": 95,
+      "before": 8184,
+      "after": 8178,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 23.5
+    },
+    {
+      "step": 76,
+      "logical_slot": 95,
+      "before": 8131,
+      "after": 8133,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 1.0
+    },
+    {
+      "step": 77,
+      "logical_slot": 95,
+      "before": 8168,
+      "after": 8154,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 11.5
+    },
+    {
+      "step": 78,
+      "logical_slot": 95,
+      "before": 8174,
+      "after": 8174,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 21.5
+    },
+    {
+      "step": 79,
+      "logical_slot": 95,
+      "before": 8183,
+      "after": 8183,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 26.0
+    },
+    {
+      "step": 80,
+      "logical_slot": 95,
+      "before": 8148,
+      "after": 8135,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 2.0
+    },
+    {
+      "step": 81,
+      "logical_slot": 95,
+      "before": 8154,
+      "after": 8173,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 21.0
+    },
+    {
+      "step": 82,
+      "logical_slot": 95,
+      "before": 8176,
+      "after": 8176,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 22.5
+    },
+    {
+      "step": 83,
+      "logical_slot": 95,
+      "before": 8184,
+      "after": 8179,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 24.0
+    },
+    {
+      "step": 84,
+      "logical_slot": 95,
+      "before": 8147,
+      "after": 8131,
+      "phase": "PREGRASP",
+      "tier": "HANDOFF",
+      "seconds_since_handoff": 0.0
+    },
+    {
+      "step": 85,
+      "logical_slot": 95,
+      "before": 8156,
+      "after": 8158,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 13.5
+    },
+    {
+      "step": 86,
+      "logical_slot": 95,
+      "before": 8175,
+      "after": 8174,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 21.5
+    },
+    {
+      "step": 87,
+      "logical_slot": 95,
+      "before": 8179,
+      "after": 8178,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 23.5
+    },
+    {
+      "step": 88,
+      "logical_slot": 95,
+      "before": 8143,
+      "after": 8134,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 1.5
+    },
+    {
+      "step": 89,
+      "logical_slot": 95,
+      "before": 8156,
+      "after": 8166,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 17.5
+    },
+    {
+      "step": 90,
+      "logical_slot": 95,
+      "before": 8176,
+      "after": 8175,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 22.0
+    },
+    {
+      "step": 91,
+      "logical_slot": 95,
+      "before": 8179,
+      "after": 8179,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 24.0
+    },
+    {
+      "step": 92,
+      "logical_slot": 95,
+      "before": 8136,
+      "after": 8135,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 2.0
+    },
+    {
+      "step": 93,
+      "logical_slot": 95,
+      "before": 8156,
+      "after": 8173,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 21.0
+    },
+    {
+      "step": 94,
+      "logical_slot": 95,
+      "before": 8176,
+      "after": 8174,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 21.5
+    },
+    {
+      "step": 95,
+      "logical_slot": 95,
+      "before": 8179,
+      "after": 8183,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 26.0
+    },
+    {
+      "step": 96,
+      "logical_slot": 95,
+      "before": 8139,
+      "after": 8144,
+      "phase": "PREGRASP",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 6.5
+    },
+    {
+      "step": 97,
+      "logical_slot": 95,
+      "before": 8153,
+      "after": 8169,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 19.0
+    },
+    {
+      "step": 98,
+      "logical_slot": 95,
+      "before": 8176,
+      "after": 8175,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 22.0
+    },
+    {
+      "step": 99,
+      "logical_slot": 95,
+      "before": 8185,
+      "after": 8181,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 25.0
+    },
+    {
+      "step": 100,
+      "logical_slot": 95,
+      "before": 8142,
+      "after": 8134,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 1.5
+    },
+    {
+      "step": 101,
+      "logical_slot": 95,
+      "before": 8169,
+      "after": 8168,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 18.5
+    },
+    {
+      "step": 102,
+      "logical_slot": 95,
+      "before": 8175,
+      "after": 8176,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 22.5
+    },
+    {
+      "step": 103,
+      "logical_slot": 95,
+      "before": 8183,
+      "after": 8178,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 23.5
+    },
+    {
+      "step": 104,
+      "logical_slot": 95,
+      "before": 8143,
+      "after": 8145,
+      "phase": "PREGRASP",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 7.0
+    },
+    {
+      "step": 105,
+      "logical_slot": 95,
+      "before": 8156,
+      "after": 8172,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 20.5
+    },
+    {
+      "step": 106,
+      "logical_slot": 95,
+      "before": 8176,
+      "after": 8174,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 21.5
+    },
+    {
+      "step": 107,
+      "logical_slot": 95,
+      "before": 8178,
+      "after": 8182,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 25.5
+    },
+    {
+      "step": 108,
+      "logical_slot": 95,
+      "before": 8132,
+      "after": 8134,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 1.5
+    },
+    {
+      "step": 109,
+      "logical_slot": 95,
+      "before": 8168,
+      "after": 8156,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 12.5
+    },
+    {
+      "step": 110,
+      "logical_slot": 95,
+      "before": 8174,
+      "after": 8174,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 21.5
+    },
+    {
+      "step": 111,
+      "logical_slot": 95,
+      "before": 8179,
+      "after": 8182,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 25.5
+    },
+    {
+      "step": 112,
+      "logical_slot": 95,
+      "before": 8131,
+      "after": 8134,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 1.5
+    },
+    {
+      "step": 113,
+      "logical_slot": 95,
+      "before": 8154,
+      "after": 8151,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 10.0
+    },
+    {
+      "step": 114,
+      "logical_slot": 95,
+      "before": 8175,
+      "after": 8174,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 21.5
+    },
+    {
+      "step": 115,
+      "logical_slot": 95,
+      "before": 8179,
+      "after": 8178,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 23.5
+    },
+    {
+      "step": 116,
+      "logical_slot": 95,
+      "before": 8138,
+      "after": 8147,
+      "phase": "PREGRASP",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 8.0
+    },
+    {
+      "step": 117,
+      "logical_slot": 95,
+      "before": 8155,
+      "after": 8170,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 19.5
+    },
+    {
+      "step": 118,
+      "logical_slot": 95,
+      "before": 8176,
+      "after": 8176,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 22.5
+    },
+    {
+      "step": 119,
+      "logical_slot": 95,
+      "before": 8185,
+      "after": 8183,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 26.0
+    },
+    {
+      "step": 120,
+      "logical_slot": 95,
+      "before": 8141,
+      "after": 8134,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 1.5
+    },
+    {
+      "step": 121,
+      "logical_slot": 95,
+      "before": 8152,
+      "after": 8167,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 18.0
+    },
+    {
+      "step": 122,
+      "logical_slot": 95,
+      "before": 8176,
+      "after": 8174,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 21.5
+    },
+    {
+      "step": 123,
+      "logical_slot": 95,
+      "before": 8178,
+      "after": 8183,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 26.0
+    },
+    {
+      "step": 124,
+      "logical_slot": 95,
+      "before": 8142,
+      "after": 8133,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 1.0
+    },
+    {
+      "step": 125,
+      "logical_slot": 95,
+      "before": 8153,
+      "after": 8154,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 11.5
+    },
+    {
+      "step": 126,
+      "logical_slot": 95,
+      "before": 8175,
+      "after": 8175,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 22.0
+    },
+    {
+      "step": 127,
+      "logical_slot": 95,
+      "before": 8182,
+      "after": 8181,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 25.0
+    },
+    {
+      "step": 128,
+      "logical_slot": 95,
+      "before": 8135,
+      "after": 8149,
+      "phase": "PREGRASP",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 9.0
+    },
+    {
+      "step": 129,
+      "logical_slot": 95,
+      "before": 8154,
+      "after": 8152,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 10.5
+    },
+    {
+      "step": 130,
+      "logical_slot": 95,
+      "before": 8174,
+      "after": 8176,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 22.5
+    },
+    {
+      "step": 131,
+      "logical_slot": 95,
+      "before": 8177,
+      "after": 8180,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 24.5
+    },
+    {
+      "step": 132,
+      "logical_slot": 95,
+      "before": 8142,
+      "after": 8133,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 1.0
+    },
+    {
+      "step": 133,
+      "logical_slot": 95,
+      "before": 8155,
+      "after": 8158,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 13.5
+    },
+    {
+      "step": 134,
+      "logical_slot": 95,
+      "before": 8175,
+      "after": 8176,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 22.5
+    },
+    {
+      "step": 135,
+      "logical_slot": 95,
+      "before": 8183,
+      "after": 8185,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 27.0
+    },
+    {
+      "step": 136,
+      "logical_slot": 95,
+      "before": 8137,
+      "after": 8133,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 1.0
+    },
+    {
+      "step": 137,
+      "logical_slot": 95,
+      "before": 8157,
+      "after": 8173,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 21.0
+    },
+    {
+      "step": 138,
+      "logical_slot": 95,
+      "before": 8175,
+      "after": 8174,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 21.5
+    },
+    {
+      "step": 139,
+      "logical_slot": 95,
+      "before": 8178,
+      "after": 8177,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 23.0
+    },
+    {
+      "step": 140,
+      "logical_slot": 95,
+      "before": 8149,
+      "after": 8135,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 2.0
+    },
+    {
+      "step": 141,
+      "logical_slot": 95,
+      "before": 8166,
+      "after": 8155,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 12.0
+    },
+    {
+      "step": 142,
+      "logical_slot": 95,
+      "before": 8176,
+      "after": 8176,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 22.5
+    },
+    {
+      "step": 143,
+      "logical_slot": 95,
+      "before": 8179,
+      "after": 8179,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 24.0
+    },
+    {
+      "step": 144,
+      "logical_slot": 95,
+      "before": 8137,
+      "after": 8135,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 2.0
+    },
+    {
+      "step": 145,
+      "logical_slot": 95,
+      "before": 8151,
+      "after": 8156,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 12.5
+    },
+    {
+      "step": 146,
+      "logical_slot": 95,
+      "before": 8176,
+      "after": 8176,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 22.5
+    },
+    {
+      "step": 147,
+      "logical_slot": 95,
+      "before": 8185,
+      "after": 8177,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 23.0
+    },
+    {
+      "step": 148,
+      "logical_slot": 95,
+      "before": 8141,
+      "after": 8135,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 2.0
+    },
+    {
+      "step": 149,
+      "logical_slot": 95,
+      "before": 8161,
+      "after": 8161,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 15.0
+    },
+    {
+      "step": 150,
+      "logical_slot": 95,
+      "before": 8175,
+      "after": 8174,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 21.5
+    },
+    {
+      "step": 151,
+      "logical_slot": 95,
+      "before": 8183,
+      "after": 8182,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 25.5
+    },
+    {
+      "step": 152,
+      "logical_slot": 95,
+      "before": 8143,
+      "after": 8132,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 0.5
+    },
+    {
+      "step": 153,
+      "logical_slot": 95,
+      "before": 8156,
+      "after": 8154,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 11.5
+    },
+    {
+      "step": 154,
+      "logical_slot": 95,
+      "before": 8175,
+      "after": 8175,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 22.0
+    },
+    {
+      "step": 155,
+      "logical_slot": 95,
+      "before": 8179,
+      "after": 8184,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 26.5
+    },
+    {
+      "step": 156,
+      "logical_slot": 95,
+      "before": 8148,
+      "after": 8131,
+      "phase": "PREGRASP",
+      "tier": "HANDOFF",
+      "seconds_since_handoff": 0.0
+    },
+    {
+      "step": 157,
+      "logical_slot": 95,
+      "before": 8162,
+      "after": 8163,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 16.0
+    },
+    {
+      "step": 158,
+      "logical_slot": 95,
+      "before": 8174,
+      "after": 8174,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 21.5
+    },
+    {
+      "step": 159,
+      "logical_slot": 95,
+      "before": 8181,
+      "after": 8182,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 25.5
+    },
+    {
+      "step": 160,
+      "logical_slot": 95,
+      "before": 8133,
+      "after": 8132,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 0.5
+    },
+    {
+      "step": 161,
+      "logical_slot": 95,
+      "before": 8155,
+      "after": 8173,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 21.0
+    },
+    {
+      "step": 162,
+      "logical_slot": 95,
+      "before": 8174,
+      "after": 8176,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 22.5
+    },
+    {
+      "step": 163,
+      "logical_slot": 95,
+      "before": 8179,
+      "after": 8179,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 24.0
+    },
+    {
+      "step": 164,
+      "logical_slot": 95,
+      "before": 8139,
+      "after": 8131,
+      "phase": "PREGRASP",
+      "tier": "HANDOFF",
+      "seconds_since_handoff": 0.0
+    },
+    {
+      "step": 165,
+      "logical_slot": 95,
+      "before": 8173,
+      "after": 8151,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 10.0
+    },
+    {
+      "step": 166,
+      "logical_slot": 95,
+      "before": 8176,
+      "after": 8176,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 22.5
+    },
+    {
+      "step": 167,
+      "logical_slot": 95,
+      "before": 8185,
+      "after": 8182,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 25.5
+    },
+    {
+      "step": 168,
+      "logical_slot": 95,
+      "before": 8136,
+      "after": 8134,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 1.5
+    },
+    {
+      "step": 169,
+      "logical_slot": 95,
+      "before": 8169,
+      "after": 8154,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 11.5
+    },
+    {
+      "step": 170,
+      "logical_slot": 95,
+      "before": 8175,
+      "after": 8176,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 22.5
+    },
+    {
+      "step": 171,
+      "logical_slot": 95,
+      "before": 8177,
+      "after": 8179,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 24.0
+    },
+    {
+      "step": 172,
+      "logical_slot": 95,
+      "before": 8138,
+      "after": 8135,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 2.0
+    },
+    {
+      "step": 173,
+      "logical_slot": 95,
+      "before": 8171,
+      "after": 8155,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 12.0
+    },
+    {
+      "step": 174,
+      "logical_slot": 95,
+      "before": 8174,
+      "after": 8175,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 22.0
+    },
+    {
+      "step": 175,
+      "logical_slot": 95,
+      "before": 8180,
+      "after": 8179,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 24.0
+    },
+    {
+      "step": 176,
+      "logical_slot": 95,
+      "before": 8145,
+      "after": 8141,
+      "phase": "PREGRASP",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 5.0
+    },
+    {
+      "step": 177,
+      "logical_slot": 95,
+      "before": 8168,
+      "after": 8157,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 13.0
+    },
+    {
+      "step": 178,
+      "logical_slot": 95,
+      "before": 8174,
+      "after": 8176,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 22.5
+    },
+    {
+      "step": 179,
+      "logical_slot": 95,
+      "before": 8184,
+      "after": 8178,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 23.5
+    },
+    {
+      "step": 180,
+      "logical_slot": 95,
+      "before": 8146,
+      "after": 8134,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 1.5
+    },
+    {
+      "step": 181,
+      "logical_slot": 95,
+      "before": 8155,
+      "after": 8159,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 14.0
+    },
+    {
+      "step": 182,
+      "logical_slot": 95,
+      "before": 8174,
+      "after": 8176,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 22.5
+    },
+    {
+      "step": 183,
+      "logical_slot": 95,
+      "before": 8179,
+      "after": 8185,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 27.0
+    },
+    {
+      "step": 184,
+      "logical_slot": 95,
+      "before": 8133,
+      "after": 8133,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 1.0
+    },
+    {
+      "step": 185,
+      "logical_slot": 95,
+      "before": 8151,
+      "after": 8173,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 21.0
+    },
+    {
+      "step": 186,
+      "logical_slot": 95,
+      "before": 8176,
+      "after": 8175,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 22.0
+    },
+    {
+      "step": 187,
+      "logical_slot": 95,
+      "before": 8184,
+      "after": 8178,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 23.5
+    },
+    {
+      "step": 188,
+      "logical_slot": 95,
+      "before": 8147,
+      "after": 8131,
+      "phase": "PREGRASP",
+      "tier": "HANDOFF",
+      "seconds_since_handoff": 0.0
+    },
+    {
+      "step": 189,
+      "logical_slot": 95,
+      "before": 8169,
+      "after": 8156,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 12.5
+    },
+    {
+      "step": 190,
+      "logical_slot": 95,
+      "before": 8174,
+      "after": 8174,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 21.5
+    },
+    {
+      "step": 191,
+      "logical_slot": 95,
+      "before": 8178,
+      "after": 8182,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 25.5
+    },
+    {
+      "step": 192,
+      "logical_slot": 95,
+      "before": 8140,
+      "after": 8134,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 1.5
+    },
+    {
+      "step": 193,
+      "logical_slot": 95,
+      "before": 8165,
+      "after": 8167,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 18.0
+    },
+    {
+      "step": 194,
+      "logical_slot": 95,
+      "before": 8176,
+      "after": 8174,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 21.5
+    },
+    {
+      "step": 195,
+      "logical_slot": 95,
+      "before": 8183,
+      "after": 8183,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 26.0
+    },
+    {
+      "step": 196,
+      "logical_slot": 95,
+      "before": 8137,
+      "after": 8131,
+      "phase": "PREGRASP",
+      "tier": "HANDOFF",
+      "seconds_since_handoff": 0.0
+    },
+    {
+      "step": 197,
+      "logical_slot": 95,
+      "before": 8167,
+      "after": 8158,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 13.5
+    },
+    {
+      "step": 198,
+      "logical_slot": 95,
+      "before": 8176,
+      "after": 8176,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 22.5
+    },
+    {
+      "step": 199,
+      "logical_slot": 95,
+      "before": 8185,
+      "after": 8179,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 24.0
+    },
+    {
+      "step": 200,
+      "logical_slot": 95,
+      "before": 8132,
+      "after": 8134,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 1.5
+    },
+    {
+      "step": 201,
+      "logical_slot": 95,
+      "before": 8157,
+      "after": 8172,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 20.5
+    },
+    {
+      "step": 202,
+      "logical_slot": 95,
+      "before": 8176,
+      "after": 8176,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 22.5
+    },
+    {
+      "step": 203,
+      "logical_slot": 95,
+      "before": 8183,
+      "after": 8177,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 23.0
+    },
+    {
+      "step": 204,
+      "logical_slot": 95,
+      "before": 8132,
+      "after": 8131,
+      "phase": "PREGRASP",
+      "tier": "HANDOFF",
+      "seconds_since_handoff": 0.0
+    },
+    {
+      "step": 205,
+      "logical_slot": 95,
+      "before": 8163,
+      "after": 8159,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 14.0
+    },
+    {
+      "step": 206,
+      "logical_slot": 95,
+      "before": 8176,
+      "after": 8176,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 22.5
+    },
+    {
+      "step": 207,
+      "logical_slot": 95,
+      "before": 8184,
+      "after": 8184,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 26.5
+    },
+    {
+      "step": 208,
+      "logical_slot": 95,
+      "before": 8145,
+      "after": 8134,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 1.5
+    },
+    {
+      "step": 209,
+      "logical_slot": 95,
+      "before": 8161,
+      "after": 8169,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 19.0
+    },
+    {
+      "step": 210,
+      "logical_slot": 95,
+      "before": 8175,
+      "after": 8176,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 22.5
+    },
+    {
+      "step": 211,
+      "logical_slot": 95,
+      "before": 8178,
+      "after": 8181,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 25.0
+    },
+    {
+      "step": 212,
+      "logical_slot": 95,
+      "before": 8141,
+      "after": 8133,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 1.0
+    },
+    {
+      "step": 213,
+      "logical_slot": 95,
+      "before": 8169,
+      "after": 8156,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 12.5
+    },
+    {
+      "step": 214,
+      "logical_slot": 95,
+      "before": 8174,
+      "after": 8174,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 21.5
+    },
+    {
+      "step": 215,
+      "logical_slot": 95,
+      "before": 8184,
+      "after": 8178,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 23.5
+    },
+    {
+      "step": 216,
+      "logical_slot": 95,
+      "before": 8135,
+      "after": 8132,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 0.5
+    },
+    {
+      "step": 217,
+      "logical_slot": 95,
+      "before": 8157,
+      "after": 8151,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 10.0
+    },
+    {
+      "step": 218,
+      "logical_slot": 95,
+      "before": 8174,
+      "after": 8174,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 21.5
+    },
+    {
+      "step": 219,
+      "logical_slot": 95,
+      "before": 8184,
+      "after": 8183,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 26.0
+    },
+    {
+      "step": 220,
+      "logical_slot": 95,
+      "before": 8147,
+      "after": 8139,
+      "phase": "PREGRASP",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 4.0
+    },
+    {
+      "step": 221,
+      "logical_slot": 95,
+      "before": 8170,
+      "after": 8170,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 19.5
+    },
+    {
+      "step": 222,
+      "logical_slot": 95,
+      "before": 8175,
+      "after": 8174,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 21.5
+    },
+    {
+      "step": 223,
+      "logical_slot": 95,
+      "before": 8183,
+      "after": 8177,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 23.0
+    },
+    {
+      "step": 224,
+      "logical_slot": 95,
+      "before": 8135,
+      "after": 8135,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 2.0
+    },
+    {
+      "step": 225,
+      "logical_slot": 95,
+      "before": 8169,
+      "after": 8151,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 10.0
+    },
+    {
+      "step": 226,
+      "logical_slot": 95,
+      "before": 8174,
+      "after": 8175,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 22.0
+    },
+    {
+      "step": 227,
+      "logical_slot": 95,
+      "before": 8178,
+      "after": 8184,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 26.5
+    },
+    {
+      "step": 228,
+      "logical_slot": 95,
+      "before": 8150,
+      "after": 8132,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 0.5
+    },
+    {
+      "step": 229,
+      "logical_slot": 95,
+      "before": 8158,
+      "after": 8151,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 10.0
+    },
+    {
+      "step": 230,
+      "logical_slot": 95,
+      "before": 8174,
+      "after": 8175,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 22.0
+    },
+    {
+      "step": 231,
+      "logical_slot": 95,
+      "before": 8180,
+      "after": 8178,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 23.5
+    },
+    {
+      "step": 232,
+      "logical_slot": 95,
+      "before": 8131,
+      "after": 8132,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 0.5
+    },
+    {
+      "step": 233,
+      "logical_slot": 95,
+      "before": 8172,
+      "after": 8169,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 19.0
+    },
+    {
+      "step": 234,
+      "logical_slot": 95,
+      "before": 8176,
+      "after": 8175,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 22.0
+    },
+    {
+      "step": 235,
+      "logical_slot": 95,
+      "before": 8183,
+      "after": 8180,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 24.5
+    },
+    {
+      "step": 236,
+      "logical_slot": 95,
+      "before": 8132,
+      "after": 8144,
+      "phase": "PREGRASP",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 6.5
+    },
+    {
+      "step": 237,
+      "logical_slot": 95,
+      "before": 8152,
+      "after": 8168,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 18.5
+    },
+    {
+      "step": 238,
+      "logical_slot": 95,
+      "before": 8174,
+      "after": 8176,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 22.5
+    },
+    {
+      "step": 239,
+      "logical_slot": 95,
+      "before": 8185,
+      "after": 8181,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 25.0
+    },
+    {
+      "step": 240,
+      "logical_slot": 95,
+      "before": 8141,
+      "after": 8131,
+      "phase": "PREGRASP",
+      "tier": "HANDOFF",
+      "seconds_since_handoff": 0.0
+    },
+    {
+      "step": 241,
+      "logical_slot": 95,
+      "before": 8162,
+      "after": 8172,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 20.5
+    },
+    {
+      "step": 242,
+      "logical_slot": 95,
+      "before": 8174,
+      "after": 8174,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 21.5
+    },
+    {
+      "step": 243,
+      "logical_slot": 95,
+      "before": 8180,
+      "after": 8177,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 23.0
+    },
+    {
+      "step": 244,
+      "logical_slot": 95,
+      "before": 8140,
+      "after": 8134,
+      "phase": "PREGRASP",
+      "tier": "EARLY_0_2S_EXCLUSIVE",
+      "seconds_since_handoff": 1.5
+    },
+    {
+      "step": 245,
+      "logical_slot": 95,
+      "before": 8158,
+      "after": 8154,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 11.5
+    },
+    {
+      "step": 246,
+      "logical_slot": 95,
+      "before": 8176,
+      "after": 8176,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 22.5
+    },
+    {
+      "step": 247,
+      "logical_slot": 95,
+      "before": 8184,
+      "after": 8184,
+      "phase": "LIFT",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 26.5
+    },
+    {
+      "step": 248,
+      "logical_slot": 95,
+      "before": 8133,
+      "after": 8137,
+      "phase": "PREGRASP",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 3.0
+    },
+    {
+      "step": 249,
+      "logical_slot": 95,
+      "before": 8172,
+      "after": 8167,
+      "phase": "DESCEND",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 18.0
+    },
+    {
+      "step": 250,
+      "logical_slot": 95,
+      "before": 8175,
+      "after": 8175,
+      "phase": "CLOSE",
+      "tier": "LATER_EARLY_PATH",
+      "seconds_since_handoff": 22.0
+    }
+  ],
+  "common94_exact": true,
+  "control_exact_C1_treatment": true,
+  "sources_rates_aux_exact": true,
+  "phase_scene_task_full_h40_preserved": true,
+  "logical_FM_noise_tau_aux_slots_unchanged": true,
+  "actual_CUDA_random_array_parity_qualified": false,
+  "planned_total_tier_visits": {
+    "EARLY_0_2S_EXCLUSIVE": 75,
+    "LATER_EARLY_PATH": 400,
+    "HANDOFF": 25
+  },
+  "original_C1_inputs_rehashed_unchanged": true
+}
