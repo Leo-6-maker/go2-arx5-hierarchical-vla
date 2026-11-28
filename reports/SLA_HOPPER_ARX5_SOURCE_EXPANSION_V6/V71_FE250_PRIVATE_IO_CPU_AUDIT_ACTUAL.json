@@ -1,0 +1,320 @@
+{
+  "status": "SAVED_FE250_PRIVATE_IO_PARAMETER_DELTAS_CPU_COMPLETE",
+  "code_sha256": "3fbd8ff14b9236142a4cefa75e35b61580328f566bfe42d153738512560a7d4c",
+  "parent_manifest_sha256": "e825a48ed540b5d4d6c3623da24ac56d5aa3b51f2bf3aa488b313f21e044da5e",
+  "candidate_manifest_sha256": "a0e51b7a2339c31f2b6476c96d8b82ad8b10e7228d60c9e4003a00b1e71de915",
+  "parameter_rows": [
+    {
+      "key": "['parameters']['target']['action_in_proj']['bias'].value",
+      "shape": [
+        1024
+      ],
+      "elements": 1024,
+      "changed_elements": 1024,
+      "delta_L2": 0.0008427333021415761,
+      "relative_L2": 0.0013375102472334896,
+      "maximum_absolute": 7.16429203748703e-05,
+      "mean_absolute": 2.3203826887474577e-05
+    },
+    {
+      "key": "['parameters']['target']['action_in_proj']['kernel'].value",
+      "shape": [
+        32,
+        1024
+      ],
+      "elements": 32768,
+      "changed_elements": 32749,
+      "delta_L2": 0.002558674320221664,
+      "relative_L2": 6.783506699601335e-05,
+      "maximum_absolute": 0.00010704994201660156,
+      "mean_absolute": 1.0568864295089353e-05
+    },
+    {
+      "key": "['parameters']['target']['action_out_proj']['bias'].value",
+      "shape": [
+        32
+      ],
+      "elements": 32,
+      "changed_elements": 32,
+      "delta_L2": 0.00016478908675461045,
+      "relative_L2": 0.004788045254091156,
+      "maximum_absolute": 6.803823634982109e-05,
+      "mean_absolute": 2.5865996121865464e-05
+    },
+    {
+      "key": "['parameters']['target']['action_out_proj']['kernel'].value",
+      "shape": [
+        1024,
+        32
+      ],
+      "elements": 32768,
+      "changed_elements": 32768,
+      "delta_L2": 0.004918436942759535,
+      "relative_L2": 0.0014287658013592136,
+      "maximum_absolute": 0.0001416144696122501,
+      "mean_absolute": 2.1383627099167985e-05
+    },
+    {
+      "key": "['parameters']['target']['time_mlp_in']['bias'].value",
+      "shape": [
+        1024
+      ],
+      "elements": 1024,
+      "changed_elements": 1024,
+      "delta_L2": 0.0009306817432258367,
+      "relative_L2": 0.0009850278953417,
+      "maximum_absolute": 9.788945317268372e-05,
+      "mean_absolute": 2.2861860273337697e-05
+    },
+    {
+      "key": "['parameters']['target']['time_mlp_in']['kernel'].value",
+      "shape": [
+        1024,
+        1024
+      ],
+      "elements": 1048576,
+      "changed_elements": 1048548,
+      "delta_L2": 0.02654435048220704,
+      "relative_L2": 0.000853756823212011,
+      "maximum_absolute": 0.00011544115841388702,
+      "mean_absolute": 2.1469805210095616e-05
+    },
+    {
+      "key": "['parameters']['target']['time_mlp_out']['bias'].value",
+      "shape": [
+        1024
+      ],
+      "elements": 1024,
+      "changed_elements": 1024,
+      "delta_L2": 0.0007438290197568835,
+      "relative_L2": 0.0015606009945652569,
+      "maximum_absolute": 7.755588740110397e-05,
+      "mean_absolute": 1.847168924840048e-05
+    },
+    {
+      "key": "['parameters']['target']['time_mlp_out']['kernel'].value",
+      "shape": [
+        1024,
+        1024
+      ],
+      "elements": 1048576,
+      "changed_elements": 1048555,
+      "delta_L2": 0.02392131010337793,
+      "relative_L2": 0.0011700499362475214,
+      "maximum_absolute": 0.00012115854769945145,
+      "mean_absolute": 1.9155294560943713e-05
+    }
+  ],
+  "channel_blocks": [
+    {
+      "key": "['parameters']['target']['action_in_proj']['kernel'].value",
+      "block": "physical_pose",
+      "channel_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "elements": 6144,
+      "changed_elements": 6143,
+      "delta_L2": 0.0018413436127833651,
+      "relative_L2": 0.00011797570647261895,
+      "maximum_absolute": 0.00010704994201660156,
+      "mean_absolute": 1.9459765458732885e-05
+    },
+    {
+      "key": "['parameters']['target']['action_in_proj']['kernel'].value",
+      "block": "physical_gripper",
+      "channel_indices": [
+        6
+      ],
+      "elements": 1024,
+      "changed_elements": 1023,
+      "delta_L2": 0.0007712933716204697,
+      "relative_L2": 0.00012393177338046335,
+      "maximum_absolute": 7.579009979963303e-05,
+      "mean_absolute": 2.0020014122934526e-05
+    },
+    {
+      "key": "['parameters']['target']['action_in_proj']['kernel'].value",
+      "block": "padding",
+      "channel_indices": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "elements": 25600,
+      "changed_elements": 25583,
+      "delta_L2": 0.001600429477208548,
+      "relative_L2": 4.739251661562229e-05,
+      "maximum_absolute": 4.405621439218521e-05,
+      "mean_absolute": 8.0570020227011e-06
+    },
+    {
+      "key": "['parameters']['target']['action_out_proj']['bias'].value",
+      "block": "physical_pose",
+      "channel_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "elements": 6,
+      "changed_elements": 6,
+      "delta_L2": 9.780195389800637e-05,
+      "relative_L2": 0.005413324567158705,
+      "maximum_absolute": 6.803823634982109e-05,
+      "mean_absolute": 3.522318244601289e-05
+    },
+    {
+      "key": "['parameters']['target']['action_out_proj']['bias'].value",
+      "block": "physical_gripper",
+      "channel_indices": [
+        6
+      ],
+      "elements": 1,
+      "changed_elements": 1,
+      "delta_L2": 3.87243926525116e-05,
+      "relative_L2": 0.00199860607080199,
+      "maximum_absolute": 3.87243926525116e-05,
+      "mean_absolute": 3.87243926525116e-05
+    },
+    {
+      "key": "['parameters']['target']['action_out_proj']['bias'].value",
+      "block": "padding",
+      "channel_indices": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "elements": 25,
+      "changed_elements": 25,
+      "delta_L2": 0.00012684889570211037,
+      "relative_L2": 0.005773712593207061,
+      "maximum_absolute": 4.4934917241334915e-05,
+      "mean_absolute": 2.3105935542844237e-05
+    },
+    {
+      "key": "['parameters']['target']['action_out_proj']['kernel'].value",
+      "block": "physical_pose",
+      "channel_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "elements": 6144,
+      "changed_elements": 6144,
+      "delta_L2": 0.0031834489687412363,
+      "relative_L2": 0.0020478043505747574,
+      "maximum_absolute": 0.0001416144696122501,
+      "mean_absolute": 3.259500764847776e-05
+    },
+    {
+      "key": "['parameters']['target']['action_out_proj']['kernel'].value",
+      "block": "physical_gripper",
+      "channel_indices": [
+        6
+      ],
+      "elements": 1024,
+      "changed_elements": 1024,
+      "delta_L2": 0.0008431264055643924,
+      "relative_L2": 0.0012541470034075147,
+      "maximum_absolute": 6.489317456725985e-05,
+      "mean_absolute": 2.2929978173769072e-05
+    },
+    {
+      "key": "['parameters']['target']['action_out_proj']['kernel'].value",
+      "block": "padding",
+      "channel_indices": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "elements": 25600,
+      "changed_elements": 25600,
+      "delta_L2": 0.0036531920956284526,
+      "relative_L2": 0.0012189672664901547,
+      "maximum_absolute": 0.00011909706518054008,
+      "mean_absolute": 1.8631041724349594e-05
+    }
+  ],
+  "all_eight_arrays_changed": true,
+  "causal_submodule_ablation_performed": false,
+  "gradient_contribution_not_inferred_from_parameter_delta": true,
+  "model_forwards": 0,
+  "optimizer_invocations": 0,
+  "physics_integrations": 0
+}
