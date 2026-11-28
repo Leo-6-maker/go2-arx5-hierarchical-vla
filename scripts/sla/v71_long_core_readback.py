@@ -75,6 +75,8 @@ def run(cold,step,seal_sha,output):
     output.mkdir();p=output/"ACTUAL.json"
     p.write_text(json.dumps(dict(status="LONG_FE_COMPLETE_CPU_STATE_AND_ALL_NATIVE_ANCESTORS_RESTORED",
         code_sha256=sha(Path(__file__)),step=step,endpoint_seal_sha256=seal_sha,lineage_sha256=sha(cold/"LINEAGE.json"),
+        checkpoint_seal_sha256=seal_sha,contract_sha256=sha(cold/"lineage"/str(step)/"RUN_CONTRACT.json"),
+        complete_training_state_restored=True,producer_F0_and_complete_terminal_verified=True,
         native_ancestors_F0=JOBS if step==5000 else{k:JOBS[k]for k in ends},
         full_executed_prefix_rows=len(allrows),adam_counts=counts,shared_R4_exact=True,shared_Adam_zero=True,
         RNG_restored=True,neutral_projection_zero=True,model_forwards=0,optimizer_invocations=0,physics_integrations=0,

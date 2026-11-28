@@ -1,0 +1,31 @@
+{
+  "status": "ACTUAL_CLOSED_ENDPOINT_IDENTITY_AND_COMPLETED_FORWARD_REJECTION_CPU_PASS",
+  "code_sha256": "1733ff6ea7d4af89786216f2bbbb29ad314648a9c1a6715098231dc91b80df2e",
+  "closed_actual250_readback_sha256": "0f7869baf17d8c7e8d08d3d599abda83bcf2dccd71418e17fe5c1b5cac21f66a",
+  "provider_cpu_sha256": "9eef9e137d463cd2c86cd242ad7baee1939ae504ba6eedca250ec99a28b240cd",
+  "cases": [
+    {
+      "case": "complete250_cannot_export_as_1K",
+      "rejected": true,
+      "type": "AssertionError",
+      "reason": ""
+    },
+    {
+      "case": "complete250_cannot_enter_1K_panel",
+      "rejected": true,
+      "type": "ValueError",
+      "reason": "Long candidate requires the complete native-lineage CPU provider proof"
+    },
+    {
+      "case": "completed_actual250_panel_cannot_repeat",
+      "rejected": true,
+      "type": "ValueError",
+      "reason": "No repeat of completed or unknown outputs"
+    }
+  ],
+  "candidate_destinations_created": 0,
+  "model_forwards": 0,
+  "optimizer_invocations": 0,
+  "physics_integrations": 0,
+  "new_long_checkpoint_or_GPU_qualification_claimed": false
+}
