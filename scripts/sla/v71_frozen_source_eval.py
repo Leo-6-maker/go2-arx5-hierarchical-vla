@@ -1,4 +1,4 @@
-"""Measure actual cold-restored FE250 on the unchanged42 source conditions.
+"""Measure registered cold-restored FE250/1K/5K on the original42 conditions.
 
 Same original domain readers, sampler, actual CUDA noise and R4 baseline.
 Ville retains R4 privateIO and tests shared representation only. No optimizer.
@@ -21,7 +21,7 @@ from v62_source_dev_eval import (DEV_ROSTER, PAIRED_R4_DEV, R4_READBACK, fingerp
 from v7_core_endpoint import PLAN, R4
 
 
-def run(worker, retained, roster, dual, single, video, baseline, training, providers, pair_sha, out):
+def run(worker, retained, roster, dual, single, video, baseline, training, providers, pair_sha, out,*,step=250):
     import flax.nnx as nnx
     from flax.traverse_util import flatten_dict, unflatten_dict
     import jax
@@ -40,24 +40,28 @@ def run(worker, retained, roster, dual, single, video, baseline, training, provi
     from v65_recovery_endpoint import r4_provider
     from v6_dual_course import initialize_single
 
-    require(pair_sha == "9eef9e137d463cd2c86cd242ad7baee1939ae504ba6eedca250ec99a28b240cd",
-            "Pin the independent actual FE250 provider readback")
+    require(step in(250,1000,5000),"Only registered primary endpoints")
+    if step==250:
+        require(pair_sha == "9eef9e137d463cd2c86cd242ad7baee1939ae504ba6eedca250ec99a28b240cd",
+                "Preserve the actual250 provider identity")
     audit = providers / "CPU_PROVIDER_READBACK.json"
     pair = read(pin(audit,pair_sha))
-    require(pair["status"] == "FE250_COLD_RESTORED_NEUTRAL_ORIGINAL_ABI_PROVIDER_CPU_READBACK_PASS"
-            and pair["step"] == 250 and pair["model_id"] == "FROZEN_EXPERT_250",
-            "A previous hybrid or inference-only export is not the FE250 full-state candidate")
-    core = read(pin(Path("/var/tmp/sla-interface-v1-e0.zR0vKd/v62-science-first-20261127-01/v71-fe250-prepare.oa77p9tu/CPU250/ACTUAL.json"),
-                   pair["original_core_readback_sha256"]))
+    status=("FE250_COLD_RESTORED_NEUTRAL_ORIGINAL_ABI_PROVIDER_CPU_READBACK_PASS"if step==250
+            else"LONG_FE_COLD_RESTORED_NEUTRAL_ORIGINAL_ABI_PROVIDER_CPU_READBACK_PASS")
+    arm=f"FROZEN_EXPERT_{step}"
+    require(pair["status"]==status and pair["step"]==step and pair["model_id"]==arm,
+            "A hybrid or incomplete/inference-only export is not the registered complete candidate")
+    core_path=(Path("/var/tmp/sla-interface-v1-e0.zR0vKd/v62-science-first-20261127-01/v71-fe250-prepare.oa77p9tu/CPU250/ACTUAL.json")
+        if step==250 else training/"CPU_READBACK/ACTUAL.json")
+    core = read(pin(core_path,pair["original_core_readback_sha256"]))
     require(core["complete_training_state_restored"] and core["producer_F0_and_complete_terminal_verified"]
             and core["shared_R4_exact"] and core["shared_Adam_zero"],"Complete independent restoration required")
     # The caller passes the cold checkpoint directory; the CPU proof itself
     # lives at the fixed independently written site, rather than beneath it.
-    step,arm = 250,"FROZEN_EXPERT_250"
     proof = dict(endpoint_sha256=pair["endpoint_seal_sha256"],provider_sha256=pair["provider"]["sha256"])
-    seal = read(pin(training / "STEP0250_SEALED.json",proof["endpoint_sha256"]))
-    checkpoint = training / "STEP0250"
-    require(seal["files"] == endpoint_files(checkpoint),"Full FE250 checkpoint changed")
+    seal = read(pin(training / f"STEP{step:04d}_SEALED.json",proof["endpoint_sha256"]))
+    checkpoint = training / f"STEP{step:04d}"
+    require(seal["files"] == endpoint_files(checkpoint),"Complete registered checkpoint changed")
     r4 = read(pin(retained/"R4_STEP0200_PROVIDER_READBACK.json",R4_READBACK))
     r4_endpoint = Path(r4["endpoint"])
     r4_seal = read(pin(r4_endpoint.parent/"STEP0200_SEALED.json",R4))
@@ -137,7 +141,7 @@ def run(worker, retained, roster, dual, single, video, baseline, training, provi
         require([len(output[key]["rows"]) for key in ("robodojo","single")] == [24,18],
                 "Missing original source retention rows")
         change = {name:d["summary"]["v7_mae"]/d["summary"]["r4_init_mae"]-1 for name,d in output.items()}
-        write(out/"RESULT.json",dict(plan=PLAN,scope="V71_ACTUAL_FE250_SOURCE_RETENTION",step=step,arm=arm,roster_sha256=DEV_ROSTER,checkpoint=provider["checkpoint_sha256"],
+        write(out/"RESULT.json",dict(plan=PLAN,scope=f"V71_ACTUAL_FE{step}_SOURCE_RETENTION",step=step,arm=arm,roster_sha256=DEV_ROSTER,checkpoint=provider["checkpoint_sha256"],
               pair_sha256=pair_sha,model_forwards=42,physics_ticks=0,optimizer_updates=0,domains=output,
               relative_mae=change,retention_alert_domains=[name for name,value in change.items() if value>.1],
               single_role="R4_FIXED_INITIAL_VILLE_IO_SHARED_REPRESENTATION_ONLY"))
@@ -148,4 +152,5 @@ if __name__ == "__main__":
     for name in ("worker","retained","roster","dual","single","video","baseline","training","providers","out"):
         cli.add_argument(name,type=Path)
     cli.add_argument("pair_sha")
+    cli.add_argument("--step",type=int,choices=(250,1000,5000),default=250)
     run(**vars(cli.parse_args()))
