@@ -43,13 +43,15 @@ def score(action,packet,context,previous):
         actual_measured_width_mm=float(1000*measured_width),original_H40_G7_scoring_unchanged=True)
     return result
 
-def run(root,step,arm=None):
+def run(root,step,arm=None,attempt='01',stream_arrays=False):
     from scripts.pi0292.durable import OwnerLock
     from m38_gpu_preflight_v1 import check_gpu
     from v92_provider import Provider
     import jax
     assert os.getuid()==2009 and os.environ['CUDA_VISIBLE_DEVICES']=='0'and step in(100,250,500,1000)
     assert arm in(None,'CONTROL','TREATMENT')
+    assert attempt in('01','02','03')
+    if arm is None:assert attempt=='01'
     if arm is not None:assert step==250
     folder=root/'F3_DIAG24_PACKETS';authority_path=root/(f'F3_DIAG_STEP{step:04d}_AUTHORITY.json'if arm is None else f'F4_{arm}_DIAG_AUTHORITY.json')
     authority=json.loads(authority_path.read_bytes());assert authority['plan']==PLAN and authority['requested_calls']==24 and authority['fixed_offline_cap']==1800
@@ -58,7 +60,7 @@ def run(root,step,arm=None):
     contract=folder/'EVALUATION_CONTRACT.json';scope=json.loads(contract.read_bytes());assert scope['actor_sha256']==sha(manifest)and scope['scoring_sha256']==sha(scoring)
     checkpoint=root/(f'F3_PROVIDER_STEP{step:04d}_STAGING'if arm is None else f'F4_{arm}_STEP{step:04d}_STAGING');transfer=json.loads((checkpoint/'TRANSFER_ACTUAL.json').read_bytes())
     assert transfer['step']==step and transfer['files']==63
-    out=root/(f'F3_DIAG_STEP{step:04d}_01'if arm is None else f'F4_{arm}_DIAG_STEP{step:04d}_01');assert not out.exists()
+    out=root/(f'F3_DIAG_STEP{step:04d}_01'if arm is None else f'F4_{arm}_DIAG_STEP{step:04d}_{attempt}');assert not out.exists()
     with closing(OwnerLock(LOCK)):
         resource=check_gpu(GPU,25763516416,36*1024**3)
         assert jax.default_backend()=='gpu'and len(jax.devices())==1;out.mkdir(mode=0o700)
@@ -69,7 +71,7 @@ def run(root,step,arm=None):
         try:
             assets=root/'F0/PACKAGE';load=time.monotonic()
             model=Provider(checkpoint,inference_sha256=transfer['inference_sha256'],statistics=assets/'STATISTICS.json',
-                statistics_sha256=sha(assets/'STATISTICS.json'),tokenizer=assets/'tokenizer.model',tokenizer_sha256=sha(assets/'tokenizer.model'))
+                statistics_sha256=sha(assets/'STATISTICS.json'),tokenizer=assets/'tokenizer.model',tokenizer_sha256=sha(assets/'tokenizer.model'),stream_arrays=stream_arrays)
             write(out/'LOAD_ACTUAL.json',dict(provider=model.identity,seconds=time.monotonic()-load,PID=os.getpid()))
             results=[]
             for actor,context in zip(actors,contexts['rows'],strict=True):
@@ -106,4 +108,6 @@ def run(root,step,arm=None):
 
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('root',type=Path);p.add_argument('step',type=int)
-    p.add_argument('--arm',choices=('CONTROL','TREATMENT'));run(**vars(p.parse_args()))
+    p.add_argument('--arm',choices=('CONTROL','TREATMENT'));p.add_argument('--attempt',choices=('01','02','03'),default='01')
+    p.add_argument('--stream-arrays',action='store_true')
+    run(**vars(p.parse_args()))

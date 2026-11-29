@@ -26,7 +26,7 @@ def actor_observation(state10,images,prompt,T_policy_from_mount,statistics,token
     return obs,codec
 
 class Provider:
-    def __init__(self,checkpoint,*,inference_sha256,statistics,statistics_sha256,tokenizer,tokenizer_sha256):
+    def __init__(self,checkpoint,*,inference_sha256,statistics,statistics_sha256,tokenizer,tokenizer_sha256,stream_arrays=False):
         import jax
         from flax import nnx
         from openpi.models import pi0
@@ -47,13 +47,21 @@ class Provider:
             if r['root_role']not in('parameters','frozen'):raise ValueError('OPTIMIZER_OR_EMA_MUST_NOT_ENTER_PROVIDER')
             p=root/r['file']
             if not p.resolve().is_relative_to(root.resolve())or sha(p)!=r['sha256']:raise ValueError('INFERENCE_MODEL_ARRAY_CHANGED')
-            value=np.load(p,allow_pickle=False)
+            value=np.load(p,allow_pickle=False,mmap_mode='r'if stream_arrays else None)
             if str(value.dtype)!=r['dtype']:
                 dtype=np.dtype(r['dtype'])
                 if value.dtype.kind!='V'or value.dtype.itemsize!=dtype.itemsize:raise ValueError('UNREGISTERED_ARRAY_DTYPE')
                 value=value.view(dtype)
             if list(value.shape)!=r['shape']:raise ValueError('MODEL_SHAPE_CHANGED')
-            leaves.append(jax.device_put(value))
+            device_value=jax.device_put(value)
+            if stream_arrays:
+                # Finish the immutable copy before admitting another array;
+                # host residency changes, model values and math do not.
+                jax.block_until_ready(device_value)
+                mapping=getattr(value,'_mmap',None)
+                if mapping is not None:mapping.close()
+            leaves.append(device_value)
+            del value
         self.active,self.frozen=jax.tree.unflatten(definition,leaves)
         box={}
         def shape(key):
@@ -68,6 +76,7 @@ class Provider:
         self.identity=dict(checkpoint=str(root),step=spec['step'],inference_sha256=inference_sha256,statistics_sha256=statistics_sha256,
             tokenizer_sha256=tokenizer_sha256,raw=True,optimizer_loaded=False,training_reader_loaded=False,teacher_loaded=False,
             H40=40,P10=10,command_dt_s=.05,model_source='OFFICIAL_SLA_BASE_TARGET_ONLY')
+        self.identity['array_loader']='MMAP_SEQUENTIAL_SYNCHRONOUS_H2D'if stream_arrays else'ORIGINAL_NUMPY_ARRAYS'
 
     def predict(self,state10,images,prompt,T_policy_from_mount,*,noise_id,previous_reference):
         import jax

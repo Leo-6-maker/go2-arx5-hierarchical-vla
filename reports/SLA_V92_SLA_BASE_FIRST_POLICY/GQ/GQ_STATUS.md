@@ -1,0 +1,59 @@
+# GQ actual progress; G40 unchanged and G60 not deployed
+
+Fixed addendum PR #530 `a31c0c1fcff0ac40082b619fbfab2e60ef285d56` was read in full (PLAN, REGISTRY, CODEX_START) and cherry-picked onto existing execution PR #531. This is additive to V9.2, not a new scheduler or a rewrite of F4. GQ has added **zero physical starts, zero integrations, zero model calls and zero optimizer updates**. G40 remains the actual default. G60 is not physically qualified or admitted.
+
+## GQ0: actual current driver source is bound to the original whole ELF
+
+The original `task_actuation.so` SHA256 is `1d40b6c8c1060df9010f20cf6fe03bad62ac6ec9e0867e993a95a871108f375e`. The neighboring actual source, including the real model ABI41/38/20, quota header and trace dependency, was rebuilt privately with the archived command and installed GCC13.3.0. The **entire rebuilt ELF matches exactly**. The baseline library was not changed. This resolves the source-to-current-file binding, not all historical live-map coverage.
+
+The original controller9e8ce468, native39e51366, solver4a5f5aa6, leg policy and mobile guard38635077 current hashes remain unchanged. Six closed successful Teacher cases preserve the actual controller executable map identity and the configured preload chain. Their map whitelist does **not** include the driver/observer/mobile-guard mappings; record that gap instead of calling a configured path an actual loaded-map measurement. No live native world was started to fill it.
+
+Six static scene inspections confirm each finger separately: qpos addresses25/26, qvel24/25, actuators18/19, gear1, physical slide range0–44mm, damping3, motor ctrl limit[-8,8]. Physics timestep2ms and scene hashes are unchanged. WBC owns18 arm/leg axes; the two finger motors are independent. Static limits are not measured motion capability.
+
+| Bound quantity | Existing value / evidence | Meaning |
+| --- | --- | --- |
+| Raw jaw admission | 40mm/s; original G7/fullH40 | Prediction/reference contract |
+| Driver target slew | 40mm/s per physics step | Software reference generation |
+| Packet target range | 2–42mm per finger | Working command stroke |
+| Mechanical slide range | 0–44mm each | Actual scene joint range |
+| Driver actual-speed stop | 250mm/s each | Pre-step measured-velocity guard |
+| Motor ctrl cap | 8N each | Motor input cap, **not contact-force cap** |
+| Driver PD | kp400, kd3 | Unchanged actuation law |
+| Packet source/stale tolerance | 25ms; expiry duration<=400.000001ms | Message/clock protection |
+| Observer slide violation | warning>1micrometre, immediate>100micrometres or persistent20ms | Neighboring observer source, not newly qualified |
+| Allowed task-contact penetration | 4mm in original observer source | Does not define contact force/impulse acceptance |
+
+The raw action mapping remains2+40*a9 mm and measured state44*s9 mm. The current Python stroke margin couples40mm/s to50ms; the candidate contract freezes2mm independently of speed, retaining original floating endpoint arithmetic. No codec, labels, statistics or F4 loss are changed.
+
+## GQ1: original saved-output sensitivity reproduced, zero new inference
+
+All saved original SLA250 and R4 NPZ identities were checked. Recomputed40mm/s geometry/G7 decisions match every original row exactly. Keeping all non-jaw limits unchanged, counterfactual joint legal counts are:
+
+| Limit mm/s | SLA250 all / CLOSE | R4 all / CLOSE |
+| --- | --- | --- |
+| 40 | 18/24 · 1/6 | 20/24 · 3/6 |
+| 50 | 19/24 · 2/6 | 23/24 · 6/6 |
+| 60 | 21/24 · 4/6 | 23/24 · 6/6 |
+| 80 | 21/24 · 4/6 | 24/24 · 6/6 |
+| 120 | 23/24 · 5/6 | 24/24 · 6/6 |
+| 170 | 24/24 · 6/6 | 24/24 · 6/6 |
+
+These are counterfactual admission counts, never task success or physical qualification. They do not authorize120/170 tests. Actual source query consumed masks and confirmed25-tick intervals identify the10 consumed gripper requests. The previous-command→first point, nine internal consumed edges,9→10 unconsumed join and29 later edges are recorded separately. Earlier envelope `prefix_peak` labels must not be reused as actual gripper consumption regions. Full EEF preview remains a separate channel; direct controller-selected preview use is still unobserved. Internal slew targets absent from old journals stay missing; measured mean aperture is not substituted for the previous consumed command.
+
+F4 Control/Treatment outputs are not yet included in this first audit: their own original40 fixed24 evaluations must complete, then reuse those sealed outputs without new GQ inference.
+
+## GQ2: isolated slew-only G60 build and CPU characterization
+
+Candidate library SHA256 `e41745d795d269030625b940633080f37df1aa3d27339bde87f737fc0ffc7dab` changes exactly the source expression `-.04*dt,.04*dt` to `-.06*dt,.06*dt`. All packet range, PD, motor cap, measured-speed guard, time checks, quota code and other source remain identical. The candidate is kept in an isolated directory and is not loaded into an actual native world. Its future raw gate must change in lockstep with slew; no raw-only adoption is claimed.
+
+Sixteen CPU scenarios per version use the bound driver source with a downstream **stub**, never MuJoCo integration. Open/close25 synthetic2ms calls produce2mm (G40) and3mm (G60) target travel. Invalid ranges, NaN/Inf, stale/future/expired/reordered messages and per-finger nonfinite/velocity faults preserve original signal/error semantics. Normal ctrl remains within8N. These are source-bound unit tests, not motion/safety qualification.
+
+The tests expose a limitation that must stay explicit: `read_command` can signal SIGINT and the enclosing driver can still reach one downstream stub call. Driver-only signal emission is not proof of whole-stack zero-integration STOP; per-finger physical range is also enforced elsewhere, not by this local driver check. Both versions behave alike. This is not a measured new native violation, and the source was not silently fixed. GQ3 requires the entire original guard/stop chain and real evidence before motion.
+
+## Remaining physical admission requirements
+
+GQ3's24 starts/196872tick/8CPU-core-hour panel is a **new proposed physical role**, not allocated by publishing this plan or by unused Teacher/student counters. No new physics has been dispatched. The exact profiles, initial states and geometry/force/impulse/tracking acceptance values must be bound first, plus complete loaded-library identity and STOP/expiry/zero-further-integration behavior. The old8N motor limit is insufficient to invent a contact-force limit. GQ4/5 Teacher/student role permissions under a revised contract also require confirmation of their actual coverage. No G80 escalation, training continuation, new data, RL or B unlock follows from these CPU results.
+
+In parallel, F4 Treatment completed250/250 and matched all250 Control bank/RNG/observation metadata identities; both full endpoints are sealed. Control2.31177s/step, Treatment2.61485s/step; each fresh officialbase/newAdam. Both inference subsets transferred and verified all63 members, reusing11.69GB frozen arrays. Their original40 evaluation has recorded two technical bootstrap interruptions before any model call (missing sibling source path, then systemd-oomd). A bounded sequential mmap loader is being checked: all61 array payloads match and actor/inference math source is identical; no memory limits were modified. The scientific48-call panel and its original thresholds remain unchanged.
+
+Machine receipts: `GQ_G40_REBUILD_ACTUAL.json`, `GQ_RUNTIME_BINDING_ACTUAL.json`, `GQ_DRIVER_CPU_STUB_ACTUAL.json`, `GQ_RAW_THRESHOLD_AUDIT_01.json`, `GQ_PLAN_TRANSITION_ACTUAL.json`, `GQ_AUTHORITY.json`. Full raw vendor assets and private physics journals are not published.
