@@ -1,3 +1,5 @@
+> **Current revision 2026-11-29: V9.2 supersedes this file for new dispatch.** [GOAL](SLA_V92_SLA_BASE_FIRST_POLICY_GOAL_20261129.md) · [PLAN](SLA_V92_SLA_BASE_FIRST_POLICY_PLAN_20261129.md) · [REGISTRY](SLA_V92_SLA_BASE_FIRST_POLICY_REGISTRY_20261129.json) · [RUNBOOK](SLA_V92_SLA_BASE_FIRST_POLICY_RUNBOOK_20261129.md) · [CODEX_START](SLA_V92_SLA_BASE_FIRST_POLICY_CODEX_START_20261129.md). SLA-base only, first usable high-level policy prioritized, pi0.5 deferred, no wait for full diagnostic matrix before offline training. Historic original pinned commits remain unchanged; below is preserved historical content, not current execution authorization.
+
 # V9.1 Codex Runbook — evidence-led task mastery
 Read current [GOAL](SLA_V91_TASK_MASTERY_FIRST_GOAL_20261129.md), [PLAN](SLA_V91_TASK_MASTERY_FIRST_PLAN_20261129.md), [REGISTRY](SLA_V91_TASK_MASTERY_FIRST_REGISTRY_20261129.json); old V9 `9df4a3a999890a02ae43fec7292b7f143c1500ef` historical, execution PR #531 continues append-only. New plans do not prove task execution or add permission.
 

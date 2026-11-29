@@ -1,6 +1,6 @@
 {
   "schema": "SLA_V91_TASK_MASTERY_FIRST_V1",
-  "status": "REVISED_CURRENT_PLAN_NEW_DISPATCH_GATED",
+  "status": "SUPERSEDED_FOR_NEW_DISPATCH_BY_V92",
   "supersedes": {
     "pr": 530,
     "sha": "9df4a3a999890a02ae43fec7292b7f143c1500ef",
@@ -407,5 +407,10 @@
       "site": "coordinator",
       "exit": "all authorized READY exhausted or hard limit; evidence tables, failures, exact missing scope, next registered task, no fake completion"
     }
-  ]
+  ],
+  "superseded_by": {
+    "registry": "SLA_V92_SLA_BASE_FIRST_POLICY_REGISTRY_20261129.json",
+    "goal": "SLA_V92_SLA_BASE_FIRST_POLICY_GOAL_20261129.md",
+    "note": "SLA-base only. First usable high-level policy fast-track. Pi0.5 deferred. Preserve all historical budget/actuals. Use current V9.2 registry and actual authority."
+  }
 }
