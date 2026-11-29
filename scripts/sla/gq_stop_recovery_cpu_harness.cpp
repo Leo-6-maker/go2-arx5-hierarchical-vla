@@ -51,8 +51,12 @@ int main(int argc,char**argv){
  if(kind=="reordered"){
   packet(0,0,value,.4);GQDriverStep(m,d);before=downstream_calls;seq=2;source=d->time;
  }
+ double ctrl_before[20];for(int k=0;k<20;++k)ctrl_before[k]=d->ctrl[k];
+ bool accepted_before=has_command;uint64_t sequence_before=sequence;
  packet(seq,source,value,until);GQDriverStep(m,d);
  int at_fault=downstream_calls,at_fault_signals=signals;
+ double ctrl_change=0;for(int k=0;k<20;++k)ctrl_change=std::max(ctrl_change,std::abs(d->ctrl[k]-ctrl_before[k]));
+ bool accepted_at_fault=has_command!=accepted_before||sequence!=sequence_before;
  // Repair the synthetic sensor and message inputs. A latched stop must still
  // prevent downstream execution; input repair is NOT a live-state operation.
  d->qpos[ql]=d->qpos[qr]=.022;d->qvel[vl]=d->qvel[vr]=0;
@@ -63,6 +67,7 @@ int main(int argc,char**argv){
   <<",\"calls_at_fault\":"<<at_fault<<",\"signals_at_fault\":"<<at_fault_signals
   <<",\"calls_after_input_repair\":"<<downstream_calls<<",\"signals_after_input_repair\":"<<signals
   <<",\"downstream_calls_after_fault_entry\":"<<downstream_calls-before
+  <<",\"max_abs_ctrl_change_at_fault\":"<<ctrl_change<<",\"command_accepted_during_fault_entry\":"<<(accepted_at_fault?"true":"false")
   <<",\"actual_physics_integrations\":0}"<<std::endl;
  mj_deleteData(d);mj_deleteModel(m);return 0;
 }

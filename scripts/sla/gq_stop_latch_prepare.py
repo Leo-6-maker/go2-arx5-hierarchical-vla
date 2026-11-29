@@ -19,15 +19,22 @@ def setup_case(path):
 
 
 def run(root,recovery_harness,normal_harness):
-    output=root/'GQ/STOP_LATCH_PREPARATION_01';assert not output.exists();output.mkdir(mode=0o700)
+    output=root/'GQ/STOP_LATCH_PREPARATION_02';assert not output.exists();output.mkdir(mode=0o700)
     proof=json.loads((root/'GQ/G40_BUILD_BINDING_01/ACTUAL.json').read_bytes())
     assert proof['whole_ELF_exact']
     old_path=root/'GQ/G40_BUILD_BINDING_01/task_actuation.cpp';original=old_path.read_text()
+    assert sha(old_path)=='0d64f75138775db6ce5d3223f3bd43b677b7906563241ac734be656793881762'
     edits=[('bool initialized=false,has_command=false;','bool initialized=false,has_command=false;\nbool gq_fault_latched=false;'),
         ('void fail(const char* reason) {','void fail(const char* reason) {\n gq_fault_latched=true;'),
         ('extern "C" void mj_step(const mjModel* m,mjData* d) {','extern "C" void mj_step(const mjModel* m,mjData* d) {\n if(gq_fault_latched)return;'),
         (' const auto limit=quota();',' const auto limit=quota();\n if(gq_fault_latched)return;'),
-        (' read_command(d);',' read_command(d);\n if(gq_fault_latched)return;')]
+        (' read_command(d);',
+         ' // Validate both actual fingers before accepting a new packet or writing either control.\n'
+         ' for(int i=0;i<2;++i) {\n'
+         '  double q=d->qpos[m->jnt_qposadr[joint[i]]],dq=d->qvel[m->jnt_dofadr[joint[i]]];\n'
+         '  if(!std::isfinite(q) || !std::isfinite(dq) || std::abs(dq)>.25) {fail("GRIPPER_FINITE_SPEED_SAFETY");return;}\n'
+         ' }\n'
+         ' read_command(d);\n if(gq_fault_latched)return;')]
     revised=original
     for before,after in edits:
         assert revised.count(before)==1,before;revised=revised.replace(before,after)
@@ -61,6 +68,7 @@ def run(root,recovery_harness,normal_harness):
             assert d['signals_at_fault']>=1 and d['actual_physics_integrations']==0
             if name.endswith('STOP_LATCH'):
                 assert d['downstream_calls_after_fault_entry']==0 and d['signals_after_input_repair']==d['signals_at_fault']
+                assert d['max_abs_ctrl_change_at_fault']==0 and not d['command_accepted_during_fault_entry']
             else:assert d['calls_after_input_repair']>d['calls_before_fault']
             recovery[name][fault]=d
         if not name.endswith('STOP_LATCH'):continue
@@ -81,6 +89,8 @@ def run(root,recovery_harness,normal_harness):
         variants=variants,source_replacements=edits,normal_source_bound_CPU_outputs_exact=normal,
         fault_then_repaired_input_recovery=recovery,all16_fault_entries_blocked_and_latched_each_candidate=True,
         original_first_fault_reason_preserved=True,all_normal_controls_targets_and_timestamps_exact=True,
+        both_fingers_prevalidated_before_packet_acceptance_or_any_motor_write=True,
+        previous_proposal_retained='R1_BLOCKED_BY_READ_ONLY_OBSERVER_RIGHT_FINGER_FAULT_PARTIAL_LEFT_CTRL_WRITE; NO_NATIVE_START',
         motor_physics_position_velocity_caps_and_PD_unchanged=True,
         same_negative_path_fix_for_both_speeds=True,new_factor_separate_from_GQ_speed_only=True,
         native_use_requires_explicit_contract_amendment=True,default_G40_and_original_G60_unchanged=True,
