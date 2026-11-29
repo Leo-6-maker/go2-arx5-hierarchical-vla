@@ -19,6 +19,7 @@ def append(path,row):
 
 def score(action,packet,context,previous):
     from v4_long_watch import score as original_score
+    from go2arx5_vla.world_model.mfree_query_diagnostics_v2 import limits
     from scripts.pi0292.eval_contract import matrix10
     from scipy.spatial.transform import Rotation
     frame=np.asarray(context['policy_from_world']);reference=np.asarray(context['accepted_reference_TCP'])
@@ -27,6 +28,8 @@ def score(action,packet,context,previous):
     assert mask[:10].all()
     raw_world=np.linalg.inv(frame)@matrix10(action);teacher_world=np.linalg.inv(frame)@matrix10(teacher)
     actual=np.linalg.inv(frame)@matrix10(packet['state_eef10']);n=int(mask.sum())
+    measured_width=limits.MECHANICAL_TRAVEL_M*float(packet['state_eef10'][9])
+    command_width=lambda u:limits.WORKING_CLOSED_M+(limits.WORKING_OPEN_M-limits.WORKING_CLOSED_M)*float(u)
     delta=raw_world[mask,:3,3]-teacher_world[mask,:3,3]
     angle=Rotation.from_matrix(raw_world[mask,:3,:3]@np.swapaxes(teacher_world[mask,:3,:3],-1,-2)).magnitude()
     p=raw_world[9,:3,3]-actual[:3,3];t=teacher_world[9,:3,3]-actual[:3,3]
@@ -34,8 +37,10 @@ def score(action,packet,context,previous):
         teacher_supported_SO3_mean_deg=float(np.rad2deg(angle).mean()),
         teacher_supported_jaw_MAE_mm=float(40*np.abs(action[mask,9]-teacher[mask,9]).mean()),
         p10_teacher_direction_dot_m2=float(p@t),p10_teacher_displacement_world_mm=(1000*t).tolist(),
-        p10_candidate_jaw_change_mm=float(40*(action[9,9]-packet['state_eef10'][9])),
-        p10_teacher_jaw_change_mm=float(40*(teacher[9,9]-packet['state_eef10'][9])))
+        p10_candidate_jaw_change_mm=float(1000*(command_width(action[9,9])-measured_width)),
+        p10_teacher_jaw_change_mm=float(1000*(command_width(teacher[9,9])-measured_width)),
+        jaw_delta_definition='WORKING_COMMAND_WIDTH_MINUS_REAL_MECHANICAL_MEASURED_WIDTH',
+        actual_measured_width_mm=float(1000*measured_width),original_H40_G7_scoring_unchanged=True)
     return result
 
 def run(root,step):
