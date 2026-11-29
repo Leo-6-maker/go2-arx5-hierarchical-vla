@@ -1,0 +1,44 @@
+{
+  "actual_FM_visits": 16000,
+  "actual_engineering_cumulative": 4,
+  "actual_formal_updates": 250,
+  "checkpoint_sha256": "1225cca7e17505bffaa35af1ab8ccb8bb76be0a352d4f78936935118fdee8b9d",
+  "job": "740019.hopper-m-02",
+  "native_attempts": 0,
+  "physics_ticks": 0,
+  "post_first_update_median_s": 28.301074697170407,
+  "source_terminal_sha256": "94b0cdaaf791dee282db98395f34f178bfb24fd94f2eb67bd13e770b58169db5",
+  "status": "ACTUAL_FORMAL250_PBS_F_EXIT0_FULL_STATE_SEALED_NOT_TASK_GATE",
+  "time_sgt": "2026-11-29T18:39:22.930558+08:00",
+  "training_ledger_sha256": "cd79c3b9bf030f661cdae890639ec7ec913cd16c1b8ae7ad9765c5232eee68a4",
+  "PBS": {
+    "job_state": "F",
+    "Exit_status": 0,
+    "Job_Owner": "e1192548@hopper-l-01.cm.cluster",
+    "project": "CFP04-CF-007",
+    "resources_used": {
+      "cpupercent": 145,
+      "cput": "02:14:57",
+      "mem": "75755608kb",
+      "ncpus": 12,
+      "vmem": "125573612kb",
+      "walltime": "02:08:09"
+    },
+    "Resource_List": {
+      "am_job_cache": "{\"job.ngpus\": 1.0, \"job.walltime\": 10800, \"job.ncpus\": 12.0, \"job.queue_charge_rate\": 1.0, \"am_cloud_enabled\": false}",
+      "mem": "225gb",
+      "ncpus": 12,
+      "ngpus": 1,
+      "nodect": 1,
+      "nodes": 1,
+      "place": "free",
+      "queue_charge_rate": 1,
+      "select": "1:ngpus=1:gpu_model=H200:ncpus=12:mem=225GB",
+      "walltime": "03:00:00"
+    },
+    "exec_host": "hopper-25/3*12",
+    "stime": "Sun Nov 29 16:30:09 2026",
+    "obittime": "Sun Nov 29 18:38:22 2026"
+  },
+  "private_source_receipt_sha256": "1200e8aed11124875478384e5643d972a027c44b2cc71ef279b6413eb35e2478"
+}
