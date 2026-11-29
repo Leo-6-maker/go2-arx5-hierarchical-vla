@@ -25,20 +25,25 @@ def edit(path,replacements):
 
 def stage(root,code_sha,payload):
     assert os.getuid()==2009 and len(code_sha)==40
-    auth=root/'GQ/GQ_STOP_USER_ALLOCATION_ACTUAL.json';authority=read(auth)
-    assert authority['actual_grant']and authority['cards']==['GQ-STOP-G40_STOP_LATCH-01','GQ-STOP-G60_STOP_LATCH-01']
-    proposal=root/'GQ/STOP_CARD_PREPARATION_01/REGISTRY.json';registry=read(proposal)
-    assert registry['starts_max']==2 and registry['physics_ticks_max']==12408 and registry['static_geometry_pass']
+    auth=root/'GQ/GQ_STOP_SUCCESSOR_USER_ALLOCATION_ACTUAL.json';authority=read(auth)
+    assert authority['actual_grant']and authority['cards']==['GQ-STOP-G40_STOP_LATCH-02','GQ-STOP-G60_STOP_LATCH-02']
+    proposal=root/'GQ/GQ_STOP_TECHNICAL_SUCCESSOR_REGISTRY.json';successor=read(proposal)
+    assert successor['starts_requested']==2 and successor['total_requested_ticks']==12408
+    original_registry=read(root/'GQ/STOP_CARD_PREPARATION_01/REGISTRY.json')
+    assert original_registry['static_geometry_pass']
+    registry=dict(original_registry,cards=[dict(a,id=b['id'])for a,b in zip(original_registry['cards'],successor['cards'],strict=True)])
     base=root/'F3_TEACHER_OVERLAY_R5';config=read(base/'CONFIG.json');oldsource=Path(config['source_root'])
     closure=read_pin(config['source_members'])
     for name,digest in closure.items():assert sha(oldsource/name)==digest,('TRUSTED_PARENT_SOURCE_CHANGED',name)
     predecessor=Path('/var/tmp/sla-interface-v1-e0.zR0vKd/v62-science-first-20261127-01/V92-DEV-TEACHER-NATIVE-02/cases/V92-DEV-F1-0-TEACHER/EXECUTION_SPEC.json')
     oldspec=read(predecessor)
     for name,digest in oldspec['frozen_files'].items():assert sha(name)==digest
-    previous=read(root/'GQ_STOP_NATIVE_01/RECONCILIATION_ACTUAL.json')
-    assert previous['physical_requests']==previous['actual_integrations']==previous['actual_card_attempts']==0
-    assert read(root/'GQ_STOP_NATIVE_01/control/LEASE.json')['status']=='CLOSED'
-    output=root/'GQ/STOP_NATIVE_OVERLAY_02';assert not output.exists();output.mkdir(mode=0o700)
+    previous=read(root/'GQ/GQ_STOP_NATIVE02_TERMINAL_ACTUAL.json')
+    assert previous['actual_native_starts']==1 and previous['actual_integrations']==2503 and previous['G60_unstarted']
+    assert read(root/'GQ_STOP_NATIVE_02/control/LEASE.json')['status']=='CLOSED'
+    waveform=read(root/'GQ/STOP_WAVEFORM_CPU_R2/ACTUAL.json')
+    assert waveform['normal_hold_and_all20_H40_grids_admitted']and waveform['all_first_seams_checked']
+    output=root/'GQ/STOP_NATIVE_OVERLAY_03';assert not output.exists();output.mkdir(mode=0o700)
     source=output/'source';shutil.copytree(oldsource,source,copy_function=copied,ignore=shutil.ignore_patterns('__pycache__','*.pyc'))
     for name in ('gq_stop_native.py','gq_step_trace.py'):
         target=source/'scripts/sla'/name
@@ -59,7 +64,7 @@ def stage(root,code_sha,payload):
         '        if ticks not in allowed or ticks>self.spec[\'max_ticks\']:raise PermissionError(\'EXACT_REGISTERED_NATIVE_PAUSE_REQUIRED\')')])
     closure[str(target.relative_to(source))]=sha(target)
     source_members=output/'SOURCE_MEMBERS.json';write(source_members,closure)
-    runtime=root/'GQ_STOP_NATIVE_02';assert not runtime.exists()
+    runtime=root/'GQ_STOP_NATIVE_03';assert not runtime.exists()
     from go2arx5_vla.world_model.mfree_unattended_runtime_v1 import dirs
     dirs(runtime);(runtime/'templates').mkdir();(runtime/'cases').mkdir()
     driver_proof=root/'GQ/STOP_LATCH_PREPARATION_02/ACTUAL.json'
@@ -70,6 +75,7 @@ def stage(root,code_sha,payload):
     write(runtime_contract,dict(actual_authority=pin(auth),approved_proposal=pin(proposal),
         driver_revision_CPU=pin(driver_proof),observer_CPU=pin(observer_proof),
         engineering_revision='BOTH_FINGERS_PREVALIDATED_BEFORE_PACKET_OR_MOTOR_WRITE; READ_ONLY_STEP_OBSERVER',
+        waveform_revision='ORIGINAL_CANONICAL_WORKING_OPEN_CONSTANT; OLD2503_NEGATIVE_RETAINED',
         unchanged_physical_starts2_ticks12408_and_fault_waveform=True,no_native_outcomes_seen=True))
     templates=[];epoch=time.time();deadline=min(1796445712,epoch+4260)
     for card in registry['cards']:
@@ -101,6 +107,7 @@ def stage(root,code_sha,payload):
             cwd=source,env=dict(os.environ,**env),capture_output=True,text=True,timeout=180)
         (runtime/'templates'/(name+'.CPU.log')).write_text(p.stdout+p.stderr);assert p.returncode==0,p.stderr
     parent=dict(oldspec,source_sha=code_sha,source_root=str(source),source_files=closure,
+        source_seal=hashlib.sha256(json.dumps(closure,sort_keys=True).encode()).hexdigest(),
         registry_scope=SCOPE,scope=SCOPE,role=SCOPE,plan_commit=PLAN,goal_plan_sha=PLAN,
         registered_root=str(runtime),campaign_root=str(runtime),mobile_group=str(runtime),
         gq_templates=templates,gq_actual_authority=pin(auth),gq_runtime_contract=pin(runtime_contract),

@@ -1,5 +1,13 @@
 # GQ actual progress; G40 unchanged and G60 not deployed
 
+## Update 2026-11-30 00:04 SGT: separate Governor CPU mechanism verified, intent not repaired
+
+The Governor prototype uses only raw H40, previous consumed jaw command and two causal internal references; no Teacher/object/phase input. Actual old internal targets are not directly recorded, so the first offline comparisons use explicitly synthetic initial references. Prefix-causality, invalid/infeasible-input rejection, original working stroke and25x2ms ideal internal-reference reachability CPU tests pass. Pose/rotation fields and raw predictions remain bitwise unchanged.
+
+All384 generated references (4frozen models x24inputs x2speeds x2initial-state hypotheses) were passed through the actual original complete evaluator; non-jaw metrics remain exact. With internal targets hypothetically equal to the preceding external command, G40 generated legal counts original24/24, Control24/24, Treatment22/24 and R424/24. These are different compiled references, not original raw legality or native results. G40 maximum jaw distortion reaches12.461mm in originalSLA. CLOSE endpoint MAE original5.917→6.174mm, Control5.956→6.218mm, Treatment7.316unchanged, R41.755unchanged. OriginalDIAG06 still opens when Teacher closes; DIAG11 still lacks most closure progress. Timing, starvation and distortion acceptance are not established. No native Governor admission or F5 training follows.
+
+Full report: GQ_GOVERNOR_CPU_AND_STOP_TERMINAL_20261130.md. The first allocated STOP panel remains closed with1technical start/2503ticks/0faultinjections; exact-constant successor scope is separately pending. No new physics/model/updates from Governor CPU. F4 remains CLOSED_NEGATIVE and G40 default unchanged.
+
 ## Update 2026-11-29 23:58 SGT: actual approved first card stopped technically; G60 unstarted
 
 The user explicitly allocated the two original STOP cards. Exact grant is GQ_STOP_USER_ALLOCATION_ACTUAL.json; it supersedes the old allocation=false snapshot only for those two cards. One earlier service bootstrap exited before any card/physics; its0-request negative and closed lease are retained. After correcting the parent Journal import and checking onceIO in CPU, the existing registered N1 launcher dispatched G40 only.

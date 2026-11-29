@@ -1,5 +1,13 @@
 # V9.2 SLA-base first — actual execution
 
+## Governor CPU mechanism checked; physical STOP remains unqualified — 2026-11-30 00:04 SGT
+
+New Governor prototype and384 generated-reference evaluations completed with0new model calls/updates/physics. It preserves all raw output and non-jaw fields, uses causal command/internal-reference inputs and rejects invalid/infeasible goals. Under explicitly synthetic internal targets equal to previous command, full evaluator legal counts atG40 become original24/24, Control24/24, Treatment22/24, R424/24. This is compiled-reference legality, not original raw compliance, task success or runtime admission.
+
+Governor cannot create missing closure: originalDIAG06 still opens+0.716mm vsTeacher closing14.918mm. CLOSE endpoint MAE original5.917→6.174mm underG40; R4stays1.755mm. Original maximum curve distortion12.461mm. Actual internal reference telemetry, physical STOP/capacity, preregistered distortion/task-progress and cold-provider admission remain unresolved. F5 remains a conditional design only, no new SFT/multisource/GPU launch.
+
+Original STOP panel is closed:1technical request/2503actualticks, fault not reached, all processes exit0 and leases closed; G60unstarted. Technical input endpoint repair passed original-gate and20H40 CPU checks; a concrete successor2starts/12408ticks request is pending, not taken from old unused slots. See [complete CPU/STOP actual report](GQ/GQ_GOVERNOR_CPU_AND_STOP_TERMINAL_20261130.md). Long-term first-usable-policy goal is not achieved.
+
 ## Actual first STOP card technical terminal — 2026-11-29 23:58 SGT
 
 User allocated the two GQ STOP cards; first actual G40 reached2503ticks then its first hold reference was rejected by the unchanged Python working-range gate. Literal.042/.044 exceeds canonical(.044-.002)/.044 by two ULP. Fault injection and task gripper motion were not reached. All owned processes exit0, leases CLOSED, outer/inner/driver counters agree2503. **1 new technical native start/2503ticks, no STOP PASS.** Per the fixed order G60 remains unstarted; no retry consumed its slot. Earlier parent-import bootstrap used0 starts/ticks and is preserved separately.
