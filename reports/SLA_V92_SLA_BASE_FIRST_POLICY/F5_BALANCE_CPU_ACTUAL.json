@@ -1,0 +1,88 @@
+{
+  "status": "F5_BALANCE_GLOBAL_RATIO_COMBINATION_CPU_PASS_ENGINEERING_ONLY",
+  "target_ratio": 0.25,
+  "observed_geometries": 10,
+  "rows": [
+    {
+      "bank": 382,
+      "step": 0,
+      "role": "INITIAL",
+      "ratio": 0.10677053034305573,
+      "coefficient": 1.0
+    },
+    {
+      "bank": 527,
+      "step": 0,
+      "role": "INITIAL",
+      "ratio": 0.10019946098327637,
+      "coefficient": 1.0
+    },
+    {
+      "bank": 751,
+      "step": 0,
+      "role": "INITIAL",
+      "ratio": 0.11832595616579056,
+      "coefficient": 1.0
+    },
+    {
+      "bank": 916,
+      "step": 0,
+      "role": "INITIAL",
+      "ratio": 0.09930592775344849,
+      "coefficient": 1.0
+    },
+    {
+      "bank": 382,
+      "step": 250,
+      "role": "CONTROL",
+      "ratio": 0.25,
+      "coefficient": 0.0013186564901843667
+    },
+    {
+      "bank": 527,
+      "step": 250,
+      "role": "CONTROL",
+      "ratio": 0.25,
+      "coefficient": 0.0005401676753535867
+    },
+    {
+      "bank": 382,
+      "step": 100,
+      "role": "F5",
+      "ratio": 0.25,
+      "coefficient": 0.000782203336711973
+    },
+    {
+      "bank": 527,
+      "step": 100,
+      "role": "F5",
+      "ratio": 0.2499999850988388,
+      "coefficient": 0.0011511982884258032
+    },
+    {
+      "bank": 382,
+      "step": 250,
+      "role": "F5",
+      "ratio": 0.25,
+      "coefficient": 0.005910817999392748
+    },
+    {
+      "bank": 527,
+      "step": 250,
+      "role": "F5",
+      "ratio": 0.25,
+      "coefficient": 0.010361788794398308
+    }
+  ],
+  "single_global_coefficient": true,
+  "zero_norm_finite": true,
+  "nonfinite_not_hidden": true,
+  "coefficient_stop_gradient": true,
+  "unchanged_original_FM_aux_sampler_masks_and_labels": true,
+  "scalar_geometry_not_real_model_gradient_or_behavior": true,
+  "model_calls": 0,
+  "optimizer_updates": 0,
+  "physics_ticks": 0,
+  "source_SHA256": "6fc7e87c4517797a9b980ff5eaa6151b2358ebe6554abbc59d35eb5e90db2837",
+  "balance_source_SHA256": "f8093fd8e123601e2d0fab48a462971d67aefc6ded6f1d1a761af4ecb794c1ca"
+}
