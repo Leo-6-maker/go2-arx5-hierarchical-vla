@@ -207,7 +207,8 @@ def run_case(path,lock_fd):
 
 
 def run_parent(path):
-    from scripts.pi0292.durable import OwnerLock,Journal,write
+    from scripts.pi0292.durable import OwnerLock,write
+    from scripts.pi0294.e1.journal import Journal
     from go2arx5_vla.world_model.mfree_recovery_v2 import register
     from go2arx5_vla.world_model.mfree_unattended_runtime_v1 import dirs
     from scripts.wm02.mobile_boundary_runner_v1 import registered
@@ -248,6 +249,8 @@ def run_parent(path):
 
 def cpu_check(path):
     from scripts.pi0292.durable import write
+    from scripts.pi0294.e1.journal import Journal
+    from go2arx5_vla.world_model.mfree_recovery_v2 import register,launch_service
     from go2arx5_vla.world_model.multitask_adapter_v6 import MultitaskAdapter
     from go2arx5_vla.world_model.target_sequential import native_display_command
     import rclpy,ocs2_msgs.msg,nav_msgs.msg,sensor_msgs.msg,trajectory_msgs.msg
@@ -258,11 +261,17 @@ def cpu_check(path):
     order=next(x.split('=',1)[1]for x in argv if x.startswith('LD_PRELOAD=')).split(':')
     assert order==[spec[n]for n in ('gq_step_observer','trace_library','mobile_safety_library','outer_library','observer_library')]
     assert allow_fault_boundary(adapter,6205)is False
+    stub_calls=[];journal=Journal(out/'journal','GQ_STOP_CPU_NOT_NATIVE')
+    body=dict(scope=SCOPE,CPU_fixture=True)
+    first=journal.once('IMPORT_AND_ONCE_SEAM',body,lambda:stub_calls.append(1)or dict(CPU_only=True))
+    again=journal.once('IMPORT_AND_ONCE_SEAM',body,lambda:stub_calls.append(2)or dict(CPU_only=True))
+    assert first==again and stub_calls==[1]
     # No start(), ROS node or integration occurs. This dry run checks imports,
     # the exact native launch argv and the typed new-role binding only.
     write(out/'ACTUAL.json',dict(status='NEW_GQ_ROLE_NATIVE_ENTRY_IMPORT_AND_ARGV_CPU_PASS_NOT_NATIVE',
         source_sha=spec['source_sha'],variant=spec['gq_variant'],candidate_driver_SHA256=sha(spec['outer_library']),
         preload_order=order,actual_role=spec['scope'],original_WBC_SHA256=sha(spec['controller_binary']),
+        parent_registry_launcher_Journal_imports_and_once_replay_CPU_checked=True,
         new_native_starts=0,new_integrations=0,new_model_calls=0,new_optimizer_updates=0))
     print(out/'ACTUAL.json',flush=True);return 0
 

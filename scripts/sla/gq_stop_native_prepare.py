@@ -35,7 +35,10 @@ def stage(root,code_sha,payload):
     predecessor=Path('/var/tmp/sla-interface-v1-e0.zR0vKd/v62-science-first-20261127-01/V92-DEV-TEACHER-NATIVE-02/cases/V92-DEV-F1-0-TEACHER/EXECUTION_SPEC.json')
     oldspec=read(predecessor)
     for name,digest in oldspec['frozen_files'].items():assert sha(name)==digest
-    output=root/'GQ/STOP_NATIVE_OVERLAY_01';assert not output.exists();output.mkdir(mode=0o700)
+    previous=read(root/'GQ_STOP_NATIVE_01/RECONCILIATION_ACTUAL.json')
+    assert previous['physical_requests']==previous['actual_integrations']==previous['actual_card_attempts']==0
+    assert read(root/'GQ_STOP_NATIVE_01/control/LEASE.json')['status']=='CLOSED'
+    output=root/'GQ/STOP_NATIVE_OVERLAY_02';assert not output.exists();output.mkdir(mode=0o700)
     source=output/'source';shutil.copytree(oldsource,source,copy_function=copied,ignore=shutil.ignore_patterns('__pycache__','*.pyc'))
     for name in ('gq_stop_native.py','gq_step_trace.py'):
         target=source/'scripts/sla'/name
@@ -56,7 +59,7 @@ def stage(root,code_sha,payload):
         '        if ticks not in allowed or ticks>self.spec[\'max_ticks\']:raise PermissionError(\'EXACT_REGISTERED_NATIVE_PAUSE_REQUIRED\')')])
     closure[str(target.relative_to(source))]=sha(target)
     source_members=output/'SOURCE_MEMBERS.json';write(source_members,closure)
-    runtime=root/'GQ_STOP_NATIVE_01';assert not runtime.exists()
+    runtime=root/'GQ_STOP_NATIVE_02';assert not runtime.exists()
     from go2arx5_vla.world_model.mfree_unattended_runtime_v1 import dirs
     dirs(runtime);(runtime/'templates').mkdir();(runtime/'cases').mkdir()
     driver_proof=root/'GQ/STOP_LATCH_PREPARATION_02/ACTUAL.json'
