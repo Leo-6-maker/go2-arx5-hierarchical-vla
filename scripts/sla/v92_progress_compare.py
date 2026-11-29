@@ -10,7 +10,7 @@ def load(root,role,panel,step):
     elif role=='CONTROL'and panel=='FIXED'and step==250:path=root/'F4_CONTROL_DIAG_STEP0250_03/ACTUAL.json'
     elif role=='R4'and panel=='FIXED':path=root/'F3_DIAG_RESCORING_V2/ACTUAL.json'
     else:path=root/f'F5_{role}_{panel}_STEP{step:04d}_01/ACTUAL.json'
-    value=json.loads(path.read_bytes());rows=value['models']['R4']['rows']if role=='R4'and panel=='FIXED'else value['rows']
+    value=json.loads(path.read_bytes());rows=value['models']['R4']['rows']if role=='R4'and panel=='FIXED'and'models'in value else value['rows']
     assert len(rows)==24
     return rows,dict(path=str(path),SHA256=sha(path))
 
@@ -23,9 +23,15 @@ def endpoint_error(row):
     m=row['metrics'];return abs(m['p10_candidate_jaw_change_mm']-m['p10_teacher_jaw_change_mm'])
 
 
+def nonjaw_legal(row):
+    return all(v['peak_value']<=v['threshold']*(1+1e-10)
+        for path in row['metrics']['original_envelope']['paths'].values()
+        for channel,v in path['channels'].items()if channel!='finger_velocity')
+
+
 def summarize(rows):
     close=[x for x in rows if x['group']=='CLOSE']
-    return dict(joint_legal=sum(map(legal,rows)),nonjaw_legal=sum(x['metrics']['original_envelope']['original_full_H40_pass']for x in rows),
+    return dict(joint_legal=sum(map(legal,rows)),nonjaw_legal=sum(map(nonjaw_legal,rows)),
         CLOSE_MAE_mm=statistics.mean(map(endpoint_error,close)),
         by_group={g:dict(n=len([x for x in rows if x['group']==g]),joint_legal=sum(legal(x)for x in rows if x['group']==g))for g in ('APPROACH_DESCEND','CLOSE','LIFT','HOLD')})
 
@@ -37,7 +43,7 @@ def panel_pair(candidate,control,r4):
     ca,co,rr=map(summarize,(candidate,control,r4));new_nonjaw={}
     for label,rows in [('CONTROL',control),('R4',r4)]:
         new_nonjaw[label]=[a['id']for a,b in zip(candidate,rows,strict=True)
-            if b['metrics']['original_envelope']['original_full_H40_pass']and not a['metrics']['original_envelope']['original_full_H40_pass']]
+            if nonjaw_legal(b)and not nonjaw_legal(a)]
     regressions=[];directions=[];key_errors=[]
     for a,b in zip(candidate,control,strict=True):
         m,n=a['metrics'],b['metrics'];group=a['group'];row=dict(id=a['id'],group=group)
