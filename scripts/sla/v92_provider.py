@@ -10,6 +10,21 @@ from pathlib import Path
 import numpy as np
 from v91_runtime_audit import sha
 
+def actor_observation(state10,images,prompt,T_policy_from_mount,statistics,tokenizer,resize):
+    """The single deployment input path, also checked against sealed real rows."""
+    from go2arx5_vla.sla_adapter.codec_v1 import pad32
+    from go2arx5_vla.sla_adapter.gripper_v2 import GripLogitCodec
+    from go2arx5_vla.sla_adapter.dataset_v1 import images224
+    from go2arx5_vla.sla_adapter.model_v1 import observation
+    codec=GripLogitCodec(T_policy_from_mount)
+    dummy=np.broadcast_to(np.asarray(state10),(40,10)).copy();dummy[:,9]=.5
+    state,_=codec.encode(state10,dummy)
+    item=images224(images,resize)
+    item.update(state=pad32(statistics['state'].normalize(state)).astype(np.float32),
+        actions=np.zeros((40,32),np.float32),prompt=prompt)
+    obs,_=observation(item,tokenizer,drop_state=False)
+    return obs,codec
+
 class Provider:
     def __init__(self,checkpoint,*,inference_sha256,statistics,statistics_sha256,tokenizer,tokenizer_sha256):
         import jax
@@ -57,16 +72,9 @@ class Provider:
     def predict(self,state10,images,prompt,T_policy_from_mount,*,noise_id,previous_reference):
         import jax
         from go2arx5_vla.sla_adapter.codec_v1 import pad32
-        from go2arx5_vla.sla_adapter.gripper_v2 import GripLogitCodec
         from go2arx5_vla.sla_adapter.dense_g7_v6 import previous_command_context,label_margin_report,VERSION
-        from go2arx5_vla.sla_adapter.dataset_v1 import images224
-        from go2arx5_vla.sla_adapter.model_v1 import observation
         previous_command_context(previous_reference)
-        codec=GripLogitCodec(T_policy_from_mount);dummy=np.broadcast_to(np.asarray(state10),(40,10)).copy();dummy[:,9]=.5
-        state,_=codec.encode(state10,dummy)
-        item=images224(images,self.resize);item.update(state=pad32(self.statistics['state'].normalize(state)).astype(np.float32),
-            actions=np.zeros((40,32),np.float32),prompt=prompt)
-        obs,_=observation(item,self.tokenizer,drop_state=False)
+        obs,codec=actor_observation(state10,images,prompt,T_policy_from_mount,self.statistics,self.tokenizer,self.resize)
         noise=jax.random.normal(jax.random.PRNGKey(2026111200+noise_id),(1,40,32))
         normalized=np.asarray(self.infer(self.active,self.frozen,obs,noise))
         if normalized.shape!=(1,40,32)or not np.isfinite(normalized).all():raise ValueError('FINITE_FULL_H40_REQUIRED')
