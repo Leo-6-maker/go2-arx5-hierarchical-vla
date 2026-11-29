@@ -1,3 +1,5 @@
+> **2026-11-29 revision notice — superseded for new dispatch.** Current plan: [GOAL](SLA_V91_TASK_MASTERY_FIRST_GOAL_20261129.md), [PLAN](SLA_V91_TASK_MASTERY_FIRST_PLAN_20261129.md), [REGISTRY](SLA_V91_TASK_MASTERY_FIRST_REGISTRY_20261129.json), [RUNBOOK](SLA_V91_TASK_MASTERY_FIRST_RUNBOOK_20261129.md), [CODEX_START](SLA_V91_TASK_MASTERY_FIRST_CODEX_START_20261129.md). Historical original remains pinned at `9df4a3a999890a02ae43fec7292b7f143c1500ef`. Track A mastery gate precedes new Track B GPU qualification/formal training; do not continue reading the historical instructions below as current authorization.
+
 # V9 Runbook — Codex event-driven autonomous execution
 Read GOAL, PLAN, REGISTRY at the same commit. Goal is fresh base, not continue failed V8 residual. Registry is a task graph, not executable PBS and not quota grant. Operate in a dedicated execution branch/worktree based on latest compatible actual branch, preserve active worktrees and don't force-push. Publish actual status and receipts to new PR; preserve #529 history. No new training performed by publishing this document.
 
