@@ -1,5 +1,15 @@
 # V9.2 SLA-base first — actual execution
 
+## GQ stop-latch CPU repair and contact setup feasibility — 2026-11-29 23:15 SGT
+
+Fresh PBS reconciliation shows no active Hopper optimizer; prior Core paired evaluator is terminal Exit0. Core GPU0/1 idle apart from display, about52GiB available host RAM and457.7GB HDD free. No new job, model call, update or native world was launched. F4 stays closed at250 per arm after its failed preregistered extension gate.
+
+The exact native ELF passes ROS init option3 (None verified using the build headers), preserving its explicitly registered returning SIGINT handler at that call. Separate negative-path stop-latch proposals passed16 fault/repaired-input tests each, three exact normal-source CPU comparisons and12 complete configured-library CPU-chain scenarios each. They are additional common repair proposals, not current defaults or a silently changed G40/G60 experiment. Original WBC/L1/PD/physical caps remain unchanged; native STOP still requires actual testing.
+
+Archived successful Teacher first CLOSE occurs28–31seconds after5703-tick initialization. Those exact contact preparations do not fit a5-second/8203-total-tick card; no time compression or live state reset is substituted. Two unloaded STOP qualification cards are now proposed,2starts/12408ticks total, with static geometry and sealed20mm/s full-H40/first-seam preparation complete. New-role allocation=false; no Teacher/student reclassification. Existing-entry CPU dry-run, explicit scope/contract coverage and independent leases must precede dispatch. Original24 capacity panel remains unallocated.
+
+See [GQ repair and first native scope](GQ/GQ_STOP_REPAIR_AND_FIRST_NATIVE_SCOPE.md) and its linked machine evidence. No additional training, RL or B unlock follows from this CPU progress.
+
 ## F4 paired250 closed at original40; GQ audit extended — 2026-11-29 22:43 SGT
 
 Both formal jobs740410/740520 are F/Exit0 at250, full endpoints sealed. Matched banks/RNG match all250 updates; Control2.31177s/step, Treatment2.61485s/step. New cumulative formal750 is three separate250 courses, not one750 model; F4 actual500/1000, engineering20/A32. Both63-file inference transfers are verified.

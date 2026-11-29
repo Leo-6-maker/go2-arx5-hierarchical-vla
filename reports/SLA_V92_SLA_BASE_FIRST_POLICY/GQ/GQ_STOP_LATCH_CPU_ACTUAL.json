@@ -1,0 +1,974 @@
+{
+  "status": "ISOLATED_NEGATIVE_PATH_FAIL_CLOSED_PROPOSAL_CPU_PASS_NOT_NATIVE_ADMITTED",
+  "original_driver_source_SHA256": "0d64f75138775db6ce5d3223f3bd43b677b7906563241ac734be656793881762",
+  "original_driver_library_SHA256": "1d40b6c8c1060df9010f20cf6fe03bad62ac6ec9e0867e993a95a871108f375e",
+  "variants": {
+    "G40_STOP_LATCH": {
+      "source_SHA256": "69573cad1a7ef5b1daf96b4041f579adce641f6ea1192e3ad895cbcb7beb0b83",
+      "library_SHA256": "0abe55af3b8e9fbee2f5867081c1386b88606d357ea2bbfad7dd6b0210225294"
+    },
+    "G60_STOP_LATCH": {
+      "source_SHA256": "e2f79f34618b355f3925faba3e19a1b099433541a5882588afd25bf5065483ed",
+      "library_SHA256": "8e94f28ebe2b55202556ef8616fffd306406efb2b0d5f7473d90db7b077b54ab"
+    }
+  },
+  "source_replacements": [
+    [
+      "bool initialized=false,has_command=false;",
+      "bool initialized=false,has_command=false;\nbool gq_fault_latched=false;"
+    ],
+    [
+      "void fail(const char* reason) {",
+      "void fail(const char* reason) {\n gq_fault_latched=true;"
+    ],
+    [
+      "extern \"C\" void mj_step(const mjModel* m,mjData* d) {",
+      "extern \"C\" void mj_step(const mjModel* m,mjData* d) {\n if(gq_fault_latched)return;"
+    ],
+    [
+      " const auto limit=quota();",
+      " const auto limit=quota();\n if(gq_fault_latched)return;"
+    ],
+    [
+      " read_command(d);",
+      " read_command(d);\n if(gq_fault_latched)return;"
+    ]
+  ],
+  "normal_source_bound_CPU_outputs_exact": {
+    "G40_STOP_LATCH": {
+      "open": {
+        "scenario": "open",
+        "signals": 0,
+        "stub_downstream_calls": 25,
+        "synthetic_time_s": 0.05000000000000003,
+        "left_target_m": 0.024000000000000004,
+        "right_target_m": 0.024000000000000004,
+        "first_left_target_m": 0.02208,
+        "left_ctrl_N": 0.800000000000002,
+        "right_ctrl_N": 0.800000000000002,
+        "actual_physics_integrations": 0
+      },
+      "close": {
+        "scenario": "close",
+        "signals": 0,
+        "stub_downstream_calls": 25,
+        "synthetic_time_s": 0.05000000000000003,
+        "left_target_m": 0.019999999999999993,
+        "right_target_m": 0.019999999999999993,
+        "first_left_target_m": 0.02192,
+        "left_ctrl_N": -0.800000000000002,
+        "right_ctrl_N": -0.800000000000002,
+        "actual_physics_integrations": 0
+      },
+      "expired_hold": {
+        "scenario": "expired_hold",
+        "signals": 0,
+        "stub_downstream_calls": 25,
+        "synthetic_time_s": 0.05000000000000003,
+        "left_target_m": 0.02248,
+        "right_target_m": 0.02248,
+        "first_left_target_m": 0.02208,
+        "left_ctrl_N": 0.1920000000000005,
+        "right_ctrl_N": 0.1920000000000005,
+        "actual_physics_integrations": 0
+      }
+    },
+    "G60_STOP_LATCH": {
+      "open": {
+        "scenario": "open",
+        "signals": 0,
+        "stub_downstream_calls": 25,
+        "synthetic_time_s": 0.05000000000000003,
+        "left_target_m": 0.024999999999999963,
+        "right_target_m": 0.024999999999999963,
+        "first_left_target_m": 0.022119999999999997,
+        "left_ctrl_N": 1.1999999999999857,
+        "right_ctrl_N": 1.1999999999999857,
+        "actual_physics_integrations": 0
+      },
+      "close": {
+        "scenario": "close",
+        "signals": 0,
+        "stub_downstream_calls": 25,
+        "synthetic_time_s": 0.05000000000000003,
+        "left_target_m": 0.019000000000000034,
+        "right_target_m": 0.019000000000000034,
+        "first_left_target_m": 0.02188,
+        "left_ctrl_N": -1.1999999999999857,
+        "right_ctrl_N": -1.1999999999999857,
+        "actual_physics_integrations": 0
+      },
+      "expired_hold": {
+        "scenario": "expired_hold",
+        "signals": 0,
+        "stub_downstream_calls": 25,
+        "synthetic_time_s": 0.05000000000000003,
+        "left_target_m": 0.02271999999999999,
+        "right_target_m": 0.02271999999999999,
+        "first_left_target_m": 0.022119999999999997,
+        "left_ctrl_N": 0.2879999999999966,
+        "right_ctrl_N": 0.2879999999999966,
+        "actual_physics_integrations": 0
+      }
+    }
+  },
+  "fault_then_repaired_input_recovery": {
+    "G40_ORIGINAL": {
+      "invalid_low": {
+        "scenario": "invalid_low",
+        "calls_before_fault": 0,
+        "calls_at_fault": 1,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 4,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 4,
+        "actual_physics_integrations": 0,
+        "error": [
+          "INVALID_GRIPPER_PACKET"
+        ]
+      },
+      "invalid_high": {
+        "scenario": "invalid_high",
+        "calls_before_fault": 0,
+        "calls_at_fault": 1,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 4,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 4,
+        "actual_physics_integrations": 0,
+        "error": [
+          "INVALID_GRIPPER_PACKET"
+        ]
+      },
+      "nan_packet": {
+        "scenario": "nan_packet",
+        "calls_before_fault": 0,
+        "calls_at_fault": 1,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 4,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 4,
+        "actual_physics_integrations": 0,
+        "error": [
+          "INVALID_GRIPPER_PACKET"
+        ]
+      },
+      "inf_packet": {
+        "scenario": "inf_packet",
+        "calls_before_fault": 0,
+        "calls_at_fault": 1,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 4,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 4,
+        "actual_physics_integrations": 0,
+        "error": [
+          "INVALID_GRIPPER_PACKET"
+        ]
+      },
+      "stale_packet": {
+        "scenario": "stale_packet",
+        "calls_before_fault": 0,
+        "calls_at_fault": 1,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 4,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 4,
+        "actual_physics_integrations": 0,
+        "error": [
+          "INVALID_GRIPPER_PACKET"
+        ]
+      },
+      "future_packet": {
+        "scenario": "future_packet",
+        "calls_before_fault": 0,
+        "calls_at_fault": 1,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 4,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 4,
+        "actual_physics_integrations": 0,
+        "error": [
+          "INVALID_GRIPPER_PACKET"
+        ]
+      },
+      "expired_packet": {
+        "scenario": "expired_packet",
+        "calls_before_fault": 0,
+        "calls_at_fault": 1,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 4,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 4,
+        "actual_physics_integrations": 0,
+        "error": [
+          "INVALID_GRIPPER_PACKET"
+        ]
+      },
+      "overlong_expiry": {
+        "scenario": "overlong_expiry",
+        "calls_before_fault": 0,
+        "calls_at_fault": 1,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 4,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 4,
+        "actual_physics_integrations": 0,
+        "error": [
+          "INVALID_GRIPPER_PACKET"
+        ]
+      },
+      "first_seq_bad": {
+        "scenario": "first_seq_bad",
+        "calls_before_fault": 0,
+        "calls_at_fault": 1,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 4,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 4,
+        "actual_physics_integrations": 0,
+        "error": [
+          "STALE_OR_REORDERED_GRIPPER_PACKET"
+        ]
+      },
+      "reordered": {
+        "scenario": "reordered",
+        "calls_before_fault": 1,
+        "calls_at_fault": 2,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 5,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 4,
+        "actual_physics_integrations": 0,
+        "error": [
+          "STALE_OR_REORDERED_GRIPPER_PACKET"
+        ]
+      },
+      "actual_speed_left": {
+        "scenario": "actual_speed_left",
+        "calls_before_fault": 0,
+        "calls_at_fault": 0,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 3,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 3,
+        "actual_physics_integrations": 0,
+        "error": [
+          "GRIPPER_FINITE_SPEED_SAFETY"
+        ]
+      },
+      "actual_speed_right": {
+        "scenario": "actual_speed_right",
+        "calls_before_fault": 0,
+        "calls_at_fault": 0,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 3,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 3,
+        "actual_physics_integrations": 0,
+        "error": [
+          "GRIPPER_FINITE_SPEED_SAFETY"
+        ]
+      },
+      "nonfinite_left": {
+        "scenario": "nonfinite_left",
+        "calls_before_fault": 0,
+        "calls_at_fault": 0,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 3,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 3,
+        "actual_physics_integrations": 0,
+        "error": [
+          "GRIPPER_FINITE_SPEED_SAFETY"
+        ]
+      },
+      "nonfinite_right": {
+        "scenario": "nonfinite_right",
+        "calls_before_fault": 0,
+        "calls_at_fault": 0,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 3,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 3,
+        "actual_physics_integrations": 0,
+        "error": [
+          "GRIPPER_FINITE_SPEED_SAFETY"
+        ]
+      },
+      "nonfinite_velocity": {
+        "scenario": "nonfinite_velocity",
+        "calls_before_fault": 0,
+        "calls_at_fault": 0,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 3,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 3,
+        "actual_physics_integrations": 0,
+        "error": [
+          "GRIPPER_FINITE_SPEED_SAFETY"
+        ]
+      },
+      "invalid_quota": {
+        "scenario": "invalid_quota",
+        "calls_before_fault": 0,
+        "calls_at_fault": 0,
+        "signals_at_fault": 2,
+        "calls_after_input_repair": 3,
+        "signals_after_input_repair": 2,
+        "downstream_calls_after_fault_entry": 3,
+        "actual_physics_integrations": 0,
+        "error": [
+          "INVALID_ACTUAL_STEP_QUOTA",
+          "STEP_QUOTA_OVERRUN_REJECT"
+        ]
+      }
+    },
+    "G60_ORIGINAL": {
+      "invalid_low": {
+        "scenario": "invalid_low",
+        "calls_before_fault": 0,
+        "calls_at_fault": 1,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 4,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 4,
+        "actual_physics_integrations": 0,
+        "error": [
+          "INVALID_GRIPPER_PACKET"
+        ]
+      },
+      "invalid_high": {
+        "scenario": "invalid_high",
+        "calls_before_fault": 0,
+        "calls_at_fault": 1,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 4,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 4,
+        "actual_physics_integrations": 0,
+        "error": [
+          "INVALID_GRIPPER_PACKET"
+        ]
+      },
+      "nan_packet": {
+        "scenario": "nan_packet",
+        "calls_before_fault": 0,
+        "calls_at_fault": 1,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 4,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 4,
+        "actual_physics_integrations": 0,
+        "error": [
+          "INVALID_GRIPPER_PACKET"
+        ]
+      },
+      "inf_packet": {
+        "scenario": "inf_packet",
+        "calls_before_fault": 0,
+        "calls_at_fault": 1,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 4,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 4,
+        "actual_physics_integrations": 0,
+        "error": [
+          "INVALID_GRIPPER_PACKET"
+        ]
+      },
+      "stale_packet": {
+        "scenario": "stale_packet",
+        "calls_before_fault": 0,
+        "calls_at_fault": 1,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 4,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 4,
+        "actual_physics_integrations": 0,
+        "error": [
+          "INVALID_GRIPPER_PACKET"
+        ]
+      },
+      "future_packet": {
+        "scenario": "future_packet",
+        "calls_before_fault": 0,
+        "calls_at_fault": 1,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 4,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 4,
+        "actual_physics_integrations": 0,
+        "error": [
+          "INVALID_GRIPPER_PACKET"
+        ]
+      },
+      "expired_packet": {
+        "scenario": "expired_packet",
+        "calls_before_fault": 0,
+        "calls_at_fault": 1,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 4,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 4,
+        "actual_physics_integrations": 0,
+        "error": [
+          "INVALID_GRIPPER_PACKET"
+        ]
+      },
+      "overlong_expiry": {
+        "scenario": "overlong_expiry",
+        "calls_before_fault": 0,
+        "calls_at_fault": 1,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 4,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 4,
+        "actual_physics_integrations": 0,
+        "error": [
+          "INVALID_GRIPPER_PACKET"
+        ]
+      },
+      "first_seq_bad": {
+        "scenario": "first_seq_bad",
+        "calls_before_fault": 0,
+        "calls_at_fault": 1,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 4,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 4,
+        "actual_physics_integrations": 0,
+        "error": [
+          "STALE_OR_REORDERED_GRIPPER_PACKET"
+        ]
+      },
+      "reordered": {
+        "scenario": "reordered",
+        "calls_before_fault": 1,
+        "calls_at_fault": 2,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 5,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 4,
+        "actual_physics_integrations": 0,
+        "error": [
+          "STALE_OR_REORDERED_GRIPPER_PACKET"
+        ]
+      },
+      "actual_speed_left": {
+        "scenario": "actual_speed_left",
+        "calls_before_fault": 0,
+        "calls_at_fault": 0,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 3,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 3,
+        "actual_physics_integrations": 0,
+        "error": [
+          "GRIPPER_FINITE_SPEED_SAFETY"
+        ]
+      },
+      "actual_speed_right": {
+        "scenario": "actual_speed_right",
+        "calls_before_fault": 0,
+        "calls_at_fault": 0,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 3,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 3,
+        "actual_physics_integrations": 0,
+        "error": [
+          "GRIPPER_FINITE_SPEED_SAFETY"
+        ]
+      },
+      "nonfinite_left": {
+        "scenario": "nonfinite_left",
+        "calls_before_fault": 0,
+        "calls_at_fault": 0,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 3,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 3,
+        "actual_physics_integrations": 0,
+        "error": [
+          "GRIPPER_FINITE_SPEED_SAFETY"
+        ]
+      },
+      "nonfinite_right": {
+        "scenario": "nonfinite_right",
+        "calls_before_fault": 0,
+        "calls_at_fault": 0,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 3,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 3,
+        "actual_physics_integrations": 0,
+        "error": [
+          "GRIPPER_FINITE_SPEED_SAFETY"
+        ]
+      },
+      "nonfinite_velocity": {
+        "scenario": "nonfinite_velocity",
+        "calls_before_fault": 0,
+        "calls_at_fault": 0,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 3,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 3,
+        "actual_physics_integrations": 0,
+        "error": [
+          "GRIPPER_FINITE_SPEED_SAFETY"
+        ]
+      },
+      "invalid_quota": {
+        "scenario": "invalid_quota",
+        "calls_before_fault": 0,
+        "calls_at_fault": 0,
+        "signals_at_fault": 2,
+        "calls_after_input_repair": 3,
+        "signals_after_input_repair": 2,
+        "downstream_calls_after_fault_entry": 3,
+        "actual_physics_integrations": 0,
+        "error": [
+          "INVALID_ACTUAL_STEP_QUOTA",
+          "STEP_QUOTA_OVERRUN_REJECT"
+        ]
+      }
+    },
+    "G40_STOP_LATCH": {
+      "invalid_low": {
+        "scenario": "invalid_low",
+        "calls_before_fault": 0,
+        "calls_at_fault": 0,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 0,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 0,
+        "actual_physics_integrations": 0,
+        "error": [
+          "INVALID_GRIPPER_PACKET"
+        ]
+      },
+      "invalid_high": {
+        "scenario": "invalid_high",
+        "calls_before_fault": 0,
+        "calls_at_fault": 0,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 0,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 0,
+        "actual_physics_integrations": 0,
+        "error": [
+          "INVALID_GRIPPER_PACKET"
+        ]
+      },
+      "nan_packet": {
+        "scenario": "nan_packet",
+        "calls_before_fault": 0,
+        "calls_at_fault": 0,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 0,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 0,
+        "actual_physics_integrations": 0,
+        "error": [
+          "INVALID_GRIPPER_PACKET"
+        ]
+      },
+      "inf_packet": {
+        "scenario": "inf_packet",
+        "calls_before_fault": 0,
+        "calls_at_fault": 0,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 0,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 0,
+        "actual_physics_integrations": 0,
+        "error": [
+          "INVALID_GRIPPER_PACKET"
+        ]
+      },
+      "stale_packet": {
+        "scenario": "stale_packet",
+        "calls_before_fault": 0,
+        "calls_at_fault": 0,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 0,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 0,
+        "actual_physics_integrations": 0,
+        "error": [
+          "INVALID_GRIPPER_PACKET"
+        ]
+      },
+      "future_packet": {
+        "scenario": "future_packet",
+        "calls_before_fault": 0,
+        "calls_at_fault": 0,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 0,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 0,
+        "actual_physics_integrations": 0,
+        "error": [
+          "INVALID_GRIPPER_PACKET"
+        ]
+      },
+      "expired_packet": {
+        "scenario": "expired_packet",
+        "calls_before_fault": 0,
+        "calls_at_fault": 0,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 0,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 0,
+        "actual_physics_integrations": 0,
+        "error": [
+          "INVALID_GRIPPER_PACKET"
+        ]
+      },
+      "overlong_expiry": {
+        "scenario": "overlong_expiry",
+        "calls_before_fault": 0,
+        "calls_at_fault": 0,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 0,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 0,
+        "actual_physics_integrations": 0,
+        "error": [
+          "INVALID_GRIPPER_PACKET"
+        ]
+      },
+      "first_seq_bad": {
+        "scenario": "first_seq_bad",
+        "calls_before_fault": 0,
+        "calls_at_fault": 0,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 0,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 0,
+        "actual_physics_integrations": 0,
+        "error": [
+          "STALE_OR_REORDERED_GRIPPER_PACKET"
+        ]
+      },
+      "reordered": {
+        "scenario": "reordered",
+        "calls_before_fault": 1,
+        "calls_at_fault": 1,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 1,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 0,
+        "actual_physics_integrations": 0,
+        "error": [
+          "STALE_OR_REORDERED_GRIPPER_PACKET"
+        ]
+      },
+      "actual_speed_left": {
+        "scenario": "actual_speed_left",
+        "calls_before_fault": 0,
+        "calls_at_fault": 0,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 0,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 0,
+        "actual_physics_integrations": 0,
+        "error": [
+          "GRIPPER_FINITE_SPEED_SAFETY"
+        ]
+      },
+      "actual_speed_right": {
+        "scenario": "actual_speed_right",
+        "calls_before_fault": 0,
+        "calls_at_fault": 0,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 0,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 0,
+        "actual_physics_integrations": 0,
+        "error": [
+          "GRIPPER_FINITE_SPEED_SAFETY"
+        ]
+      },
+      "nonfinite_left": {
+        "scenario": "nonfinite_left",
+        "calls_before_fault": 0,
+        "calls_at_fault": 0,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 0,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 0,
+        "actual_physics_integrations": 0,
+        "error": [
+          "GRIPPER_FINITE_SPEED_SAFETY"
+        ]
+      },
+      "nonfinite_right": {
+        "scenario": "nonfinite_right",
+        "calls_before_fault": 0,
+        "calls_at_fault": 0,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 0,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 0,
+        "actual_physics_integrations": 0,
+        "error": [
+          "GRIPPER_FINITE_SPEED_SAFETY"
+        ]
+      },
+      "nonfinite_velocity": {
+        "scenario": "nonfinite_velocity",
+        "calls_before_fault": 0,
+        "calls_at_fault": 0,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 0,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 0,
+        "actual_physics_integrations": 0,
+        "error": [
+          "GRIPPER_FINITE_SPEED_SAFETY"
+        ]
+      },
+      "invalid_quota": {
+        "scenario": "invalid_quota",
+        "calls_before_fault": 0,
+        "calls_at_fault": 0,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 0,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 0,
+        "actual_physics_integrations": 0,
+        "error": [
+          "INVALID_ACTUAL_STEP_QUOTA"
+        ]
+      }
+    },
+    "G60_STOP_LATCH": {
+      "invalid_low": {
+        "scenario": "invalid_low",
+        "calls_before_fault": 0,
+        "calls_at_fault": 0,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 0,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 0,
+        "actual_physics_integrations": 0,
+        "error": [
+          "INVALID_GRIPPER_PACKET"
+        ]
+      },
+      "invalid_high": {
+        "scenario": "invalid_high",
+        "calls_before_fault": 0,
+        "calls_at_fault": 0,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 0,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 0,
+        "actual_physics_integrations": 0,
+        "error": [
+          "INVALID_GRIPPER_PACKET"
+        ]
+      },
+      "nan_packet": {
+        "scenario": "nan_packet",
+        "calls_before_fault": 0,
+        "calls_at_fault": 0,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 0,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 0,
+        "actual_physics_integrations": 0,
+        "error": [
+          "INVALID_GRIPPER_PACKET"
+        ]
+      },
+      "inf_packet": {
+        "scenario": "inf_packet",
+        "calls_before_fault": 0,
+        "calls_at_fault": 0,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 0,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 0,
+        "actual_physics_integrations": 0,
+        "error": [
+          "INVALID_GRIPPER_PACKET"
+        ]
+      },
+      "stale_packet": {
+        "scenario": "stale_packet",
+        "calls_before_fault": 0,
+        "calls_at_fault": 0,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 0,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 0,
+        "actual_physics_integrations": 0,
+        "error": [
+          "INVALID_GRIPPER_PACKET"
+        ]
+      },
+      "future_packet": {
+        "scenario": "future_packet",
+        "calls_before_fault": 0,
+        "calls_at_fault": 0,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 0,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 0,
+        "actual_physics_integrations": 0,
+        "error": [
+          "INVALID_GRIPPER_PACKET"
+        ]
+      },
+      "expired_packet": {
+        "scenario": "expired_packet",
+        "calls_before_fault": 0,
+        "calls_at_fault": 0,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 0,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 0,
+        "actual_physics_integrations": 0,
+        "error": [
+          "INVALID_GRIPPER_PACKET"
+        ]
+      },
+      "overlong_expiry": {
+        "scenario": "overlong_expiry",
+        "calls_before_fault": 0,
+        "calls_at_fault": 0,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 0,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 0,
+        "actual_physics_integrations": 0,
+        "error": [
+          "INVALID_GRIPPER_PACKET"
+        ]
+      },
+      "first_seq_bad": {
+        "scenario": "first_seq_bad",
+        "calls_before_fault": 0,
+        "calls_at_fault": 0,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 0,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 0,
+        "actual_physics_integrations": 0,
+        "error": [
+          "STALE_OR_REORDERED_GRIPPER_PACKET"
+        ]
+      },
+      "reordered": {
+        "scenario": "reordered",
+        "calls_before_fault": 1,
+        "calls_at_fault": 1,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 1,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 0,
+        "actual_physics_integrations": 0,
+        "error": [
+          "STALE_OR_REORDERED_GRIPPER_PACKET"
+        ]
+      },
+      "actual_speed_left": {
+        "scenario": "actual_speed_left",
+        "calls_before_fault": 0,
+        "calls_at_fault": 0,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 0,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 0,
+        "actual_physics_integrations": 0,
+        "error": [
+          "GRIPPER_FINITE_SPEED_SAFETY"
+        ]
+      },
+      "actual_speed_right": {
+        "scenario": "actual_speed_right",
+        "calls_before_fault": 0,
+        "calls_at_fault": 0,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 0,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 0,
+        "actual_physics_integrations": 0,
+        "error": [
+          "GRIPPER_FINITE_SPEED_SAFETY"
+        ]
+      },
+      "nonfinite_left": {
+        "scenario": "nonfinite_left",
+        "calls_before_fault": 0,
+        "calls_at_fault": 0,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 0,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 0,
+        "actual_physics_integrations": 0,
+        "error": [
+          "GRIPPER_FINITE_SPEED_SAFETY"
+        ]
+      },
+      "nonfinite_right": {
+        "scenario": "nonfinite_right",
+        "calls_before_fault": 0,
+        "calls_at_fault": 0,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 0,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 0,
+        "actual_physics_integrations": 0,
+        "error": [
+          "GRIPPER_FINITE_SPEED_SAFETY"
+        ]
+      },
+      "nonfinite_velocity": {
+        "scenario": "nonfinite_velocity",
+        "calls_before_fault": 0,
+        "calls_at_fault": 0,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 0,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 0,
+        "actual_physics_integrations": 0,
+        "error": [
+          "GRIPPER_FINITE_SPEED_SAFETY"
+        ]
+      },
+      "invalid_quota": {
+        "scenario": "invalid_quota",
+        "calls_before_fault": 0,
+        "calls_at_fault": 0,
+        "signals_at_fault": 1,
+        "calls_after_input_repair": 0,
+        "signals_after_input_repair": 1,
+        "downstream_calls_after_fault_entry": 0,
+        "actual_physics_integrations": 0,
+        "error": [
+          "INVALID_ACTUAL_STEP_QUOTA"
+        ]
+      }
+    }
+  },
+  "all16_fault_entries_blocked_and_latched_each_candidate": true,
+  "original_first_fault_reason_preserved": true,
+  "all_normal_controls_targets_and_timestamps_exact": true,
+  "motor_physics_position_velocity_caps_and_PD_unchanged": true,
+  "same_negative_path_fix_for_both_speeds": true,
+  "new_factor_separate_from_GQ_speed_only": true,
+  "native_use_requires_explicit_contract_amendment": true,
+  "default_G40_and_original_G60_unchanged": true,
+  "new_physics_starts": 0,
+  "new_physics_ticks": 0,
+  "new_model_calls": 0,
+  "new_optimizer_updates": 0,
+  "source_SHA256": "362e3545f730f1f63e36599686d7f2fd5610ca098b98d6b32f0ecb414748221f",
+  "recovery_harness_SHA256": "1ffd2b72f7a1125f202fc51d8ed4645e9050279a446df42f6b861824ade08011",
+  "normal_harness_SHA256": "eaa019ca0422885b11e390bca3d84adf1ffab9a9f1aca5b4d4c94542293617f8"
+}

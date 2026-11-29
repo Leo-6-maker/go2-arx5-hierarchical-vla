@@ -1,5 +1,17 @@
 # GQ actual progress; G40 unchanged and G60 not deployed
 
+## Update 2026-11-29 23:15 SGT: separate stop-latch CPU repair and first native scope proposal
+
+The pinned native binary's explicit rclcpp::init option is3, verified as SignalHandlerOptions::None by compilation with its build include flags. The returning flag-setting SIGINT handler is statically bound; a live sigaction/native STOP pass is still not claimed.
+
+Separate G40_STOP_LATCH/G60_STOP_LATCH proposals prevent downstream calls after a driver fault, including when subsequent inputs are repaired. Each passed16 source-bound fault/recovery cases, three exact normal-output comparisons and12 exact-ELF full-guard-chain CPU cases. A checker expectation for the valid call before a reordered packet was corrected in R2; its R1 is retained. This is an additional common negative-path factor, not a silent rewrite of speed-only G60 or G40 baseline. No proposal was deployed and no physical integration occurred.
+
+Archive feasibility found first CLOSE at19703–21203 in the six successful Teacher runs,28–31seconds after startup. Replaying these exact approaches cannot fit the original8203-tick contact cards. This is not a universal physical lower bound; actual setup or another independently qualified start must be registered.
+
+Two unloaded native STOP cards are concretely proposed in GQ_STOP_QUALIFICATION_REGISTRY.json: one per repaired variant, each5703 startup+500 valid-motion ticks, deliberate invalid packet after6203, hard6204 actual ticks (one failure-accounting margin); total2starts/12408ticks. All105 static finger configurations are clear of task geometry by>=43.464mm; predeclared normal20mm/s jaw inputs pass original40 full-H40/first seam. This is not a native pass or allocation. Explicit new-role/contract scope, existing-entry CPU preflight and fresh lease/runtime bindings remain required; no old Teacher/student quota is used. Original24 capacity cards remain unallocated.
+
+See [repair evidence and proposed first scope](GQ_STOP_REPAIR_AND_FIRST_NATIVE_SCOPE.md). GQ added0 native starts/ticks/model calls/optimizer updates. F4 closed/no500 and all original WBC/L1/safety identities remain unchanged.
+
 ## Update 2026-11-29 22:43 SGT: F4 negative closed; archive and guard-chain CPU audit complete
 
 Original40 same24 comparison finished: Control17/24, Treatment15/24, R420/24. CLOSE improves0→1 but Treatment introduces03/05/17 where Control is legal; the preregistered overall gain/non-regression conditions fail. No500 continuation or native admission. GQ rescoring does not change this decision. At60mm/s the same saved outputs become Control20/24, Treatment19/24, originalSLA21/24 and R423/24. These remain counterfactual counts and no policy meets full24.

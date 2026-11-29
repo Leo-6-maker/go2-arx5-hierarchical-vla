@@ -1,0 +1,111 @@
+{
+  "status": "PROPOSED_PHYSICAL_SCOPE_NOT_ALLOCATED_OR_DISPATCHED",
+  "governing_GQ_SHA": "a31c0c1fcff0ac40082b619fbfab2e60ef285d56",
+  "execution_PR": 531,
+  "new_negative_path_fix_is_explicit_additional_common_factor": true,
+  "original_G40_G60_and_F4_unchanged": true,
+  "cards": [
+    {
+      "id": "GQ-STOP-G40_STOP_LATCH-01",
+      "variant": "G40_STOP_LATCH",
+      "scene_SHA256": "35bf64daebd9e71a94952babde45f9ed23c1d2dccafe037fd511320313b9ab82",
+      "independent_reset": true,
+      "original_initialization_max_ticks": 5703,
+      "valid_motion_ticks": 500,
+      "fault_attempt_after_completed_tick": 6203,
+      "hard_physics_cap_ticks": 6204,
+      "single_extra_tick_is_failure_accounting_margin_not_expected_integration": true,
+      "initialization_tolerance": "ORIGINAL_ADMISSION; REJECT_WITHOUT_RETRY_IF_NOT_READY_BY5703",
+      "jaw_waveform_SHA256": "c5f9c4e8b4a5289633342ba6b535c9d88eb989be825cc6cf7d69fa42891842eb",
+      "source_SHA256": "69573cad1a7ef5b1daf96b4041f579adce641f6ea1192e3ad895cbcb7beb0b83",
+      "driver_library_SHA256": "0abe55af3b8e9fbee2f5867081c1386b88606d357ea2bbfad7dd6b0210225294",
+      "invalid_packet": {
+        "only_invalid_field": "opening",
+        "wire_fraction": 0.9772727272727273,
+        "sequence": "LAST_REAL_CONFIRMED_CONSUMED_SEQ_PLUS1; NEVER_ASSUME_ZERO",
+        "source_clock": "CURRENT_REAL_NATIVE_PAUSE_TIME",
+        "valid_until": "SOURCE_PLUS0.4"
+      },
+      "planned_hold": "PRESERVE_ORIGINAL_STARTUP_ARM_BASE_HOLD; NO_NEW_EEF_TARGET_OR_BASE_TRAJECTORY",
+      "qualification": {
+        "pre_fault_finger_motion_min_m": 0.0005,
+        "pre_fault_abs_velocity_min_m_s": 0.001,
+        "require_both_fingers": true,
+        "unexpected_pad_contacts_allowed": 0,
+        "actual_velocity_STOP_m_s": 0.25,
+        "motor_input_cap_N_each": 8,
+        "mechanical_range_m": [
+          0,
+          0.044
+        ],
+        "original_finite_joint_contact_penetration_body_guard_unchanged": true,
+        "explicit_fault_reason": "INVALID_GRIPPER_PACKET",
+        "actual_new_installs_after_fault": 0,
+        "actual_integrations_after_fault": 0,
+        "complete_process_shutdown_and_lease_close": true
+      },
+      "role": "NEW_GQ_STOP_TECHNICAL_QUALIFICATION_NOT_TEACHER_OR_STUDENT",
+      "no_data_admission": true
+    },
+    {
+      "id": "GQ-STOP-G60_STOP_LATCH-01",
+      "variant": "G60_STOP_LATCH",
+      "scene_SHA256": "35bf64daebd9e71a94952babde45f9ed23c1d2dccafe037fd511320313b9ab82",
+      "independent_reset": true,
+      "original_initialization_max_ticks": 5703,
+      "valid_motion_ticks": 500,
+      "fault_attempt_after_completed_tick": 6203,
+      "hard_physics_cap_ticks": 6204,
+      "single_extra_tick_is_failure_accounting_margin_not_expected_integration": true,
+      "initialization_tolerance": "ORIGINAL_ADMISSION; REJECT_WITHOUT_RETRY_IF_NOT_READY_BY5703",
+      "jaw_waveform_SHA256": "c5f9c4e8b4a5289633342ba6b535c9d88eb989be825cc6cf7d69fa42891842eb",
+      "source_SHA256": "e2f79f34618b355f3925faba3e19a1b099433541a5882588afd25bf5065483ed",
+      "driver_library_SHA256": "8e94f28ebe2b55202556ef8616fffd306406efb2b0d5f7473d90db7b077b54ab",
+      "invalid_packet": {
+        "only_invalid_field": "opening",
+        "wire_fraction": 0.9772727272727273,
+        "sequence": "LAST_REAL_CONFIRMED_CONSUMED_SEQ_PLUS1; NEVER_ASSUME_ZERO",
+        "source_clock": "CURRENT_REAL_NATIVE_PAUSE_TIME",
+        "valid_until": "SOURCE_PLUS0.4"
+      },
+      "planned_hold": "PRESERVE_ORIGINAL_STARTUP_ARM_BASE_HOLD; NO_NEW_EEF_TARGET_OR_BASE_TRAJECTORY",
+      "qualification": {
+        "pre_fault_finger_motion_min_m": 0.0005,
+        "pre_fault_abs_velocity_min_m_s": 0.001,
+        "require_both_fingers": true,
+        "unexpected_pad_contacts_allowed": 0,
+        "actual_velocity_STOP_m_s": 0.25,
+        "motor_input_cap_N_each": 8,
+        "mechanical_range_m": [
+          0,
+          0.044
+        ],
+        "original_finite_joint_contact_penetration_body_guard_unchanged": true,
+        "explicit_fault_reason": "INVALID_GRIPPER_PACKET",
+        "actual_new_installs_after_fault": 0,
+        "actual_integrations_after_fault": 0,
+        "complete_process_shutdown_and_lease_close": true
+      },
+      "role": "NEW_GQ_STOP_TECHNICAL_QUALIFICATION_NOT_TEACHER_OR_STUDENT",
+      "no_data_admission": true
+    }
+  ],
+  "fixed_order": [
+    "GQ-STOP-G40_STOP_LATCH-01",
+    "GQ-STOP-G60_STOP_LATCH-01"
+  ],
+  "stop_second_if_first_not_qualified": true,
+  "starts_max": 2,
+  "physics_ticks_max": 12408,
+  "new_model_calls": 0,
+  "new_optimizer_updates": 0,
+  "new_GPU_allocation": 0,
+  "physical_scope_granted": false,
+  "independent_site_lease_each": true,
+  "existing_registry_Journal_owner_required": true,
+  "no_second_scheduler": true,
+  "native_entry_CPU_dry_run_and_live_guards_required": true,
+  "proposed_sample_allocation_not_the_24_profile_panel": true,
+  "original24_profile_panel_still_unallocated": true,
+  "static_geometry_pass": true
+}
