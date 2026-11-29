@@ -5,7 +5,9 @@ from v91_runtime_audit import sha,write
 
 
 def load(root,role,panel,step):
-    if role=='CONTROL'and panel=='FIXED'and step==250:path=root/'F4_CONTROL_DIAG_STEP0250_03/ACTUAL.json'
+    current=root/f'F5_{role}_{panel}_STEP{step:04d}_01/ACTUAL.json'
+    if current.exists():path=current
+    elif role=='CONTROL'and panel=='FIXED'and step==250:path=root/'F4_CONTROL_DIAG_STEP0250_03/ACTUAL.json'
     elif role=='R4'and panel=='FIXED':path=root/'F3_DIAG_RESCORING_V2/ACTUAL.json'
     else:path=root/f'F5_{role}_{panel}_STEP{step:04d}_01/ACTUAL.json'
     value=json.loads(path.read_bytes());rows=value['models']['R4']['rows']if role=='R4'and panel=='FIXED'else value['rows']

@@ -11,12 +11,13 @@ import numpy as np
 from v91_runtime_audit import WORK,sha,write
 from v92_diag_eval import score,append,GPU,LOCK,PLAN
 
-def run(root):
+def run(root,panel='EXTRA'):
     from m38_gpu_preflight_v1 import bind_imports,check_gpu
     from scripts.pi0292.durable import OwnerLock
     import jax
     assert os.getuid()==2009 and os.environ['CUDA_VISIBLE_DEVICES']=='0'
-    authority=root/'F5_R4_EXTRA_AUTHORITY.json';allocation=json.loads(authority.read_bytes())
+    suffix='_SHARED_AUTHORITY.json'if os.environ.get('V92_SHARED_PROFILE')=='F5_60_CURRENT_MATCHED'else'_AUTHORITY.json'
+    authority=root/f'F5_R4_{panel}{suffix}';allocation=json.loads(authority.read_bytes())
     assert allocation['plan']=='89e03b01fc761acbb27999cf3aa83a591a1c7909' and allocation['requested_calls']==24 and allocation['prior_fixed_offline_actual']+24<=1800
     proof=WORK/'V7-POSTRESET-EXPERT-37-01/REGISTRY.json';assert sha(proof)=='5ad324eb7d8c9377ea3139d5bee8eaa8ed04a60fa98878e0630150aec6500d0a'
     original=json.loads(proof.read_bytes());specpath=Path(original['worker']['path']);assert sha(specpath)==original['worker']['sha256']
@@ -27,15 +28,19 @@ def run(root):
     from openpi_client.image_tools import resize_with_pad
     source=original['original_provider']['provider_source'];path=Path(source['path']);assert sha(path)==source['sha256']
     ms=importlib.util.spec_from_file_location('v92_protected_original_r4_provider',path);module=importlib.util.module_from_spec(ms);ms.loader.exec_module(module)
-    folder=root/'F5_EXTRA24_PACKETS';manifest=folder/'ACTOR_MANIFEST.json';actors=json.loads(manifest.read_bytes())['packets']
+    folder=root/('F5_EXTRA24_PACKETS'if panel=='EXTRA'else'F3_DIAG24_PACKETS');manifest=folder/'ACTOR_MANIFEST.json';actors=json.loads(manifest.read_bytes())['packets']
     contexts=json.loads((folder/'SCORING_CONTEXT.private.json').read_bytes());assert contexts['actor_manifest_sha256']==sha(manifest)
-    candidate=json.loads((root/'F5_CONTROL_EXTRA_STEP0250_01/ACTUAL.json').read_bytes());assert candidate['actual_model_calls']==24
-    prior={r['id']:r for r in candidate['rows']};out=root/'F5_R4_EXTRA_STEP0250_01';assert not out.exists()
+    candidate_path=root/f'F5_CONTROL_{panel}_STEP0250_01/ACTUAL.json'
+    candidate=json.loads(candidate_path.read_bytes());assert candidate['actual_model_calls']==24
+    prior={r['id']:r for r in candidate['rows']};out=root/f'F5_R4_{panel}_STEP0250_01';assert not out.exists()
     with closing(OwnerLock(LOCK)):
-        resources=check_gpu(GPU,25763516416,36*1024**3)
+        if os.environ.get('V92_SHARED_PROFILE')=='F5_60_CURRENT_MATCHED':
+            resources=check_gpu(GPU,20610813132,32*1024**3)
+            qualified=json.loads((root/'F5_R4_SHARED_RESOURCE_PROBE_01/ACTUAL.json').read_bytes());assert qualified['resource_pass']
+        else:resources=check_gpu(GPU,25763516416,36*1024**3)
         assert jax.default_backend()=='gpu'and len(jax.devices())==1;out.mkdir(mode=0o700)
         write(out/'INTENT.json',dict(plan=PLAN,scope='F5_R4_MATCHED_EXTRA24_TRAIN_ACTUAL_NOISE_TENSORS',max_new_calls=24,
-            actor_manifest_sha256=sha(manifest),candidate_actual_sha256=sha(root/'F5_CONTROL_EXTRA_STEP0250_01/ACTUAL.json'),
+            actor_manifest_sha256=sha(manifest),candidate_actual_sha256=sha(candidate_path),
             original_provider_source=source,authority_sha256=sha(authority),resources=resources,
             noise_mapping='R4_DIRECT_PRNG_KEY=2026111200+V92_LOGICAL_ID',not_changed_R4_sampler=True,optimizer_updates=0,physics_ticks=0))
         try:
@@ -76,4 +81,4 @@ def run(root):
             write(out/'FAILURE.json',dict(error_type=type(exc).__name__,error=str(exc),ledger=str(out/'MODEL_CALLS.jsonl'),do_not_repeat_unknown=True));raise
 
 if __name__=='__main__':
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('root',type=Path);run(**vars(p.parse_args()))
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('root',type=Path);p.add_argument('--panel',choices=('FIXED','EXTRA'),default='EXTRA');run(**vars(p.parse_args()))

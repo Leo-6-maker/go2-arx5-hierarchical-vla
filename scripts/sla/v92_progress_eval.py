@@ -25,9 +25,11 @@ def run(root,role,panel,step):
     from v92_provider import Provider
     assert os.getuid()==2009 and os.environ['CUDA_VISIBLE_DEVICES']=='0'
     assert role in('CONTROL','F5')and panel in('FIXED','EXTRA')and step in(100,250)
-    assert role!='CONTROL'or step==100 or panel=='EXTRA','Original fixed24Control250 is sealed; reuse, never rerun'
+    if role=='CONTROL'and step==250 and panel=='FIXED':
+        assert os.environ.get('V92_SHARED_PROFILE')=='F5_60_CURRENT_MATCHED','Historical baseline only remeasured for declared shared profile'
     folder=root/('F3_DIAG24_PACKETS'if panel=='FIXED'else'F5_EXTRA24_PACKETS')
-    authority=root/f'F5_{role}_{panel}_{step:04d}_AUTHORITY.json';a=json.loads(authority.read_bytes())
+    suffix='_SHARED_AUTHORITY.json'if os.environ.get('V92_SHARED_PROFILE')=='F5_60_CURRENT_MATCHED'else'_AUTHORITY.json'
+    authority=root/f'F5_{role}_{panel}_{step:04d}{suffix}';a=json.loads(authority.read_bytes())
     assert a['plan']=='89e03b01fc761acbb27999cf3aa83a591a1c7909'and a['maximum_new_calls']==24
     assert a['offline_attempts_before']+24<=1800
     checkpoint=root/(f'F5_TREATMENT_STEP{step:04d}_STAGING'if role=='F5'else('F5_CONTROL_STEP0100_STAGING'if step==100 else'F4_CONTROL_STEP0250_STAGING'))
@@ -37,7 +39,7 @@ def run(root,role,panel,step):
     assert contexts['actor_manifest_sha256']==sha(manifest)and len(actors)==len(contexts['rows'])==24
     out=root/f'F5_{role}_{panel}_STEP{step:04d}_01';assert not out.exists(),'Reconcile prior model START; no automatic retry'
     with closing(OwnerLock(LOCK)):
-        if os.environ.get('V92_SHARED_PROFILE')=='F5_60_Q1':
+        if os.environ.get('V92_SHARED_PROFILE')=='F5_60_CURRENT_MATCHED':
             from v92_shared_resource import check
             resources=check(root,GPU,Path(__import__('v92_provider').__file__))
         else:resources=check_gpu(GPU,25763516416,36*1024**3)
