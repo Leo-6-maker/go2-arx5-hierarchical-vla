@@ -16,14 +16,21 @@ PLAN='3af4c69f74f1e907bc520fc32655918d72cfdd48'
 RUNTIME=Path('/scratch/e1192548/Projects/GR00T-WBC/runs/WM02/sla-core-hopper-v1-custody-20261121-01/sla-core-hopper-v1-runtime-20261121-01/runtime.verified')
 TEMPLATE=Path('/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/v71-fe-night-repair.iy5odsq1/SEGMENT-5000/job.pbs')
 
-def submit(root,code_commit):
+def submit(root,code_commit,attempt='01'):
     assert len(code_commit)==40 and os.getuid()==22182 and os.environ['USER']=='e1192548'
-    capsule=root/'F1-QUALIFICATION-01';budget=3600
+    capsule=root/('F1-QUALIFICATION-'+attempt);budget=3600
+    code=root/('CODE'if attempt=='01'else'CODE_R2')
+    authority_path=root/('AUTHORITY.json'if attempt=='01'else'AUTHORITY_R2.json')
     with closing(OwnerLock(root/'SUBMIT.lock')):
         assert not capsule.exists(),'Existing qualification intent/capsule must be reconciled, no duplicate'
         jobs=subprocess.check_output([str(PBS/'qselect'),'-q','@hopper-m-02','-u','e1192548'],text=True,timeout=30).split()
         assert not jobs,'Healthy or unknown PBS job owner exists'
-        authority=json.loads((root/'AUTHORITY.json').read_bytes());assert authority['plan']==PLAN
+        authority=json.loads(authority_path.read_bytes());assert authority['plan']==PLAN
+        if attempt=='02':
+            prior=root/'F1-QUALIFICATION-01';first=json.loads((prior/'JOB.json').read_bytes());old=native(first['job'])
+            assert old['job_state']=='F'and old['Job_Owner'].split('@')[0]=='e1192548'
+            assert(prior/'FAILURE.json').exists()and not(prior/'OPTIMIZER_INVOCATIONS.jsonl').exists()
+            assert authority['inherited_reservation_upper_seconds']==572400+3600
         assert authority['new_engineering_actual']==0 and authority['engineering_A_remaining']==32
         assert authority['old_actual']==dict(formal=10100,engineering=26,student=46,recovery=17)
         assert authority['new_formal_actual']==0 and not authority['B_GPU_allowed']
@@ -42,14 +49,14 @@ def submit(root,code_commit):
             cold_restore_witness_counts_as_actual_update=True,logical_end_saved=2,reference_and_restored_next_logical_step=3,
             effective_batch=64,microbatch=8,trainable=['Expert','target_IO','VLM_LoRA'],frozen=['nonLoRA_VLM','SigLIP'],
             loss='FM_ONLY_32CH_VALID_TIME',schedule='100_WARMUP_2K_COSINE',state_dropout=.25,EMA=.999,
-            new_formal_initialization='FRESH_OFFICIAL_BASE_NEVER_ENGINEERING_STATE',authority_sha256=sha(root/'AUTHORITY.json'),
+            new_formal_initialization='FRESH_OFFICIAL_BASE_NEVER_ENGINEERING_STATE',authority_sha256=sha(authority_path),
             code_commit=code_commit,budget_seconds=budget,offline_deployment_generations_max=1,WBC_changes=0,physics_ticks=0)
         write_once(capsule/'BINDING.json',binding)
         # Reuse the exact known training runtime; prepend only the new task and
         # pinned upstream source. No old task's inputs, parent or optimizer load.
         oldline=next(l for l in TEMPLATE.read_text().splitlines()if l.startswith('export PYTHONPATH='));oldpath=shlex.split(oldline.split('=',1)[1])[0]
-        path=':'.join([str(root/'CODE'),str(root/'UPSTREAM/SLA/src'),str(root/'UPSTREAM/SLA/packages/openpi-client/src'),oldpath])
-        paths=[*sorted((root/'CODE').glob('*.py')),capsule/'BINDING.json',root/'AUTHORITY.json',root/'ASSET_SITE_READY.json',root/'F0/ACTUAL.json']
+        path=':'.join([str(code),str(root/'UPSTREAM/SLA/src'),str(root/'UPSTREAM/SLA/packages/openpi-client/src'),oldpath])
+        paths=[*sorted(code.glob('*.py')),capsule/'BINDING.json',authority_path,root/'ASSET_SITE_READY.json',root/'F0/ACTUAL.json']
         with(capsule/'INPUTS.sha256').open('x')as f:
             for p in paths:f.write(f'{sha(p)}  {p}\n')
         lines=['#!/bin/bash -l','#PBS -N slav92sftqual','#PBS -P CFP04-CF-007','#PBS -q auto',
@@ -59,7 +66,7 @@ def submit(root,code_commit):
             'export PYTHONNOUSERSITE=1 PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1',
             'export JAX_PLATFORMS=cuda XLA_PYTHON_CLIENT_PREALLOCATE=false PBS_SERVER=hopper-m-02',
             'export PYTHONPATH='+shlex.quote(path),'sha256sum --status -c INPUTS.sha256',
-            'exec '+shlex.join([str(RUNTIME/'interpreter/bin/python3.12'),'-Bu',str(root/'CODE/v92_fast_worker.py'),'qualify',str(root),str(capsule)])]
+            'exec '+shlex.join([str(RUNTIME/'interpreter/bin/python3.12'),'-Bu',str(code/'v92_fast_worker.py'),'qualify',str(root),str(capsule)])]
         script=capsule/'job.pbs';script.open('x').write('\n'.join(lines)+'\n');subprocess.run(['bash','-n',str(script)],check=True)
         intent=dict(plan=PLAN,run_id=capsule.name,expected_save_step=2,engineering_updates_max=4,formal_updates=0,
             prior_upper_gpu_s=authority['inherited_reservation_upper_seconds'],budget_seconds=budget,
@@ -72,4 +79,4 @@ def submit(root,code_commit):
         print(json.dumps(dict(job=job,state=current['job_state'],capsule=str(capsule))),flush=True)
 
 if __name__=='__main__':
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('root',type=Path);p.add_argument('code_commit');submit(**vars(p.parse_args()))
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('root',type=Path);p.add_argument('code_commit');p.add_argument('--attempt',choices=('01','02'),default='01');submit(**vars(p.parse_args()))

@@ -76,8 +76,8 @@ def init_official(params_root,identity):
             value=jnp.asarray(prior,dtype=template.dtype);origin='OFFICIAL_COMPATIBLE'
         elif'lora'in name.lower():
             suffix=name.lower().rsplit('/',1)[-1]
-            if suffix in('lora_b','b'):value=jnp.zeros_like(template)
-            elif suffix in('lora_a','a'):value=.01*jax.random.normal(jax.random.fold_in(jax.random.PRNGKey(SEED),i),template.shape,template.dtype)
+            if suffix in('lora_b','b')or suffix.endswith('_lora_b'):value=jnp.zeros_like(template)
+            elif suffix in('lora_a','a')or suffix.endswith('_lora_a'):value=.01*jax.random.normal(jax.random.fold_in(jax.random.PRNGKey(SEED),i),template.shape,template.dtype)
             else:raise ValueError('Unknown LoRA leaf '+name)
             origin='NEW_LORA_ONLY'
         else:raise ValueError('Missing/incompatible official backbone/Expert/IO '+name)

@@ -169,10 +169,36 @@ def run(root,capsule,mode):
             deployment_H40_shape=list(sample.shape),deployment_generations=1,FM_microbatch_forwards=32,
             engineering_state_not_formal_parent=True,WBC_changes=0,physics_ticks=0))
         print('V92_QUALIFICATION_PASS',flush=True)
-    else:raise ValueError('Formal dispatch requires separately bound registered segment; qualification cannot auto-start formal')
+    elif mode=='formal':
+        assert binding['phase']=='FORMAL'and binding['start_step']==0 and binding['end_step']==250
+        qualified=Path(binding['qualification_receipt']['path']);assert sha(qualified)==binding['qualification_receipt']['sha256']
+        q=json.loads(qualified.read_bytes());assert q['status']=='REAL_H200_FULL_SLA_BASE_TARGET_FM_GRADIENT_4OPT_COLD_RESTORE_NEXT_AND_H40_PASS'
+        write(capsule/'GPU_STARTED.json',dict(job=os.environ['PBS_JOBID'],pid=os.getpid(),devices=[str(x)for x in jax.devices()],binding_sha256=bsha,formal_updates=0))
+        proof=json.loads((root/'ASSET_SITE_READY.json').read_bytes())
+        identity=dict(repo='haofuly/SLA_base',revision='5bbdf3012ab643554aa2eb83ddeae9ace3dce476',verified_destination_root=proof['model_root'])
+        graph,params,frozen,ancestry=init_official(Path(proof['model_root'])/'params',identity)
+        write(capsule/'INITIALIZATION.json',ancestry);frozen_hash=digest_tree(frozen);opt=tx.init(params);ema=jax.tree.map(lambda x:x,params)
+        save(capsule/'STEP0000',graph,params,frozen,opt,ema,0,bsha)
+        started=time.monotonic()
+        for step in range(250):
+            # No command can extend the fixed segment. A future continuation
+            # is separately admitted after this endpoint and Core screening.
+            params,opt,ema,result=step_once(capsule,graph,params,frozen,opt,ema,tx,data,step,'FORMAL')
+            if step+1 in(100,250):
+                assert digest_tree(frozen)==frozen_hash
+                seal=save(capsule/f'STEP{step+1:04d}',graph,params,frozen,opt,ema,step+1,bsha)
+                write(capsule/f'STEP{step+1:04d}_SEALED.json',dict(step=step+1,checkpoint_sha256=seal,job=os.environ['PBS_JOBID'],
+                    actual_formal_updates=step+1,actual_FM_visits=64*(step+1),all_exposure_is_repeated1419_windows=True,
+                    actual_episode_count=20,frozen_parameters_unchanged=True,raw_and_EMA_complete=True,
+                    wall_seconds=time.monotonic()-started))
+                print('FORMAL_ENDPOINT_SEALED',step+1,seal,flush=True)
+        write(capsule/'TERMINAL.json',dict(status='FORMAL_SEGMENT250_COMPLETE_NOT_SCIENTIFIC_GATE',job=os.environ['PBS_JOBID'],formal_updates=250,
+            visits=16000,checkpoint_sha256=sha(capsule/'STEP0250/COMPLETE.json'),qualification_endpoint_not_used_as_parent=True,
+            real_parent='OFFICIAL_SLA_BASE_FRESH_ADAM',automatic_continuation=False,physics_ticks=0))
+    else:raise ValueError('Unknown bound phase')
 
 if __name__=='__main__':
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('mode',choices=('qualify','restore'));p.add_argument('root',type=Path);p.add_argument('capsule',type=Path);a=p.parse_args()
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('mode',choices=('qualify','restore','formal'));p.add_argument('root',type=Path);p.add_argument('capsule',type=Path);a=p.parse_args()
     try:run(a.root,a.capsule,a.mode)
     except Exception as e:
         if a.capsule.exists()and not(a.capsule/'FAILURE.json').exists():write(a.capsule/'FAILURE.json',dict(error_type=type(e).__name__,error=str(e),pid=os.getpid(),job=os.environ.get('PBS_JOBID'),do_not_retry_unknown=True,physics_ticks=0))
