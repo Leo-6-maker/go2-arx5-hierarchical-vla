@@ -1,5 +1,13 @@
 # V9.2 SLA-base first — actual execution
 
+## Actual first STOP card technical terminal — 2026-11-29 23:58 SGT
+
+User allocated the two GQ STOP cards; first actual G40 reached2503ticks then its first hold reference was rejected by the unchanged Python working-range gate. Literal.042/.044 exceeds canonical(.044-.002)/.044 by two ULP. Fault injection and task gripper motion were not reached. All owned processes exit0, leases CLOSED, outer/inner/driver counters agree2503. **1 new technical native start/2503ticks, no STOP PASS.** Per the fixed order G60 remains unstarted; no retry consumed its slot. Earlier parent-import bootstrap used0 starts/ticks and is preserved separately.
+
+Corrected all normal hold/waveform expressions use original contract constants; CPU checks all20 H40s and first seams and reproduces the rejected literal. Independent read-only instrumentation additionally caught a partial-left-control write on right-finger fault; the isolated R2 common repair validates both fingers before accepting a packet or writing controls. Sixteen fault/recovery cases, exact normal path and full guard-chain CPU checks pass. WBC/L1/safety bounds and G40 default unchanged. Actual post-initialization fault STOP remains unqualified.
+
+A concrete new technical successor scope (2starts/12408ticks, prior2503retained) is registered for explicit allocation; original failed card is not retried under leftover allowance. Latest review7257914304 read in full: F4 remains CLOSED_NEGATIVE, no500/newSFT/multisource; Governor CPU-only preparation is READY independently. Full capacity/Governor native and other faults have no new grant.
+
 ## GQ stop-latch CPU repair and contact setup feasibility — 2026-11-29 23:15 SGT
 
 Fresh PBS reconciliation shows no active Hopper optimizer; prior Core paired evaluator is terminal Exit0. Core GPU0/1 idle apart from display, about52GiB available host RAM and457.7GB HDD free. No new job, model call, update or native world was launched. F4 stays closed at250 per arm after its failed preregistered extension gate.

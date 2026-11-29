@@ -1,5 +1,15 @@
 # GQ actual progress; G40 unchanged and G60 not deployed
 
+## Update 2026-11-29 23:58 SGT: actual approved first card stopped technically; G60 unstarted
+
+The user explicitly allocated the two original STOP cards. Exact grant is GQ_STOP_USER_ALLOCATION_ACTUAL.json; it supersedes the old allocation=false snapshot only for those two cards. One earlier service bootstrap exited before any card/physics; its0-request negative and closed lease are retained. After correcting the parent Journal import and checking onceIO in CPU, the existing registered N1 launcher dispatched G40 only.
+
+The first actual card reached2503 ticks then failed its first warmup-H40 Python working-range check: literal.042/.044 is two ULP above original(.044-.002)/.044. It stopped before gripper task motion/fault injection, all owned children exit0, both leases CLOSED. Outer pre/post, original inner step tokens and actual driver journal all agree2503. This is **1 native start/2503ticks/0 fault injections, no STOP qualification**. As preregistered, G60 was never created or started; the old panel is closed without retry.
+
+The technical repair uses original WORKING_OPEN/MECHANICAL_TRAVEL constants, with no clipping or gate tolerance. CPU rehearsal checks the original rejection plus every20 normal fullH40 and first seam. The driver has also been strengthened only on fault paths: both fingers are prevalidated before new packet acceptance or either motor write; previous R1 could update left ctrl before discovering a right-speed fault. R2 passes16 fault/repaired-input tests, exact normal controls and complete-chain read-only observation with zero pre-step fault ctrl writes. Driver40/60 hashes7cdba042/14e56d44 and observer1c35390e are isolated, not new defaults.
+
+The concrete technical successor request is GQ_STOP_TECHNICAL_SUCCESSOR_REGISTRY.json: new IDs ending02, two starts/12408ticks, identical physical guards/waveform/fault timing and first-pass-before-second rule. Prior2503ticks remain. It is a request, not allocated by leftover engineering budget or unused old G60. No24-profile, additional fault panel or Governor-native permission. Governor CPU preparation proceeds separately under the latest review comment7257914304.
+
 ## Update 2026-11-29 23:15 SGT: separate stop-latch CPU repair and first native scope proposal
 
 The pinned native binary's explicit rclcpp::init option is3, verified as SignalHandlerOptions::None by compilation with its build include flags. The returning flag-setting SIGINT handler is statically bound; a live sigaction/native STOP pass is still not claimed.

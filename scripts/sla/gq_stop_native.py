@@ -29,6 +29,14 @@ def read_pin(value):
     assert sha(value['path'])==value['sha256'];return read(value['path'])
 
 
+def jaw_fraction_grid(first_index):
+    from scripts.pi0294.task_gripper_contract import WORKING_OPEN,MECHANICAL_TRAVEL,require_working_target
+    t=.05*(first_index+np.arange(40,dtype=np.float64))
+    fraction=(WORKING_OPEN-.020*np.minimum(t,.95))/MECHANICAL_TRAVEL
+    require_working_target(fraction)
+    return fraction
+
+
 def validate(spec):
     authority=read_pin(spec['gq_actual_authority'])
     assert authority['actual_grant']and authority['native_starts_max']==2 and authority['total_physics_cap']==12408
@@ -85,8 +93,9 @@ def execute_episode(adapter):
     from scripts.wm02.mobile_boundary_runner_v1 import arm,install,consume
     from scripts.pi0292.durable import write
     from go2arx5_vla.world_model.native_live_control_v3 import live_path
+    from scripts.pi0294.task_gripper_contract import WORKING_OPEN,MECHANICAL_TRAVEL
     adapter.prepare_dynamic();mount=arm(adapter);sample=adapter.measured_task_state()
-    hold=np.repeat(pose10(sample['tcp'],.042/.044)[None],40,axis=0)
+    hold=np.repeat(pose10(sample['tcp'],WORKING_OPEN/MECHANICAL_TRAVEL)[None],40,axis=0)
     base=np.repeat(mount[None],41,axis=0)
     for i in range(128):
         if i%7==0:install(adapter,hold,base)
@@ -95,7 +104,7 @@ def execute_episode(adapter):
     write(adapter.output/'GQ_LOADED_BEFORE_MOTION.private.json',mapped(adapter))
     initial=np.array(sample['finger_q'],dtype=float);assert initial.shape==(2,)
     for i in range(20):
-        action=hold.copy();t=.05*(i+np.arange(40));action[:,9]=(.042-.020*np.minimum(t,.95))/.044
+        action=hold.copy();action[:,9]=jaw_fraction_grid(i)
         if i%7==0:install(adapter,action,base)
         sample,_=consume(adapter,action,sequence=128+i)
     before=adapter.observe();assert before['step']==6203
