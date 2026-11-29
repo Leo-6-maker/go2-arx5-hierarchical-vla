@@ -1,3 +1,5 @@
+> **Current revision 2026-11-29: V9.2 supersedes this file for new dispatch.** [GOAL](SLA_V92_SLA_BASE_FIRST_POLICY_GOAL_20261129.md) · [PLAN](SLA_V92_SLA_BASE_FIRST_POLICY_PLAN_20261129.md) · [REGISTRY](SLA_V92_SLA_BASE_FIRST_POLICY_REGISTRY_20261129.json) · [RUNBOOK](SLA_V92_SLA_BASE_FIRST_POLICY_RUNBOOK_20261129.md) · [CODEX_START](SLA_V92_SLA_BASE_FIRST_POLICY_CODEX_START_20261129.md). SLA-base only, first usable high-level policy prioritized, pi0.5 deferred, no wait for full diagnostic matrix before offline training. Historic original pinned commits remain unchanged; below is preserved historical content, not current execution authorization.
+
 # V9.1 Goal — Task Mastery First & Multisource Generalization
 **当前执行入口（2026-11-29）。** 根据用户在 V9 发布后要求调整研究优先级：先分离移动底座/策略错配、控制执行和任务级反馈学习，再推进多源长训。[PLAN](SLA_V91_TASK_MASTERY_FIRST_PLAN_20261129.md) · [RUNBOOK](SLA_V91_TASK_MASTERY_FIRST_RUNBOOK_20261129.md) · [REGISTRY](SLA_V91_TASK_MASTERY_FIRST_REGISTRY_20261129.json) · [CODEX_START](SLA_V91_TASK_MASTERY_FIRST_CODEX_START_20261129.md)。原 V9 固定计划 `9df4a3a999890a02ae43fec7292b7f143c1500ef` 作为历史完整保留；所有新 dispatch 使用本版及实际资源授权。不能改写已发生训练或在途合同。
 
