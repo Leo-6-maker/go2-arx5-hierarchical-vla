@@ -1,0 +1,50 @@
+{
+  "status": "ACTUAL_POST5703_MAPPED_CONTROLLER_GUARDS_AND_SIGINT_HANDLER_BOUND_FOR_G40_R2_ONLY",
+  "actual_source_sha": "e7cca5dabe7c0954a97128d577e1cd47f67891db",
+  "actual_card": "GQ-STOP-G40_STOP_LATCH-02",
+  "actual_steps": 6203,
+  "controller_SHA256": "9e8ce46837d09bc39ae04d4b49f1ce4dd8c8c2d31bea39eac56c5806d108c1f3",
+  "actual_SIGINT_handler_after_initialization": {
+    "executable_SHA256": "39e5136603f51c092b2f3e595245468dbb0c12dbca79818b0df08da8dd4af7dd",
+    "symbol": "_Z13signalHandleri",
+    "ELF_offset": 983312,
+    "normal_path": "SETS_EXIT_FLAG_AND_RETURNS; NOT_DIRECT_PROCESS_EXIT",
+    "observed_times_s": [
+      11.406000000000478
+    ]
+  },
+  "actual_loaded_maps_receipt_SHA256": "ee6c034650f2e6cb952b273d064b0b0939c690f1bda152d22bbcaa7d7ded4fb1",
+  "actual_launch_commands_SHA256": "2fc0ec9bfcf6d137d190245e64c20e5d417f973b712497a34869185eaba8995b",
+  "actual_signal_events_SHA256": "d96fa0ef80bec181de5783f0d38415ec158bb5af87a08452626f34f25c6bef98",
+  "mapped_paths_not_independent_live_dlsym_next_measurement": true,
+  "full_selected_WBC_policy_reference": "STILL_NOT_EXPORTED",
+  "applies_only_to_this_R2_G40_case_not_historical_G40_or_G60": true,
+  "new_native_starts": 0,
+  "new_physics_ticks": 0,
+  "new_model_calls": 0,
+  "new_optimizer_updates": 0,
+  "configured_order_with_each_member_verified_in_actual_map": [
+    {
+      "role": "GQ_READ_ONLY_PREPOST",
+      "SHA256": "1c35390e86529fbd05a7e8ecfe33c34fbc2b229863f1811e63c14026e489bfb7"
+    },
+    {
+      "role": "ORIGINAL_TRACE",
+      "SHA256": "d4734afc5cb82faa9755b1c94222a1ccbace50d43eb6fafb2001779dd46a2f83"
+    },
+    {
+      "role": "ORIGINAL_MOBILE_GUARD",
+      "SHA256": "38635077b1322d08ba798a4197ebc01357e83225205400671ff651d0eb35abf2"
+    },
+    {
+      "role": "G40_R2_PREVALIDATE_AND_FAULT_LATCH",
+      "SHA256": "7cdba0422ec97cd4e73c57b5d8f31306dad3e709bd30634f453fe1aa950fd0e8"
+    },
+    {
+      "role": "ORIGINAL_OBSERVER",
+      "SHA256": "48b082c21dd61d91dc1ec5a2b18b91646c76a604b1287f77209b92cd67d693a5"
+    }
+  ],
+  "actual_bad_packet_consumed": false,
+  "actual_STOP_qualification": false
+}

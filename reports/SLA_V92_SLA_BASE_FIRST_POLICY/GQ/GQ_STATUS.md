@@ -2,6 +2,8 @@
 
 ## Update 2026-11-30 00:20 SGT: second G40 technical terminal at6203; full clock-entry CPU fix checked
 
+At00:23the closed case's actual post5703controller/driver/guard mappings and SIGINT handler are independently read back and hash-bound. Handler resolves to pinned native signalHandler at11.406s; no bad packet was consumed and no STOP pass follows. This specific G40R2runtime gap is closed, not the historical/G60or directselected-reference gaps. Next overlay must match the complete CPU-rehearsed advance-source hash exactly.
+
 Allocated successor G40 reached6203ticks and completed500ticks unloaded motion. Final left/right22.919/23.020mm, velocity-14.281/-14.327mm/s; actual normal motion criteria were met. The one-tick fault grant then hit the original complete25tick EEF freshness validator before ENTER. No driver fault entry occurred; old fault marker absent and clock history ends6203. All processes exit0/leases CLOSED, G60unstarted. Cumulative2GQ technical starts/8706ticks,0faultentries; noSTOPqualification or silent retry.
 
 New14-case CPU rehearsal executes the full real advance/freshness/once-ENTER chain on private fixtures. It proves original rejection, correct registered one-tick quota using the unchanged stricter25tick EEF freshness proof, unchanged normal25 behavior and all expiry/future/cap/packet/duplicate refusals. No TTL or physical-cap relaxation. New ending03two-card scope is explicitly proposed in GQ_STOP_FULL_ENTRY_SUCCESSOR_REGISTRY.json; not allocated or dispatched. F4closed and Governor CPU findings unchanged.

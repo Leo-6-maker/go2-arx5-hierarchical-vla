@@ -25,11 +25,11 @@ def edit(path,replacements):
 
 def stage(root,code_sha,payload):
     assert os.getuid()==2009 and len(code_sha)==40
-    auth=root/'GQ/GQ_STOP_SUCCESSOR_USER_ALLOCATION_ACTUAL.json';authority=read(auth)
-    assert authority['actual_grant']and authority['cards']==['GQ-STOP-G40_STOP_LATCH-02','GQ-STOP-G60_STOP_LATCH-02']
-    proposal=root/'GQ/GQ_STOP_TECHNICAL_SUCCESSOR_REGISTRY.json';successor=read(proposal)
+    auth=root/'GQ/GQ_STOP_FULL_ENTRY_USER_ALLOCATION_ACTUAL.json';authority=read(auth)
+    assert authority['actual_grant']and authority['cards']==['GQ-STOP-G40_STOP_LATCH-03','GQ-STOP-G60_STOP_LATCH-03']
+    proposal=root/'GQ/GQ_STOP_FULL_ENTRY_SUCCESSOR_REGISTRY.json';successor=read(proposal)
     assert sha(proposal)==authority['proposal_registry_SHA256']
-    assert successor['starts_requested']==2 and successor['total_requested_ticks']==12408
+    assert successor['starts_requested']==2 and successor['total_actual_tick_cap_requested']==12408
     original_registry=read(root/'GQ/STOP_CARD_PREPARATION_01/REGISTRY.json')
     assert original_registry['static_geometry_pass']
     registry=dict(original_registry,cards=[dict(a,id=b['id'])for a,b in zip(original_registry['cards'],successor['cards'],strict=True)])
@@ -39,12 +39,15 @@ def stage(root,code_sha,payload):
     predecessor=Path('/var/tmp/sla-interface-v1-e0.zR0vKd/v62-science-first-20261127-01/V92-DEV-TEACHER-NATIVE-02/cases/V92-DEV-F1-0-TEACHER/EXECUTION_SPEC.json')
     oldspec=read(predecessor)
     for name,digest in oldspec['frozen_files'].items():assert sha(name)==digest
-    previous=read(root/'GQ/GQ_STOP_NATIVE02_TERMINAL_ACTUAL.json')
-    assert previous['actual_native_starts']==1 and previous['actual_integrations']==2503 and previous['G60_unstarted']
-    assert read(root/'GQ_STOP_NATIVE_02/control/LEASE.json')['status']=='CLOSED'
+    previous=read(root/'GQ/GQ_STOP_NATIVE03_TERMINAL_ACTUAL.json')
+    assert previous['actual_native_starts']==1 and previous['actual_integrations']==6203 and previous['G60_unstarted']
+    assert previous['cumulative_GQ_actual_ticks']==8706
+    assert read(root/'GQ_STOP_NATIVE_03/control/LEASE.json')['status']=='CLOSED'
     waveform=read(root/'GQ/STOP_WAVEFORM_CPU_R2/ACTUAL.json')
     assert waveform['normal_hold_and_all20_H40_grids_admitted']and waveform['all_first_seams_checked']
-    output=root/'GQ/STOP_NATIVE_OVERLAY_03';assert not output.exists();output.mkdir(mode=0o700)
+    clock_proof=read(root/'GQ/FAULT_GRANT_FULL_ENTRY_CPU_01/ACTUAL.json')
+    assert clock_proof['new_registered_single_fault_grant_accepted_once']and clock_proof['unchanged_original_reference_check_proves_full25_ticks_not_one']
+    output=root/'GQ/STOP_NATIVE_OVERLAY_04';assert not output.exists();output.mkdir(mode=0o700)
     source=output/'source';shutil.copytree(oldsource,source,copy_function=copied,ignore=shutil.ignore_patterns('__pycache__','*.pyc'))
     for name in ('gq_stop_native.py','gq_step_trace.py'):
         target=source/'scripts/sla'/name
@@ -68,8 +71,9 @@ def stage(root,code_sha,payload):
         ("packet=self.observe();require_live_window(self.active_reference['source_mpc_s'],packet['time_s'],ticks-packet['step'])",
          "packet=self.observe();require_live_window(self.active_reference['source_mpc_s'],packet['time_s'],25 if gq_fault_grant else ticks-packet['step'])")])
     closure[str(target.relative_to(source))]=sha(target)
+    assert sha(target)==clock_proof['prepared_new_source_SHA256'],'RUNTIME_ADVANCE_CODE_MUST_MATCH_COMPLETE_CPU_REHEARSAL'
     source_members=output/'SOURCE_MEMBERS.json';write(source_members,closure)
-    runtime=root/'GQ_STOP_NATIVE_03';assert not runtime.exists()
+    runtime=root/'GQ_STOP_NATIVE_04';assert not runtime.exists()
     from go2arx5_vla.world_model.mfree_unattended_runtime_v1 import dirs
     dirs(runtime);(runtime/'templates').mkdir();(runtime/'cases').mkdir()
     driver_proof=root/'GQ/STOP_LATCH_PREPARATION_02/ACTUAL.json'
@@ -81,6 +85,8 @@ def stage(root,code_sha,payload):
         driver_revision_CPU=pin(driver_proof),observer_CPU=pin(observer_proof),
         engineering_revision='BOTH_FINGERS_PREVALIDATED_BEFORE_PACKET_OR_MOTOR_WRITE; READ_ONLY_STEP_OBSERVER',
         waveform_revision='ORIGINAL_CANONICAL_WORKING_OPEN_CONSTANT; OLD2503_NEGATIVE_RETAINED',
+        fault_clock_revision='ACTUAL_ONE_TICK_GRANT_WITH_UNCHANGED_FULL25_REFERENCE_FRESHNESS_CPU_PROOF',
+        full_actual_advance_CPU=pin(root/'GQ/FAULT_GRANT_FULL_ENTRY_CPU_01/ACTUAL.json'),
         unchanged_physical_starts2_ticks12408_and_fault_waveform=True,no_native_outcomes_seen=True))
     templates=[];epoch=time.time();deadline=min(1796445712,epoch+4260)
     for card in registry['cards']:
