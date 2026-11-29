@@ -1,5 +1,11 @@
 # V9.2 SLA-base first — actual execution
 
+## First actual F5 matched100 fixed24 is negative; full registered panel continues
+
+Current shared-profile same24actor/noise comparison: Control100jointlegal14/24, F5_1000/24; CLOSE P10endpointMAE12.7519->17.8258mm (39.79percentworse), correctclosingdirection4/6->3/6. This is an offlineTRAINmechanism panel, **not24native failures**. Separate original nonjawchecks pass21/24Control vs3/24F5; jaw40check16/24vs2/24. F5has21linearacceleration,7linearvelocity,7angularacceleration and2angularvelocity illegalwindows; simplegripperGovernor cannot remove those nonjaw defects. This crosses preregistered necessary gates negatively without relying on oldcachedbaseline or tinycoldvariance.
+
+Keep the independent250andextra24/R4panels running to completion under their fixedscope; no newoptimizer/native/data launched. Noformal500ornewlosscoefficientselection. Actual completed48panelcalls gives snapshotoffline236attempts/235complete; later in-flightSTARTs are reconciled separately. See F5_FIRST_MATCHED100_FIXED24_NEGATIVE_ACTUAL.json and fullrawmetricreceipts. No usableF5candidate/nativeadmission is claimed.
+
 ## Current shared-profile Control100 first24 complete; F5pending
 
 The running matched panel actually completed its first24Control100 generations, allactualSTART/COMPLETE, same locked actors/noise and original rawG40 gates. Jointlegal14/24, CLOSE endpointMAE12.7518786mm; same-step relative25percent gate is9.5639089mm by the preregistered formula, originalControl250absolute4.467296mm promotion benchmark unchanged. This is the100-stepControl, not the250-step17/24result and not F5 improvement. Offline snapshot212attempts/211complete; no newoptimizer orphysics. F5fixed100 is next/actuallystarted loading under the same owner.
