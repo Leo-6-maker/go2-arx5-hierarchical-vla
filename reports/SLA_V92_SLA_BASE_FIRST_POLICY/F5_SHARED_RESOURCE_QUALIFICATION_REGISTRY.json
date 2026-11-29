@@ -1,0 +1,34 @@
+{
+  "status": "SEPARATE_SHARED_INFERENCE_RESOURCE_QUALIFICATION_REGISTERED_BEFORE_OUTPUT",
+  "explicit_user_authorization": "GPU\u5141\u8bb8\u5171\u4eab\u4f7f\u7528",
+  "model_calls_max": 1,
+  "actual_known_actor": "OLD_CONTROL250_DIAG06_SAME_NOISE",
+  "engineering_optimizer_updates": 0,
+  "physics_ticks": 0,
+  "changed_only_resource_profile": {
+    "pool_fraction": 0.6,
+    "preallocate": false,
+    "allocator_admission_bytes": 20610813132,
+    "host_admission_bytes": 34359738368,
+    "process_cgroup_MemoryMax_bytes": 25769803776,
+    "RuntimeMaxSec": 1800
+  },
+  "acceptance": {
+    "known_TCP_max_m": 0.0001,
+    "known_SO3_max_deg": 0.1,
+    "known_jaw_max_m": 5e-05,
+    "process_RSS_peak_bytes_below": 21474836480,
+    "device_peak_bytes_below": 20610813132
+  },
+  "original_dot75_and36GiB_baseline_not_erased": true,
+  "original_gate_refusal_preserved": true,
+  "ordinary_provider_infer_precision_codec_noise_and_safety_unchanged": true,
+  "other_user_tasks_untouched": true,
+  "rationale": "Existing sequential mmapH2D reader avoids duplicate host arrays; bounded per-user cgroup limits actual memory, no global/system memory policy change; measure live peak before admitting shared panel.",
+  "if_negative": "Retain model START/negative; no automatic result retry or process interruption",
+  "prior_offline_attempts": 184,
+  "prior_offline_confirmed": 183,
+  "offline_cap": 1800,
+  "source_SHA256": "2b6246baa328c5f4cb127683a2bc9badd09c7f93b01273801b2711cf91e8b525",
+  "time_sgt": "2026-11-30T01:57:59.642316+08:00"
+}
