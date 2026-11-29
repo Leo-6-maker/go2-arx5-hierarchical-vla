@@ -1,0 +1,144 @@
+{
+  "status": "TEACHER_DEV_PANEL_IN_PROGRESS_COMPLETE_OUTCOMES_NOT_STUDENT_RESULTS",
+  "time_sgt": "2026-11-29T17:21:42.322110+08:00",
+  "plan": "3af4c69f74f1e907bc520fc32655918d72cfdd48",
+  "service": "wm02-V92-DEV-TEACHER-NATIVE-02.service",
+  "actual_unit": {
+    "MainPID": "2658915",
+    "ExecMainStatus": "0",
+    "ActiveState": "active"
+  },
+  "actual_started_cards": [
+    "V92-DEV-F1-2-TEACHER",
+    "V92-DEV-F1-1-TEACHER",
+    "V92-DEV-F1-0-TEACHER"
+  ],
+  "actual_started_count": 3,
+  "closed": [
+    {
+      "case": "V92-DEV-F1-0-TEACHER",
+      "split": "QUAL",
+      "requests": 1,
+      "ticks": 24703,
+      "score": {
+        "schema": "SLA_V6_MULTITASK_NATIVE_SCORE",
+        "instruction": "HOLD-blue",
+        "task_success": true,
+        "native_step": 24703,
+        "base_directional_motion_m": 0.10276339182376759,
+        "lift_m": 0.024872876608344363,
+        "inside_selected_region": null,
+        "target_grasp": true,
+        "wrong_object_grasp_ever": false,
+        "wrong_object_contact_ever": false,
+        "released": false,
+        "gripper_open_fraction": 0.43078471898547366,
+        "TCP_retreat_m": 0.01921940551300247,
+        "stable_release_condition": false,
+        "states": 19001,
+        "missing_native_intervals": 0,
+        "unsafe_states": 0,
+        "ever_target_grasp": true,
+        "ever_target_lift20mm": true,
+        "maximum_lift_m": 0.024872876608344363,
+        "longest_grasp_lift_hold_s": 1.1500000000014055,
+        "longest_stable_released_retreat_s": 0.0,
+        "events": {
+          "base80mm": {
+            "native_step": 11127,
+            "native_time_s": 22.253999999998545
+          },
+          "target_grasp": {
+            "native_step": 21767,
+            "native_time_s": 43.53400000000724
+          },
+          "target_lift20mm": {
+            "native_step": 24128,
+            "native_time_s": 48.25600000001301
+          }
+        },
+        "task_privileged_truth_in_student_input": false,
+        "clock": "ACTUAL_2MS_NATIVE_STREAM"
+      },
+      "task_and_mobile_success": true,
+      "technical_failure": false,
+      "hard_STOP": false,
+      "source_RESULT_sha256": "cefd497db53639dff12bee3d2023e72bfaddddaa9e35acd0b9c905498f768162",
+      "source_spec_sha256": "ff11526e8e4a15285b61f271c9c45d85be56ce5d4e3553cb0b3d564d09cf6000",
+      "shutdown_clean": true,
+      "training_admitted": false
+    },
+    {
+      "case": "V92-DEV-F1-1-TEACHER",
+      "split": "QUAL",
+      "requests": 1,
+      "ticks": 23703,
+      "score": {
+        "schema": "SLA_V6_MULTITASK_NATIVE_SCORE",
+        "instruction": "HOLD-blue",
+        "task_success": true,
+        "native_step": 23703,
+        "base_directional_motion_m": 0.10650343698794328,
+        "lift_m": 0.02511102237351459,
+        "inside_selected_region": null,
+        "target_grasp": true,
+        "wrong_object_grasp_ever": false,
+        "wrong_object_contact_ever": false,
+        "released": false,
+        "gripper_open_fraction": 0.4335255579086004,
+        "TCP_retreat_m": 0.02022557141515979,
+        "stable_release_condition": false,
+        "states": 18001,
+        "missing_native_intervals": 0,
+        "unsafe_states": 0,
+        "ever_target_grasp": true,
+        "ever_target_lift20mm": true,
+        "maximum_lift_m": 0.02511102237351459,
+        "longest_grasp_lift_hold_s": 1.094000000001337,
+        "longest_stable_released_retreat_s": 0.0,
+        "events": {
+          "base80mm": {
+            "native_step": 10959,
+            "native_time_s": 21.91799999999873
+          },
+          "target_grasp": {
+            "native_step": 20774,
+            "native_time_s": 41.54800000000481
+          },
+          "target_lift20mm": {
+            "native_step": 23156,
+            "native_time_s": 46.312000000010634
+          }
+        },
+        "task_privileged_truth_in_student_input": false,
+        "clock": "ACTUAL_2MS_NATIVE_STREAM"
+      },
+      "task_and_mobile_success": true,
+      "technical_failure": false,
+      "hard_STOP": false,
+      "source_RESULT_sha256": "1a171435e4a95d729347298c48254046ed61505dabf6c61435e9f7de6fa46cab",
+      "source_spec_sha256": "5e345bd549b2255ec016a7ad8228eae090aa2ca161bdb2cea705091ea633ba57",
+      "shutdown_clean": true,
+      "training_admitted": false
+    }
+  ],
+  "pending": "V92-DEV-F1-2-TEACHER",
+  "closed_ticks": 48406,
+  "fixed_order": [
+    "V92-DEV-F1-0-TEACHER",
+    "V92-DEV-F1-1-TEACHER",
+    "V92-DEV-F1-2-TEACHER",
+    "V92-DEV-F2-0-TEACHER",
+    "V92-DEV-F2-1-TEACHER",
+    "V92-DEV-F2-2-TEACHER"
+  ],
+  "per_card_tick_cap": 35703,
+  "per_card_query_cap": 120,
+  "outer_previous_50703_not_executed_HOLD_contract": true,
+  "identical_limits_for_future_paired_actors": true,
+  "new_TRAIN": 0,
+  "student_attempts": 0,
+  "model_calls": 0,
+  "optimizer_updates": 0,
+  "source_commit": "9a170112c08f0b706b4a23777c9a59443d8635fb"
+}

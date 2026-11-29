@@ -1,0 +1,98 @@
+{
+  "schema": "V92_F_PERF_PREDECLARED_ENGINEERING_V1",
+  "status": "PREPARATION_ONLY_WAIT_EXISTING250_F_EXIT0_NO_CONCURRENT_OWNER",
+  "plan": "3af4c69f74f1e907bc520fc32655918d72cfdd48",
+  "user_instruction": "https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/pull/531#issuecomment-7253650992",
+  "time_sgt": "2026-11-29T17:26:34.849854+08:00",
+  "source_job": "740019.hopper-m-02",
+  "must_preserve_active_source": "449d048113f6294a4fd43f07337c0d051e6ac51e",
+  "engineering_A_total": 32,
+  "engineering_A_actual": 4,
+  "engineering_A_remaining_before": 28,
+  "performance_engineering_updates_max": 8,
+  "proposed_actual_update_calls": 6,
+  "performance_H200_reservation_max_s": 3600,
+  "H200_A_total_h": 20,
+  "A_reservations_before_h": 5,
+  "formal_and_engineering_parent": "EXACT_SEALED_FORMAL250_FOR_PERF_ONLY; QUALIFICATION_STATE_NOT_FORMAL_PARENT",
+  "candidates": [
+    {
+      "micro": 8,
+      "parts": 8,
+      "real_batch": 64,
+      "compiled_gradient_only_measured_batches": 3
+    },
+    {
+      "micro": 16,
+      "parts": 4,
+      "real_batch": 64,
+      "compiled_gradient_only_measured_batches": 3
+    },
+    {
+      "micro": 32,
+      "parts": 2,
+      "real_batch": 64,
+      "compiled_gradient_only_measured_batches": 3
+    },
+    {
+      "micro": 64,
+      "parts": 1,
+      "real_batch": 64,
+      "compiled_gradient_only_measured_batches": 3
+    }
+  ],
+  "invariants": [
+    "SAME64_BANK_ROWS",
+    "SAME_SLOT_RNG_AUGMENT_DROPOUT_NOISE_TAU",
+    "FULL32_VALID_TIME_FM",
+    "SAME_ALL_ACTIVE_EXPERT_IO_LORA",
+    "FROZEN_NONLORA_VLM_SIGLIP_BYTE_IDENTITY",
+    "ONE_GLOBAL_CLIP1",
+    "SAME_ADAMW_EMA_LR2K_AND_CURSOR",
+    "NO_VLM_PREFIX_CACHE",
+    "ORIGINAL_WBC_L1_H40_P10_SAFETY"
+  ],
+  "memory": {
+    "required_physical_headroom_fraction": 0.15,
+    "preallocation_fraction": 0.85,
+    "physical_MIG_identity_required": true,
+    "dtype_change_allowed": false
+  },
+  "numerical": {
+    "same_input_keys_rows_mask_exact": true,
+    "all_gradients_updates_states_finite_required": true,
+    "all3groups_nonzero": true,
+    "floating_reduction_rel_L2_and_cosine": "DIAGNOSTIC_NOT_BITWISE_BLOCKER",
+    "loss_relative_difference_review_at": 0.01,
+    "gradient_relative_L2_review_at": 0.05,
+    "gradient_direction_cosine_review_below": 0.99,
+    "review_is_not_automatic_permission_to_change_physical_gate": true,
+    "same_configuration_cold_restore_next_required": true,
+    "original_H40_G7_thresholds_unchanged": true
+  },
+  "actual_update_design": [
+    "MATCHED_BASELINE8_FROM250_ON_STEP250",
+    "MATCHED_FAST_FROM_SAME250_ON_SAME_STEP250",
+    "FAST_FROM250_STEP250_AND251_THEN_SAVE252",
+    "FAST_REFERENCE_STEP252",
+    "FRESH_PROCESS_RESTORE252_REPEAT_STEP252"
+  ],
+  "performance": {
+    "warmup_and_compile_separate": true,
+    "p50_p95_samples_per_s_required": true,
+    "actual_peak_HBM_required": true,
+    "grad_only_not_training": true,
+    "profiling_events": "READ_PREPROCESS_H2D_GRAD_CLIP_ADAM_EMA_D2H_LOG_CHECKPOINT",
+    "speedup_target": 1.5,
+    "speedup_not_yet_measured": true
+  },
+  "F_PERF0_live_telemetry": {
+    "own_job_owner_node_verified": true,
+    "PBS_node": "H200;8GPU;5 assigned at snapshot",
+    "actual_GPU_util_HBM_SM_tensor": "UNAVAILABLE; EXISTING_JOB_HAS_NO_TELEMETRY; ALLOCATED_NODE_SSH_EXIT_SIGNAL255",
+    "no_gpu_busy_claim_from_PBS_host_memory": true,
+    "attempted_remote_read_had_no_model_or_training_mutation": true,
+    "future_isolated_PBS_must_collect_telemetry_inside_allocation": true
+  },
+  "continuation": "ONLY_ACTUAL250_SCIENCE_GATE_PASS_AND_FULL_PERF_QUALIFICATION_PLUS_REMAINING_AUTHORITY; NO_BLIND_F_PERF3"
+}
