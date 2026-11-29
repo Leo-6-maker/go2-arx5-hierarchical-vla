@@ -1,0 +1,152 @@
+{
+  "status": "F0_REAL1419_TARGET_BATCH_2K_BANK_AND_SPLITS_SEALED_FOR_GPU_QUALIFICATION",
+  "plan": "3af4c69f74f1e907bc520fc32655918d72cfdd48",
+  "code_sha256": "f6373626ae77bcfc3546d41bef3cefa74f043159823366ebe1dd570839aac2f5",
+  "teacher20_actual_success": true,
+  "original_direction_requirement_m": 0.08,
+  "examples": 1419,
+  "episodes": 20,
+  "support_points": 55560,
+  "new_subset_read_only": true,
+  "old_all8245_read_repeated": false,
+  "phase_counts": {
+    "PREGRASP": 628,
+    "DESCEND": 511,
+    "CLOSE": 60,
+    "LIFT": 180,
+    "HOLD": 40
+  },
+  "bank_sha256": "31af6299fb2109dc8441de94d4b57e5cd473d6733b5682fa0c54d5422d86bbde",
+  "bank_steps": 2000,
+  "batch": 64,
+  "per_step_group_counts": {
+    "APPROACH_DESCEND": 16,
+    "CLOSE": 16,
+    "LIFT": 16,
+    "HOLD": 16
+  },
+  "per_step_family_counts": {
+    "F1": 32,
+    "F2": 32
+  },
+  "intended_total_first1000_visits": 64000,
+  "independent_episodes_not_visits": true,
+  "rng_streams": [
+    "augmentation",
+    "state_dropout",
+    "FM_noise",
+    "FM_tau",
+    "reserved_diagnostic"
+  ],
+  "manifest_files": [
+    {
+      "file": "BANK2000.npy",
+      "sha256": "31af6299fb2109dc8441de94d4b57e5cd473d6733b5682fa0c54d5422d86bbde",
+      "bytes": 512128
+    },
+    {
+      "file": "DATA_IDENTITY.json",
+      "sha256": "668f6c14a13f5cbe09538595fc279610d56f328f23ef7fd3af4827edc860e02d",
+      "bytes": 810
+    },
+    {
+      "file": "DIAG24.json",
+      "sha256": "a3289d8bcaedee9f43359b351ca25427015205d303b56ee2c5a7a449f981fcbb",
+      "bytes": 10195
+    },
+    {
+      "file": "EVALUATION_ROSTER.json",
+      "sha256": "83d7a7efa6e07fd2307091a62cbb7f8e9c9ca725b386f42835e3156701fb50d4",
+      "bytes": 16194
+    },
+    {
+      "file": "IMAGES.json",
+      "sha256": "5f600a686ade606b4f39deb12f54f2000016615bcf5da6ef3c7b7df79673cd0c",
+      "bytes": 505
+    },
+    {
+      "file": "RNG_KEYS2000.npy",
+      "sha256": "47061127b0ab9edae10c80202069a74a7f9a15c079d401565e16af7c39d53e6d",
+      "bytes": 5120128
+    },
+    {
+      "file": "ROWS.jsonl",
+      "sha256": "b12d08920320283f1d39015a83321caf9d175d4fc8439f1577b0ed40c3c1dc9e",
+      "bytes": 497392
+    },
+    {
+      "file": "STATISTICS.json",
+      "sha256": "517edb65b91f73298b07df351ab809a679ffab378579a06dd374f914d6580505",
+      "bytes": 2182
+    },
+    {
+      "file": "TEACHER_FEASIBILITY.json",
+      "sha256": "335d0f413e14fa902f02bc7723173be7b6f04a07227aa591044e2b0230831975",
+      "bytes": 13818
+    },
+    {
+      "file": "actions.npy",
+      "sha256": "259674335457784bb76892453c94835828e5200de1cc29b31e0da6ea8d3cbec5",
+      "bytes": 7265408
+    },
+    {
+      "file": "base_0_rgb.npy",
+      "sha256": "9b2a842efa8c7a43a080c86a36c4f00f2056d13a82a509a5124ecee442d4379d",
+      "bytes": 213599360
+    },
+    {
+      "file": "base_0_rgb_padding.npy",
+      "sha256": "6c1b01ec6d23a6e787b81bd3db5f466559a770624e8618c5af5b40afff63d9e3",
+      "bytes": 71199872
+    },
+    {
+      "file": "left_wrist_0_rgb.npy",
+      "sha256": "c471ff465af00803fbb7969205bfa21de7e815e3e30509336f70e2648e926fcd",
+      "bytes": 213599360
+    },
+    {
+      "file": "left_wrist_0_rgb_padding.npy",
+      "sha256": "6c1b01ec6d23a6e787b81bd3db5f466559a770624e8618c5af5b40afff63d9e3",
+      "bytes": 71199872
+    },
+    {
+      "file": "original_rows.npy",
+      "sha256": "dcfff96290ba2fb2b2fd48274a723586576a1329a634cbfc2e103ddf2f3ea094",
+      "bytes": 11480
+    },
+    {
+      "file": "state.npy",
+      "sha256": "d055b09e9ef0597c6f3a50d3d331bbee2d840b2dc628905394b9e526ae66a452",
+      "bytes": 181760
+    },
+    {
+      "file": "support.npy",
+      "sha256": "eeafedc946d1fd44d2d9d95dc3052de8ee9aec2a264d59c347b9f8d12f2929fc",
+      "bytes": 56888
+    },
+    {
+      "file": "token_masks.npy",
+      "sha256": "a85207821f0d44ffd8dc7850881377934ecd99e339e71cb0c973d469134c71e8",
+      "bytes": 567728
+    },
+    {
+      "file": "tokenizer.model",
+      "sha256": "8986bb4f423f07f8c7f70d0dbe3526fb2316056c17bae71b1ea975e77a168fc6",
+      "bytes": 4264023
+    },
+    {
+      "file": "tokens.npy",
+      "sha256": "e249cc02be69c22a6ce3ec8cc441e0152485d024e654305591e424afa57e67ee",
+      "bytes": 2270528
+    }
+  ],
+  "upstream_source_tar": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/F0/SLA_UPSTREAM_SOURCE.tar",
+    "sha256": "cddfb062eb6fc3dcc510d0c215b59f8e6e77b01870ab1355913d0dcc1410c573",
+    "bytes": 2396160
+  },
+  "optimizer_updates": 0,
+  "neural_model_calls": 0,
+  "physics_ticks": 0,
+  "wall_seconds": 24.221623190678656
+}
