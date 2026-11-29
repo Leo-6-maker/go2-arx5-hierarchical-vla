@@ -93,6 +93,8 @@ def run(root,out,mode):
         data,inputs,reads=fresh_inputs(root);write(out/'REAL_BATCHES.json',dict(rows=reads,steps=[250,251,252],new_sampler=False))
         # Read original same-shape micro8 gradients: no optimizer calls here.
         lossfn=loss_and_grad(graph);baseline=[];times=[]
+        compile_started=time.monotonic();warm_values=jax.tree.map(lambda x:x[:8],inputs[0])
+        warm=lossfn(active,frozen,*warm_values);jax.block_until_ready(warm);original_compile_warm_s=time.monotonic()-compile_started;del warm,warm_values
         for values in inputs:
             clock=time.monotonic();pieces=[];losses=[]
             for begin in range(0,64,8):
@@ -101,7 +103,8 @@ def run(root,out,mode):
             gradient=aggregate(pieces);jax.block_until_ready(gradient);times.append(time.monotonic()-clock)
             baseline.append((jax.tree.map(lambda x:np.asarray(x),gradient),float(np.mean(losses))))
             del pieces,gradient
-        write(out/'ORIGINAL8_GRAD_ONLY.json',dict(times=times,first_includes_compile=True,actual_optimizer_updates=0))
+        write(out/'ORIGINAL8_GRAD_ONLY.json',dict(times=times,compile_and_warmup_seconds=original_compile_warm_s,
+            first_includes_compile=False,preprocessing_excluded_from_grad_only_comparison=True,actual_optimizer_updates=0))
         results=[]
         # Memory analysis is advisory; stop a configuration before execution if
         # its compiler bound plus live state would exceed85% physical HBM.
@@ -132,6 +135,22 @@ def run(root,out,mode):
                 HLO_BF16_mentions=hlo.count('bf16'),HLO_FP32_mentions=hlo.count('f32'),HLO_dot_mentions=hlo.count('dot'),
                 HLO_counts_not_tensor_core_efficiency_measure=True))
             write(out/f'MICRO{micro}_ACTUAL.json',results[-1]);print('PERF_GRAD_ONLY',micro,timings,flush=True)
+            if micro==32:
+                # One extra grad-only profile, excluded from steady timings
+                # and from optimizer-call accounting. CUPTI may be unavailable.
+                trace_started=False
+                try:
+                    jax.profiler.start_trace(str(out/'JAX_TRACE_MICRO32'));trace_started=True
+                    with jax.profiler.StepTraceAnnotation('F_PERF_REAL_GRAD_ONLY',step_num=250):
+                        profiled=compiled(active,frozen,inputs[0]);jax.block_until_ready(profiled);del profiled
+                    jax.profiler.stop_trace();trace_started=False
+                    write(out/'OPERATOR_PROFILE.json',dict(status='JAX_TRACE_CAPTURED_REQUIRES_KERNEL_TIMELINE_ANALYSIS',
+                        additional_grad_only_calls=1,additional_optimizer_updates=0,trace_files=[str(p.relative_to(out))for p in(out/'JAX_TRACE_MICRO32').rglob('*')if p.is_file()]))
+                except Exception as exc:
+                    if trace_started:
+                        try:jax.profiler.stop_trace()
+                        except Exception:pass
+                    write(out/'OPERATOR_PROFILE.json',dict(status='GPU_TRACE_UNAVAILABLE',error=str(exc),optimizer_updates=0))
         write(out/'GRAD_BENCHMARK.json',dict(results=results,actual_optimizer_updates=0,grad_only_is_not_training=True))
         eligible=[r for r in results if r['status']=='REAL_GRAD_ONLY3_COMPLETE'and all(c['cosine']>.99 and c['relative_L2']<.05 for c in r['comparisons'])]
         assert eligible,'No reliable matching numerical direction; retain original8'
