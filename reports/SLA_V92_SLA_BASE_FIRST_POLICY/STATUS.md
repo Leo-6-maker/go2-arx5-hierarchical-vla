@@ -1,5 +1,13 @@
 # V9.2 SLA-base first — actual execution
 
+## Actual matched250: closure improves86.36percent; execution/retention still fails
+
+Samecurrentprofile24actors/actualnoisetensors: Control250 CLOSE P10endpointMAE5.97518mm versus F5_2500.814841mm (86.36percentreduction), closingdirection5/6->6/6. DIAG06F5error1.479mm andDIAG11.424mm, with correctclosure. This is real offlineTRAINmechanism improvement, not grasp success. Original rawG40 jointlegal17/24->2/24, nonjaw24/24->6/24, jaw17/24->11/24, HOLD6/6->0/6. F5has18linearacceleration illegalwindows, one additionallylinearvelocity/angularacceleration. JawGovernor alone cannot repair this. No nativeadmission orautomatictrainingextension.
+
+Trainingcurve audit shows combinedgrad norm max7709.16 atthirdformalupdate and183/250clipped, despite initialcalibrationratio.1035. Last25FMmean.036018vsControl.007980 whileprogressHuber drops3.33->.1899. Localprogresswaslearned with substantialretentioncost; actualaux/FMposttraining gradients are not inferred from loss magnitudes. A finite necessaryread-only H200 diagnostic **741075.hopper-m-02 was acceptedR**, up to30model forward/backwardcalls, **zerooptimizerapplies**, fixedinitialcalibrationbanks382/527 onControl250/F5_100/F5_250. No newscientifictraining orfailedlineagecontinuation; existingPBSowner/admission/Journal andactualtime/project/offlinecapschecked. Core completes remaining R4/extra24conditions concurrently.
+
+Firstfourfixedpanels completed96calls; snapshotoffline284attempts/283complete, subsequentregisteredcallsinflight. Actual all250F5/Control FMrows,slotkeys,FMnoise,tau,dropout identitiesmatch; dataexposureconfound not supported by recordedinputs. Fullpairedextra/R4decision pending; currentnecessaryretentiongate already negative. See F5_FIRST_MATCHED250_FIXED24_ACTUAL.json and F5_POSTTRAIN_GRADIENT_PBS_ACCEPTED_ACTUAL.json.
+
 ## First actual F5 matched100 fixed24 is negative; full registered panel continues
 
 Current shared-profile same24actor/noise comparison: Control100jointlegal14/24, F5_1000/24; CLOSE P10endpointMAE12.7519->17.8258mm (39.79percentworse), correctclosingdirection4/6->3/6. This is an offlineTRAINmechanism panel, **not24native failures**. Separate original nonjawchecks pass21/24Control vs3/24F5; jaw40check16/24vs2/24. F5has21linearacceleration,7linearvelocity,7angularacceleration and2angularvelocity illegalwindows; simplegripperGovernor cannot remove those nonjaw defects. This crosses preregistered necessary gates negatively without relying on oldcachedbaseline or tinycoldvariance.
