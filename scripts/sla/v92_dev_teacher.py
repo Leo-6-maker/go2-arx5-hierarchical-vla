@@ -52,7 +52,7 @@ def edit(path,edits):
     compile(text,str(path),'exec');path.unlink();path.write_text(text)
 
 def stage(root,code_commit,attempt='01'):
-    assert attempt in('01','R3','R4')
+    assert attempt in('01','R3','R4','R5')
     assert os.getuid()==2009 and len(code_commit)==40 and time.time()+2160<DEADLINE
     prior=WORK/'MOBILE-TRAIN-OVERLAY-01';config=json.loads((prior/'CONFIG.json').read_bytes())
     assert config['source_sha']=='fd3bff356da39ab2e617527869031c8057d04119'
@@ -89,6 +89,9 @@ def stage(root,code_commit,attempt='01'):
         ("AUTHORITY = 'CURRENT_USER_SLA_CORE_HOPPER_PARALLEL_V1'","AUTHORITY = 'EXPLICIT_V92_PRIOR_TEACHER20_ALLOCATION_DEV6_ONLY'"),
         ('(2, 71406) if binding else','(6, 214218) if binding else')])
     edit(scripts/'core_hopper_register.py',[("limit=min(end,time.time()+4500)","limit=min(end,time.time()+6*2160+600)")])
+    bootstrap=source/'scripts/wm02/v6_bootstrap.py'
+    edit(bootstrap,[("    core_hopper_expert = (spec['plan_commit'] == '171b5bedb290258954aac140157743e92e3b152e'",
+        f"    core_hopper_expert = (spec['plan_commit'] in ('171b5bedb290258954aac140157743e92e3b152e',{PLAN!r})")])
     # Preserve every STOP/failed condition in the record, close this finite
     # qualification panel before launching another scene after a hard STOP.
     edit(scripts/'core_hopper_collection.py',[("or (outcome['hard_STOP'] and rec['post_STOP_ticks'] != 0) or outcome['technical_failure']):",
@@ -106,10 +109,14 @@ def stage(root,code_commit,attempt='01'):
         fixed_id_family_reset=[(r['id'],r['family'],r['reset'])for r in conditions],scene_SHA={c['id']:c['scene']['sha256']for c in newclusters}))
     mount=json.loads(Path(config['mount']['path']).read_bytes());assert mount['deadline_epoch']==DEADLINE and mount['T0_epoch']+14*86400==DEADLINE
     mount['plan']=PLAN;write(destination/'MOUNT.json',mount)
-    for p in (scripts/'core_hopper_expert.py',scripts/'core_hopper_register.py',scripts/'core_hopper_collection.py',module,source/'V92_TEACHER_CAPACITY.json'):
+    for p in (scripts/'core_hopper_expert.py',scripts/'core_hopper_register.py',scripts/'core_hopper_collection.py',bootstrap,module,source/'V92_TEACHER_CAPACITY.json'):
         members[str(p.relative_to(source))]=sha(p)
     write(destination/'SOURCE_MEMBERS.json',members)
-    live=WORK/'V92-DEV-TEACHER-NATIVE-01'
+    live=WORK/('V92-DEV-TEACHER-NATIVE-02'if attempt=='R5'else'V92-DEV-TEACHER-NATIVE-01')
+    if attempt=='R5':
+        previous=WORK/'V92-DEV-TEACHER-NATIVE-01'
+        assert json.loads((previous/'control/LEASE.json').read_bytes())['status']=='CLOSED'
+        assert json.loads((previous/'RECONCILIATION_ACTUAL.json').read_bytes())['physical_requests']==0
     new=dict(config,root=str(live),source_root=str(source),source_sha=code_commit,mount=ref(destination/'MOUNT.json'),
         source_members=ref(destination/'SOURCE_MEMBERS.json'),population=ref(pop),v62_mobile_qualification=ref(registry))
     write(destination/'CONFIG.json',new)
@@ -130,4 +137,4 @@ def stage(root,code_commit,attempt='01'):
     print(destination/'CPU_ACTUAL.json',flush=True)
 
 if __name__=='__main__':
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('root',type=Path);p.add_argument('code_commit');p.add_argument('--attempt',default='01',choices=('01','R3','R4'));stage(**vars(p.parse_args()))
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('root',type=Path);p.add_argument('code_commit');p.add_argument('--attempt',default='01',choices=('01','R3','R4','R5'));stage(**vars(p.parse_args()))
