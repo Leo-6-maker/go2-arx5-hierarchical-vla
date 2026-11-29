@@ -1,3 +1,5 @@
+> **2026-11-29 additive GQ amendment:** [PLAN](SLA_V92_GQ_GRIPPER_EXECUTOR_PLAN_20261129.md) · [REGISTRY](SLA_V92_GQ_GRIPPER_EXECUTOR_REGISTRY_20261129.json) · [CODEX_START](SLA_V92_GQ_GRIPPER_EXECUTOR_CODEX_START_20261129.md). Original V9.2 remains active, including existing F4 matched40 gates. Gripper capability qualification is a priority parallel diagnostic; 40 mm/s stays the immutable original contract until a separately qualified and admitted G60 version is evaluated. No new physics/optimization entitlement from plan publication. Keep original full task and A_GATE/B dependencies.
+
 # V9.2 — SLA-base First Usable High-level Policy
 **当前新执行合同；用户最新明确指令：以 SLA-base 为主权重，尽快得到可用的高层策略，π0.5 本轮不纳入考虑。** [PLAN](SLA_V92_SLA_BASE_FIRST_POLICY_PLAN_20261129.md) · [REGISTRY](SLA_V92_SLA_BASE_FIRST_POLICY_REGISTRY_20261129.json) · [RUNBOOK](SLA_V92_SLA_BASE_FIRST_POLICY_RUNBOOK_20261129.md) · [CODEX_START](SLA_V92_SLA_BASE_FIRST_POLICY_CODEX_START_20261129.md)。V9.1 `4f8d815afabaf3d410cea78176c5cdb53d4a11c7` 与原 V9 固定历史保留，本版管理所有后继派发，现役执行 PR #531 不另开调度器。
 
