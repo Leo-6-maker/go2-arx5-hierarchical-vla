@@ -1,5 +1,17 @@
 # GQ actual progress; G40 unchanged and G60 not deployed
 
+## Update 2026-11-30 00:20 SGT: second G40 technical terminal at6203; full clock-entry CPU fix checked
+
+Allocated successor G40 reached6203ticks and completed500ticks unloaded motion. Final left/right22.919/23.020mm, velocity-14.281/-14.327mm/s; actual normal motion criteria were met. The one-tick fault grant then hit the original complete25tick EEF freshness validator before ENTER. No driver fault entry occurred; old fault marker absent and clock history ends6203. All processes exit0/leases CLOSED, G60unstarted. Cumulative2GQ technical starts/8706ticks,0faultentries; noSTOPqualification or silent retry.
+
+New14-case CPU rehearsal executes the full real advance/freshness/once-ENTER chain on private fixtures. It proves original rejection, correct registered one-tick quota using the unchanged stricter25tick EEF freshness proof, unchanged normal25 behavior and all expiry/future/cap/packet/duplicate refusals. No TTL or physical-cap relaxation. New ending03two-card scope is explicitly proposed in GQ_STOP_FULL_ENTRY_SUCCESSOR_REGISTRY.json; not allocated or dispatched. F4closed and Governor CPU findings unchanged.
+
+## Update 2026-11-30 00:13 SGT: actual successor grant/launch; causal reference replay bound
+
+User explicitly approved the technical successor two cards, original negative1start/2503ticks retained. New allocation is GQ_STOP_SUCCESSOR_USER_ALLOCATION_ACTUAL.json. Cold entryCPU preflight passed and existing registry/launcher accepted wm02-V92-GQ-STOP-NATIVE-03; results pending. G60 only after new G40 passes, no wider fault/capacity/Governor scope.
+
+Sixteen archived source cases/377498actualticks now reproduce recorded finger motor controls exactly with a source-causal replay, max error0N. All24anchors' reconstructed internal references equal the prior consumed command, and192Governor outputs are bitwise equal using those reconstructed values. This validates the equal-command offline initialization by inference; direct internal telemetry remains absent, asymmetric tests stay hypothetical, no native admission. Six DEV Teacher archives also provide5078confirmed atoms of nominal arm/base tracking, HOLD TCP RMS3.25–10.82mm; direct controller-selected reference is missing in all5078and remains an A_GATE gap.
+
 ## Update 2026-11-30 00:04 SGT: separate Governor CPU mechanism verified, intent not repaired
 
 The Governor prototype uses only raw H40, previous consumed jaw command and two causal internal references; no Teacher/object/phase input. Actual old internal targets are not directly recorded, so the first offline comparisons use explicitly synthetic initial references. Prefix-causality, invalid/infeasible-input rejection, original working stroke and25x2ms ideal internal-reference reachability CPU tests pass. Pose/rotation fields and raw predictions remain bitwise unchanged.

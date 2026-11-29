@@ -28,6 +28,7 @@ def stage(root,code_sha,payload):
     auth=root/'GQ/GQ_STOP_SUCCESSOR_USER_ALLOCATION_ACTUAL.json';authority=read(auth)
     assert authority['actual_grant']and authority['cards']==['GQ-STOP-G40_STOP_LATCH-02','GQ-STOP-G60_STOP_LATCH-02']
     proposal=root/'GQ/GQ_STOP_TECHNICAL_SUCCESSOR_REGISTRY.json';successor=read(proposal)
+    assert sha(proposal)==authority['proposal_registry_SHA256']
     assert successor['starts_requested']==2 and successor['total_requested_ticks']==12408
     original_registry=read(root/'GQ/STOP_CARD_PREPARATION_01/REGISTRY.json')
     assert original_registry['static_geometry_pass']
@@ -58,10 +59,14 @@ def stage(root,code_sha,payload):
         '        order=("gq_step_observer",*order)\n'
         '    trace_output=Path(live_output or output)'),
         ('        if ticks not in allowed or ticks>self.spec[\'max_ticks\']:raise PermissionError(\'EXACT_REGISTERED_NATIVE_PAUSE_REQUIRED\')',
+        '        gq_fault_grant=False\n'
         '        if self.spec.get("gq_card_id"):\n'
         '            from scripts.sla.gq_stop_native import allow_fault_boundary\n'
-        '            if allow_fault_boundary(self,ticks):allowed.add(ticks)\n'
-        '        if ticks not in allowed or ticks>self.spec[\'max_ticks\']:raise PermissionError(\'EXACT_REGISTERED_NATIVE_PAUSE_REQUIRED\')')])
+        '            gq_fault_grant=allow_fault_boundary(self,ticks)\n'
+        '            if gq_fault_grant:allowed.add(ticks)\n'
+        '        if ticks not in allowed or ticks>self.spec[\'max_ticks\']:raise PermissionError(\'EXACT_REGISTERED_NATIVE_PAUSE_REQUIRED\')'),
+        ("packet=self.observe();require_live_window(self.active_reference['source_mpc_s'],packet['time_s'],ticks-packet['step'])",
+         "packet=self.observe();require_live_window(self.active_reference['source_mpc_s'],packet['time_s'],25 if gq_fault_grant else ticks-packet['step'])")])
     closure[str(target.relative_to(source))]=sha(target)
     source_members=output/'SOURCE_MEMBERS.json';write(source_members,closure)
     runtime=root/'GQ_STOP_NATIVE_03';assert not runtime.exists()

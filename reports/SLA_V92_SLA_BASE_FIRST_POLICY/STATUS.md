@@ -1,5 +1,17 @@
 # V9.2 SLA-base first — actual execution
 
+## Actual unloaded motion; fault clock gate technical rejection — 2026-11-30 00:20 SGT
+
+The allocated successor G40 completed5703startup+500motion ticks, actual6203, final fingers22.919/23.020mm. Its intended invalid packet never reached the driver: original complete25tick EEF freshness validation rejected the proposed one-tick fault clock grant before ENTER. G60unstarted, all children exit0/leases CLOSED. GQ cumulative2technicalstarts/8706ticks,0driverfaultentries, no native STOP PASS or unsafe violation. Both negative panels are closed without retry.
+
+Full real advance/freshness/once-ENTER CPU rehearsal now passes14cases, preserving original25tick EEF freshness/normal route and6204hard physical cap. This fixes the missing entry-path test; no TTL/safety relaxation. A concrete ending03two-card successor scope is proposed separately, not allocated. F4 stays closed, original G40 default unchanged, no new training/modelcalls. Source-reconstructed Governor and5078atom tracking evidence remain useful but not deployment qualification.
+
+## STOP successor actually allocated/accepted; reference reconstruction audited — 2026-11-30 00:13 SGT
+
+The technical successor grant arrived explicitly, newG40/G60 ending02cards,2starts/12408ticks max, prior2503ticks unchanged. Cold repaired entry passed CPU and wm02-V92-GQ-STOP-NATIVE-03 was accepted by the existing registry/launcher; physical outcome pending. No additional fault/capacity/Governor scope or new training allocation.
+
+Source-causal replay across16archive cases/377498actualticks reproduces every finger motor control exactly (max error0N). All24diagnostic internal references inferred at query boundaries equal previous consumed command;192compiled Governor outputs are bitwise unchanged with these reconstructed inputs. This is strong offline source-replay evidence, not direct telemetry. Independent Teacher nominal tracking analysis covers5078confirmed50ms atoms, HOLD TCP RMS3.25–10.82mm; direct controller-selected reference missing5078/5078, so tracking/A_GATE qualification remains incomplete. Governor still cannot repair missing closure intent; no F5/multisource or blind continuation launched.
+
 ## Governor CPU mechanism checked; physical STOP remains unqualified — 2026-11-30 00:04 SGT
 
 New Governor prototype and384 generated-reference evaluations completed with0new model calls/updates/physics. It preserves all raw output and non-jaw fields, uses causal command/internal-reference inputs and rejects invalid/infeasible goals. Under explicitly synthetic internal targets equal to previous command, full evaluator legal counts atG40 become original24/24, Control24/24, Treatment22/24, R424/24. This is compiled-reference legality, not original raw compliance, task success or runtime admission.
