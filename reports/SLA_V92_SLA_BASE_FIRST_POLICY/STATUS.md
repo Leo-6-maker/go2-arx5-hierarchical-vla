@@ -1,5 +1,11 @@
 # V9.2 SLA-base first — actual execution
 
+## F5 adopted; engineering count ceilings removed — 2026-11-30 01:06 SGT
+
+Latest explicit user goal adopts PR530 fixedF5 `89e03b01fc761acbb27999cf3aa83a591a1c7909`, read in full and cherry-picked into this existing execution branch. Active engineering aggregate/A/B update caps are now null; old20new/26historical actuals and all original receipts remain. Each qualification still has a finite technical work order; time/GPU/project/offline/formal/physical caps remain. F4 stays negative/closed; its unused500 repair reserve now holds F5first250 plus conditional matchedControl250 only. No GQ completion dependency for isolated offline F5.
+
+Hopper reconciled all9knownjobs terminal, no live self-owned optimizer. New Hopper/A reservation upper39343s, conservative combined GPU bound674653s before new qualification, both within original time budgets; original deadline unchanged. Core CPU data and three actual FM batch input comparisons pass: same64row bank, keys/noise/tau/dropout/augmentation/FM tensors, all16CLOSEslots eligible P10 in all2000banks. Four output-independent TRAIN calibration banks382/527/751/916 and24extra mechanism rows are sealed, disjoint from fixed24. HOLD extra rows retain10/20real support; no fabricated fullH40 labels. Grouped masked Huber values/gradients and units pass CPU. Actual GPU gradient/lambda/cold/Control-match qualification is next, not yet claimed passed or formally trained. See F5_DATA_CPU_ACTUAL.json, F5_INPUT_CPU_ACTUAL.json and AUTHORITY_ENGINEERING_UNCAPPED_ACTUAL.json.
+
 ## Native invalid-packet STOP passes both cards — 2026-11-30 00:36 SGT
 
 The explicitly allocated full-entry successor completed **G40_STOP_LATCH-03 and G60_STOP_LATCH-03, both PASS for invalid-packet STOP only**. Each completed5703startup+500unloaded-motion ticks. On actual call6204 the driver consumed the registered43mm invalid packet and raised INVALID_GRIPPER_PACKET: **0 further integrations, 0 changed q/v/ctrl fields and 0 new planner accept/install events**. Original inner tokens, outer observations and driver journals agree on6203actualticks per card. Actual post-initialization SIGINT handler and loaded libraries were observed. All owned processes exit0, case/parent leases CLOSED; service04 terminal success/MainPID0.
