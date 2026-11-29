@@ -1,5 +1,19 @@
 # V9.2 SLA-base first — actual execution
 
+## F4 paired250 closed at original40; GQ audit extended — 2026-11-29 22:43 SGT
+
+Both formal jobs740410/740520 are F/Exit0 at250, full endpoints sealed. Matched banks/RNG match all250 updates; Control2.31177s/step, Treatment2.61485s/step. New cumulative formal750 is three separate250 courses, not one750 model; F4 actual500/1000, engineering20/A32. Both63-file inference transfers are verified.
+
+The independent same24 original40 diagnostics are complete: **Control17/24, Treatment15/24, R420/24**, historical originalSLA25018/24. CLOSE0/6→1/6, but Treatment adds DIAG03/05 approach-acceleration and DIAG17 lift-seam failures where Control is legal. Its -2 legal gain fails the preregistered >=+2 requirement and non-regression requirements. HOLD remains6/6. **Stop this repair at250 per arm; no500 continuation and no native admission.** Fixed-offline cumulative162attempts/161confirmed; present pair48complete. All earlier failures stay. Student/R4 native0, Teacher6/6/141968ticks unchanged.
+
+Attempt02 was systemd-oomd killed before any model call. A sequential mmap/H2D loader preserves all61 payloads and actor/inference math, with no system policy change; attempt03 completed both arms, Exit0. Live Core RAM62.07GiB/52.52GiB available, swap8GiB nearly full; this is not currently exhausted RAM. Exact prior pressure trigger remains unmeasured. See CORE_MEMORY_AND_F4_RECOVERY_ACTUAL.json.
+
+Additive GQ a31c0c1 is implemented only in isolated CPU/archive work: original whole-driver ELF exact; fixed2–42mm working range independent of40/60, actual-speed250mm/s STOP and motor8N unchanged. Exact configured guard ELFs were CPU-loaded with a nonintegrating downstream stub. Packet SIGINT does not itself latch that chain when the test handler returns; actual native GUI/STOP still requires qualification. Six existing Teacher per-tick journals cover all141968ticks; peak measured finger speed64.392mm/s and per-pad summed normal contact6.9353N over full initialization+task archives are observations, not new thresholds.
+
+Sealed-output G60 sensitivity: originalSLA21/24, Control20/24, Treatment19/24, R423/24. None is full24 and this does not alter the F4 fixed40 decision. GQ new starts/ticks/model calls/updates all0. G60 is not deployed/qualified. Physical numeric profile acceptance, full native STOP proof and actual new-role allocation are still required; no Teacher/student budget reclassification, G80, new SFT, RL or B unlock.
+
+See [complete actual analysis](F4_PAIR_AND_GQ_ACTUAL_20261129.md), [fixed40 decision](F4_FIXED24_MATCHED_DECISION_ACTUAL.json), and [GQ current evidence](GQ/GQ_STATUS.md). WBC/L1/old safety and the existing owner/admission/Journal remain unchanged.
+
 ## Formal Control250 complete; matched Treatment running — 2026-11-29 20:55 SGT
 
 **Control job740410.hopper-m-02 is F/Exit0** with250/250 START/COMPLETE updates,16000 repeated FM visits, official-base/newAdam ancestry and complete0/100/250 raw/EMA/Adam states. STEP0250 complete SHA1dee5c67ae7733517464279ba3e0e86cfd281fa49663b0bf0ae5a4cdeda46f48. Across249 post-first updates, actual end-to-end median2.31177s; data/model init, compile and checkpoint saves included in total914.99s (15m15s). PBS wall15m24s. This reproduces the performance gain over a real250-step formal run, approximately12.24x versus the old28.3011s step median; different H200 allocations remain a comparison limitation. It does not prove a task gain.

@@ -1,0 +1,35 @@
+{
+  "status": "CORE_CURRENT_RAM_AVAILABLE_PRIOR_OOMD_ABORT_NEW_F4_PAIR_EXIT0",
+  "time_sgt": "2026-11-29T22:40:43.668031+08:00",
+  "current_memory_bytes": {
+    "MemTotal": 66645958656,
+    "MemAvailable": 56392503296,
+    "SwapTotal": 8589930496,
+    "SwapFree": 503808,
+    "Cached": 26571247616,
+    "SReclaimable": 2699640832,
+    "Shmem": 189657088
+  },
+  "memory_PSI": "some avg10=0.00 avg60=0.00 avg300=0.06 total=20651220700\nfull avg10=0.00 avg60=0.00 avg300=0.06 total=20593972907\n",
+  "prior_F4_eval02": {
+    "unit": "wm02-V92-F4-PAIRED24-EVAL-02.service",
+    "time_sgt": "2026-11-29T22:19:41+08:00",
+    "journal_evidence": "systemd-oomd killed 2 process(es) in this unit",
+    "model_calls": 0,
+    "service_MemoryHigh": "infinity",
+    "service_MemoryMax": "infinity",
+    "reported_memory_peak_bytes": 1794048,
+    "reported_peak_not_trusted_as_total_model_residency": true,
+    "exact_prior_pressure_trigger_not_reconstructed": true
+  },
+  "current_F4_eval03_systemd": "Result=success\nExecMainStatus=0\nActiveState=inactive\n",
+  "loader": "MMAP_SEQUENTIAL_SYNCHRONOUS_H2D; same61 model array payloads; no actor/inference math changes",
+  "all48_F4_predictions_completed": true,
+  "system_policy_or_limits_modified": false,
+  "current_user_manager_oom_pressure_policy": {
+    "pressure_percent": 50,
+    "default_duration_s": 20
+  },
+  "policy_evidence": "oomctl current dump; not retrospective proof of the abort-time pressure",
+  "swap_occupancy_not_proof_current_RAM_full": true
+}

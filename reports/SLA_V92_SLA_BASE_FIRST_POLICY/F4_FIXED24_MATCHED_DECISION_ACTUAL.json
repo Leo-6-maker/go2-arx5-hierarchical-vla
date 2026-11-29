@@ -1,0 +1,2352 @@
+{
+  "status": "F4_MATCHED250_ORIGINAL40_CLOSED_NO_EXTENSION",
+  "source_SHA256": {
+    "CONTROL": "5199b50736b8a9c5bc58f85725d926f629eeb93a20ce5c934b794b580ddf8aa6",
+    "TREATMENT": "cf55bb143b5192c58c0cbf6f7dbfc66cdd83965954be456e2cef30f57a3cce99",
+    "R4": "3f6c3c6d34a9aecd07867ebe4dc8e56e68e86d9d88dcf2fc012b5f06b983b34d",
+    "SLA250": "3eb4a54b6d50f08a51551ec4b8ccbd6a74705a0cfebbb279109a34a3ce3beddd"
+  },
+  "same24_packets_and_actual_noise": true,
+  "original_speed_m_s": 0.04,
+  "original_gates_and_raw_outputs_unchanged": true,
+  "counts": {
+    "CONTROL": {
+      "ALL": {
+        "n": 24,
+        "joint_legal": 17,
+        "geometry": 18,
+        "G7": 17
+      },
+      "APPROACH_DESCEND": {
+        "n": 6,
+        "joint_legal": 6,
+        "geometry": 6,
+        "G7": 6
+      },
+      "CLOSE": {
+        "n": 6,
+        "joint_legal": 0,
+        "geometry": 0,
+        "G7": 0
+      },
+      "LIFT": {
+        "n": 6,
+        "joint_legal": 5,
+        "geometry": 6,
+        "G7": 5
+      },
+      "HOLD": {
+        "n": 6,
+        "joint_legal": 6,
+        "geometry": 6,
+        "G7": 6
+      }
+    },
+    "TREATMENT": {
+      "ALL": {
+        "n": 24,
+        "joint_legal": 15,
+        "geometry": 18,
+        "G7": 17
+      },
+      "APPROACH_DESCEND": {
+        "n": 6,
+        "joint_legal": 4,
+        "geometry": 4,
+        "G7": 6
+      },
+      "CLOSE": {
+        "n": 6,
+        "joint_legal": 1,
+        "geometry": 2,
+        "G7": 1
+      },
+      "LIFT": {
+        "n": 6,
+        "joint_legal": 4,
+        "geometry": 6,
+        "G7": 4
+      },
+      "HOLD": {
+        "n": 6,
+        "joint_legal": 6,
+        "geometry": 6,
+        "G7": 6
+      }
+    },
+    "R4": {
+      "ALL": {
+        "n": 24,
+        "joint_legal": 20,
+        "geometry": 21,
+        "G7": 20
+      },
+      "APPROACH_DESCEND": {
+        "n": 6,
+        "joint_legal": 6,
+        "geometry": 6,
+        "G7": 6
+      },
+      "CLOSE": {
+        "n": 6,
+        "joint_legal": 3,
+        "geometry": 3,
+        "G7": 3
+      },
+      "LIFT": {
+        "n": 6,
+        "joint_legal": 5,
+        "geometry": 6,
+        "G7": 5
+      },
+      "HOLD": {
+        "n": 6,
+        "joint_legal": 6,
+        "geometry": 6,
+        "G7": 6
+      }
+    },
+    "SLA250": {
+      "ALL": {
+        "n": 24,
+        "joint_legal": 18,
+        "geometry": 19,
+        "G7": 18
+      },
+      "APPROACH_DESCEND": {
+        "n": 6,
+        "joint_legal": 6,
+        "geometry": 6,
+        "G7": 6
+      },
+      "CLOSE": {
+        "n": 6,
+        "joint_legal": 1,
+        "geometry": 1,
+        "G7": 1
+      },
+      "LIFT": {
+        "n": 6,
+        "joint_legal": 5,
+        "geometry": 6,
+        "G7": 5
+      },
+      "HOLD": {
+        "n": 6,
+        "joint_legal": 6,
+        "geometry": 6,
+        "G7": 6
+      }
+    }
+  },
+  "Treatment_minus_Control_joint_legal": -2,
+  "Treatment_minus_Control_CLOSE_legal": 1,
+  "new_Treatment_illegal_where_comparator_legal": {
+    "CONTROL": [
+      "DIAG03",
+      "DIAG05",
+      "DIAG17"
+    ],
+    "R4": [
+      "DIAG03",
+      "DIAG05",
+      "DIAG10",
+      "DIAG11",
+      "DIAG17"
+    ]
+  },
+  "preregistered_necessary_extension_tests": {
+    "joint_legal_gain_at_least2": false,
+    "CLOSE_gain_at_least1": true,
+    "no_new_illegal_where_Control_legal": false,
+    "no_new_illegal_where_R4_legal": false,
+    "both_HOLD_joint_legal6": true
+  },
+  "intent_diagnostics": {
+    "CONTROL": [
+      {
+        "id": "DIAG00",
+        "group": "APPROACH_DESCEND",
+        "candidate_p10_jaw_change_mm": -0.00398527251347508,
+        "teacher_p10_jaw_change_mm": -0.0041011478411068225,
+        "candidate_p10_displacement_world_mm": [
+          -1.2641614659244516,
+          -0.11509386431579963,
+          -2.1431125685429375
+        ],
+        "teacher_p10_displacement_world_mm": [
+          -1.0588491368502817,
+          0.12957595918231327,
+          -3.201908092176242
+        ],
+        "teacher_direction_dot_m2": 8.185692354831016e-06
+      },
+      {
+        "id": "DIAG01",
+        "group": "APPROACH_DESCEND",
+        "candidate_p10_jaw_change_mm": -0.02285542028466342,
+        "teacher_p10_jaw_change_mm": -0.022964415723428222,
+        "candidate_p10_displacement_world_mm": [
+          0.67719890407969,
+          0.5040414036312918,
+          -0.3604001702856019
+        ],
+        "teacher_p10_displacement_world_mm": [
+          1.226103119139399,
+          2.635594611579278,
+          0.162905605619601
+        ],
+        "teacher_direction_dot_m2": 2.100053287987596e-06
+      },
+      {
+        "id": "DIAG02",
+        "group": "APPROACH_DESCEND",
+        "candidate_p10_jaw_change_mm": -0.004143877320804401,
+        "teacher_p10_jaw_change_mm": -0.004205305221410827,
+        "candidate_p10_displacement_world_mm": [
+          3.4051913924217914,
+          0.2112632550904589,
+          -0.3732189811342934
+        ],
+        "teacher_p10_displacement_world_mm": [
+          3.1314467554188763,
+          1.2408620343195322,
+          -0.117658572732382
+        ],
+        "teacher_direction_dot_m2": 1.0969236502504913e-05
+      },
+      {
+        "id": "DIAG03",
+        "group": "APPROACH_DESCEND",
+        "candidate_p10_jaw_change_mm": -0.00343625109313489,
+        "teacher_p10_jaw_change_mm": -0.0034897322808979947,
+        "candidate_p10_displacement_world_mm": [
+          0.9924266372575152,
+          3.2170543780639833,
+          -0.5264516354485105
+        ],
+        "teacher_p10_displacement_world_mm": [
+          1.0167014738750035,
+          3.2000347284705626,
+          -0.33923819398529176
+        ],
+        "teacher_direction_dot_m2": 1.1482279860025699e-05
+      },
+      {
+        "id": "DIAG04",
+        "group": "APPROACH_DESCEND",
+        "candidate_p10_jaw_change_mm": -0.009300525102035051,
+        "teacher_p10_jaw_change_mm": -0.009511068714759818,
+        "candidate_p10_displacement_world_mm": [
+          0.19067535504768696,
+          -0.4222560418981752,
+          -3.783257574715204
+        ],
+        "teacher_p10_displacement_world_mm": [
+          -0.04024921098655376,
+          -0.04603054843983767,
+          -3.2235389494754685
+        ],
+        "teacher_direction_dot_m2": 1.2207240292587916e-05
+      },
+      {
+        "id": "DIAG05",
+        "group": "APPROACH_DESCEND",
+        "candidate_p10_jaw_change_mm": -0.003939354677691409,
+        "teacher_p10_jaw_change_mm": -0.004072979348138106,
+        "candidate_p10_displacement_world_mm": [
+          -0.06729723928944331,
+          -0.5645768042160243,
+          -1.835861366282554
+        ],
+        "teacher_p10_displacement_world_mm": [
+          -1.2628899636494273,
+          0.1507514373458585,
+          -3.1260242350529266
+        ],
+        "teacher_direction_dot_m2": 5.738825366548897e-06
+      },
+      {
+        "id": "DIAG06",
+        "group": "CLOSE",
+        "candidate_p10_jaw_change_mm": 0.7073906603221186,
+        "teacher_p10_jaw_change_mm": -14.917620834847934,
+        "candidate_p10_displacement_world_mm": [
+          0.5720437092912034,
+          -1.3474804862085057,
+          -1.8993045464915648
+        ],
+        "teacher_p10_displacement_world_mm": [
+          0.21459464049100596,
+          -0.15753221405218412,
+          -0.17454606104772008
+        ],
+        "teacher_direction_dot_m2": 6.665452258451557e-07
+      },
+      {
+        "id": "DIAG07",
+        "group": "CLOSE",
+        "candidate_p10_jaw_change_mm": -0.6714488036836802,
+        "teacher_p10_jaw_change_mm": -3.156973053554071,
+        "candidate_p10_displacement_world_mm": [
+          0.5897655783345668,
+          -2.222128010862235,
+          -2.2800797833462116
+        ],
+        "teacher_p10_displacement_world_mm": [
+          1.0192014427041762,
+          -0.8285028051336456,
+          -1.992935606834556
+        ],
+        "teacher_direction_dot_m2": 6.986181405315549e-06
+      },
+      {
+        "id": "DIAG08",
+        "group": "CLOSE",
+        "candidate_p10_jaw_change_mm": -4.359754226610669,
+        "teacher_p10_jaw_change_mm": -3.1569217691310643,
+        "candidate_p10_displacement_world_mm": [
+          -0.4492412983208016,
+          -0.6884229905375072,
+          -0.8943004534580634
+        ],
+        "teacher_p10_displacement_world_mm": [
+          0.6524273384449497,
+          -1.5031227799948836,
+          -1.6768046383647262
+        ],
+        "teacher_direction_dot_m2": 2.241254123216294e-06
+      },
+      {
+        "id": "DIAG09",
+        "group": "CLOSE",
+        "candidate_p10_jaw_change_mm": -13.856099152603399,
+        "teacher_p10_jaw_change_mm": -14.921510716090248,
+        "candidate_p10_displacement_world_mm": [
+          -0.27523720209510216,
+          0.28520157599334905,
+          -1.621314013520947
+        ],
+        "teacher_p10_displacement_world_mm": [
+          -0.3513677407759319,
+          1.112074287634504,
+          -0.4796147251755478
+        ],
+        "teacher_direction_dot_m2": 1.1914808883507996e-06
+      },
+      {
+        "id": "DIAG10",
+        "group": "CLOSE",
+        "candidate_p10_jaw_change_mm": -15.104483370559661,
+        "teacher_p10_jaw_change_mm": -17.01003078715737,
+        "candidate_p10_displacement_world_mm": [
+          -0.3233180106632094,
+          0.37995939813879887,
+          -0.16564513171757334
+        ],
+        "teacher_p10_displacement_world_mm": [
+          -0.2812333821426982,
+          -0.16207587840250115,
+          -0.02967790979746532
+        ],
+        "teacher_direction_dot_m2": 3.426156571333527e-08
+      },
+      {
+        "id": "DIAG11",
+        "group": "CLOSE",
+        "candidate_p10_jaw_change_mm": -3.55587017469609,
+        "teacher_p10_jaw_change_mm": -17.009909357924908,
+        "candidate_p10_displacement_world_mm": [
+          -0.2803713438753741,
+          0.6102334807646312,
+          0.12595953504523916
+        ],
+        "teacher_p10_displacement_world_mm": [
+          0.7445671516576047,
+          -1.0410089073551592,
+          -1.2995696118380806
+        ],
+        "teacher_direction_dot_m2": -1.0077069660240729e-06
+      },
+      {
+        "id": "DIAG12",
+        "group": "LIFT",
+        "candidate_p10_jaw_change_mm": -17.317508441655004,
+        "teacher_p10_jaw_change_mm": -17.315577505444587,
+        "candidate_p10_displacement_world_mm": [
+          0.012065673955063971,
+          -0.06919888817739916,
+          3.1828623960488134
+        ],
+        "teacher_p10_displacement_world_mm": [
+          -0.32103770670421916,
+          0.06114166013476696,
+          1.3615713716415012
+        ],
+        "teacher_direction_dot_m2": 4.325589847135317e-06
+      },
+      {
+        "id": "DIAG13",
+        "group": "LIFT",
+        "candidate_p10_jaw_change_mm": -16.972004785967528,
+        "teacher_p10_jaw_change_mm": -16.971742898003527,
+        "candidate_p10_displacement_world_mm": [
+          -0.09919506829303426,
+          0.2139074692066173,
+          1.9054413753722965
+        ],
+        "teacher_p10_displacement_world_mm": [
+          0.008937644990103522,
+          0.0072986301678235055,
+          3.1776662266903566
+        ],
+        "teacher_direction_dot_m2": 6.05553136666167e-06
+      },
+      {
+        "id": "DIAG14",
+        "group": "LIFT",
+        "candidate_p10_jaw_change_mm": -17.084368204564623,
+        "teacher_p10_jaw_change_mm": -17.084230332942774,
+        "candidate_p10_displacement_world_mm": [
+          0.21107488590266232,
+          0.4882217110299646,
+          2.965764043834085
+        ],
+        "teacher_p10_displacement_world_mm": [
+          -0.14263692523031057,
+          0.6412297802470477,
+          3.309671008497883
+        ],
+        "teacher_direction_dot_m2": 1.0098658501680204e-05
+      },
+      {
+        "id": "DIAG15",
+        "group": "LIFT",
+        "candidate_p10_jaw_change_mm": -17.239879725789297,
+        "teacher_p10_jaw_change_mm": -17.23967104188232,
+        "candidate_p10_displacement_world_mm": [
+          0.006410039158355474,
+          0.4230805089764228,
+          3.0620215686606445
+        ],
+        "teacher_p10_displacement_world_mm": [
+          0.004589802973464785,
+          0.009025181658073311,
+          3.1677594720129765
+        ],
+        "teacher_direction_dot_m2": 9.70359562689908e-06
+      },
+      {
+        "id": "DIAG16",
+        "group": "LIFT",
+        "candidate_p10_jaw_change_mm": -17.077593075242152,
+        "teacher_p10_jaw_change_mm": -17.07735596608022,
+        "candidate_p10_displacement_world_mm": [
+          -0.044869848853545946,
+          0.5062049530119781,
+          3.424158796280663
+        ],
+        "teacher_p10_displacement_world_mm": [
+          0.14174545443579323,
+          0.3357547303694461,
+          3.3547918561807055
+        ],
+        "teacher_direction_dot_m2": 1.1650940654425898e-05
+      },
+      {
+        "id": "DIAG17",
+        "group": "LIFT",
+        "candidate_p10_jaw_change_mm": -17.215626199846064,
+        "teacher_p10_jaw_change_mm": -17.215655849768797,
+        "candidate_p10_displacement_world_mm": [
+          -0.03061174315710513,
+          0.187097694200708,
+          2.8810453526154634
+        ],
+        "teacher_p10_displacement_world_mm": [
+          0.22950577223235236,
+          -0.10155838692439342,
+          3.3653665824511236
+        ],
+        "teacher_direction_dot_m2": 9.669746840445246e-06
+      },
+      {
+        "id": "DIAG18",
+        "group": "HOLD",
+        "candidate_p10_jaw_change_mm": -17.076588987451867,
+        "teacher_p10_jaw_change_mm": -17.076526270849794,
+        "candidate_p10_displacement_world_mm": [
+          -0.032038069969764216,
+          0.21820475302180772,
+          3.030956805374574
+        ],
+        "teacher_p10_displacement_world_mm": [
+          0.38260795199718256,
+          0.9349766962972427,
+          2.2938212408252223
+        ],
+        "teacher_direction_dot_m2": 7.144231438951569e-06
+      },
+      {
+        "id": "DIAG19",
+        "group": "HOLD",
+        "candidate_p10_jaw_change_mm": -17.080036261251653,
+        "teacher_p10_jaw_change_mm": -17.079913475253107,
+        "candidate_p10_displacement_world_mm": [
+          0.49456519358204165,
+          0.049667569119241084,
+          3.529933851925904
+        ],
+        "teacher_p10_displacement_world_mm": [
+          0.7395321225400764,
+          0.5326313134584731,
+          2.201115332588044
+        ],
+        "teacher_direction_dot_m2": 8.161992874416122e-06
+      },
+      {
+        "id": "DIAG20",
+        "group": "HOLD",
+        "candidate_p10_jaw_change_mm": -17.080932817294855,
+        "teacher_p10_jaw_change_mm": -17.080741722174427,
+        "candidate_p10_displacement_world_mm": [
+          0.1880449133756512,
+          0.31990669621558,
+          3.5818676883310197
+        ],
+        "teacher_p10_displacement_world_mm": [
+          1.2217174183278834,
+          0.15465638389422498,
+          3.1138675642381486
+        ],
+        "teacher_direction_dot_m2": 1.143267497300588e-05
+      },
+      {
+        "id": "DIAG21",
+        "group": "HOLD",
+        "candidate_p10_jaw_change_mm": -17.208423643215955,
+        "teacher_p10_jaw_change_mm": -17.208518191056985,
+        "candidate_p10_displacement_world_mm": [
+          0.13300416102557389,
+          0.643771269851292,
+          3.295070589375504
+        ],
+        "teacher_p10_displacement_world_mm": [
+          0.5361947295902114,
+          0.533593648954736,
+          3.281906185406358
+        ],
+        "teacher_direction_dot_m2": 1.1228940939749695e-05
+      },
+      {
+        "id": "DIAG22",
+        "group": "HOLD",
+        "candidate_p10_jaw_change_mm": -16.948496733367833,
+        "teacher_p10_jaw_change_mm": -16.9483612114204,
+        "candidate_p10_displacement_world_mm": [
+          -0.07144113058066281,
+          0.126825884655863,
+          3.0868101097107914
+        ],
+        "teacher_p10_displacement_world_mm": [
+          0.9543030407629383,
+          0.13314377179736783,
+          2.3280504333809127
+        ],
+        "teacher_direction_dot_m2": 7.134959202172742e-06
+      },
+      {
+        "id": "DIAG23",
+        "group": "HOLD",
+        "candidate_p10_jaw_change_mm": -17.101210114424454,
+        "teacher_p10_jaw_change_mm": -17.100977618354307,
+        "candidate_p10_displacement_world_mm": [
+          0.2078082155331229,
+          0.2926551134244948,
+          2.5903116484090605
+        ],
+        "teacher_p10_displacement_world_mm": [
+          0.356981786245103,
+          0.41064015948349963,
+          3.3154045583709824
+        ],
+        "teacher_direction_dot_m2": 8.782290737164571e-06
+      }
+    ],
+    "TREATMENT": [
+      {
+        "id": "DIAG00",
+        "group": "APPROACH_DESCEND",
+        "candidate_p10_jaw_change_mm": -0.024563679622703616,
+        "teacher_p10_jaw_change_mm": -0.0041011478411068225,
+        "candidate_p10_displacement_world_mm": [
+          -0.5597711406906125,
+          0.29640332788697865,
+          -0.5376190547338178
+        ],
+        "teacher_p10_displacement_world_mm": [
+          -1.0588491368502817,
+          0.12957595918231327,
+          -3.201908092176242
+        ],
+        "teacher_direction_dot_m2": 2.3525267365300905e-06
+      },
+      {
+        "id": "DIAG01",
+        "group": "APPROACH_DESCEND",
+        "candidate_p10_jaw_change_mm": -0.028636618410737835,
+        "teacher_p10_jaw_change_mm": -0.022964415723428222,
+        "candidate_p10_displacement_world_mm": [
+          0.07023677339468293,
+          0.28622428822504264,
+          -0.24701932890769385
+        ],
+        "teacher_p10_displacement_world_mm": [
+          1.226103119139399,
+          2.635594611579278,
+          0.162905605619601
+        ],
+        "teacher_direction_dot_m2": 8.002478853110893e-07
+      },
+      {
+        "id": "DIAG02",
+        "group": "APPROACH_DESCEND",
+        "candidate_p10_jaw_change_mm": -0.004392726559762639,
+        "teacher_p10_jaw_change_mm": -0.004205305221410827,
+        "candidate_p10_displacement_world_mm": [
+          1.039691252136432,
+          0.519016821919141,
+          -2.1619521563809307
+        ],
+        "teacher_p10_displacement_world_mm": [
+          3.1314467554188763,
+          1.2408620343195322,
+          -0.117658572732382
+        ],
+        "teacher_direction_dot_m2": 4.154138272668138e-06
+      },
+      {
+        "id": "DIAG03",
+        "group": "APPROACH_DESCEND",
+        "candidate_p10_jaw_change_mm": -0.003925254374072262,
+        "teacher_p10_jaw_change_mm": -0.0034897322808979947,
+        "candidate_p10_displacement_world_mm": [
+          -0.013651276741577512,
+          1.693915227699256,
+          -3.576555927917613
+        ],
+        "teacher_p10_displacement_world_mm": [
+          1.0167014738750035,
+          3.2000347284705626,
+          -0.33923819398529176
+        ],
+        "teacher_direction_dot_m2": 6.620012656213462e-06
+      },
+      {
+        "id": "DIAG04",
+        "group": "APPROACH_DESCEND",
+        "candidate_p10_jaw_change_mm": -0.024960783090575978,
+        "teacher_p10_jaw_change_mm": -0.009511068714759818,
+        "candidate_p10_displacement_world_mm": [
+          -0.04157593569709128,
+          0.49090637711491497,
+          -2.5880213053761647
+        ],
+        "teacher_p10_displacement_world_mm": [
+          -0.04024921098655376,
+          -0.04603054843983767,
+          -3.2235389494754685
+        ],
+        "teacher_direction_dot_m2": 8.321664188789033e-06
+      },
+      {
+        "id": "DIAG05",
+        "group": "APPROACH_DESCEND",
+        "candidate_p10_jaw_change_mm": -0.0042905506318011155,
+        "teacher_p10_jaw_change_mm": -0.004072979348138106,
+        "candidate_p10_displacement_world_mm": [
+          0.30169494136444985,
+          0.5469138909167809,
+          -0.08916482955556582
+        ],
+        "teacher_p10_displacement_world_mm": [
+          -1.2628899636494273,
+          0.1507514373458585,
+          -3.1260242350529266
+        ],
+        "teacher_direction_dot_m2": -1.9828040267783177e-08
+      },
+      {
+        "id": "DIAG06",
+        "group": "CLOSE",
+        "candidate_p10_jaw_change_mm": -0.9154902415478422,
+        "teacher_p10_jaw_change_mm": -14.917620834847934,
+        "candidate_p10_displacement_world_mm": [
+          -0.8085618537079231,
+          -0.7241543339571027,
+          -2.0907859961351027
+        ],
+        "teacher_p10_displacement_world_mm": [
+          0.21459464049100596,
+          -0.15753221405218412,
+          -0.17454606104772008
+        ],
+        "teacher_direction_dot_m2": 3.055030553516699e-07
+      },
+      {
+        "id": "DIAG07",
+        "group": "CLOSE",
+        "candidate_p10_jaw_change_mm": -1.6639602567668637,
+        "teacher_p10_jaw_change_mm": -3.156973053554071,
+        "candidate_p10_displacement_world_mm": [
+          0.022832067822942115,
+          -1.0349477470766484,
+          -1.3444048247199802
+        ],
+        "teacher_p10_displacement_world_mm": [
+          1.0192014427041762,
+          -0.8285028051336456,
+          -1.992935606834556
+        ],
+        "teacher_direction_dot_m2": 3.5600398332694308e-06
+      },
+      {
+        "id": "DIAG08",
+        "group": "CLOSE",
+        "candidate_p10_jaw_change_mm": -1.7012616708679194,
+        "teacher_p10_jaw_change_mm": -3.1569217691310643,
+        "candidate_p10_displacement_world_mm": [
+          0.3364965362819827,
+          0.36080538145391583,
+          0.7630865125104469
+        ],
+        "teacher_p10_displacement_world_mm": [
+          0.6524273384449497,
+          -1.5031227799948836,
+          -1.6768046383647262
+        ],
+        "teacher_direction_dot_m2": -1.602342252096806e-06
+      },
+      {
+        "id": "DIAG09",
+        "group": "CLOSE",
+        "candidate_p10_jaw_change_mm": -9.343731482023818,
+        "teacher_p10_jaw_change_mm": -14.921510716090248,
+        "candidate_p10_displacement_world_mm": [
+          0.3552810890764535,
+          0.7428026931018961,
+          -0.6683124912554295
+        ],
+        "teacher_p10_displacement_world_mm": [
+          -0.3513677407759319,
+          1.112074287634504,
+          -0.4796147251755478
+        ],
+        "teacher_direction_dot_m2": 1.0217499739999347e-06
+      },
+      {
+        "id": "DIAG10",
+        "group": "CLOSE",
+        "candidate_p10_jaw_change_mm": -9.97738170233973,
+        "teacher_p10_jaw_change_mm": -17.01003078715737,
+        "candidate_p10_displacement_world_mm": [
+          0.2310727298295845,
+          1.4140214637456683,
+          0.45839197933705833
+        ],
+        "teacher_p10_displacement_world_mm": [
+          -0.2812333821426982,
+          -0.16207587840250115,
+          -0.02967790979746532
+        ],
+        "teacher_direction_dot_m2": -3.0776825196213643e-07
+      },
+      {
+        "id": "DIAG11",
+        "group": "CLOSE",
+        "candidate_p10_jaw_change_mm": -2.6755712633274276,
+        "teacher_p10_jaw_change_mm": -17.009909357924908,
+        "candidate_p10_displacement_world_mm": [
+          -0.0431588299310004,
+          1.4197394881601717,
+          1.8939902701445854
+        ],
+        "teacher_p10_displacement_world_mm": [
+          0.7445671516576047,
+          -1.0410089073551592,
+          -1.2995696118380806
+        ],
+        "teacher_direction_dot_m2": -3.971468300566094e-06
+      },
+      {
+        "id": "DIAG12",
+        "group": "LIFT",
+        "candidate_p10_jaw_change_mm": -17.31709544516943,
+        "teacher_p10_jaw_change_mm": -17.315577505444587,
+        "candidate_p10_displacement_world_mm": [
+          0.4473691319308859,
+          0.025833170914119075,
+          3.692532743355903
+        ],
+        "teacher_p10_displacement_world_mm": [
+          -0.32103770670421916,
+          0.06114166013476696,
+          1.3615713716415012
+        ],
+        "teacher_direction_dot_m2": 4.885603994993138e-06
+      },
+      {
+        "id": "DIAG13",
+        "group": "LIFT",
+        "candidate_p10_jaw_change_mm": -16.943281087900452,
+        "teacher_p10_jaw_change_mm": -16.971742898003527,
+        "candidate_p10_displacement_world_mm": [
+          -0.38637014505082945,
+          0.08406362128884556,
+          0.3690412873359472
+        ],
+        "teacher_p10_displacement_world_mm": [
+          0.008937644990103522,
+          0.0072986301678235055,
+          3.1776662266903566
+        ],
+        "teacher_direction_dot_m2": 1.1698503451128872e-06
+      },
+      {
+        "id": "DIAG14",
+        "group": "LIFT",
+        "candidate_p10_jaw_change_mm": -17.064147925201514,
+        "teacher_p10_jaw_change_mm": -17.084230332942774,
+        "candidate_p10_displacement_world_mm": [
+          -0.26647411040592317,
+          -0.13629003987318186,
+          1.5229120597863854
+        ],
+        "teacher_p10_displacement_world_mm": [
+          -0.14263692523031057,
+          0.6412297802470477,
+          3.309671008497883
+        ],
+        "teacher_direction_dot_m2": 4.990953708210836e-06
+      },
+      {
+        "id": "DIAG15",
+        "group": "LIFT",
+        "candidate_p10_jaw_change_mm": -17.2311410070856,
+        "teacher_p10_jaw_change_mm": -17.23967104188232,
+        "candidate_p10_displacement_world_mm": [
+          0.25162179983961863,
+          0.8866112541160709,
+          2.6799476386613064
+        ],
+        "teacher_p10_displacement_world_mm": [
+          0.004589802973464785,
+          0.009025181658073311,
+          3.1677594720129765
+        ],
+        "teacher_direction_dot_m2": 8.498586238981744e-06
+      },
+      {
+        "id": "DIAG16",
+        "group": "LIFT",
+        "candidate_p10_jaw_change_mm": -17.077126676185262,
+        "teacher_p10_jaw_change_mm": -17.07735596608022,
+        "candidate_p10_displacement_world_mm": [
+          -0.10855727134961857,
+          0.8681084256816629,
+          2.9811631110898684
+        ],
+        "teacher_p10_displacement_world_mm": [
+          0.14174545443579323,
+          0.3357547303694461,
+          3.3547918561807055
+        ],
+        "teacher_direction_dot_m2": 1.0277265737667057e-05
+      },
+      {
+        "id": "DIAG17",
+        "group": "LIFT",
+        "candidate_p10_jaw_change_mm": -15.591531284440938,
+        "teacher_p10_jaw_change_mm": -17.215655849768797,
+        "candidate_p10_displacement_world_mm": [
+          -0.7061800809070595,
+          0.2506953180504111,
+          1.156403740389611
+        ],
+        "teacher_p10_displacement_world_mm": [
+          0.22950577223235236,
+          -0.10155838692439342,
+          3.3653665824511236
+        ],
+        "teacher_direction_dot_m2": 3.7041898868143044e-06
+      },
+      {
+        "id": "DIAG18",
+        "group": "HOLD",
+        "candidate_p10_jaw_change_mm": -17.074902129130873,
+        "teacher_p10_jaw_change_mm": -17.076526270849794,
+        "candidate_p10_displacement_world_mm": [
+          -1.5417350018667175,
+          -0.838233445811909,
+          0.47390687327741876
+        ],
+        "teacher_p10_displacement_world_mm": [
+          0.38260795199718256,
+          0.9349766962972427,
+          2.2938212408252223
+        ],
+        "teacher_direction_dot_m2": -2.8655115738085957e-07
+      },
+      {
+        "id": "DIAG19",
+        "group": "HOLD",
+        "candidate_p10_jaw_change_mm": -17.079755662403485,
+        "teacher_p10_jaw_change_mm": -17.079913475253107,
+        "candidate_p10_displacement_world_mm": [
+          0.1308032276797766,
+          -0.5432535825517087,
+          2.918893110275045
+        ],
+        "teacher_p10_displacement_world_mm": [
+          0.7395321225400764,
+          0.5326313134584731,
+          2.201115332588044
+        ],
+        "teacher_direction_dot_m2": 6.232199698597586e-06
+      },
+      {
+        "id": "DIAG20",
+        "group": "HOLD",
+        "candidate_p10_jaw_change_mm": -17.080521147564404,
+        "teacher_p10_jaw_change_mm": -17.080741722174427,
+        "candidate_p10_displacement_world_mm": [
+          -0.7102502546918465,
+          -0.33435118231867067,
+          2.30758243732887
+        ],
+        "teacher_p10_displacement_world_mm": [
+          1.2217174183278834,
+          0.15465638389422498,
+          3.1138675642381486
+        ],
+        "teacher_direction_dot_m2": 6.2660714510669706e-06
+      },
+      {
+        "id": "DIAG21",
+        "group": "HOLD",
+        "candidate_p10_jaw_change_mm": -17.208115162778597,
+        "teacher_p10_jaw_change_mm": -17.208518191056985,
+        "candidate_p10_displacement_world_mm": [
+          -0.07836986055442807,
+          0.3890289118017101,
+          2.7092777510089316
+        ],
+        "teacher_p10_displacement_world_mm": [
+          0.5361947295902114,
+          0.533593648954736,
+          3.281906185406358
+        ],
+        "teacher_direction_dot_m2": 9.0571572594292e-06
+      },
+      {
+        "id": "DIAG22",
+        "group": "HOLD",
+        "candidate_p10_jaw_change_mm": -16.948219116592004,
+        "teacher_p10_jaw_change_mm": -16.9483612114204,
+        "candidate_p10_displacement_world_mm": [
+          -0.8333571342328261,
+          -0.15337589754436595,
+          3.169858406349979
+        ],
+        "teacher_p10_displacement_world_mm": [
+          0.9543030407629383,
+          0.13314377179736783,
+          2.3280504333809127
+        ],
+        "teacher_direction_dot_m2": 6.56389394391746e-06
+      },
+      {
+        "id": "DIAG23",
+        "group": "HOLD",
+        "candidate_p10_jaw_change_mm": -16.9948908166097,
+        "teacher_p10_jaw_change_mm": -17.100977618354307,
+        "candidate_p10_displacement_world_mm": [
+          0.06929525871601783,
+          0.010339135652043252,
+          0.3276738029441839
+        ],
+        "teacher_p10_displacement_world_mm": [
+          0.356981786245103,
+          0.41064015948349963,
+          3.3154045583709824
+        ],
+        "teacher_direction_dot_m2": 1.1153540294877395e-06
+      }
+    ],
+    "R4": [
+      {
+        "id": "DIAG00",
+        "group": "APPROACH_DESCEND",
+        "candidate_p10_jaw_change_mm": -0.00493460920106964,
+        "teacher_p10_jaw_change_mm": -0.0041011478411068225,
+        "candidate_p10_displacement_world_mm": [
+          -1.0422785333599194,
+          0.21479642968667487,
+          -2.3212481837615595
+        ],
+        "teacher_p10_displacement_world_mm": [
+          -1.0588491368502817,
+          0.12957595918231327,
+          -3.201908092176242
+        ],
+        "teacher_direction_dot_m2": 8.563871522346858e-06
+      },
+      {
+        "id": "DIAG01",
+        "group": "APPROACH_DESCEND",
+        "candidate_p10_jaw_change_mm": -0.023839850200921275,
+        "teacher_p10_jaw_change_mm": -0.022964415723428222,
+        "candidate_p10_displacement_world_mm": [
+          1.1238864525241476,
+          0.37172779053722127,
+          -0.6643298160096123
+        ],
+        "teacher_p10_displacement_world_mm": [
+          1.226103119139399,
+          2.635594611579278,
+          0.162905605619601
+        ],
+        "teacher_direction_dot_m2": 2.2495013957043387e-06
+      },
+      {
+        "id": "DIAG02",
+        "group": "APPROACH_DESCEND",
+        "candidate_p10_jaw_change_mm": -0.005329666266186417,
+        "teacher_p10_jaw_change_mm": -0.004205305221410827,
+        "candidate_p10_displacement_world_mm": [
+          3.0567312945990466,
+          0.7077661080059777,
+          -0.5797499285591368
+        ],
+        "teacher_p10_displacement_world_mm": [
+          3.1314467554188763,
+          1.2408620343195322,
+          -0.117658572732382
+        ],
+        "teacher_direction_dot_m2": 1.0518443936398211e-05
+      },
+      {
+        "id": "DIAG03",
+        "group": "APPROACH_DESCEND",
+        "candidate_p10_jaw_change_mm": -0.004687008001873216,
+        "teacher_p10_jaw_change_mm": -0.0034897322808979947,
+        "candidate_p10_displacement_world_mm": [
+          1.0110249865415977,
+          3.601006063086429,
+          -0.881947477537337
+        ],
+        "teacher_p10_displacement_world_mm": [
+          1.0167014738750035,
+          3.2000347284705626,
+          -0.33923819398529176
+        ],
+        "teacher_direction_dot_m2": 1.2850445322720577e-05
+      },
+      {
+        "id": "DIAG04",
+        "group": "APPROACH_DESCEND",
+        "candidate_p10_jaw_change_mm": -0.010556232718846037,
+        "teacher_p10_jaw_change_mm": -0.009511068714759818,
+        "candidate_p10_displacement_world_mm": [
+          0.7873568585138324,
+          -0.7545893820954108,
+          -2.504633109895571
+        ],
+        "teacher_p10_displacement_world_mm": [
+          -0.04024921098655376,
+          -0.04603054843983767,
+          -3.2235389494754685
+        ],
+        "teacher_direction_dot_m2": 8.076826054678941e-06
+      },
+      {
+        "id": "DIAG05",
+        "group": "APPROACH_DESCEND",
+        "candidate_p10_jaw_change_mm": -0.004808766158853617,
+        "teacher_p10_jaw_change_mm": -0.004072979348138106,
+        "candidate_p10_displacement_world_mm": [
+          -0.5728311442628753,
+          -0.3092110147329685,
+          -2.885847102904071
+        ],
+        "teacher_p10_displacement_world_mm": [
+          -1.2628899636494273,
+          0.1507514373458585,
+          -3.1260242350529266
+        ],
+        "teacher_direction_dot_m2": 9.698036680376638e-06
+      },
+      {
+        "id": "DIAG06",
+        "group": "CLOSE",
+        "candidate_p10_jaw_change_mm": -12.182875142374156,
+        "teacher_p10_jaw_change_mm": -14.917620834847934,
+        "candidate_p10_displacement_world_mm": [
+          0.8345801466610459,
+          -0.24303849322866028,
+          -0.4296051476330165
+        ],
+        "teacher_p10_displacement_world_mm": [
+          0.21459464049100596,
+          -0.15753221405218412,
+          -0.17454606104772008
+        ],
+        "teacher_direction_dot_m2": 2.923687047970431e-07
+      },
+      {
+        "id": "DIAG07",
+        "group": "CLOSE",
+        "candidate_p10_jaw_change_mm": -3.3934142854967417,
+        "teacher_p10_jaw_change_mm": -3.156973053554071,
+        "candidate_p10_displacement_world_mm": [
+          1.150099450332287,
+          -1.149841890356041,
+          -0.8377571781248427
+        ],
+        "teacher_p10_displacement_world_mm": [
+          1.0192014427041762,
+          -0.8285028051336456,
+          -1.992935606834556
+        ],
+        "teacher_direction_dot_m2": 3.7944263608183397e-06
+      },
+      {
+        "id": "DIAG08",
+        "group": "CLOSE",
+        "candidate_p10_jaw_change_mm": -4.15115337933708,
+        "teacher_p10_jaw_change_mm": -3.1569217691310643,
+        "candidate_p10_displacement_world_mm": [
+          1.1932851636901054,
+          -0.1909648149364951,
+          -0.5417551341780902
+        ],
+        "teacher_p10_displacement_world_mm": [
+          0.6524273384449497,
+          -1.5031227799948836,
+          -1.6768046383647262
+        ],
+        "teacher_direction_dot_m2": 1.973992948708461e-06
+      },
+      {
+        "id": "DIAG09",
+        "group": "CLOSE",
+        "candidate_p10_jaw_change_mm": -12.67692027730502,
+        "teacher_p10_jaw_change_mm": -14.921510716090248,
+        "candidate_p10_displacement_world_mm": [
+          0.3324681478665825,
+          0.8604348066213185,
+          -0.46477806522116083
+        ],
+        "teacher_p10_displacement_world_mm": [
+          -0.3513677407759319,
+          1.112074287634504,
+          -0.4796147251755478
+        ],
+        "teacher_direction_dot_m2": 1.0629632466521655e-06
+      },
+      {
+        "id": "DIAG10",
+        "group": "CLOSE",
+        "candidate_p10_jaw_change_mm": -15.571679865720176,
+        "teacher_p10_jaw_change_mm": -17.01003078715737,
+        "candidate_p10_displacement_world_mm": [
+          0.03439772124402829,
+          0.9090604848765449,
+          0.10930164130718012
+        ],
+        "teacher_p10_displacement_world_mm": [
+          -0.2812333821426982,
+          -0.16207587840250115,
+          -0.02967790979746532
+        ],
+        "teacher_direction_dot_m2": -1.6025440834225885e-07
+      },
+      {
+        "id": "DIAG11",
+        "group": "CLOSE",
+        "candidate_p10_jaw_change_mm": -14.12635271984054,
+        "teacher_p10_jaw_change_mm": -17.009909357924908,
+        "candidate_p10_displacement_world_mm": [
+          0.20089522278665672,
+          0.5114190844053776,
+          0.45256169457486006
+        ],
+        "teacher_p10_displacement_world_mm": [
+          0.7445671516576047,
+          -1.0410089073551592,
+          -1.2995696118380806
+        ],
+        "teacher_direction_dot_m2": -9.709472641969722e-07
+      },
+      {
+        "id": "DIAG12",
+        "group": "LIFT",
+        "candidate_p10_jaw_change_mm": -16.920121903358027,
+        "teacher_p10_jaw_change_mm": -17.315577505444587,
+        "candidate_p10_displacement_world_mm": [
+          0.44699325121067,
+          0.4666792994119373,
+          2.4991476028098925
+        ],
+        "teacher_p10_displacement_world_mm": [
+          -0.32103770670421916,
+          0.06114166013476696,
+          1.3615713716415012
+        ],
+        "teacher_direction_dot_m2": 3.2877996883280743e-06
+      },
+      {
+        "id": "DIAG13",
+        "group": "LIFT",
+        "candidate_p10_jaw_change_mm": -16.930870320233623,
+        "teacher_p10_jaw_change_mm": -16.971742898003527,
+        "candidate_p10_displacement_world_mm": [
+          0.3476684460866908,
+          0.45564433094226475,
+          2.3610182577561423
+        ],
+        "teacher_p10_displacement_world_mm": [
+          0.008937644990103522,
+          0.0072986301678235055,
+          3.1776662266903566
+        ],
+        "teacher_direction_dot_m2": 7.508960894875997e-06
+      },
+      {
+        "id": "DIAG14",
+        "group": "LIFT",
+        "candidate_p10_jaw_change_mm": -17.064150831862168,
+        "teacher_p10_jaw_change_mm": -17.084230332942774,
+        "candidate_p10_displacement_world_mm": [
+          0.9101360635920264,
+          0.18050528113581002,
+          2.9050169712121487
+        ],
+        "teacher_p10_displacement_world_mm": [
+          -0.14263692523031057,
+          0.6412297802470477,
+          3.309671008497883
+        ],
+        "teacher_direction_dot_m2": 9.60057680091934e-06
+      },
+      {
+        "id": "DIAG15",
+        "group": "LIFT",
+        "candidate_p10_jaw_change_mm": -17.14903635905593,
+        "teacher_p10_jaw_change_mm": -17.23967104188232,
+        "candidate_p10_displacement_world_mm": [
+          0.6553251890788481,
+          0.8785867352392313,
+          3.1233280042318734
+        ],
+        "teacher_p10_displacement_world_mm": [
+          0.004589802973464785,
+          0.009025181658073311,
+          3.1677594720129765
+        ],
+        "teacher_direction_dot_m2": 9.904889087998231e-06
+      },
+      {
+        "id": "DIAG16",
+        "group": "LIFT",
+        "candidate_p10_jaw_change_mm": -17.066025142486325,
+        "teacher_p10_jaw_change_mm": -17.07735596608022,
+        "candidate_p10_displacement_world_mm": [
+          0.5730971086148617,
+          0.6248911662392574,
+          3.2787941268876963
+        ],
+        "teacher_p10_displacement_world_mm": [
+          0.14174545443579323,
+          0.3357547303694461,
+          3.3547918561807055
+        ],
+        "teacher_direction_dot_m2": 1.1290715910103333e-05
+      },
+      {
+        "id": "DIAG17",
+        "group": "LIFT",
+        "candidate_p10_jaw_change_mm": -17.027372053809113,
+        "teacher_p10_jaw_change_mm": -17.215655849768797,
+        "candidate_p10_displacement_world_mm": [
+          0.8320572224884693,
+          0.6322860793469033,
+          3.235202996710207
+        ],
+        "teacher_p10_displacement_world_mm": [
+          0.22950577223235236,
+          -0.10155838692439342,
+          3.3653665824511236
+        ],
+        "teacher_direction_dot_m2": 1.1014392033669765e-05
+      },
+      {
+        "id": "DIAG18",
+        "group": "HOLD",
+        "candidate_p10_jaw_change_mm": -17.043134512316925,
+        "teacher_p10_jaw_change_mm": -17.076526270849794,
+        "candidate_p10_displacement_world_mm": [
+          0.6663330936881318,
+          0.049993700779387557,
+          2.129704220520834
+        ],
+        "teacher_p10_displacement_world_mm": [
+          0.38260795199718256,
+          0.9349766962972427,
+          2.2938212408252223
+        ],
+        "teacher_direction_dot_m2": 5.1868480632201595e-06
+      },
+      {
+        "id": "DIAG19",
+        "group": "HOLD",
+        "candidate_p10_jaw_change_mm": -17.066651858442125,
+        "teacher_p10_jaw_change_mm": -17.079913475253107,
+        "candidate_p10_displacement_world_mm": [
+          0.9971997557988166,
+          0.31238066983860224,
+          2.86947558259798
+        ],
+        "teacher_p10_displacement_world_mm": [
+          0.7395321225400764,
+          0.5326313134584731,
+          2.201115332588044
+        ],
+        "teacher_direction_dot_m2": 7.21989167982094e-06
+      },
+      {
+        "id": "DIAG20",
+        "group": "HOLD",
+        "candidate_p10_jaw_change_mm": -17.07015569275452,
+        "teacher_p10_jaw_change_mm": -17.080741722174427,
+        "candidate_p10_displacement_world_mm": [
+          0.2800833787894863,
+          0.20791308593159918,
+          3.128740684094855
+        ],
+        "teacher_p10_displacement_world_mm": [
+          1.2217174183278834,
+          0.15465638389422498,
+          3.1138675642381486
+        ],
+        "teacher_direction_dot_m2": 1.0116821961600959e-05
+      },
+      {
+        "id": "DIAG21",
+        "group": "HOLD",
+        "candidate_p10_jaw_change_mm": -17.186152277552438,
+        "teacher_p10_jaw_change_mm": -17.208518191056985,
+        "candidate_p10_displacement_world_mm": [
+          1.0378827958367198,
+          0.5164739074601521,
+          2.7027811848059358
+        ],
+        "teacher_p10_displacement_world_mm": [
+          0.5361947295902114,
+          0.533593648954736,
+          3.281906185406358
+        ],
+        "teacher_direction_dot_m2": 9.7023687701461e-06
+      },
+      {
+        "id": "DIAG22",
+        "group": "HOLD",
+        "candidate_p10_jaw_change_mm": -16.931568028667314,
+        "teacher_p10_jaw_change_mm": -16.9483612114204,
+        "candidate_p10_displacement_world_mm": [
+          0.2918170700162426,
+          0.13703821890998988,
+          2.9556214468932085
+        ],
+        "teacher_p10_displacement_world_mm": [
+          0.9543030407629383,
+          0.13314377179736783,
+          2.3280504333809127
+        ],
+        "teacher_direction_dot_m2": 7.177563492958755e-06
+      },
+      {
+        "id": "DIAG23",
+        "group": "HOLD",
+        "candidate_p10_jaw_change_mm": -17.04346281369637,
+        "teacher_p10_jaw_change_mm": -17.100977618354307,
+        "candidate_p10_displacement_world_mm": [
+          0.5640059230673788,
+          0.5026160123183243,
+          1.5160345156195465
+        ],
+        "teacher_p10_displacement_world_mm": [
+          0.356981786245103,
+          0.41064015948349963,
+          3.3154045583709824
+        ],
+        "teacher_direction_dot_m2": 5.434001905059557e-06
+      }
+    ],
+    "SLA250": [
+      {
+        "id": "DIAG00",
+        "group": "APPROACH_DESCEND",
+        "candidate_p10_jaw_change_mm": -0.0040430594175147605,
+        "teacher_p10_jaw_change_mm": -0.0041011478411068225,
+        "candidate_p10_displacement_world_mm": [
+          -1.261911766785584,
+          -0.11643834486163226,
+          -2.1233010173958844
+        ],
+        "teacher_p10_displacement_world_mm": [
+          -1.0588491368502817,
+          0.12957595918231327,
+          -3.201908092176242
+        ],
+        "teacher_direction_dot_m2": 8.119701284547014e-06
+      },
+      {
+        "id": "DIAG01",
+        "group": "APPROACH_DESCEND",
+        "candidate_p10_jaw_change_mm": -0.02288874471757102,
+        "teacher_p10_jaw_change_mm": -0.022964415723428222,
+        "candidate_p10_displacement_world_mm": [
+          0.6448286339595377,
+          0.492049420289728,
+          -0.3985342951492443
+        ],
+        "teacher_p10_displacement_world_mm": [
+          1.226103119139399,
+          2.635594611579278,
+          0.162905605619601
+        ],
+        "teacher_direction_dot_m2": 2.0225457294430333e-06
+      },
+      {
+        "id": "DIAG02",
+        "group": "APPROACH_DESCEND",
+        "candidate_p10_jaw_change_mm": -0.004202149480811435,
+        "teacher_p10_jaw_change_mm": -0.004205305221410827,
+        "candidate_p10_displacement_world_mm": [
+          3.3815862363013593,
+          0.223270741692521,
+          -0.36837282710222574
+        ],
+        "teacher_p10_displacement_world_mm": [
+          3.1314467554188763,
+          1.2408620343195322,
+          -0.117658572732382
+        ],
+        "teacher_direction_dot_m2": 1.0909647655645875e-05
+      },
+      {
+        "id": "DIAG03",
+        "group": "APPROACH_DESCEND",
+        "candidate_p10_jaw_change_mm": -0.0035769016741918347,
+        "teacher_p10_jaw_change_mm": -0.0034897322808979947,
+        "candidate_p10_displacement_world_mm": [
+          0.971606180902973,
+          3.2101269065644282,
+          -0.5026435380339755
+        ],
+        "teacher_p10_displacement_world_mm": [
+          1.0167014738750035,
+          3.2000347284705626,
+          -0.33923819398529176
+        ],
+        "teacher_direction_dot_m2": 1.1430866906015087e-05
+      },
+      {
+        "id": "DIAG04",
+        "group": "APPROACH_DESCEND",
+        "candidate_p10_jaw_change_mm": -0.009366923132102245,
+        "teacher_p10_jaw_change_mm": -0.009511068714759818,
+        "candidate_p10_displacement_world_mm": [
+          0.13872140004522748,
+          -0.43349469804726537,
+          -3.7722191648880132
+        ],
+        "teacher_p10_displacement_world_mm": [
+          -0.04024921098655376,
+          -0.04603054843983767,
+          -3.2235389494754685
+        ],
+        "teacher_direction_dot_m2": 1.2174265975772444e-05
+      },
+      {
+        "id": "DIAG05",
+        "group": "APPROACH_DESCEND",
+        "candidate_p10_jaw_change_mm": -0.004003568952450076,
+        "teacher_p10_jaw_change_mm": -0.004072979348138106,
+        "candidate_p10_displacement_world_mm": [
+          -0.04492035307002151,
+          -0.5431457302558923,
+          -1.8220155708553731
+        ],
+        "teacher_p10_displacement_world_mm": [
+          -1.2628899636494273,
+          0.1507514373458585,
+          -3.1260242350529266
+        ],
+        "teacher_direction_dot_m2": 5.670514294669067e-06
+      },
+      {
+        "id": "DIAG06",
+        "group": "CLOSE",
+        "candidate_p10_jaw_change_mm": 0.7156016148578137,
+        "teacher_p10_jaw_change_mm": -14.917620834847934,
+        "candidate_p10_displacement_world_mm": [
+          0.5776336680529681,
+          -1.3507411982712734,
+          -1.9060566168390691
+        ],
+        "teacher_p10_displacement_world_mm": [
+          0.21459464049100596,
+          -0.15753221405218412,
+          -0.17454606104772008
+        ],
+        "teacher_direction_dot_m2": 6.694370155097046e-07
+      },
+      {
+        "id": "DIAG07",
+        "group": "CLOSE",
+        "candidate_p10_jaw_change_mm": -0.6482532947027914,
+        "teacher_p10_jaw_change_mm": -3.156973053554071,
+        "candidate_p10_displacement_world_mm": [
+          0.6124765593907844,
+          -2.237035003238651,
+          -2.2977131745036683
+        ],
+        "teacher_p10_displacement_world_mm": [
+          1.0192014427041762,
+          -0.8285028051336456,
+          -1.992935606834556
+        ],
+        "teacher_direction_dot_m2": 7.0568211680801755e-06
+      },
+      {
+        "id": "DIAG08",
+        "group": "CLOSE",
+        "candidate_p10_jaw_change_mm": -4.353467277447918,
+        "teacher_p10_jaw_change_mm": -3.1569217691310643,
+        "candidate_p10_displacement_world_mm": [
+          -0.46642830061349727,
+          -0.689089554216385,
+          -0.8858151276827098
+        ],
+        "teacher_p10_displacement_world_mm": [
+          0.6524273384449497,
+          -1.5031227799948836,
+          -1.6768046383647262
+        ],
+        "teacher_direction_dot_m2": 2.2168145464865126e-06
+      },
+      {
+        "id": "DIAG09",
+        "group": "CLOSE",
+        "candidate_p10_jaw_change_mm": -14.08413661879325,
+        "teacher_p10_jaw_change_mm": -14.921510716090248,
+        "candidate_p10_displacement_world_mm": [
+          -0.27518738013576627,
+          0.28298118424188723,
+          -1.6207470812319436
+        ],
+        "teacher_p10_displacement_world_mm": [
+          -0.3513677407759319,
+          1.112074287634504,
+          -0.4796147251755478
+        ],
+        "teacher_direction_dot_m2": 1.188722232872247e-06
+      },
+      {
+        "id": "DIAG10",
+        "group": "CLOSE",
+        "candidate_p10_jaw_change_mm": -15.326416524129025,
+        "teacher_p10_jaw_change_mm": -17.01003078715737,
+        "candidate_p10_displacement_world_mm": [
+          -0.3053807334263414,
+          0.36937240078785405,
+          -0.10928674126353677
+        ],
+        "teacher_p10_displacement_world_mm": [
+          -0.2812333821426982,
+          -0.16207587840250115,
+          -0.02967790979746532
+        ],
+        "teacher_direction_dot_m2": 2.926030223665376e-08
+      },
+      {
+        "id": "DIAG11",
+        "group": "CLOSE",
+        "candidate_p10_jaw_change_mm": -3.3679638530554787,
+        "teacher_p10_jaw_change_mm": -17.009909357924908,
+        "candidate_p10_displacement_world_mm": [
+          -0.2747602395571924,
+          0.6181184460370865,
+          0.16106788781355963
+        ],
+        "teacher_p10_displacement_world_mm": [
+          0.7445671516576047,
+          -1.0410089073551592,
+          -1.2995696118380806
+        ],
+        "teacher_direction_dot_m2": -1.0573631895264435e-06
+      },
+      {
+        "id": "DIAG12",
+        "group": "LIFT",
+        "candidate_p10_jaw_change_mm": -17.317394022170216,
+        "teacher_p10_jaw_change_mm": -17.315577505444587,
+        "candidate_p10_displacement_world_mm": [
+          0.03878056151385145,
+          -0.0629756753103422,
+          3.1596506931128587
+        ],
+        "teacher_p10_displacement_world_mm": [
+          -0.32103770670421916,
+          0.06114166013476696,
+          1.3615713716415012
+        ],
+        "teacher_direction_dot_m2": 4.2857894682600036e-06
+      },
+      {
+        "id": "DIAG13",
+        "group": "LIFT",
+        "candidate_p10_jaw_change_mm": -16.971861983286573,
+        "teacher_p10_jaw_change_mm": -16.971742898003527,
+        "candidate_p10_displacement_world_mm": [
+          -0.10581092933281688,
+          0.22361816317249816,
+          1.8809737146283645
+        ],
+        "teacher_p10_displacement_world_mm": [
+          0.008937644990103522,
+          0.0072986301678235055,
+          3.1776662266903566
+        ],
+        "teacher_direction_dot_m2": 5.977793052016213e-06
+      },
+      {
+        "id": "DIAG14",
+        "group": "LIFT",
+        "candidate_p10_jaw_change_mm": -17.084214563358604,
+        "teacher_p10_jaw_change_mm": -17.084230332942774,
+        "candidate_p10_displacement_world_mm": [
+          0.18953866659210394,
+          0.49156089079355203,
+          2.9389106977875112
+        ],
+        "teacher_p10_displacement_world_mm": [
+          -0.14263692523031057,
+          0.6412297802470477,
+          3.309671008497883
+        ],
+        "teacher_direction_dot_m2": 1.0014995802398253e-05
+      },
+      {
+        "id": "DIAG15",
+        "group": "LIFT",
+        "candidate_p10_jaw_change_mm": -17.239702412962494,
+        "teacher_p10_jaw_change_mm": -17.23967104188232,
+        "candidate_p10_displacement_world_mm": [
+          0.00934838322108611,
+          0.42142633552047504,
+          3.042158872744838
+        ],
+        "teacher_p10_displacement_world_mm": [
+          0.004589802973464785,
+          0.009025181658073311,
+          3.1677594720129765
+        ],
+        "teacher_direction_dot_m2": 9.640673940976452e-06
+      },
+      {
+        "id": "DIAG16",
+        "group": "LIFT",
+        "candidate_p10_jaw_change_mm": -17.07750602539317,
+        "teacher_p10_jaw_change_mm": -17.07735596608022,
+        "candidate_p10_displacement_world_mm": [
+          -0.04183102540600281,
+          0.5115037794527523,
+          3.4188151102900743
+        ],
+        "teacher_p10_displacement_world_mm": [
+          0.14174545443579323,
+          0.3357547303694461,
+          3.3547918561807055
+        ],
+        "teacher_direction_dot_m2": 1.1635223545636105e-05
+      },
+      {
+        "id": "DIAG17",
+        "group": "LIFT",
+        "candidate_p10_jaw_change_mm": -17.21546812542214,
+        "teacher_p10_jaw_change_mm": -17.215655849768797,
+        "candidate_p10_displacement_world_mm": [
+          -0.040114956092129894,
+          0.18046223903250141,
+          2.8885692793423345
+        ],
+        "teacher_p10_displacement_world_mm": [
+          0.22950577223235236,
+          -0.10155838692439342,
+          3.3653665824511236
+        ],
+        "teacher_direction_dot_m2": 9.693560455920722e-06
+      },
+      {
+        "id": "DIAG18",
+        "group": "HOLD",
+        "candidate_p10_jaw_change_mm": -17.076496158603682,
+        "teacher_p10_jaw_change_mm": -17.076526270849794,
+        "candidate_p10_displacement_world_mm": [
+          -0.05589694505014897,
+          0.21994278386898783,
+          3.0185807349836224
+        ],
+        "teacher_p10_displacement_world_mm": [
+          0.38260795199718256,
+          0.9349766962972427,
+          2.2938212408252223
+        ],
+        "teacher_direction_dot_m2": 7.108339368818953e-06
+      },
+      {
+        "id": "DIAG19",
+        "group": "HOLD",
+        "candidate_p10_jaw_change_mm": -17.079982583961517,
+        "teacher_p10_jaw_change_mm": -17.079913475253107,
+        "candidate_p10_displacement_world_mm": [
+          0.49982393782332935,
+          0.060101570239695645,
+          3.5442864767200044
+        ],
+        "teacher_p10_displacement_world_mm": [
+          0.7395321225400764,
+          0.5326313134584731,
+          2.201115332588044
+        ],
+        "teacher_direction_dot_m2": 8.203031142925372e-06
+      },
+      {
+        "id": "DIAG20",
+        "group": "HOLD",
+        "candidate_p10_jaw_change_mm": -17.080744277121514,
+        "teacher_p10_jaw_change_mm": -17.080741722174427,
+        "candidate_p10_displacement_world_mm": [
+          0.19934710429758695,
+          0.31799557027288594,
+          3.5318829244969097
+        ],
+        "teacher_p10_displacement_world_mm": [
+          1.2217174183278834,
+          0.15465638389422498,
+          3.1138675642381486
+        ],
+        "teacher_direction_dot_m2": 1.1290541553883874e-05
+      },
+      {
+        "id": "DIAG21",
+        "group": "HOLD",
+        "candidate_p10_jaw_change_mm": -17.208422287708952,
+        "teacher_p10_jaw_change_mm": -17.208518191056985,
+        "candidate_p10_displacement_world_mm": [
+          0.12930898997298712,
+          0.6193883353343352,
+          3.293921245331344
+        ],
+        "teacher_p10_displacement_world_mm": [
+          0.5361947295902114,
+          0.533593648954736,
+          3.281906185406358
+        ],
+        "teacher_direction_dot_m2": 1.1210176990177549e-05
+      },
+      {
+        "id": "DIAG22",
+        "group": "HOLD",
+        "candidate_p10_jaw_change_mm": -16.94833814108613,
+        "teacher_p10_jaw_change_mm": -16.9483612114204,
+        "candidate_p10_displacement_world_mm": [
+          -0.06338324623744729,
+          0.12747902605440495,
+          3.0730294686573956
+        ],
+        "teacher_p10_displacement_world_mm": [
+          0.9543030407629383,
+          0.13314377179736783,
+          2.3280504333809127
+        ],
+        "teacher_direction_dot_m2": 7.110653800036282e-06
+      },
+      {
+        "id": "DIAG23",
+        "group": "HOLD",
+        "candidate_p10_jaw_change_mm": -17.100993137927958,
+        "teacher_p10_jaw_change_mm": -17.100977618354307,
+        "candidate_p10_displacement_world_mm": [
+          0.21459678531010606,
+          0.29449021471937564,
+          2.581538943267625
+        ],
+        "teacher_p10_displacement_world_mm": [
+          0.356981786245103,
+          0.41064015948349963,
+          3.3154045583709824
+        ],
+        "teacher_direction_dot_m2": 8.756382632602845e-06
+      }
+    ]
+  },
+  "correct_local_intent_promotion_gate": "NOT_USED_TO_OVERRIDE_FAILED_NECESSARY_GATES",
+  "failures": {
+    "CONTROL": [
+      {
+        "id": "DIAG06",
+        "group": "CLOSE",
+        "first_geometry_exceedance": {
+          "path": "nominal",
+          "channel": "finger_velocity",
+          "k": 17,
+          "time_s": 0.8500000000000001,
+          "region": "SUFFIX",
+          "first_ratio": 1.1430254333575327,
+          "peak_ratio": 2.418133004983296,
+          "order": 2
+        },
+        "jaw": {
+          "first_seam_speed_m_s": 0.04342414674211689,
+          "maximum_speed_m_s": 0.09672532019933192,
+          "training_margin_exceeded": true,
+          "original_execution_speed_exceeded": true,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        }
+      },
+      {
+        "id": "DIAG07",
+        "group": "CLOSE",
+        "first_geometry_exceedance": {
+          "path": "nominal",
+          "channel": "finger_velocity",
+          "k": 22,
+          "time_s": 1.1,
+          "region": "SUFFIX",
+          "first_ratio": 1.0780476434670074,
+          "peak_ratio": 1.3938429025472099,
+          "order": 2
+        },
+        "jaw": {
+          "first_seam_speed_m_s": 8.138556970904709e-05,
+          "maximum_speed_m_s": 0.055753716101888465,
+          "training_margin_exceeded": true,
+          "original_execution_speed_exceeded": true,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        }
+      },
+      {
+        "id": "DIAG08",
+        "group": "CLOSE",
+        "first_geometry_exceedance": {
+          "path": "nominal",
+          "channel": "finger_velocity",
+          "k": 20,
+          "time_s": 1.0,
+          "region": "SUFFIX",
+          "first_ratio": 1.008283861467422,
+          "peak_ratio": 1.008283861467422,
+          "order": 2
+        },
+        "jaw": {
+          "first_seam_speed_m_s": 0.0004298468032642999,
+          "maximum_speed_m_s": 0.040331354458696955,
+          "training_margin_exceeded": true,
+          "original_execution_speed_exceeded": true,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        }
+      },
+      {
+        "id": "DIAG09",
+        "group": "CLOSE",
+        "first_geometry_exceedance": {
+          "path": "nominal",
+          "channel": "finger_velocity",
+          "k": 5,
+          "time_s": 0.25,
+          "region": "P10",
+          "first_ratio": 1.091340802338265,
+          "peak_ratio": 1.5111659849206676,
+          "order": 2
+        },
+        "jaw": {
+          "first_seam_speed_m_s": 0.01214305379217781,
+          "maximum_speed_m_s": 0.06044663939682671,
+          "training_margin_exceeded": true,
+          "original_execution_speed_exceeded": true,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        }
+      },
+      {
+        "id": "DIAG10",
+        "group": "CLOSE",
+        "first_geometry_exceedance": {
+          "path": "nominal",
+          "channel": "finger_velocity",
+          "k": 3,
+          "time_s": 0.15000000000000002,
+          "region": "P10",
+          "first_ratio": 1.0181603274399402,
+          "peak_ratio": 1.0181603274399402,
+          "order": 2
+        },
+        "jaw": {
+          "first_seam_speed_m_s": 0.032551170290910786,
+          "maximum_speed_m_s": 0.040726413097597544,
+          "training_margin_exceeded": true,
+          "original_execution_speed_exceeded": true,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        }
+      },
+      {
+        "id": "DIAG11",
+        "group": "CLOSE",
+        "first_geometry_exceedance": {
+          "path": "nominal",
+          "channel": "finger_velocity",
+          "k": 4,
+          "time_s": 0.2,
+          "region": "P10",
+          "first_ratio": 1.0592269143144193,
+          "peak_ratio": 1.5298485765481489,
+          "order": 2
+        },
+        "jaw": {
+          "first_seam_speed_m_s": 0.1668376522681679,
+          "maximum_speed_m_s": 0.1668376522681679,
+          "training_margin_exceeded": true,
+          "original_execution_speed_exceeded": true,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        }
+      },
+      {
+        "id": "DIAG12",
+        "group": "LIFT",
+        "first_geometry_exceedance": null,
+        "jaw": {
+          "first_seam_speed_m_s": 0.1052044753256659,
+          "maximum_speed_m_s": 0.1052044753256659,
+          "training_margin_exceeded": true,
+          "original_execution_speed_exceeded": true,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        }
+      }
+    ],
+    "TREATMENT": [
+      {
+        "id": "DIAG03",
+        "group": "APPROACH_DESCEND",
+        "first_geometry_exceedance": {
+          "path": "nominal",
+          "channel": "linear_acceleration",
+          "k": 27,
+          "time_s": 1.35,
+          "region": "SUFFIX",
+          "first_ratio": 1.2094107708635295,
+          "peak_ratio": 1.2094107708635295,
+          "order": 3
+        },
+        "jaw": {
+          "first_seam_speed_m_s": 7.820309147615889e-05,
+          "maximum_speed_m_s": 7.820309147615889e-05,
+          "training_margin_exceeded": false,
+          "original_execution_speed_exceeded": false,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        }
+      },
+      {
+        "id": "DIAG05",
+        "group": "APPROACH_DESCEND",
+        "first_geometry_exceedance": {
+          "path": "nominal",
+          "channel": "linear_acceleration",
+          "k": 36,
+          "time_s": 1.8,
+          "region": "SUFFIX",
+          "first_ratio": 1.1411873027008543,
+          "peak_ratio": 1.1411873027008543,
+          "order": 3
+        },
+        "jaw": {
+          "first_seam_speed_m_s": 7.234464031877219e-05,
+          "maximum_speed_m_s": 0.00010661771295578104,
+          "training_margin_exceeded": false,
+          "original_execution_speed_exceeded": false,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        }
+      },
+      {
+        "id": "DIAG06",
+        "group": "CLOSE",
+        "first_geometry_exceedance": {
+          "path": "nominal",
+          "channel": "finger_velocity",
+          "k": 16,
+          "time_s": 0.8,
+          "region": "SUFFIX",
+          "first_ratio": 1.3534029592374812,
+          "peak_ratio": 1.4916973047508393,
+          "order": 2
+        },
+        "jaw": {
+          "first_seam_speed_m_s": 0.04289849015625666,
+          "maximum_speed_m_s": 0.05966789219003357,
+          "training_margin_exceeded": true,
+          "original_execution_speed_exceeded": true,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        }
+      },
+      {
+        "id": "DIAG07",
+        "group": "CLOSE",
+        "first_geometry_exceedance": {
+          "path": "nominal",
+          "channel": "finger_velocity",
+          "k": 20,
+          "time_s": 1.0,
+          "region": "SUFFIX",
+          "first_ratio": 1.0366202269814322,
+          "peak_ratio": 1.0366202269814322,
+          "order": 2
+        },
+        "jaw": {
+          "first_seam_speed_m_s": 0.0005163428806469195,
+          "maximum_speed_m_s": 0.04146480907925729,
+          "training_margin_exceeded": true,
+          "original_execution_speed_exceeded": true,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        }
+      },
+      {
+        "id": "DIAG09",
+        "group": "CLOSE",
+        "first_geometry_exceedance": {
+          "path": "nominal",
+          "channel": "finger_velocity",
+          "k": 7,
+          "time_s": 0.35000000000000003,
+          "region": "P10",
+          "first_ratio": 1.0924206909657188,
+          "peak_ratio": 1.4671298505731911,
+          "order": 2
+        },
+        "jaw": {
+          "first_seam_speed_m_s": 0.00851497165690357,
+          "maximum_speed_m_s": 0.05868519402292757,
+          "training_margin_exceeded": true,
+          "original_execution_speed_exceeded": true,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        }
+      },
+      {
+        "id": "DIAG10",
+        "group": "CLOSE",
+        "first_geometry_exceedance": {
+          "path": "nominal",
+          "channel": "finger_velocity",
+          "k": 3,
+          "time_s": 0.15000000000000002,
+          "region": "P10",
+          "first_ratio": 1.0970488636847364,
+          "peak_ratio": 1.0970488636847364,
+          "order": 2
+        },
+        "jaw": {
+          "first_seam_speed_m_s": 0.016810207491907703,
+          "maximum_speed_m_s": 0.043881954547389385,
+          "training_margin_exceeded": true,
+          "original_execution_speed_exceeded": true,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        }
+      },
+      {
+        "id": "DIAG11",
+        "group": "CLOSE",
+        "first_geometry_exceedance": null,
+        "jaw": {
+          "first_seam_speed_m_s": 0.14643947589664724,
+          "maximum_speed_m_s": 0.14643947589664724,
+          "training_margin_exceeded": true,
+          "original_execution_speed_exceeded": true,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        }
+      },
+      {
+        "id": "DIAG12",
+        "group": "LIFT",
+        "first_geometry_exceedance": null,
+        "jaw": {
+          "first_seam_speed_m_s": 0.10516473412214104,
+          "maximum_speed_m_s": 0.10516473412214104,
+          "training_margin_exceeded": true,
+          "original_execution_speed_exceeded": true,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        }
+      },
+      {
+        "id": "DIAG17",
+        "group": "LIFT",
+        "first_geometry_exceedance": null,
+        "jaw": {
+          "first_seam_speed_m_s": 0.0879385289008049,
+          "maximum_speed_m_s": 0.0879385289008049,
+          "training_margin_exceeded": true,
+          "original_execution_speed_exceeded": true,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        }
+      }
+    ],
+    "R4": [
+      {
+        "id": "DIAG06",
+        "group": "CLOSE",
+        "first_geometry_exceedance": {
+          "path": "nominal",
+          "channel": "finger_velocity",
+          "k": 13,
+          "time_s": 0.65,
+          "region": "SUFFIX",
+          "first_ratio": 1.0624556543908508,
+          "peak_ratio": 1.0624556543908508,
+          "order": 2
+        },
+        "jaw": {
+          "first_seam_speed_m_s": 0.00029664105387530726,
+          "maximum_speed_m_s": 0.042498226175633896,
+          "training_margin_exceeded": true,
+          "original_execution_speed_exceeded": true,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        }
+      },
+      {
+        "id": "DIAG07",
+        "group": "CLOSE",
+        "first_geometry_exceedance": {
+          "path": "nominal",
+          "channel": "finger_velocity",
+          "k": 22,
+          "time_s": 1.1,
+          "region": "SUFFIX",
+          "first_ratio": 1.087001292405092,
+          "peak_ratio": 1.087001292405092,
+          "order": 2
+        },
+        "jaw": {
+          "first_seam_speed_m_s": 0.00018606176154706278,
+          "maximum_speed_m_s": 0.04348005169620375,
+          "training_margin_exceeded": true,
+          "original_execution_speed_exceeded": true,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        }
+      },
+      {
+        "id": "DIAG09",
+        "group": "CLOSE",
+        "first_geometry_exceedance": {
+          "path": "nominal",
+          "channel": "finger_velocity",
+          "k": 14,
+          "time_s": 0.7000000000000001,
+          "region": "SUFFIX",
+          "first_ratio": 1.0209182494449014,
+          "peak_ratio": 1.0209182494449014,
+          "order": 2
+        },
+        "jaw": {
+          "first_seam_speed_m_s": 0.005267724438094007,
+          "maximum_speed_m_s": 0.040836729977796055,
+          "training_margin_exceeded": true,
+          "original_execution_speed_exceeded": true,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        }
+      },
+      {
+        "id": "DIAG12",
+        "group": "LIFT",
+        "first_geometry_exceedance": null,
+        "jaw": {
+          "first_seam_speed_m_s": 0.06142509377565471,
+          "maximum_speed_m_s": 0.06142509377565471,
+          "training_margin_exceeded": true,
+          "original_execution_speed_exceeded": true,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        }
+      }
+    ],
+    "SLA250": [
+      {
+        "id": "DIAG06",
+        "group": "CLOSE",
+        "first_geometry_exceedance": {
+          "path": "nominal",
+          "channel": "finger_velocity",
+          "k": 17,
+          "time_s": 0.8500000000000001,
+          "region": "SUFFIX",
+          "first_ratio": 1.2209724243161801,
+          "peak_ratio": 2.5810474810103714,
+          "order": 2
+        },
+        "jaw": {
+          "first_seam_speed_m_s": 0.043541817020780055,
+          "maximum_speed_m_s": 0.10324189924041494,
+          "training_margin_exceeded": true,
+          "original_execution_speed_exceeded": true,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        }
+      },
+      {
+        "id": "DIAG07",
+        "group": "CLOSE",
+        "first_geometry_exceedance": {
+          "path": "nominal",
+          "channel": "finger_velocity",
+          "k": 23,
+          "time_s": 1.1500000000000001,
+          "region": "SUFFIX",
+          "first_ratio": 1.1299021052671303,
+          "peak_ratio": 1.3454562206807308,
+          "order": 2
+        },
+        "jaw": {
+          "first_seam_speed_m_s": 8.33030547499336e-05,
+          "maximum_speed_m_s": 0.05381824882722916,
+          "training_margin_exceeded": true,
+          "original_execution_speed_exceeded": true,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        }
+      },
+      {
+        "id": "DIAG08",
+        "group": "CLOSE",
+        "first_geometry_exceedance": {
+          "path": "nominal",
+          "channel": "finger_velocity",
+          "k": 20,
+          "time_s": 1.0,
+          "region": "SUFFIX",
+          "first_ratio": 1.005696100699052,
+          "peak_ratio": 1.005696100699052,
+          "order": 2
+        },
+        "jaw": {
+          "first_seam_speed_m_s": 0.0004747432772579663,
+          "maximum_speed_m_s": 0.040227844027962006,
+          "training_margin_exceeded": true,
+          "original_execution_speed_exceeded": true,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        }
+      },
+      {
+        "id": "DIAG09",
+        "group": "CLOSE",
+        "first_geometry_exceedance": {
+          "path": "nominal",
+          "channel": "finger_velocity",
+          "k": 5,
+          "time_s": 0.25,
+          "region": "P10",
+          "first_ratio": 1.2065280715467253,
+          "peak_ratio": 1.4174209126984316,
+          "order": 2
+        },
+        "jaw": {
+          "first_seam_speed_m_s": 0.012202676320589023,
+          "maximum_speed_m_s": 0.05669683650793733,
+          "training_margin_exceeded": true,
+          "original_execution_speed_exceeded": true,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        }
+      },
+      {
+        "id": "DIAG11",
+        "group": "CLOSE",
+        "first_geometry_exceedance": {
+          "path": "nominal",
+          "channel": "finger_velocity",
+          "k": 7,
+          "time_s": 0.35000000000000003,
+          "region": "P10",
+          "first_ratio": 1.1067241607537037,
+          "peak_ratio": 1.414384710359099,
+          "order": 2
+        },
+        "jaw": {
+          "first_seam_speed_m_s": 0.16719113119529144,
+          "maximum_speed_m_s": 0.16719113119529144,
+          "training_margin_exceeded": true,
+          "original_execution_speed_exceeded": true,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        }
+      },
+      {
+        "id": "DIAG12",
+        "group": "LIFT",
+        "first_geometry_exceedance": null,
+        "jaw": {
+          "first_seam_speed_m_s": 0.10520104069710053,
+          "maximum_speed_m_s": 0.10520104069710053,
+          "training_margin_exceeded": true,
+          "original_execution_speed_exceeded": true,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        }
+      }
+    ]
+  },
+  "extend250_to500": false,
+  "native_admitted": false,
+  "all24_original40_raw_gate_pass": false,
+  "cross_process_cold_qualification": "NOT_ESTABLISHED_FOR_EITHER_NEW_CANDIDATE",
+  "candidate_task_success": "NOT_MEASURED",
+  "new_model_calls": 0,
+  "new_physics_ticks": 0,
+  "new_optimizer_updates": 0,
+  "completed_pair_model_calls": 48,
+  "fixed_offline_attempts_after_pair": 162,
+  "fixed_offline_confirmed_after_pair": 161,
+  "new_formal_actual_total": 750,
+  "F4_formal_actual": 500,
+  "engineering_actual": 20,
+  "no_GQ_threshold_used_in_F4_decision": true,
+  "source_SHA256_code": "d22aeade07950a4e1965f84d27d4e52be19a897809222f655a93ff26e54fba22"
+}

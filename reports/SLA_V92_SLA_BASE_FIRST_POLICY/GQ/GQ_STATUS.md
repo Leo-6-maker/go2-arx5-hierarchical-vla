@@ -1,5 +1,15 @@
 # GQ actual progress; G40 unchanged and G60 not deployed
 
+## Update 2026-11-29 22:43 SGT: F4 negative closed; archive and guard-chain CPU audit complete
+
+Original40 same24 comparison finished: Control17/24, Treatment15/24, R420/24. CLOSE improves0→1 but Treatment introduces03/05/17 where Control is legal; the preregistered overall gain/non-regression conditions fail. No500 continuation or native admission. GQ rescoring does not change this decision. At60mm/s the same saved outputs become Control20/24, Treatment19/24, originalSLA21/24 and R423/24. These remain counterfactual counts and no policy meets full24.
+
+The four exact configured preload libraries were loaded and map-verified in a CPU harness, with the final downstream function explicitly resolved to a nonintegrating timestamp stub. All24 G40/G60 scenario processes exited0. Actual finger-speed faults have0 downstream calls; the observer's synthetic range fault latches later attempts. Some invalid/stale/reordered packets emit SIGINT yet reach the stub under a returning test handler. Native39e51366 statically registers a returning flag-setting SIGINT handler, but dependency initialization and the actual runtime handler have not been measured. This extends the protection-chain evidence; it does not establish a native violation or a native STOP pass. No baseline library or safety behavior was edited.
+
+All six existing Teacher journals were streamed:141968/141968 contiguous2ms actual samples, finite states, left/right separate. Across full initialization+task archives, maximum actual finger speed64.392mm/s and maximum per-pad summed normal contact6.9353N are observed, not physical maxima, new limits or a task-phase-only speed measurement. Detailed ctrl, range, contact integral and penetration metrics are retained in GQ_TEACHER_ARCHIVED_PHYSICAL_ACTUAL.json. An8N motor input cap still does not define a contact-force cap.
+
+GQ totals remain0 physical starts/0 ticks/0 model calls/0 updates. New physical scope, numeric acceptance for the actual profiles and full native STOP evidence are still missing. G60 is not deployed/qualified, default G40 stays unchanged. See ../F4_PAIR_AND_GQ_ACTUAL_20261129.md and the versioned machine receipts. Earlier sections below are historical snapshots and remain preserved.
+
 Fixed addendum PR #530 `a31c0c1fcff0ac40082b619fbfab2e60ef285d56` was read in full (PLAN, REGISTRY, CODEX_START) and cherry-picked onto existing execution PR #531. This is additive to V9.2, not a new scheduler or a rewrite of F4. GQ has added **zero physical starts, zero integrations, zero model calls and zero optimizer updates**. G40 remains the actual default. G60 is not physically qualified or admitted.
 
 ## GQ0: actual current driver source is bound to the original whole ELF
