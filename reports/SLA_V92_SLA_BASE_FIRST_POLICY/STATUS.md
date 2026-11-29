@@ -1,5 +1,11 @@
 # V9.2 SLA-base first — actual execution
 
+## F5 complete250 and three verified transfers; Core resource admission pending
+
+Hopper740933 isF/Exit0, actual250START/COMPLETE,16000FMvisits/4000auxiliarytrajectoryvisits, full0/100/250sealed with frozenbytes unchanged. End-to-end median3.50636s, total1279.17s including init/compile/saves; actualPBS21m24s. Confirmed newformal cumulative1000 (four independent250courses), engineering30/history26, F5used250/500 and noautoextension. Three inference subsets (F5 100/250 and oldControl100) each verify all63members;11.69GBfrozen shared per subset, only1.83GBactive transferred. Independent paired results remain pending.
+
+Core launch preflight found new UID1001IsaacLab tasks on bothGPUs, GPU0free25377MiB and MemAvailable37333176kB. Original25.76GBallocator-plus-headroom and36GiBhost admission refused before service/model creation. Otheruser tasks preserved; no GPUcall/physics/optimizer from this refusal. Existing service notfound/MainPID0, not a stuck/unknown evaluation. Continue CPU scoring and presealed paired100/250 preparation; no second owner or threshold change. RawG40 and same-stepControl comparisons remain fixed. See F5_FORMAL_TERMINAL_RECONCILED_ACTUAL.json and F5_CORE_EVAL_RESOURCE_PREFLIGHT_ACTUAL.json.
+
 ## F5 real qualification F/Exit0; formal250 accepted R — 2026-11-30
 
 Qualification740908 is terminalF/Exit0. Actual10engineering applies:4independent Adam probes+2lambda0Control updates+Treatment2/reference1/cold1. Full cold parameters/Adam/EMA/loss/frozen fingerprints match, fixedlambda1 and ordinary/cached sampler parity pass. All250oldControl actual banks and slot keys match; reuse its250 instead of repeating it. Actual engineering cumulative30 (history26 separate), no aggregate count ceiling. Read-only diagnostics22complete; offline cumulative184attempts/183confirmed, original missingcompletion retained.
