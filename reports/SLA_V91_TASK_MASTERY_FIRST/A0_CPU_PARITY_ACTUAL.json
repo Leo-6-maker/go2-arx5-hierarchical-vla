@@ -1,0 +1,43 @@
+{
+  "status": "REAL_FROZEN_CORE_SYNTHETIC_BUFFER_SWITCH_AND_COMMAND_BYTES_PASS_NOT_PHYSICAL_QUALIFICATION",
+  "plan_sha": "4f8d815afabaf3d410cea78176c5cdb53d4a11c7",
+  "baseline_controller_sha256": "9e8ce46837d09bc39ae04d4b49f1ce4dd8c8c2d31bea39eac56c5806d108c1f3",
+  "code_sha256": "c2f93ada04effcd6cfa5095376095d37eaa4110bd74829f1cc1ae19459b6e6f6",
+  "harness_sha256": "f8d65e92cfa3709fab53eca84e02aa90186cbadbec82cbbbc6764921dca55989",
+  "observer_build_proof_sha256": "4ef198814230127c85b2c6255b45071d55a22840ff0fd624ccca1e09e60a589f",
+  "independent_cases": 512,
+  "synthetic_valid_command_cases": 256,
+  "invalid_or_idle_cases": 256,
+  "before_Evaluate_publication_marker_is_stale_cases": 192,
+  "direct_after_internal_update_reference_correct_cases": 256,
+  "command_channel_bytes_equal": true,
+  "trace_complete_for_valid_cases": true,
+  "trace_sha256": "cf44f46d921bc29b1735eca94c1f32e7cf9e2461a423feed519a6705b4156975",
+  "arms": {
+    "BASELINE": {
+      "binary_sha256": "344d1278aabc6b05e357ab1aa5968c2532b80518a742fb8c5aad743b129583a5",
+      "executable_sha256": "0f722598b0ca22c17a5391441255e7d7df5f47e32383973a6f877dd5ae156021",
+      "core_object_sha256": "ddda8bf61023422f9d89d4760aef7c5c264acaa3a3b27342306e1d0901647aa8",
+      "valid": 256,
+      "p50_evaluate_ns": 225.0,
+      "p99_evaluate_ns": 390.6499999999996
+    },
+    "OBSERVER": {
+      "binary_sha256": "344d1278aabc6b05e357ab1aa5968c2532b80518a742fb8c5aad743b129583a5",
+      "executable_sha256": "7c7036b1a8974261ce229f96f5c0c5b04a61c83679cc58bf1d4f3882c35af08e",
+      "core_object_sha256": "f924ac6e3bf75313531874337b662ee1959f497e980d4cf31c8e057959143359",
+      "valid": 256,
+      "p50_evaluate_ns": 10137.5,
+      "p99_evaluate_ns": 40479.89999999972
+    }
+  },
+  "timing_is_cpu_synthetic_only": true,
+  "real_time_deadline_qualified": false,
+  "native_selected_reference_evidence": false,
+  "physics_tick_and_wire_join_qualified": false,
+  "neural_model_forwards": 0,
+  "optimizer_updates": 0,
+  "physics_ticks": 0,
+  "new_native_attempts": 0,
+  "wall_seconds": 1.8865625746548176
+}

@@ -1,0 +1,69 @@
+{
+  "status": "FULL98_REAL_READ_REUSED_EXACT_NUMERIC_AND_TRAIN_STATISTICS_SEALED",
+  "plan_sha": "9df4a3a999890a02ae43fec7292b7f143c1500ef",
+  "code_sha256": "32138767dd2100605423af0e52a1c3e28e30a2695ba185759156466faa19889b",
+  "original_read_journal": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v9-base-multisource-20261129-01/P2_TARGET/FULL_READER_ROWS.jsonl",
+    "sha256": "3deff1861a329de7d227703e188049e08e46a79e747d0306df382f3110c96956",
+    "rows": 8245
+  },
+  "original_failed_worker_sha256": "78c611fcdab89b20a2ca259fdbdafbf270dc75716a3c37923332bd03ef380e5c",
+  "exact_original_leaf_numeric_extraction": true,
+  "real_RGB_boundary_rechecks": [
+    0,
+    4450,
+    7916,
+    8031,
+    8244
+  ],
+  "all_boundary_input_hashes_identical": true,
+  "episodes": 98,
+  "complete_teacher_episodes": 93,
+  "recovery_suffixes": 5,
+  "windows": 8245,
+  "support_points": 323920,
+  "original96_support_points": 315480,
+  "partial_windows": 294,
+  "old_normalized_roundtrip_error_observed": 9.5367431640625e-07,
+  "old_float32_normalization_physical_errors": {
+    "state": [
+      1.7753906844664158e-08,
+      2.0474984291363185e-08,
+      6.690631326744523e-09,
+      1.6669969814253616e-09,
+      1.620356804288292e-08,
+      5.140795192315473e-09,
+      4.252237462143427e-08
+    ],
+    "actions": [
+      1.662434875523977e-09,
+      1.5496079419641262e-09,
+      2.3852277045849357e-09,
+      1.3000754986447483e-09,
+      4.444300066852591e-09,
+      2.522314558606187e-09,
+      8.041755759080615e-07
+    ]
+  },
+  "mathematical_diagnostic_does_not_change_physics_gates": true,
+  "numeric_sha256": "ff5de3c49fb70a5538ed339e62b7f134d55314571b52e51b3ecfb6f50a369437",
+  "statistics_sha256": "5cbc2cc8ed4ed00801140896dc2de01fd5eb04a940325e729aaf19d3199d2a08",
+  "phase_counts": {
+    "PREGRASP": 3028,
+    "DESCEND": 2013,
+    "CLOSE": 261,
+    "LIFT": 782,
+    "HOLD": 108,
+    "CARRY": 1019,
+    "LOWER": 505,
+    "OPEN": 144,
+    "WITHDRAW": 385
+  },
+  "camera_slot_contract": "ORIGINAL_GO2_BASE_AND_LOGICAL_LEFT_WRIST_ACTIVE_RIGHT_SLOT_MASK_FALSE",
+  "full98_command_replay": false,
+  "H200_assembly_qualified": false,
+  "optimizer_updates": 0,
+  "model_forwards": 0,
+  "physics_ticks": 0,
+  "wall_seconds": 7.365175371989608
+}

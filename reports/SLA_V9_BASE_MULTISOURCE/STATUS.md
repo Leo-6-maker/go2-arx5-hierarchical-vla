@@ -1,5 +1,7 @@
 # V9 official-base multisource execution
 
+**Superseded execution direction:** the user switched current work to V9.1 at PR #530 SHA `4f8d815afabaf3d410cea78176c5cdb53d4a11c7`. Continue PR #531 and read [current actual status](../SLA_V91_TASK_MASTERY_FIRST/STATUS.md). All98 numeric/physical command replays have since passed; the historical pending statements below describe the earlier snapshot. Track B CPU preparation continues, but new multisource GPU qualification and training are locked until actual A_GATE_PASS. Original receipts and accounting below are retained.
+
 Pinned scientific plan: PR #530, `9df4a3a999890a02ae43fec7292b7f143c1500ef`. The user's latest explicit goal approves the proposed V9 caps. Its immutable registry's old `confirmed_allocations=0` is a publication-time snapshot; the separate actual user authority receipt records the new grant without rewriting that file or resetting old usage.
 
 Current parent: official `haofuly/SLA_base@5bbdf3012ab643554aa2eb83ddeae9ace3dce476`. R4-200 is protected and used only for evaluation. No failed V65/V7A/B6/FE/V8 residual continuation is planned or dispatched.
