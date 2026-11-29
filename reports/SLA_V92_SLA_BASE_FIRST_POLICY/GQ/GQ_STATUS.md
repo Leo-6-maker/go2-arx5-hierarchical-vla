@@ -1,5 +1,9 @@
 # GQ actual progress; G40 unchanged and G60 not deployed
 
+## Read-only internal reference API proposal CPU-qualified, not deployed
+
+Append-only same-owning-thread export proposals preserve eachR2driver control body exactly and expose both internal slew targets, actual consumed command/expiry/sequence/step and fault/initialization flags. Each passes2700read-only snapshot checks over startup,25synthetic normal stub calls and a latched bad-packet boundary; q/v/ctrl/time/internal refs/counters/signals unchanged by reads. Cold MjData only, actualintegrations0. These newELFs are private proposals and have not replaced qualifiedR2or originaldefaultG40. ExistingR2nativeSTOP qualification does not automatically transfer, and WBCdirectselectedpolicy observability remains missing. This enables future causal-reference telemetry preparation without silently substituting measured joints or inferred state. No new native role, model call or update.
+
 ## Update 2026-11-30 00:36 SGT: both actual invalid-packet STOP cards PASS
 
 The latest user allocation was executed once through the existing owner/registry/launcher. G40_STOP_LATCH-03 and G60_STOP_LATCH-03 each complete6203realintegrations, then consume the registered43mm invalid packet at call6204. Independent raw review confirms0integrations,0changedq/v/ctrlfields and0newplanneraccept/install events after that fault. Real post-initialization SIGINT handler, actual loaded libraries, original inner tokens and outer/driver counts agree; all processes exit0 and leases CLOSED. Parent service04 is terminal success/MainPID0. Panel2starts/12406ticks, cumulative with two technical starts **4starts/21112ticks**. Earlier negative/unstarted conditions remain closed and preserved.

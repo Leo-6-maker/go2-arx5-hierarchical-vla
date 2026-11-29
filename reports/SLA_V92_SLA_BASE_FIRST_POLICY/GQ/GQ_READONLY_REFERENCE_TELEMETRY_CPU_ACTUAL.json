@@ -1,0 +1,52 @@
+{
+  "status": "APPEND_ONLY_SAME_THREAD_READONLY_INTERNAL_REFERENCE_API_CPU_PASS_NOT_NATIVE_DEPLOYED",
+  "variants": {
+    "G40_STOP_LATCH": {
+      "baseline_source_SHA256": "5a788ac9f87baea1ce12da4d989b243a49fb78767a2eb9c120ee279ed21bf39e",
+      "baseline_body_exact_unchanged": true,
+      "proposal_source_SHA256": "ef82f4ae95f2701ea6e23e0e53a94aafda6c4431280b6c15d1b7ab4a1cb6f671",
+      "proposal_library_SHA256": "e84b50584ded710aa44f4282f2161fd5065d1629cab0d6358ed71207152dc163",
+      "CPU": {
+        "snapshots": 2700,
+        "same_thread_readonly": true,
+        "fault_flag_observed": true,
+        "actual_physics_integrations": 0
+      }
+    },
+    "G60_STOP_LATCH": {
+      "baseline_source_SHA256": "daeb99fe95b2a6531f1fadf4236e4af9a5507432569b5c00a4e8c2275995936b",
+      "baseline_body_exact_unchanged": true,
+      "proposal_source_SHA256": "f497775a3f1ee283922021c2756f01876559fde68697e6ba8aa06c72d9ce6214",
+      "proposal_library_SHA256": "f784364df1ce8fb7e3d5fa42509d98f8e8aaa3466f1ee7d73502adf228bff8b5",
+      "CPU": {
+        "snapshots": 2700,
+        "same_thread_readonly": true,
+        "fault_flag_observed": true,
+        "actual_physics_integrations": 0
+      }
+    }
+  },
+  "API": "GQReadReferenceStateV1(values4,counters2,flags1)",
+  "exposes": [
+    "left_internal_reference",
+    "right_internal_reference",
+    "opening_command_fraction",
+    "expiry_native_s",
+    "sequence",
+    "actual_step_counter",
+    "initialized_hascommand_fault_flags"
+  ],
+  "single_owner_mj_step_boundary_only_not_cross_thread_snapshot": true,
+  "no_control_or_packet_or_physics_write_from_read_API": true,
+  "normal_fault_control_body_source_exact_unchanged": true,
+  "old_R2_STOP_qualification_not_automatically_transferred_to_new_ELF": true,
+  "original_R2_libraries_not_replaced": true,
+  "defaultG40_unchanged": true,
+  "direct_WBC_selected_policy_reference_still_not_observed": true,
+  "native_STOPlive_integration_and_new_contract_needed_before_use": true,
+  "source_SHA256": "78d48992506f3fe7cd0751c706a4a83e9be06ca611294219ccfd2bfcf5e600b8",
+  "new_model_calls": 0,
+  "optimizer_updates": 0,
+  "new_native_starts": 0,
+  "physics_ticks": 0
+}
