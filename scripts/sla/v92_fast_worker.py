@@ -88,7 +88,7 @@ def step_once(capsule,graph,parameters,frozen,opt_state,ema,tx,data,step,label):
     append(capsule/'OPTIMIZER_INVOCATIONS.jsonl',result);print('REAL_H200_UPDATE',json.dumps(result),flush=True)
     return parameters,opt_state,ema,result
 
-def save(path,graph,parameters,frozen,opt_state,ema,step,binding):
+def save(path,graph,parameters,frozen,opt_state,ema,step,binding,frozen_reference=None):
     import jax
     path.mkdir(mode=0o700);members=[]
     tree=dict(parameters=parameters,frozen=frozen,optimizer=opt_state,ema=ema)
@@ -96,11 +96,25 @@ def save(path,graph,parameters,frozen,opt_state,ema,step,binding):
     # NNX graph contains local initializer closures. Recreate it from pinned
     # config/source on restore; pickle only array-tree metadata, never closures.
     with(path/'structure.pkl').open('xb')as f:pickle.dump(definition,f,protocol=5)
+    frozen_rows={}
+    if frozen_reference is not None:
+        base=json.loads((frozen_reference/'COMPLETE.json').read_bytes());assert base['binding_sha256']==binding
+        frozen_rows={r['tree_path']:r for r in base['members']if r['root_role']=='frozen'}
     for i,value in enumerate(leaves):
-        p=path/f'{i:06d}.npy';a=np.asarray(value)
-        with p.open('xb')as f:np.save(f,a,allow_pickle=False)
-        members.append(dict(file=p.name,sha256=sha(p),bytes=p.stat().st_size,shape=list(a.shape),dtype=str(a.dtype),
-            tree_path=jax.tree_util.keystr(pairs[i][0]),root_role=pairs[i][0][0].key))
+        p=path/f'{i:06d}.npy';role=pairs[i][0][0].key;key=jax.tree_util.keystr(pairs[i][0])
+        if role=='frozen'and frozen_reference is not None:
+            row=frozen_rows[key];source=frozen_reference/row['file']
+            assert list(value.shape)==row['shape']and str(value.dtype)==row['dtype']and source.stat().st_size==row['bytes']
+            # Same immutable capsule's already sealed frozen array; actual
+            # values are fingerprinted unchanged before this save. A hardlink
+            # keeps every checkpoint complete/readable without rewriting11GB.
+            os.link(source,p);assert p.stat().st_ino==source.stat().st_ino
+            members.append(dict(row,file=p.name,shared_frozen_source=str(source),storage='SAME_FILESYSTEM_HARDLINK_IDENTICAL_BYTES'))
+        else:
+            a=np.asarray(value)
+            with p.open('xb')as f:np.save(f,a,allow_pickle=False)
+            members.append(dict(file=p.name,sha256=sha(p),bytes=p.stat().st_size,shape=list(a.shape),dtype=str(a.dtype),
+                tree_path=key,root_role=role))
     # A deployment reader needs no optimizer, EMA or training dataset. Preserve
     # a separately hashed inference-only tree map while full restore stays above.
     _,inference_definition=jax.tree.flatten((parameters,frozen))
@@ -195,7 +209,7 @@ def run(root,capsule,mode):
             params,opt,ema,result=step_once(capsule,graph,params,frozen,opt,ema,tx,data,step,'FORMAL')
             if step+1 in(100,250):
                 assert digest_tree(frozen)==frozen_hash
-                seal=save(capsule/f'STEP{step+1:04d}',graph,params,frozen,opt,ema,step+1,bsha)
+                seal=save(capsule/f'STEP{step+1:04d}',graph,params,frozen,opt,ema,step+1,bsha,frozen_reference=capsule/'STEP0000')
                 write(capsule/f'STEP{step+1:04d}_SEALED.json',dict(step=step+1,checkpoint_sha256=seal,job=os.environ['PBS_JOBID'],
                     actual_formal_updates=step+1,actual_FM_visits=64*(step+1),all_exposure_is_repeated1419_windows=True,
                     actual_episode_count=20,frozen_parameters_unchanged=True,raw_and_EMA_complete=True,
