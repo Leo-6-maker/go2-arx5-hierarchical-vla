@@ -128,7 +128,9 @@ def run(root,out,mode):
                 assert np.isfinite(float(loss));comparison=tree_compare(baseline[index][0],gradient);comparison['loss_relative_difference']=abs(float(loss)-baseline[index][1])/(abs(baseline[index][1])+1e-30);comparisons.append(comparison)
             results.append(dict(microbatch=micro,status='REAL_GRAD_ONLY3_COMPLETE',compile_seconds=compile_s,seconds=timings,p50_seconds=statistics.median(timings),p95_seconds=float(np.percentile(timings,95)),
                 samples_per_second=64/statistics.median(timings),memory=allocation,device_memory_stats=jax.devices()[0].memory_stats(),comparisons=comparisons,
-                all_forward_backward_finite=True,actual_optimizer_updates=0,HLO_sha256=sha(out/f'MICRO{micro}_HLO.txt')))
+                all_forward_backward_finite=True,actual_optimizer_updates=0,HLO_sha256=sha(out/f'MICRO{micro}_HLO.txt'),
+                HLO_BF16_mentions=hlo.count('bf16'),HLO_FP32_mentions=hlo.count('f32'),HLO_dot_mentions=hlo.count('dot'),
+                HLO_counts_not_tensor_core_efficiency_measure=True))
             write(out/f'MICRO{micro}_ACTUAL.json',results[-1]);print('PERF_GRAD_ONLY',micro,timings,flush=True)
         write(out/'GRAD_BENCHMARK.json',dict(results=results,actual_optimizer_updates=0,grad_only_is_not_training=True))
         eligible=[r for r in results if r['status']=='REAL_GRAD_ONLY3_COMPLETE'and all(c['cosine']>.99 and c['relative_L2']<.05 for c in r['comparisons'])]
