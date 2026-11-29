@@ -1,0 +1,216 @@
+{
+  "status": "F5_FOUR_REAL_TRAIN_GRADIENTS_AND4_ADAM_DIRECTION_PROBES_PASS_LAMBDA1_LOCKED_REST_QUAL_PENDING",
+  "job": "740908.hopper-m-02",
+  "time_sgt": "2026-11-30T01:06:55.360062+08:00",
+  "selected_lambda": 1.0,
+  "candidate_table": [
+    {
+      "coefficient": 0.03,
+      "ratios": [
+        0.0032031157216388982,
+        0.00300598369669893,
+        0.0035497786613193096,
+        0.002979177742921194
+      ],
+      "median": 0.0031045497091689144,
+      "admissible": false
+    },
+    {
+      "coefficient": 0.1,
+      "ratios": [
+        0.010677052405462994,
+        0.0100199456556631,
+        0.011832595537731033,
+        0.00993059247640398
+      ],
+      "median": 0.010348499030563047,
+      "admissible": false
+    },
+    {
+      "coefficient": 0.3,
+      "ratios": [
+        0.03203115721638898,
+        0.0300598369669893,
+        0.0354977866131931,
+        0.029791777429211942
+      ],
+      "median": 0.03104549709168914,
+      "admissible": false
+    },
+    {
+      "coefficient": 1.0,
+      "ratios": [
+        0.10677052405462994,
+        0.100199456556631,
+        0.11832595537731032,
+        0.09930592476403981
+      ],
+      "median": 0.10348499030563046,
+      "admissible": true
+    }
+  ],
+  "calibration": [
+    {
+      "bank": 382,
+      "FM": 0.05681123584508896,
+      "progress": 3.3077049255371094,
+      "FM_norm": 0.2271001636981964,
+      "aux_norm": 0.024247603490948677,
+      "cosine": -0.15988984241499593,
+      "groups": {
+        "expert": {
+          "FM": 0.15885677933692932,
+          "aux": 0.023574739694595337,
+          "dot": -0.0009134962456300855
+        },
+        "io": {
+          "FM": 0.1614779531955719,
+          "aux": 0.0056498390622437,
+          "dot": 3.346579251228832e-05
+        },
+        "vlm_lora": {
+          "FM": 0.01624447852373123,
+          "aux": 0.0005071127670817077,
+          "dot": -4.245354148224578e-07
+        }
+      },
+      "saturated": 0,
+      "eligible": 16
+    },
+    {
+      "bank": 527,
+      "FM": 0.05512306094169617,
+      "progress": 2.500425338745117,
+      "FM_norm": 0.2295484095811844,
+      "aux_norm": 0.023000625893473625,
+      "cosine": 0.052663163693428994,
+      "groups": {
+        "expert": {
+          "FM": 0.1598076969385147,
+          "aux": 0.022476160898804665,
+          "dot": 0.0002355524047743529
+        },
+        "io": {
+          "FM": 0.1640326976776123,
+          "aux": 0.004862505476921797,
+          "dot": 4.2082163417944685e-05
+        },
+        "vlm_lora": {
+          "FM": 0.01572396419942379,
+          "aux": 0.00045492741628549993,
+          "dot": 4.140898397508863e-07
+        }
+      },
+      "saturated": 0,
+      "eligible": 16
+    },
+    {
+      "bank": 751,
+      "FM": 0.05487853288650513,
+      "progress": 3.749232292175293,
+      "FM_norm": 0.20855960249900818,
+      "aux_norm": 0.02467801421880722,
+      "cosine": 0.006653467710871912,
+      "groups": {
+        "expert": {
+          "FM": 0.14021673798561096,
+          "aux": 0.023945698514580727,
+          "dot": 4.201145202387124e-06
+        },
+        "io": {
+          "FM": 0.15378354489803314,
+          "aux": 0.005947482772171497,
+          "dot": 3.009031388501171e-05
+        },
+        "vlm_lora": {
+          "FM": 0.013674899004399776,
+          "aux": 0.00048510139458812773,
+          "dot": -4.714515000614483e-08
+        }
+      },
+      "saturated": 0,
+      "eligible": 16
+    },
+    {
+      "bank": 916,
+      "FM": 0.05975606292486191,
+      "progress": 3.3324217796325684,
+      "FM_norm": 0.23562805354595184,
+      "aux_norm": 0.023399261757731438,
+      "cosine": -0.0685280001578193,
+      "groups": {
+        "expert": {
+          "FM": 0.16649895906448364,
+          "aux": 0.022458668798208237,
+          "dot": -0.00044570653699338436
+        },
+        "io": {
+          "FM": 0.16598188877105713,
+          "aux": 0.006551465019583702,
+          "dot": 6.779105751775205e-05
+        },
+        "vlm_lora": {
+          "FM": 0.015769828110933304,
+          "aux": 0.00046035295235924423,
+          "dot": 8.480918722852948e-08
+        }
+      },
+      "saturated": 0,
+      "eligible": 16
+    }
+  ],
+  "actual_independent_Adam_probes": [
+    {
+      "kind": "COMPLETE",
+      "logical_step": 0,
+      "label": "INDEPENDENT_ADAM_PROJECTION_PROBE",
+      "proposed_update_aux_dot": -1.1633503049779392e-07,
+      "actual_parameter_change_aux_dot": -1.1624963747181027e-07,
+      "actual_delta_norm": 0.0019015492871403694,
+      "gradient_norm": 0.224502831697464,
+      "clip_multiplier": 1.0
+    },
+    {
+      "kind": "COMPLETE",
+      "logical_step": 1,
+      "label": "INDEPENDENT_ADAM_PROJECTION_PROBE",
+      "proposed_update_aux_dot": -4.528057502284355e-07,
+      "actual_parameter_change_aux_dot": -4.528802435288526e-07,
+      "actual_delta_norm": 0.0018998163286596537,
+      "gradient_norm": 0.23189996182918549,
+      "clip_multiplier": 1.0
+    },
+    {
+      "kind": "COMPLETE",
+      "logical_step": 2,
+      "label": "INDEPENDENT_ADAM_PROJECTION_PROBE",
+      "proposed_update_aux_dot": -3.9152723729785066e-07,
+      "actual_parameter_change_aux_dot": -3.915859849712433e-07,
+      "actual_delta_norm": 0.0018958495929837227,
+      "gradient_norm": 0.21017757058143616,
+      "clip_multiplier": 1.0
+    },
+    {
+      "kind": "COMPLETE",
+      "logical_step": 3,
+      "label": "INDEPENDENT_ADAM_PROJECTION_PROBE",
+      "proposed_update_aux_dot": -2.266329772737663e-07,
+      "actual_parameter_change_aux_dot": -2.2668524479740881e-07,
+      "actual_delta_norm": 0.0019052253337576985,
+      "gradient_norm": 0.23518598079681396,
+      "clip_multiplier": 1.0
+    }
+  ],
+  "actual_new_engineering_probes": 4,
+  "calibration_forward_backward_calls": 20,
+  "sampler_parity_calls": 2,
+  "raw_gradient_conflict_is_not_actual_Adam_direction": true,
+  "actual_parameter_deltas_have_negative_aux_projection": true,
+  "local_first_order_projection_not_observed_task_or_loss_improvement": true,
+  "lambda_fixed_before_formal_or_protected_outputs": true,
+  "full_cold_qualification_not_yet_claimed": true,
+  "formal_updates": 0,
+  "physics_ticks": 0,
+  "raw_calibration_SHA256": "3872d02e6d53d2ccda9ddf488f1d5b460e2cf3ff7c153f448d734a80bacd0a2a",
+  "lambda_receipt_SHA256": "871273d08ea28dfb0147115b1a906e21aa637bc9990b035831441f748a845088"
+}
