@@ -1,0 +1,46 @@
+{
+  "status": "PHYSICAL_DELTA_SINGLE_TERM_CANDIDATE_DATA_AND_UNITS_CPU_ONLY",
+  "previous_context_SHA256": "5e65845e407b375fbd2a5813f82bc94088738dc0e7be2964904bea9033edfe1d",
+  "F0_SHA256": "b2ba11d762896bd42bc9b02d6858e2f77aaa795b9494af16569a54729ea807dd",
+  "per_step_aux_rows": 4,
+  "selection": "FIRST_FULL40_CLOSE_F1_CLOSE_F2_LIFT_F1_LIFT_F2_FROM_SAME_FM64",
+  "samples_not_new_independent_demonstrations": true,
+  "aux_noise_stream": "ORIGINAL_LOCKED_SLOT_STREAM4",
+  "state_dropout_and_augmentation": "REUSE_SELECTED_FM_OBSERVATION",
+  "supported_fullH40_required": true,
+  "physical_command_width": "0.002+0.040*sigmoid(existing_action_logit)",
+  "actual_previous_command_from_original_consumption": true,
+  "candidate_only_weighted_term": "MEAN_SQUARED_PREDICTED_MINUS_TEACHER_PHYSICAL_DELTA_DIVIDED_BY_0.002M",
+  "width_MSE_and_G7_are_diagnostic_only": true,
+  "previous_cancels_in_delta_matching_not_new_neural_condition": true,
+  "analytical_single_point_1mm_error_expected": 0.0125,
+  "analytical_observed": 0.012500002980232239,
+  "analytical_gradient_expected_per_m": 25.0,
+  "analytical_gradient_observed": 25.000003814697266,
+  "real_label_self_loss": 0.0,
+  "source_SHA256": "c8977293293bb2176ec6769930efbcbcf30047383022110ded3c1636b085f93f",
+  "members": [
+    {
+      "file": "AUX_FM_SLOTS_2000.npy",
+      "SHA256": "5205150dcb48594c6ecdfb83bc00cbbd4bc033427dddc5ee5ce665b0ae4ba87d",
+      "bytes": 32128
+    },
+    {
+      "file": "LABEL_WIDTH.npy",
+      "SHA256": "37ba4d19a8c6c66daf22ddb0ac6328821340215d7f8007853dee474f147fb7a6",
+      "bytes": 227168
+    },
+    {
+      "file": "PREVIOUS_WIDTH.npy",
+      "SHA256": "1f228b61928a09885f7aafbb6b24cf37a2f83e2b715923173360aed324c459a5",
+      "bytes": 5804
+    }
+  ],
+  "neural_model_calls": 0,
+  "optimizer_updates": 0,
+  "physics_ticks": 0,
+  "full_sampler_field_parity": "NOT_RUN",
+  "real_gradient_recovery_qualification": "NOT_RUN",
+  "formal_training_admitted": false,
+  "coefficient_and_matched_training_registry": "NOT_YET_SELECTED"
+}
