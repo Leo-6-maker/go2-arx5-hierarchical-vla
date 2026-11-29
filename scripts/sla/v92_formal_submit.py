@@ -15,7 +15,9 @@ from v92_fast_submit import PLAN,RUNTIME,TEMPLATE
 
 def submit(root,qualification,code_commit):
     assert os.getuid()==22182 and len(code_commit)==40
-    capsule=root/'F2-FORMAL-0000-0250-01';budget=7200;code=root/'CODE_FORMAL'
+    # Observed qualification steady update26s plus19.02GB complete saves:
+    # reserve3h for250 updates and3 full checkpoints, rather than a tight2h.
+    capsule=root/'F2-FORMAL-0000-0250-01';budget=10800;code=root/'CODE_FORMAL'
     with closing(OwnerLock(root/'SUBMIT.lock')):
         assert not capsule.exists(),'Reconcile existing formal identity; no repeat'
         accepted=json.loads((qualification/'ACCEPTED_ACTUAL.json').read_bytes());prior=native(accepted['job'])
@@ -52,7 +54,7 @@ def submit(root,qualification,code_commit):
         with(capsule/'INPUTS.sha256').open('x')as f:
             for p in files:f.write(f'{sha(p)}  {p}\n')
         script=capsule/'job.pbs';script.open('x').write('\n'.join(['#!/bin/bash -l','#PBS -N slav92fast250','#PBS -P CFP04-CF-007','#PBS -q auto',
-            '#PBS -l select=1:ngpus=1:gpu_model=H200:ncpus=12:mem=225GB','#PBS -l walltime=02:00:00','#PBS -m n','#PBS -r n',
+            '#PBS -l select=1:ngpus=1:gpu_model=H200:ncpus=12:mem=225GB','#PBS -l walltime=03:00:00','#PBS -m n','#PBS -r n',
             '#PBS -o '+str(capsule/'stdout.log'),'#PBS -e '+str(capsule/'stderr.log'),'set -euo pipefail','umask 077','cd '+shlex.quote(str(capsule)),
             'export PYTHONNOUSERSITE=1 PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1',
             'export JAX_PLATFORMS=cuda XLA_PYTHON_CLIENT_PREALLOCATE=false PBS_SERVER=hopper-m-02','export PYTHONPATH='+shlex.quote(paths),
