@@ -1,0 +1,454 @@
+{
+  "schema": "SLA_V9_BASE_MULTISOURCE_GOAL_V1",
+  "status": "PROPOSED_EXECUTION_CONTRACT_NO_NEW_ALLOCATION_OR_EXECUTION",
+  "date_sgt": "2026-11-29",
+  "reference_execution_sha": "0d58b5b3d979b718cf09498287693afda842af4f",
+  "previous_pr": 529,
+  "upstream": {
+    "repo": "OpenHelix-Team/Spatial-Forcing",
+    "sha": "db09d6141f58b113261aaba840a835df5883c2cc",
+    "model": "haofuly/SLA_base",
+    "model_revision": null,
+    "teacher": "OmniVGGT",
+    "teacher_revision": null,
+    "require_local_hashes": true
+  },
+  "authority": {
+    "latest_user_goal": "Fresh official SLA-base multi-source post-training; autonomous advancement within verified permissions",
+    "supersedes_training_mainline": [
+      "V6.5",
+      "V7-A",
+      "B6",
+      "FE",
+      "V8-R4-residual"
+    ],
+    "preserve_old_receipts": true,
+    "old_zero_update_work_independent": true,
+    "do_not_reset_ledger": true,
+    "plan_is_not_cluster_allocation": true
+  },
+  "actual_snapshot": {
+    "formal_used": 10100,
+    "formal_cap": 10100,
+    "engineering_used": 26,
+    "engineering_cap": 26,
+    "student_used": 46,
+    "student_cap": 50,
+    "recovery_used": 17,
+    "recovery_cap": 20,
+    "old_total_gpu_hour_cap": 320,
+    "deadline_sgt": "2026-12-05T12:41:52+08:00",
+    "fe5k": {
+      "job": "739423.hopper-m-02",
+      "state": "F/0",
+      "step": 5000,
+      "native_admission": false,
+      "source42": "pending_at_snapshot"
+    },
+    "new_v9_actual_updates": 0,
+    "new_v9_native": 0,
+    "new_v9_confirmed_allocations": 0
+  },
+  "proposed_new_caps": {
+    "formal_base": 6000,
+    "conditional_extra": 2000,
+    "formal_max": 8000,
+    "engineering_max": 64,
+    "hopper_gpu_hours_max": 80,
+    "hopper_reserve_fraction": 0.2,
+    "offline_fixed_model_calls_max": 1800,
+    "student_and_R4_native_max": 128,
+    "teacher_eval_qualification_max": 20,
+    "train_recovery_new": 0,
+    "training_owner_count": 1,
+    "vanda": "PAUSED",
+    "require_explicit_authorization_and_verified_site_remaining": true
+  },
+  "data": {
+    "target": {
+      "preferred": {
+        "episodes": 98,
+        "windows": 8245
+      },
+      "fallback": {
+        "episodes": 96,
+        "windows": 8031
+      },
+      "public_revision": "098afd49a39363d56be284a45b4500ed8882aacc",
+      "corrected_label": "R4 inverse world transport G7; DO_NOT_REAPPLY",
+      "early214_requires_new_crosssite_full_qualification": true
+    },
+    "robodojo": {
+      "preferred_episodes": 499,
+      "fallback_episodes": 307,
+      "horizon": 50,
+      "nominal_hz": 30
+    },
+    "ville": {
+      "preferred_episodes": 58,
+      "fallback_episodes": 30,
+      "horizon": 40,
+      "nominal_hz": 20
+    },
+    "libero": {
+      "horizon": 10,
+      "nominal_hz": "PIN_ACTUAL_READER_CONTRACT",
+      "version": "PIN_BEFORE_FORMAL"
+    },
+    "sc_vla": {
+      "episodes": 51,
+      "horizon": 30,
+      "nominal_hz": 15,
+      "initial_quota": 0
+    },
+    "choose_once_before_all_runs": true,
+    "split_by_episode_scene_family_and_raw_provenance": true,
+    "exclude_all_eval_from_training": true,
+    "per_protocol_normalization": "TRAIN only; pin all stats and codec; preserve R4 own stats"
+  },
+  "batch": {
+    "effective": 128,
+    "domain": {
+      "target": 64,
+      "robodojo": 32,
+      "ville": 16,
+      "libero": 16,
+      "sc_vla": 0
+    },
+    "target": {
+      "ordinary_hold": 16,
+      "ordinary_place": 28,
+      "critical_grasp": 8,
+      "critical_release": 8,
+      "recovery_early": 2,
+      "recovery_late": 2
+    },
+    "fallback_recovery": "if early214 not qualified: 4 distinct old recovery slots only if valid; else pre-register replacement with ordinary/critical matching and freeze all arms",
+    "episode_balanced": true,
+    "within_batch_no_duplicates": true,
+    "student_microbatch_initial": 8,
+    "teacher_feature_chunk_initial": 4,
+    "domain_weights": {
+      "target": 0.5,
+      "robodojo": 0.25,
+      "ville": 0.125,
+      "libero": 0.125
+    },
+    "no_double_weight": true
+  },
+  "model": {
+    "pi05": true,
+    "action_dim": 32,
+    "freeze": [
+      "VLM non-LoRA",
+      "SigLIP initial",
+      "OmniVGGT",
+      "WBC",
+      "L1"
+    ],
+    "train": [
+      "VLM LoRA",
+      "shared Action Expert",
+      "per-compatible-protocol action IO",
+      "alignment projector/gates when enabled"
+    ],
+    "initialize": "Official base only; copy compatible official leaves, deterministic new only for incompatible/missing leaves, no R4/failed parameter/Adam/EMA inheritance",
+    "lora_new": {
+      "rank": 16,
+      "alpha": 16,
+      "init": "A random, B zero; existing compatible official LoRA retain"
+    },
+    "state_dropout": 0.25,
+    "action_sampling_steps": 10,
+    "alignment": {
+      "enabled_main": true,
+      "coefficient": 0.5,
+      "teacher": "OmniVGGT",
+      "vla_layers_align": 12,
+      "vla_adapt_layers_align": true,
+      "vggt_layers_align": -1,
+      "vggt_adapt_layers_align": false,
+      "pooling": "bilinear",
+      "use_vggt_pe": true,
+      "use_vlm_norm": true,
+      "ignore_img_padding_area": true,
+      "use_camera_params": false
+    },
+    "extra_aux_first_round": false,
+    "all_32_fm": true,
+    "invalid_time_canonicalize_before_noise": true,
+    "mask_invalid_time_loss": true,
+    "domain_io_by_semantic_contract": true
+  },
+  "optimization": {
+    "optimizer": "AdamW",
+    "beta1": 0.9,
+    "beta2": 0.95,
+    "eps": 1e-8,
+    "weight_decay": 1e-10,
+    "clip_global": 1,
+    "peak_lr": {
+      "expert": 0.00001,
+      "io": 0.00001,
+      "vlm_lora": 0.000002,
+      "alignment": 0.00005
+    },
+    "warmup_steps": 200,
+    "cosine_total_steps": 4000,
+    "final_peak_fraction": 0.1,
+    "ema": 0.999,
+    "checkpoint_steps": [
+      0,
+      100,
+      250,
+      500,
+      1000,
+      2000,
+      4000
+    ],
+    "no_separate_io_warmup": true
+  },
+  "arms": [
+    {
+      "id": "M0",
+      "align": true,
+      "seed": 529900,
+      "steps": 2000
+    },
+    {
+      "id": "C0",
+      "align": false,
+      "seed": 529900,
+      "steps": 2000,
+      "matched_with": "M0"
+    },
+    {
+      "id": "M1",
+      "align": true,
+      "seed": 529901,
+      "steps": 2000
+    },
+    {
+      "id": "M0_EXT",
+      "resume": "M0@2000",
+      "end": 4000,
+      "additional_steps": 2000,
+      "conditional": true
+    }
+  ],
+  "safety": {
+    "physics_dt_s": 0.002,
+    "target_action_dt_s": 0.05,
+    "target_horizon": 40,
+    "consume_prefix": 10,
+    "gripper_hard_speed_m_s": 0.04,
+    "unchanged_wbc_l1": true,
+    "stop_post_physics_ticks": 0,
+    "student_teacher_takeover": false,
+    "simulation_only": true
+  },
+  "evaluation": {
+    "checkpoints_diagnostic": [
+      500,
+      1000,
+      2000,
+      4000
+    ],
+    "historical_train": 37,
+    "independent_train_states": 12,
+    "independent_noise_per_state": 3,
+    "source_windows": {
+      "robodojo": 24,
+      "ville": 18,
+      "libero": 24
+    },
+    "dev": {
+      "place": 4,
+      "hold": 2,
+      "recovery": 2,
+      "per_arm": 8,
+      "arms": [
+        "M0",
+        "C0",
+        "M1",
+        "R4"
+      ],
+      "conditional_extension": 8
+    },
+    "test": {
+      "layouts": 10,
+      "noises_per_layout": 4,
+      "arms": [
+        "locked_candidate",
+        "R4"
+      ],
+      "calls": 80,
+      "only_after_lock": true
+    },
+    "native_base": 112,
+    "native_with_extension": 120,
+    "native_technical_retry_reserve": 8,
+    "primary": "complete autonomous PLACE per attempt with stage counts and STOP, layout-cluster uncertainty",
+    "research_milestone": "at least one complete autonomous PLACE in new independent layout; no promotion from one success",
+    "aspirational_target": "at least 20/40 TEST PLACE and at least 6/10 layouts with >=2/4, positive paired layout-level difference vs R4; no new contact STOP on paired R4-legal cases; not an observed claim",
+    "source_warning_relative": 0.1,
+    "gate_before_native": {
+      "no_new_illegal_on_historical_R4_legal32": true,
+      "critical_full_H40_max_mm_s": 40,
+      "query84_min_R4_ratio": 0.95,
+      "teacher_lift_min_ratio": 0.9,
+      "teacher_xyz_overall_max_ratio": 1.05,
+      "teacher_xyz_phase_max_ratio": 1.1,
+      "teacher_jaw_overall_max_ratio": 1.05,
+      "teacher_so3_overall_max_ratio": 1.1,
+      "extra_panel": "pre-register legal reference and limits before candidate; zero newly illegal R4-legal rows, all finite; no safety gate relaxation",
+      "source_guard": "score in fixed common physical/scoring units; no >10% relative regression where a valid matched reference exists; do not claim missing retention passes"
+    }
+  },
+  "tasks": [
+    {
+      "id": "P0_RECONCILE",
+      "deps": [],
+      "site": "coordinator",
+      "kind": "read_only",
+      "exit": "current remote, own PBS, budgets/deadline, storage, old closures and owners recorded"
+    },
+    {
+      "id": "P1_ASSETS",
+      "deps": [
+        "P0_RECONCILE"
+      ],
+      "site": "Corelab",
+      "kind": "cpu_data",
+      "exit": "base/teacher/upstream pinned and license/data provenance, protected assets, one frozen dataset contract"
+    },
+    {
+      "id": "P2_DATA",
+      "deps": [
+        "P0_RECONCILE"
+      ],
+      "site": "Corelab",
+      "kind": "cpu_data",
+      "exit": "full reader hashes, corrected labels replay, stats/support/clock/camera masks, separate TEST/DEV and fixed banks"
+    },
+    {
+      "id": "P3_IMPL",
+      "deps": [
+        "P1_ASSETS",
+        "P2_DATA"
+      ],
+      "site": "Corelab",
+      "kind": "code_cpu",
+      "exit": "official alignment paths plus mixed native graphs, paired RNG and loss/gradient parity tests, checkpoint and export ABI; no actual update claim"
+    },
+    {
+      "id": "P4_EVAL_PREP",
+      "deps": [
+        "P0_RECONCILE"
+      ],
+      "site": "Corelab",
+      "kind": "cpu",
+      "exit": "pre-registered evaluation population, valid source scoring and gate thresholds, teacher qualification only when authorized"
+    },
+    {
+      "id": "P5_GPU_QUAL",
+      "deps": [
+        "P3_IMPL",
+        "P4_EVAL_PREP"
+      ],
+      "site": "Hopper",
+      "kind": "engineering",
+      "exit": "actual all-domain FM and align backward, frozen/trainable deltas, cold restore and exact next update, measured wall/VRAM/quota"
+    },
+    {
+      "id": "P6_M0",
+      "deps": [
+        "P5_GPU_QUAL"
+      ],
+      "site": "Hopper",
+      "kind": "formal",
+      "exit": "2K actual or registered safe close; full state and reports"
+    },
+    {
+      "id": "P7_C0",
+      "deps": [
+        "P5_GPU_QUAL"
+      ],
+      "site": "Hopper",
+      "kind": "formal",
+      "exit": "2K matched data/noise and augmentation parity or honest failure"
+    },
+    {
+      "id": "P8_M1",
+      "deps": [
+        "P5_GPU_QUAL"
+      ],
+      "site": "Hopper",
+      "kind": "formal",
+      "exit": "2K independent seed or honest failure"
+    },
+    {
+      "id": "P9_DEV",
+      "deps": [
+        "P4_EVAL_PREP"
+      ],
+      "per_endpoint_dependencies": "P6/P7/P8 complete cold restore and offline gate; rejected arms not dispatched",
+      "site": "Corelab",
+      "kind": "eval",
+      "exit": "complete eligible fixed DEV, actual scores with denominators"
+    },
+    {
+      "id": "P10_EXT",
+      "deps": [
+        "P6_M0",
+        "P9_DEV"
+      ],
+      "conditional": "predeclared evidence trend and new resource admission",
+      "site": "Hopper",
+      "kind": "formal",
+      "exit": "M0 exact continuation to 4K or closed with reason"
+    },
+    {
+      "id": "P11_LOCK_TEST",
+      "deps": [
+        "P9_DEV"
+      ],
+      "conditional": "all scheduled runs terminal or blocked with reason, extension decided; eligible candidate",
+      "site": "Corelab",
+      "kind": "eval",
+      "exit": "candidate and raw/EMA locked before TEST; complete paired test or honest no-candidate/blocked closure"
+    },
+    {
+      "id": "P12_NEXT",
+      "deps": [
+        "P11_LOCK_TEST"
+      ],
+      "site": "coordinator",
+      "kind": "design",
+      "exit": "rank next single-variable mechanism, publish bounded preregistration; no implicit new optimization"
+    },
+    {
+      "id": "P13_CLOSE",
+      "deps": [],
+      "site": "coordinator",
+      "kind": "report",
+      "exit": "all authorized/ready tasks terminal or no further legal work; goal achieved/negative/budget-blocked separated; preserve artifacts and owner release"
+    }
+  ],
+  "task_states": [
+    "PLANNED",
+    "READY",
+    "BLOCKED",
+    "SUBMITTED",
+    "QUEUED",
+    "RUNNING",
+    "SEALED",
+    "VERIFIED",
+    "PASS",
+    "REJECT",
+    "TECHNICAL_FAILURE",
+    "CLOSED"
+  ],
+  "no_duplicate_unknown_jobs": true,
+  "not_actual_results": true
+}
