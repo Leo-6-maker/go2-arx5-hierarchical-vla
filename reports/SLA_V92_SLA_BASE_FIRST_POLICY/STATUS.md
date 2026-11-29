@@ -1,5 +1,11 @@
 # V9.2 SLA-base first — actual execution
 
+## SharedGPU current-profile matched240 panel actually accepted
+
+R4originalprovider/loader restored and completed one knownDIAG06 generation under own24GiBcgroup/.60pool. ActualRSSpeak10.886GB/GPUpeak9.733GB, oldR4normalized/physical output bitwiseequal (TCP/jaw/SO3difference0). This is memory/one-point restore evidence, not newtasksuccess. Total4knownresource/cold probes complete, offline188attempts/187confirmed, optimizer/physics0.
+
+Existing Journal accepted **wm02-V92-F5-SHARED-MATCHED-EVAL-01.service**, finite10x24max240calls, max2h/ownMemoryMax24GiB, nooptimizer/physics. All63endpoint files are verified. A versioned common compute profile uses.60pool, nonpreallocate, measured-memory-based32GiBhostadmission, original headroom and model/physical gates unchanged; original36GiBprofile refusal and all cold numeric negatives retained. Newly generated currentControl100/250andR4fixed/extra baselines avoid declaring oldControlcache numerically identical; every packet/noisetensor pair remains matched. Current-source/registryhashes were checked and previousprobeowners actuallyterminal before dispatch; no second scheduler or otheruser interruption. The first launch precheck had a typo before anyJournal/service/model effect; corrected once before actual acceptance. NoF5score is claimed until actual panel receipts.
+
 ## Explicit GPU sharing; independently labeled common-resource evaluation prepared
 
 User explicitly confirmed GPUsharing. A finite oldControl250DIAG06 probe under.60pool uses actualRSS7.48GB/GPUpeak14.01GB, showing co-residency fits with a24GiBowncgroupcap. Its historical jaw replay differs0.234mm beyond original0.05mm physical parity; negative retained. Two cold diagnostics under original.75and.60 also differ from old cache and from each other (jaw0.052–0.261mm); no numerical qualification PASS or sole pool cause is claimed. Three new known-input forward calls are confirmed, offline187attempts/186complete; optimizer/physics0.
