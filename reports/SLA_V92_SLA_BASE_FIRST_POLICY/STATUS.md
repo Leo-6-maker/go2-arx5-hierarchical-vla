@@ -1,5 +1,13 @@
 # V9.2 SLA-base first — actual execution
 
+## Balanced250 scientific successor ready; explicit remaining250 role pending — 2026-11-30
+
+Freshofficialbase/AdamEMA,onefactorauxgradientratio.25,formal250andcandidate-only96offlinecalls are implemented and CPU-prepared; no newPBSorupdates. ActualHopperprepare verifies qualification6/cold,controlseal,all13oldPBSlifecycles,originalcaps/deadline and source identity. Missingallocationnegativeentry rejects beforeprojectgrant/qsub/capsule; crossFSlogicaljobdiscoverytestedonce,fictionalmarkerremoved. Core originalprovider877f7ee/currentresource and correctednonjawscorer930e3f identitiesmatch;16gateadapterCPUcomparisons useoldF5privatefixtures,notnewresults.
+
+Actualexistinguser-scratch accountview1TiB/free281794314240B(~262.44GiB),newoutputparentwrite/fsync/read/hashpass. Sourcecode/data stayhpctmp; declaredoutputrealNFSscratch,oneoriginalowneralias,no new scheduler. Original60GiB+checkpoint/inflightgatepasses. Deep-path/--output/-PglobalPBviewnotusedasuserquota. Projectmembershipbalanceprobe refreshedexistingauthorizedsession,854329.351units vs100required,read-only/noreservation.
+
+Frozen-copycoalescing3technicalstops allbeforeJournal/replacement:0arrays/weights/Adamchanged,0actualfreed. FullSHAproofandfailurespreserved; cleanupnottrainingprerequisiteonceexistingstorageavailable,systempermissions/sessionprocessesuntouched. Formalnew1000,engineering36/history26,offline458/457unchanged;0newphysics. RemainingF5_250isfallbackControl-onlyunderfixedplan andneeds explicituse-reallocation for this newsciencearm. See [actual readiness and exact outstanding decision](F5_BALANCE_FORMAL_READINESS_20261130.md). No usableautonomouspolicyorA_GATEclaim.
+
 ## Actual balanced-gradient engineering6/cold complete;1419-row control-state audit — 2026-11-30
 
 **741127 F/Exit0**,8m1s,Hopper-19. Finiteengineering6actualSTART/COMPLETE fromfreshofficialbase/newAdamEMA:4consecutive+reference/coldnext. Actualweightedaux/FMratio max.25,allfinite,all16auxsupported,parameters/Adam/EMA/loss/coefficient/frozen coldexact. All6actualparameterchangeshave negativeFM/auxprojections; no behavior-retention claim or formal/native parent. No newformalcourse. Engineeringnew36/history26,formalnew1000,offline458/457unchanged;30modelbackwardcomputations belongtothesixengineeringapplies,notnewevaluationcalls. H200released/noliveself-ownedPBS.

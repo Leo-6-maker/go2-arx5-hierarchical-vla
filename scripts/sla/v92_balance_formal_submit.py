@@ -57,7 +57,17 @@ def readiness(root):
     assert time.time() + budget + 600 < datetime.datetime.fromisoformat('2026-12-05T12:41:52+08:00').timestamp()
     ck = json.loads((qualified / 'STEP0004/COMPLETE.json').read_bytes())
     output_need = sum(x['bytes'] for x in ck['members']) + 2 * sum(x['bytes'] for x in ck['members'] if x['root_role'] != 'frozen')
-    free = int(subprocess.check_output(['df', '-B1', '--output=avail', str(root)], text=True).splitlines()[-1])
+    output_parent = Path(spec['physical_output_parent'])
+    assert output_parent.resolve().is_relative_to(Path('/scratch/e1192548/Projects/GR00T-WBC/runs/WM02'))
+    assert output_parent.stat().st_uid == os.getuid() and not output_parent.is_symlink()
+    # Query the account root. Deep paths/--output/-P on this site can show
+    # the petabyte global pool instead of the1TiB account view.
+    account_root = Path(spec['site_df_account_root']); assert account_root == Path('/scratch/e1192548')
+    assert output_parent.stat().st_dev == account_root.stat().st_dev
+    raw_df = subprocess.check_output(['/usr/bin/df', '-B1', str(account_root)], text=True)
+    fields = raw_df.splitlines()[-1].split()
+    total, used, free = map(int, fields[-5:-2])
+    assert total == spec['site_df_personal_capacity_bytes'] == 1024 ** 4 and 0 <= free <= total
     required = max(60 * 1024 ** 3, output_need + 20 * 1024 ** 3)
     allocation = root / 'F5_BALANCE_FORMAL_ALLOCATION_ACTUAL.json'
     authorized = False
@@ -74,19 +84,28 @@ def readiness(root):
         jobs_reconciled=jobs, live_owned_jobs=active, Hopper_A_reserved_seconds=reserved,
         combined_GPU_upper_seconds=combined, budget_seconds=budget,
         available_storage_bytes=free, required_storage_bytes=required, original60GiB_gate_passes=free > required,
+        physical_output_parent=str(output_parent), site_df_raw=raw_df, site_df_capacity_bytes=total,
+        storage_is_existing_user_NFS_scratch_not_node_local=True,
         expected_checkpoint_bytes=output_need, formal_updates_max=250, offline_calls_max=96, physics_ticks=0,
         no_job_submitted_by_readiness=True, source_SHA256=sha(Path(__file__)))
 
 
 def submit(root, commit):
     with closing(OwnerLock(root / 'SUBMIT.lock')):
-        out = root / 'F5-BALANCE-FORMAL-0000-0250-01'
-        assert not out.exists(), 'Reconcile old/unknown job, never duplicate a healthy course'
+        logical = root / 'F5-BALANCE-FORMAL-0000-0250-01'
+        assert not logical.exists() and not logical.is_symlink(), 'Reconcile old/unknown job, never duplicate a healthy course'
         ready = readiness(root)
         assert ready['actual_formal_allocation'], 'No formal scope reallocation; engineering is not formal authorization'
         assert ready['original60GiB_gate_passes']
         budget = ready['budget_seconds']; grant = project_grant(budget)
-        out.mkdir(mode=0o700); write_once(out / 'GRANT.json', grant); write_once(out / 'ADMISSION_ACTUAL.json', ready)
+        out = Path(ready['physical_output_parent']) / logical.name
+        assert not out.exists(), 'Unknown physical output is not replayed'
+        out.mkdir(mode=0o700); logical.symlink_to(out, target_is_directory=True)
+        assert logical.resolve() == out.resolve()
+        write_once(out / 'GRANT.json', grant); write_once(out / 'ADMISSION_ACTUAL.json', ready)
+        write_once(out / 'STORAGE_ROUTE_ACTUAL.json', dict(logical_capsule=str(logical), physical_capsule=str(out),
+            site_df_raw=ready['site_df_raw'], personal_capacity_bytes=ready['site_df_capacity_bytes'],
+            node_local_claim=False, one_original_owner_and_glob_job_discovery=True))
         allocation = Path(ready['allocation_path']); code = root / 'CODE_BALANCE_FORMAL_01'
         binding = dict(plan=PLAN, F5_plan='89e03b01fc761acbb27999cf3aa83a591a1c7909',
             scope='F5_BALANCE_FRESH_OFFICIAL_FORMAL250_NO_NATIVE', start_step=0, end_step=250, formal_updates_max=250,
