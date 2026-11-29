@@ -22,6 +22,7 @@ def submit(root,commit):
         authority=root/'AUTHORITY_ENGINEERING_UNCAPPED_ACTUAL.json';a=json.loads(authority.read_bytes())
         assert a['F5_plan']==F5 and a['engineering_aggregate_update_cap']is None and a['engineering_A_cap']is None and a['engineering_B_cap']is None
         assert a['actual_new_formal_updates']==750 and a['actual_new_engineering_updates']==20 and a['F4_closed_negative']
+        assert a['offline_attempts']+22<=a['offline_cap']==1800
         assert a['Hopper_A_upper_seconds_before']+budget<=20*3600 and a['Hopper_new_upper_seconds_before']+budget<=80*3600
         assert a['combined_GPU_upper_seconds_before']+budget<=320*3600
         assert not a['B_GPU_allowed']and a['F5_formal_reserved_cap']==500 and a['new_native_roles']==0
