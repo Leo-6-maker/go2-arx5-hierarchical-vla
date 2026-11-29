@@ -65,14 +65,21 @@ def make_gradient(graph,microbatch,loss_function=None):
         zeros=jax.tree.map(lambda x:jnp.zeros_like(x,dtype=jnp.float32),active)
         def body(carry,values):
             total,loss=carry
+            if isinstance(values[0],dict)and 'images'in values[0]:
+                from openpi.models.model import Observation
+                values=(Observation(**values[0]),*values[1:])
             (value,_),gradient=lossfn(active,frozen,*values)
             total=jax.tree.map(lambda a,g:a+g.astype(jnp.float32)/count,total,gradient)
             return(total,loss+value/count),None
-        (gradient,loss),_=jax.lax.scan(body,(zeros,jnp.array(0.,jnp.float32)),sliced)
+        if count==1:
+            # A full B64 needs one real model call, not scan/carry machinery.
+            (gradient,loss),_=body((zeros,jnp.array(0.,jnp.float32)),jax.tree.map(lambda x:x[0],sliced))
+        else:
+            (gradient,loss),_=jax.lax.scan(body,(zeros,jnp.array(0.,jnp.float32)),sliced)
         return gradient,loss
     return jax.jit(calculate)
 
-def make_update(graph,tx,microbatch,loss_function=None):
+def make_update(graph,tx,microbatch,loss_function=None,*,donate=False):
     import jax,jax.numpy as jnp,optax
     from v9_math import clip_global
     grad=make_gradient(graph,microbatch,loss_function)
@@ -83,4 +90,6 @@ def make_update(graph,tx,microbatch,loss_function=None):
         ema=jax.tree.map(lambda old,new:.999*old+.001*new,ema,active)
         finite=jnp.all(jnp.stack([jnp.all(jnp.isfinite(x))for x in jax.tree.leaves((active,optimizer,ema,gradient))]))
         return active,optimizer,ema,dict(loss=loss,gradient_norm=norm,clip_multiplier=multiplier,group_gradient_norms=group_norm,all_finite=finite)
-    return jax.jit(update) # No buffer donation until actual restore qualification.
+    # Never donate immutable frozen state. Caller must first clone independent
+    # active/Adam/EMA branches and verify no buffer aliases.
+    return jax.jit(update,donate_argnums=(0,2,3)if donate else())

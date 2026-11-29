@@ -5,7 +5,7 @@ engineering optimizer invocations maximum (including the cold next repeat),
 one-hour reservation, no mutation of formal checkpoints. All grad-only timings
 are labelled separately. This worker is not yet GPU-qualified.
 """
-import argparse,hashlib,json,os,statistics,subprocess,sys,threading,time
+import argparse,dataclasses,hashlib,json,os,statistics,subprocess,sys,threading,time
 from pathlib import Path
 import numpy as np
 from v91_runtime_audit import sha,write
@@ -45,7 +45,11 @@ def fresh_inputs(root):
     try:
         for step,payload,indices in pipe:
             clock=time.monotonic();inputs,drop=prepare(jax.device_put(payload));jax.block_until_ready(inputs)
-            prepared.append(inputs);read.append(dict(step=step,rows=indices.tolist(),keys_sha256=hashlib.sha256(payload['keys'].tobytes()).hexdigest(),
+            # .lower() reconstructs abstract ArgInfo leaves. A jaxtyping-
+            # checked Observation dataclass rejects those non-array carriers.
+            # Transport a plain array PyTree and recreate Observation INSIDE
+            # traced model code; no runtime type-check bypass is used.
+            obs,*rest=inputs;prepared.append((dataclasses.asdict(obs),*rest));read.append(dict(step=step,rows=indices.tolist(),keys_sha256=hashlib.sha256(payload['keys'].tobytes()).hexdigest(),
                 actual_noise_sha256=hashlib.sha256(np.asarray(inputs[3]).tobytes()).hexdigest(),actual_tau_sha256=hashlib.sha256(np.asarray(inputs[4]).tobytes()).hexdigest(),
                 drop_state=np.asarray(drop).tolist(),host_to_ready_preprocess_seconds=time.monotonic()-clock))
     finally:pipe.close()

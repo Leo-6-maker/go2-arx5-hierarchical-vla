@@ -1,0 +1,81 @@
+{
+  "status": "R2_READMISSION_PREDECLARED_NOT_GPU_QUALIFIED",
+  "plan": "3af4c69f74f1e907bc520fc32655918d72cfdd48",
+  "user_supplement": "https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/pull/531#issuecomment-7254540121",
+  "time_sgt": "2026-11-29T18:52:01.586248+08:00",
+  "original_F_PERF_engineering_cap": 8,
+  "R1_actual_updates": 0,
+  "R2_engineering_max": 8,
+  "original_F_PERF_actual_time_cap_seconds": 3600,
+  "R1_conservative_actual_seconds": 257,
+  "R2_max_seconds": 3343,
+  "micro_order": [
+    64,
+    32,
+    16,
+    8
+  ],
+  "pool_fraction": 0.9,
+  "physical_headroom_fraction": 0.1,
+  "B64_single_model_call_no_scan": true,
+  "B32_fallback": true,
+  "each_feasible_primary_arm_actual_updates": 3,
+  "paired_logical_steps": [
+    250,
+    251,
+    252
+  ],
+  "both_arms_same_sealed250_full_parent": true,
+  "next_reference_and_cold_repeat_max": 2,
+  "total_applies_max": 8,
+  "end_to_end_includes": [
+    "HOST_PREFETCH_WAIT",
+    "H2D",
+    "ACTUAL_SAME_PREPROCESS",
+    "FULL_FORWARD_BACKWARD",
+    "GLOBAL_CLIP",
+    "ADAMW",
+    "EMA",
+    "FINITE_CHECK",
+    "RNG_D2H_HASH",
+    "LOG"
+  ],
+  "selection_metric": "ACTUAL_COMPILED_END_TO_END_P50",
+  "timing_each_primary_n": 3,
+  "grad_only_comparisons_n": 3,
+  "grad_only_not_training": true,
+  "donation": "ONLY_SEPARATE_CLONED_ACTIVE_ADAM_EMA; POINTER_ALIAS_ASSERT; NEVER_FROZEN",
+  "private_compilation_cache_binding": [
+    "SOURCE",
+    "JAX_VERSION",
+    "GPU",
+    "FLAGS",
+    "SHAPE"
+  ],
+  "R1_defect": "Observation_PyTree_ArgInfo_REJECTED_DURING_lower; FIX_PLAIN_ARRAY_BOUNDARY_RECONSTRUCT_IN_TRACE",
+  "shape_type_checks_disabled": false,
+  "invariants_unchanged": [
+    "B64",
+    "64_ROWS_AND_SLOT_KEYS",
+    "LOSS_FULL32_MASK",
+    "ALL3_TRAINABLE_GROUPS",
+    "FROZEN_BYTES",
+    "ADAM_EMA_LR2K",
+    "WBC_L1_H40_P10_SAFETY"
+  ],
+  "deferred_independent_candidates": [
+    "MASKED_CAMERA_TOKEN_REMOVAL_PARITY",
+    "CUDNN_ARBITRARY_BLOCK_MASK_AND_GQA",
+    "SELECTIVE_REMAT",
+    "BF16_COMPUTE_CACHE"
+  ],
+  "no_formal500_or_failed_weight_continuation": true,
+  "qualification_weights_not_formal_parent": true,
+  "formal_release": false,
+  "requires_full_HOLD_decode_and_science_gate": true,
+  "no_extra_GPU_quota": true,
+  "A_engineering_remaining_before": 28,
+  "A_H200_reserved_before_seconds": 21600,
+  "project_reservation_upper_before_seconds": 594000,
+  "reservation_not_actual_consumption": true
+}
