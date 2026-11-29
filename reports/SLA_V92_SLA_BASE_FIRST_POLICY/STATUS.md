@@ -1,5 +1,13 @@
 # V9.2 SLA-base first — actual execution
 
+## Explicit GPU sharing; independently labeled common-resource evaluation prepared
+
+User explicitly confirmed GPUsharing. A finite oldControl250DIAG06 probe under.60pool uses actualRSS7.48GB/GPUpeak14.01GB, showing co-residency fits with a24GiBowncgroupcap. Its historical jaw replay differs0.234mm beyond original0.05mm physical parity; negative retained. Two cold diagnostics under original.75and.60 also differ from old cache and from each other (jaw0.052–0.261mm); no numerical qualification PASS or sole pool cause is claimed. Three new known-input forward calls are confirmed, offline187attempts/186complete; optimizer/physics0.
+
+To proceed scientifically without relabeling those negatives, a new **common shared resource profile** is registered before anyF5output. All oldControl100/250andR4 fixed/extra reference panels will be generated under the same current profile, not silently cached reuse. Ten24call conditions=240newpanelcalls within1800; old panels preserved, original action/physical gates and predeclared25percent progress criteria unchanged. Ordinary model/provider/infer math/codec/noise unchanged, .60pool/nonpreallocate/32GiBhostadmission/ownMemoryMax24GiB apply only to separately versioned compute resource admission. R4originalprovider one-known-input memory proof is actually running before panel admission; no newF5evaluation result or native grant is claimed yet.
+
+The actual new paired scorer passed CPU checks against24oldControl outputs: anchored endpoint error exact, identity gain1 cannot satisfy25percent improvement, actual noise mismatch rejected and0.100001mm injected LIFT loss detected. A submit receipt had an incorrect hardcoded source label; original retained, exact actual7e780a2e/sourceSHA correction published; no relaunch or source mutation.
+
 ## F5 complete250 and three verified transfers; Core resource admission pending
 
 Hopper740933 isF/Exit0, actual250START/COMPLETE,16000FMvisits/4000auxiliarytrajectoryvisits, full0/100/250sealed with frozenbytes unchanged. End-to-end median3.50636s, total1279.17s including init/compile/saves; actualPBS21m24s. Confirmed newformal cumulative1000 (four independent250courses), engineering30/history26, F5used250/500 and noautoextension. Three inference subsets (F5 100/250 and oldControl100) each verify all63members;11.69GBfrozen shared per subset, only1.83GBactive transferred. Independent paired results remain pending.
