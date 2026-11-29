@@ -1,5 +1,13 @@
 # V9.2 SLA-base first — actual execution
 
+## Formal Control250 complete; matched Treatment running — 2026-11-29 20:55 SGT
+
+**Control job740410.hopper-m-02 is F/Exit0** with250/250 START/COMPLETE updates,16000 repeated FM visits, official-base/newAdam ancestry and complete0/100/250 raw/EMA/Adam states. STEP0250 complete SHA1dee5c67ae7733517464279ba3e0e86cfd281fa49663b0bf0ae5a4cdeda46f48. Across249 post-first updates, actual end-to-end median2.31177s; data/model init, compile and checkpoint saves included in total914.99s (15m15s). PBS wall15m24s. This reproduces the performance gain over a real250-step formal run, approximately12.24x versus the old28.3011s step median; different H200 allocations remain a comparison limitation. It does not prove a task gain.
+
+**Treatment job740520.hopper-m-02 has been accepted and is actually R on Hopper-30**, singleH200/12CPU/225GB,1h cap. At20:54:56 it was still initializing, with no completed optimizer ledger yet. It starts fresh from the same official SLA-base/newAdam/EMA and differs only by the registered0.1 physical command-delta term. No failed250 or qualification state is loaded. Prior Control terminal, fresh membership/balance/disk and original caps passed before submission. Existing PBS owner/admission/Journal reused; no second scheduler. Treatment receipt is F4_TREATMENT_FORMAL_PBS_ACCEPTED_ACTUAL.json.
+
+Confirmed formal cumulative500 means **two separate250-step courses**, old original and new matchedControl; it is not a single500-step endpoint. Engineering cumulative20 (A remaining12/32). The F4 repair has spent250/1000 formal updates before Treatment; its pending250 is reserved, not already consumed. Student/R4 native0, Teacher6/6 and all earlier safety failures unchanged. Both new F4 endpoints still require the locked24 raw diagnostic before choosing native DEV; old original25018/24 versus R420/24 is not relabeled as the new Control result. Continue Treatment and move Control's sealed inference subset to independent Core evaluation; no blind500 extension.
+
 ## F4 real qualification complete — 2026-11-29 20:08 SGT
 
 Job740362 is F/Exit0. Both arms completed exactly4 engineering START/COMPLETE invocations,8 total: two updates, next reference and restored next replay each. In the exec-restarted interpreter phase, parameters/Adam/EMA/loss/frozen fingerprints matched both reference witnesses. Ordinary/cached H40 physical parity passed before updates, all three active gradient groups finite/nonzero, frozen bytes unchanged. This is an engineering qualification, not a task result. New engineering cumulative20/32A, remaining12; formal still250. See F4_DELTA_QUALIFICATION_ACTUAL.json and F4_DELTA_QUAL_TERMINAL_ACTUAL.json.
