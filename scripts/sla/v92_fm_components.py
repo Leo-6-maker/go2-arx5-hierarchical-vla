@@ -6,7 +6,7 @@ Rows/slot keys are selected from the already sealed bank before model outputs.
 """
 import argparse, hashlib, json, os, resource, time
 from pathlib import Path
-from contextlib import closing
+from contextlib import closing, nullcontext
 import numpy as np
 from v91_runtime_audit import sha, write
 
@@ -85,28 +85,41 @@ def norm(tree):
     return float(np.sqrt(max(0.,dot(tree,tree))))
 
 
-def run(root, roster, output):
+def run(root, roster, output, site='core'):
     import jax
     from flax import nnx
     from openpi.models import pi0
-    from scripts.pi0292.durable import OwnerLock
-    from m38_gpu_preflight_v1 import check_gpu
-    from v92_diag_eval import LOCK,GPU
     from v92_fast_worker import batch,load_data,digest_tree
     from v92_provider import Provider
     from v91_sla_single_task import config,loss_and_grad
-    assert os.getuid() == 2009 and os.environ['CUDA_VISIBLE_DEVICES'] == '0'
+    assert os.getuid() == (2009 if site=='core'else 22182)
+    if site=='core': assert os.environ['CUDA_VISIBLE_DEVICES'] == '0'
     scope = json.loads(roster.read_text()); assert scope['plan'] == PLAN and scope['model_calls_max'] == 20
     assert scope['prior_fixed_offline']+scope['model_calls_max'] <= scope['fixed_offline_cap']
     assert sha(Path(__file__)) == scope['source_code_SHA256'] and not output.exists()
     calls = 0; start = time.monotonic()
-    with closing(OwnerLock(LOCK)):
-        resource_check = check_gpu(GPU,25763516416,36*1024**3)
+    if site=='core':
+        from scripts.pi0292.durable import OwnerLock
+        from m38_gpu_preflight_v1 import check_gpu
+        from v92_diag_eval import LOCK,GPU
+        owner=closing(OwnerLock(LOCK))
+    else: owner=nullcontext()
+    with owner:
+        if site=='core':
+            resource_check = check_gpu(GPU,25763516416,36*1024**3)
+            checkpoint=root/'F3_PROVIDER_STEP0250_STAGING'
+        else:
+            from hopper_pbs import native
+            resource_check=native(os.environ['PBS_JOBID'])
+            assert resource_check['job_state']=='R'and resource_check['Job_Owner'].split('@')[0]=='e1192548'
+            assert resource_check['project']=='CFP04-CF-007'and resource_check['Resource_List']['ngpus']==1
+            assert jax.default_backend()=='gpu'and len(jax.devices())==1 and'H200'in jax.devices()[0].device_kind
+            checkpoint=root/'F2-FORMAL-0000-0250-01/STEP0250'
         output.mkdir(mode=0o700)
         write(output/'INTENT.json',dict(scope=scope,roster_SHA256=sha(roster),resources=resource_check,PID=os.getpid()))
         try:
             assets=root/'F0/PACKAGE'
-            provider=Provider(root/'F3_PROVIDER_STEP0250_STAGING',inference_sha256=scope['source_inference_SHA256'],
+            provider=Provider(checkpoint,inference_sha256=scope['source_inference_SHA256'],
                 statistics=assets/'STATISTICS.json',statistics_sha256=sha(assets/'STATISTICS.json'),
                 tokenizer=assets/'tokenizer.model',tokenizer_sha256=sha(assets/'tokenizer.model'))
             active,frozen=provider.active,provider.frozen
@@ -163,7 +176,10 @@ def run(root, roster, output):
             write(output/'ACTUAL.json',dict(status='REAL_FORMAL250_FOUR_PHASE_FM_GRADIENT_COMPONENTS_COMPLETE_READ_ONLY',
                 results=results,source_inference_SHA256=scope['source_inference_SHA256'],scope_SHA256=sha(roster),
                 actual_model_forward_backward_calls=calls,actual_sample_visits=120,
-                fixed_offline_cumulative=scope['prior_fixed_offline']+calls,optimizer_updates=0,physics_ticks=0,
+                fixed_offline_attempts_charged_cumulative=scope['prior_fixed_offline']+calls,
+                prior_started_without_completion=scope.get('prior_started_without_completion',0),
+                fixed_offline_confirmed_completed_cumulative=scope['prior_fixed_offline']-scope.get('prior_started_without_completion',0)+calls,
+                optimizer_updates=0,physics_ticks=0,runtime_site=site,
                 frozen_bytes_unchanged=True,full_model_gradient_calls_not_sampler_inferences=True,
                 no_native_or_formal500_admission=True,peak_host_RSS_KiB=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,
                 wall_seconds=time.monotonic()-start,source_SHA256=sha(Path(__file__))))
@@ -175,6 +191,7 @@ def run(root, roster, output):
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('mode',choices=('prepare','run'))
     p.add_argument('root',type=Path);p.add_argument('output',type=Path);p.add_argument('--roster',type=Path)
+    p.add_argument('--site',choices=('core','hopper'),default='core')
     a=p.parse_args()
     if a.mode=='prepare':prepare(a.root,a.output)
-    else:run(a.root,a.roster,a.output)
+    else:run(a.root,a.roster,a.output,a.site)

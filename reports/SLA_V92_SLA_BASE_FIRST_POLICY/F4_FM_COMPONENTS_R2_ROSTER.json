@@ -1,0 +1,193 @@
+{
+  "schema": "V92_FORMAL250_FM_COMPONENTS_HOPPER_R2_READ_ONLY",
+  "plan": "3af4c69f74f1e907bc520fc32655918d72cfdd48",
+  "endpoint": 250,
+  "bank_step": 250,
+  "groups": {
+    "APPROACH_DESCEND": {
+      "slots": [
+        0,
+        3,
+        5,
+        7,
+        11,
+        17
+      ],
+      "local_rows": [
+        1364,
+        957,
+        808,
+        325,
+        35,
+        637
+      ],
+      "original_rows": [
+        7400,
+        4747,
+        3770,
+        1028,
+        35,
+        2960
+      ],
+      "episodes": [
+        "EF5_T_MOBILE_12",
+        "MEV1-TRAIN-F1-NEAR_NEG-00-HOLD-blue",
+        "CHV1-TRAIN-F2-HOLD-blue-15",
+        "CHV1-TRAIN-F1-HOLD-blue-05",
+        "CHV1-TRAIN-F2-HOLD-blue-00",
+        "CHV1-TRAIN-F2-HOLD-blue-12"
+      ],
+      "actual_keys_SHA256": "1c5e3f749b1642dd188e731c83017d8f40e43faaf1aa1c0061cadb75e1c0ac94"
+    },
+    "CLOSE": {
+      "slots": [
+        6,
+        8,
+        14,
+        15,
+        23,
+        28
+      ],
+      "local_rows": [
+        1053,
+        694,
+        1406,
+        129,
+        1260,
+        275
+      ],
+      "original_rows": [
+        4904,
+        3017,
+        7442,
+        199,
+        6157,
+        533
+      ],
+      "episodes": [
+        "MEV1-TRAIN-F2-NEAR_NEG-00-HOLD-blue",
+        "CHV1-TRAIN-F2-HOLD-blue-12",
+        "EF5_T_MOBILE_12",
+        "CHV1-TRAIN-F1-HOLD-blue-02",
+        "EF5_T_MOBILE_01",
+        "CHV1-TRAIN-F1-HOLD-blue-03"
+      ],
+      "actual_keys_SHA256": "cbb80748d43e4c43dd5ced019a28d00192dd25f385f26ae2321528e76c063699"
+    },
+    "LIFT": {
+      "slots": [
+        2,
+        4,
+        16,
+        19,
+        22,
+        24
+      ],
+      "local_rows": [
+        420,
+        1124,
+        486,
+        1267,
+        1198,
+        1061
+      ],
+      "original_rows": [
+        1395,
+        5230,
+        1719,
+        6164,
+        5370,
+        4912
+      ],
+      "episodes": [
+        "CHV1-TRAIN-F1-HOLD-blue-06",
+        "MEV1-TRAIN-F1-NEAR_NEG-01-HOLD-blue",
+        "CHV1-TRAIN-F2-HOLD-blue-07",
+        "EF5_T_MOBILE_01",
+        "MEV1-TRAIN-F2-NEAR_NEG-01-HOLD-blue",
+        "MEV1-TRAIN-F2-NEAR_NEG-00-HOLD-blue"
+      ],
+      "actual_keys_SHA256": "8bbe5a2c33360932309e929d57e237be3cf3003268d7fd152a6abec1ee3c36a6"
+    },
+    "HOLD": {
+      "slots": [
+        1,
+        9,
+        10,
+        12,
+        13,
+        18
+      ],
+      "local_rows": [
+        1202,
+        845,
+        557,
+        287,
+        142,
+        994
+      ],
+      "original_rows": [
+        5374,
+        3807,
+        1982,
+        545,
+        212,
+        4784
+      ],
+      "episodes": [
+        "MEV1-TRAIN-F2-NEAR_NEG-01-HOLD-blue",
+        "CHV1-TRAIN-F2-HOLD-blue-15",
+        "CHV1-TRAIN-F2-HOLD-blue-08",
+        "CHV1-TRAIN-F1-HOLD-blue-03",
+        "CHV1-TRAIN-F1-HOLD-blue-02",
+        "MEV1-TRAIN-F1-NEAR_NEG-00-HOLD-blue"
+      ],
+      "actual_keys_SHA256": "a704dc42532e0235df9381dae7bb1684e2a843c78fae190e401b032412d8808d"
+    }
+  },
+  "components": {
+    "P10_ACTIVE7": [
+      0,
+      10,
+      0,
+      7
+    ],
+    "SUFFIX_ACTIVE7": [
+      10,
+      40,
+      0,
+      7
+    ],
+    "P10_PAD25": [
+      0,
+      10,
+      7,
+      32
+    ],
+    "SUFFIX_PAD25": [
+      10,
+      40,
+      7,
+      32
+    ]
+  },
+  "model_calls_max": 20,
+  "sample_forward_backward_visits_max": 120,
+  "new_optimizer_updates": 0,
+  "physics_ticks": 0,
+  "prior_fixed_offline": 84,
+  "fixed_offline_cap": 1800,
+  "charged_fixed_offline_after_max": 104,
+  "original_per_sample_supported_time_and32_denominator": true,
+  "no_state_action_noise_or_dropout_change": true,
+  "no_new_training_or_native_admission": true,
+  "F0_ACTUAL_SHA256": "b2ba11d762896bd42bc9b02d6858e2f77aaa795b9494af16569a54729ea807dd",
+  "source_inference_SHA256": "470da454684b5564214300f8ed12bdc786d1598cf611f29948079b77b2f134c6",
+  "source_code_SHA256": "37f315b33613e6d83ce3bb68da70c43c70de0435f1093ec1286849d6fe669de3",
+  "prior_started_without_completion": 1,
+  "runtime_site": "hopper",
+  "previous_closed_roster_SHA256": "b0f701cd40bfdfb1290bce9a818497ae3326aea5178acc5078ea399a761fc4ff",
+  "previous_Core_OOM_receipt_SHA256": "3193be073b5b27f27f111dae02226305a38012cf8c84f81ba92a5471203d194e",
+  "no_unknown_same_identity_replay": true,
+  "all_previous_attempts_retained": true
+}

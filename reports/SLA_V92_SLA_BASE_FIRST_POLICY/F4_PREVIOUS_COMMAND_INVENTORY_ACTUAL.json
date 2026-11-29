@@ -1,0 +1,209 @@
+{
+  "status": "EXISTING1419_CAUSAL_PREVIOUS_COMMAND_CONTEXT_RECOVERED_CPU_ONLY",
+  "rows": 1419,
+  "episodes": 20,
+  "statistics": {
+    "ALL": {
+      "n": 1419,
+      "command_minus_measured_mm_min": -17.27839331537686,
+      "command_minus_measured_mm_max": 0.053815207552807,
+      "absolute_gap_median_mm": 0.0001161585859998926,
+      "absolute_gap_p95_mm": 17.158335503123006,
+      "gap_gt2mm": 220
+    },
+    "APPROACH_DESCEND": {
+      "n": 1139,
+      "command_minus_measured_mm_min": -0.02490661767672042,
+      "command_minus_measured_mm_max": 0.024784140401794275,
+      "absolute_gap_median_mm": 7.193745765743387e-05,
+      "absolute_gap_p95_mm": 0.006504240115734471,
+      "gap_gt2mm": 0
+    },
+    "CLOSE": {
+      "n": 60,
+      "command_minus_measured_mm_min": -0.968231610302548,
+      "command_minus_measured_mm_max": 0.053815207552807,
+      "absolute_gap_median_mm": 0.04968845899925092,
+      "absolute_gap_p95_mm": 0.4029629874855662,
+      "gap_gt2mm": 0
+    },
+    "LIFT": {
+      "n": 180,
+      "command_minus_measured_mm_min": -17.27839331537686,
+      "command_minus_measured_mm_max": -11.85947158806638,
+      "absolute_gap_median_mm": 17.089332895111674,
+      "absolute_gap_p95_mm": 17.241845716883372,
+      "gap_gt2mm": 180
+    },
+    "HOLD": {
+      "n": 40,
+      "command_minus_measured_mm_min": -17.212518191068586,
+      "command_minus_measured_mm_max": -16.952361211432002,
+      "absolute_gap_median_mm": 17.08207784664831,
+      "absolute_gap_p95_mm": 17.21114858992181,
+      "gap_gt2mm": 40
+    }
+  },
+  "source_A3_manifest_SHA256": "e7afd53d32ccfde2a65de8627cd15c9fc271c7bff86d28b79aa1d43fb64918bc",
+  "causal_context_SHA256": "5e65845e407b375fbd2a5813f82bc94088738dc0e7be2964904bea9033edfe1d",
+  "per_episode_provenance": [
+    {
+      "episode": "EF5_T_MOBILE_01",
+      "result_SHA256": "89206bfc83caa725fe6e3d401c8bffbbda8222d03fedd7e87b094150d2959c4f",
+      "capture_SHA256": "288951ba10299a2f693a0b7199856c45b50968696ce2009eb23292f4f307eb5b",
+      "label_SHA256": "e212ec1f507177ce90269e66553d5ded8dfbb2f1a842a8e30141060b7ccbbbed",
+      "rows": 70
+    },
+    {
+      "episode": "MEV1-TRAIN-F1-NEAR_NEG-00-HOLD-blue",
+      "result_SHA256": "c8998edd8f4d1f64db7941e21d2832ce10e91c36c820973b23ed5d12b168758b",
+      "capture_SHA256": "a6e7556b796c1f89d3348ede1ec8ddad187f6dae4c34e5b14f51b4f5fa87e87c",
+      "label_SHA256": "a0f7a4b274dca5489bf2bbb80765a9d6daeefa09c47c4f1790e8489c67ccfa84",
+      "rows": 79
+    },
+    {
+      "episode": "CHV1-TRAIN-F1-HOLD-blue-02",
+      "result_SHA256": "ab2c900a1869caec2bb1e74caeeaa9a27887aaa7f49fcfaa26ad3248e2dfa641",
+      "capture_SHA256": "7450a28e4be8ec7d17d4cc6e16d595d40533a72650c18ab7364044bbee18ab7b",
+      "label_SHA256": "5e6839da0f3dd3a48dabc4a88b4fe9d6503e3cb82c06db0f91c10affda8df61a",
+      "rows": 71
+    },
+    {
+      "episode": "MEV1-TRAIN-F1-NEAR_NEG-01-HOLD-blue",
+      "result_SHA256": "dc21208d578d7da3ad4d797feb81c9df1ee03ae091c1b8f5cd9aedabff66660f",
+      "capture_SHA256": "0c6f82a0fcbfed601189a2c2dc5743fe0c33165df9bb776107dfbb4b6cc1be91",
+      "label_SHA256": "0d6d7eb2a80388cfd7ce61a4ec50885b7b0056dd130c83cce0c2e3251c344cf1",
+      "rows": 66
+    },
+    {
+      "episode": "CHV1-TRAIN-F1-HOLD-blue-06",
+      "result_SHA256": "23804436d190529d7f04ff299c89c5be1f5e0ef9f10b9da0c940c54ad536369e",
+      "capture_SHA256": "83d2be7d29266163d927ebb1fc4eb7aecd88331e13cc8ad3b2c2699366918fbb",
+      "label_SHA256": "99c4d1dc094b07783497ab89ac34fe8d80f6c7c5f48fa8485a571b45b67bca3f",
+      "rows": 69
+    },
+    {
+      "episode": "CHV1-TRAIN-F1-HOLD-blue-03",
+      "result_SHA256": "e241cd5808fe3ef3d851737fff55dc6dc9ad6cf17b5bc3b5a708a44bc9a78252",
+      "capture_SHA256": "c309f74ab885967cda625bb428218cd30b906d4c19b0916c65d29465556033cb",
+      "label_SHA256": "9e8b2d352505874257b3c7ead25d64070d24a2a339941ef520506998588979b8",
+      "rows": 73
+    },
+    {
+      "episode": "EF5_T_MOBILE_12",
+      "result_SHA256": "2936f1f2a1c65994b16cef40d5db5c0f762ebdd1266a84591ee57516d78ce7f5",
+      "capture_SHA256": "903a96829d4f0fa404f7f2dfe11b0fdd75d37fac929b3dc6a747cd95dccd0240",
+      "label_SHA256": "7da7f21704cd6a2a598575e462294765e2eb894fd8f139542d45bf9474804a2f",
+      "rows": 77
+    },
+    {
+      "episode": "EF5_T_MOBILE_11",
+      "result_SHA256": "dfffd6f8e324a651fcf3c49231bdf8b4801be566ca1e794094371d558c0bf1d0",
+      "capture_SHA256": "3262d12f0374eaace7b94b57dcb4dab874aae10d8dbdee0e1740bff12565066f",
+      "label_SHA256": "daf9d0140fbde28a7fce81f3626cd386d51ff01e2818e8ec1948039d02c3abc4",
+      "rows": 69
+    },
+    {
+      "episode": "CHV1-TRAIN-F1-HOLD-blue-09",
+      "result_SHA256": "609f0012574ed79b3c18a9a17a2c547a8e49114f6fa672b4071416c0107b54e3",
+      "capture_SHA256": "f2d752ba03903ed4b66b78eab7fe1f89cc98c63db610822f27d89b33154e4746",
+      "label_SHA256": "085a7dfc4678da3be04913e1753afd28ecf04e9d1f1ded0a9ca4456ed8ba30cf",
+      "rows": 76
+    },
+    {
+      "episode": "CHV1-TRAIN-F1-HOLD-blue-05",
+      "result_SHA256": "a34073696c4209d00a2380df5f3f7d617476d563c759499c86a0df70a80c1de4",
+      "capture_SHA256": "1720f5a87c1afa3a0c2a3ee03272f4e96520438bae0575de638df921c4f7c1b3",
+      "label_SHA256": "30935fbe9d81864db88c8cf2430893d9fd098aa284aab0fcee4ea3b1a1ce5f0a",
+      "rows": 72
+    },
+    {
+      "episode": "CHV1-TRAIN-F2-HOLD-blue-15",
+      "result_SHA256": "844bd1934f78bd9ad48dd48890328e31b1935fcb3f65eaef2c74cc0a2104df96",
+      "capture_SHA256": "3f97856290a79b35acf996f09c971046e2410408696d12c9bbc3492102def9a2",
+      "label_SHA256": "94c4ca0efcb276f7e91f4f4edd1407fdc9c405fb9b150005a140cddbfe797754",
+      "rows": 68
+    },
+    {
+      "episode": "MEV1-TRAIN-F2-NEAR_NEG-01-HOLD-blue",
+      "result_SHA256": "7dabdf0a31d9cb62aca1a86c249634e8960251e0e063ac3238727b082371c2b5",
+      "capture_SHA256": "cd41f4b5ec1818547b23a4071ef1ba8f2863d7c70b36974eed345c5ad4da3bcc",
+      "label_SHA256": "0dc1b2c5dfb053b15a1cc2c88b04088744f7e071ca7c82b7e66d25aa19f19040",
+      "rows": 71
+    },
+    {
+      "episode": "MEV1-TRAIN-F2-NEAR_NEG-00-HOLD-blue",
+      "result_SHA256": "aaccd60a488e099f289619bea2866d15018d2198ec33ff8370680b2549ec34de",
+      "capture_SHA256": "13164972434ed246760517637a70c232328c3affb8d57c4ed80374446ab3524e",
+      "label_SHA256": "705815eb276f6e61a037fc24dfd6ef4efa05aa6f7b32b7d53fd7ff60a7fb92a3",
+      "rows": 71
+    },
+    {
+      "episode": "CHV1-TRAIN-F2-HOLD-blue-16",
+      "result_SHA256": "933708487668ad95a73bd323a33dc4cb8fd261e924abc47fe99f3a5b908d86f2",
+      "capture_SHA256": "146f3c21ba7cc2476da8c8e5920c84431c11dbc68e1652c33698c76005f70d95",
+      "label_SHA256": "7291183f0e5487f7be4717f77b69158a27bc41df4a32c7f1d2e029ada794a398",
+      "rows": 69
+    },
+    {
+      "episode": "CHV1-TRAIN-F2-HOLD-blue-12",
+      "result_SHA256": "012a19c6c7faacd38903091e67e973ff463247b042d108630e94b60bc9299cb5",
+      "capture_SHA256": "bf34d29f858bac5b92e6f2c6c671be1a166a686f5057eaa257ea1f8686a00602",
+      "label_SHA256": "d07f1b6f26b37d4a66fd9c89ee48fefa13009423ed45492e7eb286d99fce4b3d",
+      "rows": 71
+    },
+    {
+      "episode": "CHV1-TRAIN-F2-HOLD-blue-14",
+      "result_SHA256": "3d3982d3d08913898f713e952ce4ed3f3e7440ad32a3a52eff5c24ac2e522a0d",
+      "capture_SHA256": "a1c1eb46e9f92d9b609b145232bc1b94c6aab6aecacf4fcadeb67587dcfcb735",
+      "label_SHA256": "6eef8a5ca68c7871b8a6f835632fc04fd73eb3d920d31a8a7fff02ffded8a917",
+      "rows": 73
+    },
+    {
+      "episode": "CHV1-TRAIN-F2-HOLD-blue-08",
+      "result_SHA256": "aa16daac367b4f58c8648c6d64715282909b08f6a0e3f2f5659a14b17e6ad66b",
+      "capture_SHA256": "ff5359e9a72ff71bc7a257788171ba68a4a598c624da0ef69ee09c015da28600",
+      "label_SHA256": "3054b6e8b8321466a0ad46fbc0d477120043a1659f8153caece710e0918ff529",
+      "rows": 69
+    },
+    {
+      "episode": "CHV1-TRAIN-F2-HOLD-blue-07",
+      "result_SHA256": "6b769071b588861031557743881180095f25d7a2bba36c17f5082b3b18d282e8",
+      "capture_SHA256": "c0f6e32c017db6a961c72f18c80ca40815d955460284be406d7b0a1da1000178",
+      "label_SHA256": "7ce531d6b04137fcd6a954cdc13917b5391328ebe7020eb47bf872cfd81eef63",
+      "rows": 61
+    },
+    {
+      "episode": "CHV1-TRAIN-F2-HOLD-blue-00",
+      "result_SHA256": "79491ddc5937da265852c3807b242f3b4850742e4874328e10ae1c7630db4f4b",
+      "capture_SHA256": "bb3a9e2fb884378dfa3db8475f5b93bb69e44dda2958404053036d5454cde4bd",
+      "label_SHA256": "803fc905f7a466be355413761e11783ad2a42bf0c4b533d3d319c83b6ee531cf",
+      "rows": 72
+    },
+    {
+      "episode": "CHV1-TRAIN-F2-HOLD-blue-02",
+      "result_SHA256": "0ceda2d4cf57de1f306e47397ebfe0a75fdf488fe4a23696931b6d763dacbffb",
+      "capture_SHA256": "ee2c97e7e00cb007775fa1e68db616e7187a3b46ace2afb2dda24323a4d9c029",
+      "label_SHA256": "6c46836ec90ef9c133fffb3cbf14d4f8c8ca30e07ab870a4e3af9f334ac6896b",
+      "rows": 72
+    }
+  ],
+  "equal_state_token_groups_with_command_span_gt2mm": [],
+  "alias_count": 0,
+  "same_tokens_not_same_RGB_observation": true,
+  "provider_infer_arguments": [
+    "self.active",
+    "self.frozen",
+    "obs",
+    "noise"
+  ],
+  "provider_source_SHA256": "262fe4b487375fe630cf522a5b56e17c93434a4ef38abbf7cb1a8ac188497b8e",
+  "previous_reference_used_by_validation_and_external_G7_not_current_neural_input": true,
+  "causal_need_for_conditioning_not_proven_by_this_inventory": true,
+  "optimizer_updates": 0,
+  "model_calls": 0,
+  "physics_ticks": 0,
+  "new_training_admission": false,
+  "no_image_decode_or_second_inverse_transport": true,
+  "source_SHA256": "433abfb1fbaee4e18aa7d15f34194fc1b569bf8159fd6317fb9773687db5c70c"
+}
