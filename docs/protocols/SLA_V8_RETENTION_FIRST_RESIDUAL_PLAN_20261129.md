@@ -1,0 +1,32 @@
+# V8 Retention-first Residual Post-training
+
+Authority: user's2026-11-29 nine-point V8 instruction. It replaces the V7.1 training mainline while retaining historical identities, failures, WBC/L1/safety and resource accounting. No old quota is reset. R4-200 is the common parent; failed V6.5/V7-A/B6/FE parameters or Adam are not V8 parents.
+
+## Immediate closure and zero-update research
+
+FE5K739423 completed F/0 at12:10:54SGT; own PBS queue is empty and no higher-step child exists. Close its complete custody and original37/source42 evaluation. Do not submit any new continuation of V6.5,V7-A,B6 or FE. Original total formal10100 and engineering26 are fully consumed. New V8 formal/engineering allocation is0; no optimizer/shadow invocation, new native sample or training job is authorized by this document.
+
+First audit exact Hopper/Core weights and recursive references. Preserve R4-200, original pretrained weights, current dependencies, effective datasets, all code/receipts and necessary counterfactual endpoints. Historical pathname references are not by themselves an active consumer, but unknown dependencies remain protected. Report physical blocks, inode sharing, open consumers, ownership/provenance, deletion consequences and real df changes. Core HDD is fuseblk with root-mapped0:0/mode777; UID alone cannot establish ownership. Never change mounts/permissions or touch another user's data.
+
+FE compression must first prove privateIO+protectedR4 shared weights reconstructs the original model and inference. Preserve all three domains' private parameters and the original identities. A Go2-only export cannot justify deleting the only RoboDojo/LIBERO IO. Retain optimizer state where required for an unfinished mechanism diagnostic; otherwise its permanent retirement must be explicit. Orbax OCDBT payload files can mix parameters and Adam: do not delete guessed optimizer chunks. Exact closed, unreferenced redundant payloads may be retired after reconstruction. An unneeded failed-lineage intermediate may also be permanently retired under the user's explicit V8 authority, with its loss of exact midpoint recovery stated, surviving necessary endpoints actually restored, and all metadata/hashes retained. Actual post-retirement reader/inference checks are required for the protected surviving representations.
+
+Register zero-update mechanisms separately:
+
+1. Compact reconstruction:250/1K/5K each on original37 inputs/noise, exact normalized/physical-array comparison to existing outputs; after any permitted local retirement, reload four fixed anchors. Baseline outputs are reused, not regenerated.
+2. IO counterfactuals: individual action_in/action_out/time_mlp_in/time_mlp_out blocks. Forward swap one FE block intoR4 and reverse swap one R4 block intoFE. Fixed four old TRAIN anchors, both directions, three endpoints. These are weight interventions, not trained/deployment-qualified policies. Report interactions; do not infer additive independence.
+3. Generation-step tracing: distinguish ten FM integration steps from40 H40 action points. Record both drift through denoising and resulting H40/P10/first-seam motion. Verify traced final output against original inference before attributing a trajectory difference. Do not change sampler, precision, action codec or safety.
+4. Multi-batch gradients: prefer actual FE100→101,250→251,500→501 with complete predecessor states, actual consumed rows/noise and closed producer lineage. Do not relabel missing old V65 noise as recovered. Pure gradients are allowed within this zero-update scope; any optimizer apply or shadow proposal requires a fresh allocation. If Adam directions cannot be reconstructed without an unauthorized update, mark that item missing. Distinguish active-private and all-partition norms.
+
+The registry places finite call ceilings on the first three mechanisms under the existing320GPUh/deadline budget. Check actual resources and remaining budget before execution; preserve every ENTERED/RETURNED, interruption and denominator. These are inference/diagnostic calls, not new training or native allocations.
+
+## Residual architecture and staged scientific variables
+
+Freeze the complete R4 policy: shared Expert, all original domainIO, VLM and LoRA. A new small Adapter produces a normalized FM vector-field residual, with final output layer exactly zero. Preserve base velocity including its padding denoising channels; only the Adapter's25 padding residuals are zero. Keep original40-point/50ms,H40/P10,L1,WBC,2ms physics,original rotation/grip representation and40mm/s G7. No GT object input, target projection, fixed height correction or teacher takeover is introduced into student inference.
+
+Freeze base parameters, not the entire input Jacobian. During multi-step generation/auxiliary, x_t depends on previous residuals; gradients to the Adapter must propagate through the fixed base's input path. Full FM/deployment/auxiliary hook, zero-output baseline equivalence, active-parameter boundary, finite real gradients, actual Adam and complete Core restore remain separate qualifications. The NumPy prototype is not any of these full-model qualifications.
+
+Stages use the same R4 parent and fresh Adapter/new Adam. Never continue a failed Adapter to create a new matched arm. Stage order: basic residual → selective function retention → A2 neutral/real control state → C1 matched teacher/correction → conditional C2 handoff stratification. Do not combine new variables in the first experiment. Same data/version, bank, masks, actual consumed-command labels, RNG/noise, exposure, schedule and loss coefficients must be matched within each pair; original failed models are descriptive historical controls only.
+
+Save full states at25/50/100/250. Original capability preservation gates precede extending the run; training loss and checkpoint count are not promotion criteria. Pre-register any selective retention anchors/weights before candidate outputs; no protected-set fitting. Native task and independent-layout confirmation remain necessary for autonomous capability claims. Additional function-retention coefficient, LR, actual qualification steps and paired training allocations must be concretely registered and authorized before new optimization.
+
+Hopper retains one async PBS training owner; after actual JobID dispatch, Core advances independent work. Use existing native afterok/Journal mechanisms, no duplicate scheduler. Vanda stays paused. Stop at resource/deadline boundaries; no new10K relay.

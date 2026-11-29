@@ -1,0 +1,758 @@
+{
+  "status": "MINIMAL_STEP2800_THREE_BLOB_READ_ONLY_REVIEW_NOT_DELETION",
+  "candidate": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/recovery-adapt-v65-quota-20261127-01/SLA-HOPPER-V65-RECOVERY-3K-20261127-01-from-2500/run/STEP2800",
+  "metadata": {
+    "candidate_job": {
+      "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/recovery-adapt-v65-quota-20261127-01/SLA-HOPPER-V65-RECOVERY-3K-20261127-01-from-2500/JOB.json",
+      "sha256": "5ad9377b27e4a0d0e8150c7953f5579a6e0878dc74578b4f960e40449707b2e9",
+      "value": {
+        "job": "737920.hopper-m-02",
+        "name": "slav65r3a3k"
+      }
+    },
+    "candidate_terminal": {
+      "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/recovery-adapt-v65-quota-20261127-01/SLA-HOPPER-V65-RECOVERY-3K-20261127-01-from-2500/run/TERMINAL.json",
+      "sha256": "bcfb7eec414e2027443d543307d519152057f01dbf1dcebd7c2d4b789ead0313",
+      "value": {
+        "status": "MANAGED_CHECKPOINT_SEGMENT",
+        "formal_updates": 2800,
+        "engineering_updates": 0,
+        "checkpoint": {
+          "step": 2800,
+          "files": {
+            "_CHECKPOINT_METADATA": "1315a327d8f76d3b0f4509fa9b6b5f5eb8ecb488dd1dbd44f0ef7162d4b66924",
+            "_METADATA": "44b882eab153c174404e5a6a6ed9f50027ecf286b7c0c0012e2157033d4fde7a",
+            "_sharding": "f4e3a5be31071cadf02a97e4c0cae148700c1c8acea70dcf823a93a593f65e58",
+            "array_metadatas/process_0": "8e413cad676bdc52916c7b257f811a59038fd68f0c5ed8e6d9bc3490dc7dcead",
+            "d/f2a5ae78cb35ae7f32cdd492bf619023": "17d21e118e2343027ad151552dc301d477aabdcf34d0121dc8758e70438da918",
+            "manifest.ocdbt": "62ea3d4fd22b9bd3dda61270588a628e89191237fe72647a91a533cb723d6289",
+            "ocdbt.process_0/d/52dd170e39ae5c0db283b7bded4533ca": "f3eef6ee8cfc2f2cb4c6d69f0a716f34e061dc8ab1c7417ada1f4b51061e6c5a",
+            "ocdbt.process_0/d/be740d3f5a847b6fc76481b41d1d3bbb": "e7edf894d57e95fef869e7f065880e6e07a28c46e9f44afa2ee7aa4e4358e729",
+            "ocdbt.process_0/d/cc75aced992ac13083581521279e7cc7": "02ee4aac43f6281b3ee8f1cf3975a60bb1f88bb175027a43ee69ce35093ed30c",
+            "ocdbt.process_0/d/cd35d6918ef8ddbfd9ebdacdf12b954f": "79e1b96d3c867347fa92dcb0c0a7cf7c5a8a1b198a8171b3c9dbed8300cbd97e",
+            "ocdbt.process_0/d/d015f32240c39bddaf4350d5adc6ec32": "ad52e262e327f2d4266d02939fc91e7ad92e0e6f75075a068a788e92251e8290",
+            "ocdbt.process_0/d/dcd53749941c21030c7e5b1fb550fa61": "f5651694c433e8d64ac32798147bc0bd7c7e9ea13b626464f0fb4ccecfaddc37",
+            "ocdbt.process_0/d/eaa1958c8b5d9179ed9d11ce471895be": "86073b137c15814a4252a3ef3d5fd9863c0ddc06fa466d1d9a09eb1fffaaa6f0",
+            "ocdbt.process_0/manifest.ocdbt": "d217eea7fca6d359de0635ff672774c41807bb6599331278994d40dc8426578a"
+          },
+          "adam_counts": {
+            "libero": 2800,
+            "robodojo": 2800,
+            "shared": 2800,
+            "target": 2800
+          },
+          "bank_cursor": 2800,
+          "frozen_weight_sha256": "b0e3d60d86ec6f4d116194dcf770bfb1b2bf9f356ead78a6ab3896639ece3f07",
+          "lora_sha256": "df0688ceec15f5c388c383391a4e617aa2ce75b74d730adad2fd7c63802a8394"
+        },
+        "optimizer_visits": {
+          "old": 14400,
+          "new": 13800,
+          "recovery": 600,
+          "robodojo_old": 2400,
+          "robodojo_expanded": 2400,
+          "libero": 4800,
+          "aux": 1200
+        },
+        "contract_sha256": "457b160c56957a898598215be24e2801b85f896715810c550d655e5bc3a4b176",
+        "start": 2500,
+        "end": 3000,
+        "resumed_from_formal_1k": true,
+        "segment_updates": 300
+      }
+    },
+    "candidate_seal": {
+      "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/recovery-adapt-v65-quota-20261127-01/SLA-HOPPER-V65-RECOVERY-3K-20261127-01-from-2500/run/STEP2800_SEALED.json",
+      "sha256": "d402c4347a7ce0d0005020083d09d4646f7e8c3540d999cc9d2f0bdb9814e750",
+      "value": {
+        "step": 2800,
+        "files": {
+          "_CHECKPOINT_METADATA": "1315a327d8f76d3b0f4509fa9b6b5f5eb8ecb488dd1dbd44f0ef7162d4b66924",
+          "_METADATA": "44b882eab153c174404e5a6a6ed9f50027ecf286b7c0c0012e2157033d4fde7a",
+          "_sharding": "f4e3a5be31071cadf02a97e4c0cae148700c1c8acea70dcf823a93a593f65e58",
+          "array_metadatas/process_0": "8e413cad676bdc52916c7b257f811a59038fd68f0c5ed8e6d9bc3490dc7dcead",
+          "d/f2a5ae78cb35ae7f32cdd492bf619023": "17d21e118e2343027ad151552dc301d477aabdcf34d0121dc8758e70438da918",
+          "manifest.ocdbt": "62ea3d4fd22b9bd3dda61270588a628e89191237fe72647a91a533cb723d6289",
+          "ocdbt.process_0/d/52dd170e39ae5c0db283b7bded4533ca": "f3eef6ee8cfc2f2cb4c6d69f0a716f34e061dc8ab1c7417ada1f4b51061e6c5a",
+          "ocdbt.process_0/d/be740d3f5a847b6fc76481b41d1d3bbb": "e7edf894d57e95fef869e7f065880e6e07a28c46e9f44afa2ee7aa4e4358e729",
+          "ocdbt.process_0/d/cc75aced992ac13083581521279e7cc7": "02ee4aac43f6281b3ee8f1cf3975a60bb1f88bb175027a43ee69ce35093ed30c",
+          "ocdbt.process_0/d/cd35d6918ef8ddbfd9ebdacdf12b954f": "79e1b96d3c867347fa92dcb0c0a7cf7c5a8a1b198a8171b3c9dbed8300cbd97e",
+          "ocdbt.process_0/d/d015f32240c39bddaf4350d5adc6ec32": "ad52e262e327f2d4266d02939fc91e7ad92e0e6f75075a068a788e92251e8290",
+          "ocdbt.process_0/d/dcd53749941c21030c7e5b1fb550fa61": "f5651694c433e8d64ac32798147bc0bd7c7e9ea13b626464f0fb4ccecfaddc37",
+          "ocdbt.process_0/d/eaa1958c8b5d9179ed9d11ce471895be": "86073b137c15814a4252a3ef3d5fd9863c0ddc06fa466d1d9a09eb1fffaaa6f0",
+          "ocdbt.process_0/manifest.ocdbt": "d217eea7fca6d359de0635ff672774c41807bb6599331278994d40dc8426578a"
+        },
+        "adam_counts": {
+          "libero": 2800,
+          "robodojo": 2800,
+          "shared": 2800,
+          "target": 2800
+        },
+        "bank_cursor": 2800,
+        "frozen_weight_sha256": "b0e3d60d86ec6f4d116194dcf770bfb1b2bf9f356ead78a6ab3896639ece3f07",
+        "lora_sha256": "df0688ceec15f5c388c383391a4e617aa2ce75b74d730adad2fd7c63802a8394"
+      }
+    },
+    "candidate_binding": {
+      "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/recovery-adapt-v65-quota-20261127-01/SLA-HOPPER-V65-RECOVERY-3K-20261127-01-from-2500/BINDING.json",
+      "sha256": "97e56ae56a8c9c7d4fc7c4ea33eeb23ac0db19c32cf3b34693c27359479e19e2",
+      "value": {
+        "bank": {
+          "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/recovery-adapt-v65-quota-20261127-01/BANK-3K/ACTUAL.json",
+          "sha256": "f412a728fdc3fa1b8bf677b6b6b2b9aa107a704e320c563a182dda2b1e0c6a3e"
+        },
+        "base_capsule": "/scratch/e1192548/Projects/GR00T-WBC/runs/WM02/SLA-HOPPER-V65-RECOVERY-1K-20261127-01",
+        "base_pbs": "737361.hopper-m-02",
+        "base_seal": "f69e63fbb818113b2bae659ea67eedc06935bbb12046e4c42b69adc0b41d2e31",
+        "base_terminal": "35cc15ae6e2c00ec8871416378d345b188c7404581f7b1b545b1b3f60912bae5",
+        "budget_seconds": 3600,
+        "course": "V65_RECOVERY_1K_TO_3K",
+        "data": {
+          "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/recovery-adapt-v65-20261127-01/incoming/DATA.json",
+          "sha256": "30fafba31e389b8072eb902df67b241a20f63d738bd8f4dd7ea204c44ece84e3"
+        },
+        "engineering_remaining": 9,
+        "engineering_updates": 0,
+        "formal_end": 3000,
+        "formal_prior_updates": 3100,
+        "formal_start": 2500,
+        "host_batch": {
+          "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/recovery-adapt-v65-quota-20261127-01/BANK-3K/FIRST-BATCH.json",
+          "sha256": "c8623e824bf4f47d2c0e948dc9e8f5707445e788a7b06425a3eae596dd7e4517"
+        },
+        "paid_unsealed_updates": 100,
+        "parent": {
+          "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/adapt-v63-20261127-01/incoming/PARENT_RELEASE.json",
+          "sha256": "0896270957c478197e586a71f2d2d3a55464a5bb7436cf3d390fa14804926433"
+        },
+        "plan": "d7f4c1357fd9a48a6f3612c52c63172195a1da60",
+        "previous_boundary": {
+          "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/recovery-adapt-v65-quota-20261127-01/SLA-HOPPER-V65-RECOVERY-3K-20261127-01-from-2200",
+          "seal": "0ad6e52be7f04e0701c7992dc0b45355d40a95e190f2caa4b4198e8b24f8e29a",
+          "step": 2500,
+          "terminal": "ef5c0a14c141dae248c4b77512bcc0933baf531adce1952cd83e19d9a9bcdf3e"
+        },
+        "quota_root": "/hpctmp/e1192548",
+        "r4_receipt": "f1f5a994005a9fc831934a156ca823d7e4b67794ce2533d72e087c2aeb29b9cb",
+        "recovery": {
+          "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/recovery-adapt-v65-20261127-01/incoming/R3-HOPPER-READBACK.json",
+          "sha256": "03d3fe101028107560458c95845f362cf760c9af9b461977bf9ca27336b8accd"
+        },
+        "segment_end": 2800,
+        "site_grant": {
+          "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/recovery-adapt-v65-quota-20261127-01/SLA-HOPPER-V65-RECOVERY-3K-20261127-01-from-2500/GRANT.json",
+          "sha256": "3df46d3b6904eb484395144ee791e020c3d75af6314932cb802ac7746362a850"
+        },
+        "source_hold": {
+          "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/adapt-v63-20261127-01/incoming/SOURCE0250-RELEASE.json",
+          "sha256": "5f8000336c3e6871b9947fe2aae6ca72f46bf8edea4781ca87ad58b9300ecc6a"
+        }
+      }
+    },
+    "successor_job": {
+      "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/recovery-adapt-v65-quota-20261127-01/SLA-HOPPER-V65-RECOVERY-3K-20261127-01-from-2800/JOB.json",
+      "sha256": "c659805849eb92029d04653fd8756a373eb241d2f4ee43b509940a07b06bb4ba",
+      "value": {
+        "job": "737978.hopper-m-02",
+        "name": "slav65r3a3k"
+      }
+    },
+    "successor_terminal": {
+      "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/recovery-adapt-v65-quota-20261127-01/SLA-HOPPER-V65-RECOVERY-3K-20261127-01-from-2800/run/TERMINAL.json",
+      "sha256": "0d704535f176756a30bd2e406d0924290a1122b343153cc1f17805b2010e838f",
+      "value": {
+        "status": "FORMAL_V65_3K_COMPLETE",
+        "formal_updates": 3000,
+        "engineering_updates": 0,
+        "checkpoint": {
+          "step": 3000,
+          "files": {
+            "_CHECKPOINT_METADATA": "417cad87813ee68765f48784201421c07659541f1cefd8c22f7438632a2009aa",
+            "_METADATA": "44b882eab153c174404e5a6a6ed9f50027ecf286b7c0c0012e2157033d4fde7a",
+            "_sharding": "f4e3a5be31071cadf02a97e4c0cae148700c1c8acea70dcf823a93a593f65e58",
+            "array_metadatas/process_0": "8e413cad676bdc52916c7b257f811a59038fd68f0c5ed8e6d9bc3490dc7dcead",
+            "d/e317c52df19589dba8a4fe5ec6f2d96a": "01334c1af010a486030130b2ffc8a9d2b20f57b36a4c5bbbf8919c0d75958b3a",
+            "manifest.ocdbt": "f87477fc225e9b55a677ae08bca9f6f52df3f717f5dbd72564fb3d5f315682d9",
+            "ocdbt.process_0/d/01aafff64800417c9892004fd61ff194": "567bdcf48118f6405ad0512dddd946cd03596ed803636554576784d1bbc57460",
+            "ocdbt.process_0/d/23bd875f56eff008908ff6981daba954": "8a29f175c9a5ec42e1916001628dc397411cbe1fe18a327cba4260af1cdd625e",
+            "ocdbt.process_0/d/4baa7d1e608b3afa5c8201a11cf0c538": "c5bf1f1db5f3d06d949f837f252e759dc1c54aa1aaf8bf7a9ae0a177ea78dfa3",
+            "ocdbt.process_0/d/631a2ec0436d7940334163e9e09016b0": "79e1b96d3c867347fa92dcb0c0a7cf7c5a8a1b198a8171b3c9dbed8300cbd97e",
+            "ocdbt.process_0/d/86f378447d9242ff009279daf004bf87": "b2a1f9bbf85ea6990d4840907a23972afe1e2ce4fb601cbd8e505b5079f69c61",
+            "ocdbt.process_0/d/e593fe082738241790014aedd3ddbfa5": "7cbae0a7a3860189807241d7452679b8a8eb485079b00608b3d12aa3ae50a8ae",
+            "ocdbt.process_0/d/f1c7a7babd3bcefce03e019cf5f0fa01": "ad52e262e327f2d4266d02939fc91e7ad92e0e6f75075a068a788e92251e8290",
+            "ocdbt.process_0/manifest.ocdbt": "3f5ed36b076a78fd33adf18ecb9518160ea650ea353ba19cf530f2bef998a825"
+          },
+          "adam_counts": {
+            "libero": 3000,
+            "robodojo": 3000,
+            "shared": 3000,
+            "target": 3000
+          },
+          "bank_cursor": 3000,
+          "frozen_weight_sha256": "b0e3d60d86ec6f4d116194dcf770bfb1b2bf9f356ead78a6ab3896639ece3f07",
+          "lora_sha256": "df0688ceec15f5c388c383391a4e617aa2ce75b74d730adad2fd7c63802a8394"
+        },
+        "optimizer_visits": {
+          "old": 9600,
+          "new": 9200,
+          "recovery": 400,
+          "robodojo_old": 1600,
+          "robodojo_expanded": 1600,
+          "libero": 3200,
+          "aux": 800
+        },
+        "contract_sha256": "2140188fb5d4cf26accac9d7b5fbe862bb17d5cd9203266585a0402bbbf25294",
+        "start": 2800,
+        "end": 3000,
+        "resumed_from_formal_1k": true,
+        "segment_updates": 200
+      }
+    },
+    "successor_seal": {
+      "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/recovery-adapt-v65-quota-20261127-01/SLA-HOPPER-V65-RECOVERY-3K-20261127-01-from-2800/run/STEP3000_SEALED.json",
+      "sha256": "6def8f651196a0e5f07bb4e4f99a5c7c5edd2cd5f5f3690d7d47eb847f39dea5",
+      "value": {
+        "step": 3000,
+        "files": {
+          "_CHECKPOINT_METADATA": "417cad87813ee68765f48784201421c07659541f1cefd8c22f7438632a2009aa",
+          "_METADATA": "44b882eab153c174404e5a6a6ed9f50027ecf286b7c0c0012e2157033d4fde7a",
+          "_sharding": "f4e3a5be31071cadf02a97e4c0cae148700c1c8acea70dcf823a93a593f65e58",
+          "array_metadatas/process_0": "8e413cad676bdc52916c7b257f811a59038fd68f0c5ed8e6d9bc3490dc7dcead",
+          "d/e317c52df19589dba8a4fe5ec6f2d96a": "01334c1af010a486030130b2ffc8a9d2b20f57b36a4c5bbbf8919c0d75958b3a",
+          "manifest.ocdbt": "f87477fc225e9b55a677ae08bca9f6f52df3f717f5dbd72564fb3d5f315682d9",
+          "ocdbt.process_0/d/01aafff64800417c9892004fd61ff194": "567bdcf48118f6405ad0512dddd946cd03596ed803636554576784d1bbc57460",
+          "ocdbt.process_0/d/23bd875f56eff008908ff6981daba954": "8a29f175c9a5ec42e1916001628dc397411cbe1fe18a327cba4260af1cdd625e",
+          "ocdbt.process_0/d/4baa7d1e608b3afa5c8201a11cf0c538": "c5bf1f1db5f3d06d949f837f252e759dc1c54aa1aaf8bf7a9ae0a177ea78dfa3",
+          "ocdbt.process_0/d/631a2ec0436d7940334163e9e09016b0": "79e1b96d3c867347fa92dcb0c0a7cf7c5a8a1b198a8171b3c9dbed8300cbd97e",
+          "ocdbt.process_0/d/86f378447d9242ff009279daf004bf87": "b2a1f9bbf85ea6990d4840907a23972afe1e2ce4fb601cbd8e505b5079f69c61",
+          "ocdbt.process_0/d/e593fe082738241790014aedd3ddbfa5": "7cbae0a7a3860189807241d7452679b8a8eb485079b00608b3d12aa3ae50a8ae",
+          "ocdbt.process_0/d/f1c7a7babd3bcefce03e019cf5f0fa01": "ad52e262e327f2d4266d02939fc91e7ad92e0e6f75075a068a788e92251e8290",
+          "ocdbt.process_0/manifest.ocdbt": "3f5ed36b076a78fd33adf18ecb9518160ea650ea353ba19cf530f2bef998a825"
+        },
+        "adam_counts": {
+          "libero": 3000,
+          "robodojo": 3000,
+          "shared": 3000,
+          "target": 3000
+        },
+        "bank_cursor": 3000,
+        "frozen_weight_sha256": "b0e3d60d86ec6f4d116194dcf770bfb1b2bf9f356ead78a6ab3896639ece3f07",
+        "lora_sha256": "df0688ceec15f5c388c383391a4e617aa2ce75b74d730adad2fd7c63802a8394"
+      }
+    },
+    "successor_binding": {
+      "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/recovery-adapt-v65-quota-20261127-01/SLA-HOPPER-V65-RECOVERY-3K-20261127-01-from-2800/BINDING.json",
+      "sha256": "ff8e8457dcd0890740e720a7f3330ce6314a9b0efd487ad7b9776d7457b575ef",
+      "value": {
+        "bank": {
+          "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/recovery-adapt-v65-quota-20261127-01/BANK-3K/ACTUAL.json",
+          "sha256": "f412a728fdc3fa1b8bf677b6b6b2b9aa107a704e320c563a182dda2b1e0c6a3e"
+        },
+        "base_capsule": "/scratch/e1192548/Projects/GR00T-WBC/runs/WM02/SLA-HOPPER-V65-RECOVERY-1K-20261127-01",
+        "base_pbs": "737361.hopper-m-02",
+        "base_seal": "f69e63fbb818113b2bae659ea67eedc06935bbb12046e4c42b69adc0b41d2e31",
+        "base_terminal": "35cc15ae6e2c00ec8871416378d345b188c7404581f7b1b545b1b3f60912bae5",
+        "budget_seconds": 3600,
+        "course": "V65_RECOVERY_1K_TO_3K",
+        "data": {
+          "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/recovery-adapt-v65-20261127-01/incoming/DATA.json",
+          "sha256": "30fafba31e389b8072eb902df67b241a20f63d738bd8f4dd7ea204c44ece84e3"
+        },
+        "engineering_remaining": 9,
+        "engineering_updates": 0,
+        "formal_end": 3000,
+        "formal_prior_updates": 3400,
+        "formal_start": 2800,
+        "host_batch": {
+          "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/recovery-adapt-v65-quota-20261127-01/BANK-3K/FIRST-BATCH.json",
+          "sha256": "c8623e824bf4f47d2c0e948dc9e8f5707445e788a7b06425a3eae596dd7e4517"
+        },
+        "paid_unsealed_updates": 100,
+        "parent": {
+          "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/adapt-v63-20261127-01/incoming/PARENT_RELEASE.json",
+          "sha256": "0896270957c478197e586a71f2d2d3a55464a5bb7436cf3d390fa14804926433"
+        },
+        "plan": "d7f4c1357fd9a48a6f3612c52c63172195a1da60",
+        "previous_boundary": {
+          "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/recovery-adapt-v65-quota-20261127-01/SLA-HOPPER-V65-RECOVERY-3K-20261127-01-from-2500",
+          "seal": "d402c4347a7ce0d0005020083d09d4646f7e8c3540d999cc9d2f0bdb9814e750",
+          "step": 2800,
+          "terminal": "bcfb7eec414e2027443d543307d519152057f01dbf1dcebd7c2d4b789ead0313"
+        },
+        "quota_root": "/hpctmp/e1192548",
+        "r4_receipt": "f1f5a994005a9fc831934a156ca823d7e4b67794ce2533d72e087c2aeb29b9cb",
+        "recovery": {
+          "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/recovery-adapt-v65-20261127-01/incoming/R3-HOPPER-READBACK.json",
+          "sha256": "03d3fe101028107560458c95845f362cf760c9af9b461977bf9ca27336b8accd"
+        },
+        "segment_end": 3000,
+        "site_grant": {
+          "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/recovery-adapt-v65-quota-20261127-01/SLA-HOPPER-V65-RECOVERY-3K-20261127-01-from-2800/GRANT.json",
+          "sha256": "3df46d3b6904eb484395144ee791e020c3d75af6314932cb802ac7746362a850"
+        },
+        "source_hold": {
+          "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/adapt-v63-20261127-01/incoming/SOURCE0250-RELEASE.json",
+          "sha256": "5f8000336c3e6871b9947fe2aae6ca72f46bf8edea4781ca87ad58b9300ecc6a"
+        }
+      }
+    }
+  },
+  "all_members": [
+    {
+      "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/recovery-adapt-v65-quota-20261127-01/SLA-HOPPER-V65-RECOVERY-3K-20261127-01-from-2500/run/STEP2800/_CHECKPOINT_METADATA",
+      "relative": "_CHECKPOINT_METADATA",
+      "bytes": 258,
+      "allocated_bytes": 24576,
+      "device": 52,
+      "inode": 7940114394,
+      "nlink": 1,
+      "uid": 22182,
+      "original_expected_sha256": "1315a327d8f76d3b0f4509fa9b6b5f5eb8ecb488dd1dbd44f0ef7162d4b66924",
+      "proposed_large_blob_only": false,
+      "bytes_rehashed_now": true
+    },
+    {
+      "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/recovery-adapt-v65-quota-20261127-01/SLA-HOPPER-V65-RECOVERY-3K-20261127-01-from-2500/run/STEP2800/_METADATA",
+      "relative": "_METADATA",
+      "bytes": 49214,
+      "allocated_bytes": 24576,
+      "device": 52,
+      "inode": 7968197004,
+      "nlink": 1,
+      "uid": 22182,
+      "original_expected_sha256": "44b882eab153c174404e5a6a6ed9f50027ecf286b7c0c0012e2157033d4fde7a",
+      "proposed_large_blob_only": false,
+      "bytes_rehashed_now": true
+    },
+    {
+      "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/recovery-adapt-v65-quota-20261127-01/SLA-HOPPER-V65-RECOVERY-3K-20261127-01-from-2500/run/STEP2800/_sharding",
+      "relative": "_sharding",
+      "bytes": 16247,
+      "allocated_bytes": 24576,
+      "device": 52,
+      "inode": 7949997523,
+      "nlink": 1,
+      "uid": 22182,
+      "original_expected_sha256": "f4e3a5be31071cadf02a97e4c0cae148700c1c8acea70dcf823a93a593f65e58",
+      "proposed_large_blob_only": false,
+      "bytes_rehashed_now": true
+    },
+    {
+      "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/recovery-adapt-v65-quota-20261127-01/SLA-HOPPER-V65-RECOVERY-3K-20261127-01-from-2500/run/STEP2800/array_metadatas/process_0",
+      "relative": "array_metadatas/process_0",
+      "bytes": 18319,
+      "allocated_bytes": 24576,
+      "device": 52,
+      "inode": 7919092823,
+      "nlink": 1,
+      "uid": 22182,
+      "original_expected_sha256": "8e413cad676bdc52916c7b257f811a59038fd68f0c5ed8e6d9bc3490dc7dcead",
+      "proposed_large_blob_only": false,
+      "bytes_rehashed_now": true
+    },
+    {
+      "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/recovery-adapt-v65-quota-20261127-01/SLA-HOPPER-V65-RECOVERY-3K-20261127-01-from-2500/run/STEP2800/d/f2a5ae78cb35ae7f32cdd492bf619023",
+      "relative": "d/f2a5ae78cb35ae7f32cdd492bf619023",
+      "bytes": 3378,
+      "allocated_bytes": 24576,
+      "device": 52,
+      "inode": 7949815501,
+      "nlink": 1,
+      "uid": 22182,
+      "original_expected_sha256": "17d21e118e2343027ad151552dc301d477aabdcf34d0121dc8758e70438da918",
+      "proposed_large_blob_only": false,
+      "bytes_rehashed_now": true
+    },
+    {
+      "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/recovery-adapt-v65-quota-20261127-01/SLA-HOPPER-V65-RECOVERY-3K-20261127-01-from-2500/run/STEP2800/manifest.ocdbt",
+      "relative": "manifest.ocdbt",
+      "bytes": 118,
+      "allocated_bytes": 24576,
+      "device": 52,
+      "inode": 7943534948,
+      "nlink": 1,
+      "uid": 22182,
+      "original_expected_sha256": "62ea3d4fd22b9bd3dda61270588a628e89191237fe72647a91a533cb723d6289",
+      "proposed_large_blob_only": false,
+      "bytes_rehashed_now": true
+    },
+    {
+      "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/recovery-adapt-v65-quota-20261127-01/SLA-HOPPER-V65-RECOVERY-3K-20261127-01-from-2500/run/STEP2800/ocdbt.process_0/d/52dd170e39ae5c0db283b7bded4533ca",
+      "relative": "ocdbt.process_0/d/52dd170e39ae5c0db283b7bded4533ca",
+      "bytes": 262625,
+      "allocated_bytes": 557056,
+      "device": 52,
+      "inode": 7957853810,
+      "nlink": 1,
+      "uid": 22182,
+      "original_expected_sha256": "f3eef6ee8cfc2f2cb4c6d69f0a716f34e061dc8ab1c7417ada1f4b51061e6c5a",
+      "proposed_large_blob_only": false,
+      "bytes_rehashed_now": true
+    },
+    {
+      "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/recovery-adapt-v65-quota-20261127-01/SLA-HOPPER-V65-RECOVERY-3K-20261127-01-from-2500/run/STEP2800/ocdbt.process_0/d/be740d3f5a847b6fc76481b41d1d3bbb",
+      "relative": "ocdbt.process_0/d/be740d3f5a847b6fc76481b41d1d3bbb",
+      "bytes": 3361,
+      "allocated_bytes": 24576,
+      "device": 52,
+      "inode": 7943534947,
+      "nlink": 1,
+      "uid": 22182,
+      "original_expected_sha256": "e7edf894d57e95fef869e7f065880e6e07a28c46e9f44afa2ee7aa4e4358e729",
+      "proposed_large_blob_only": false,
+      "bytes_rehashed_now": true
+    },
+    {
+      "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/recovery-adapt-v65-quota-20261127-01/SLA-HOPPER-V65-RECOVERY-3K-20261127-01-from-2500/run/STEP2800/ocdbt.process_0/d/cc75aced992ac13083581521279e7cc7",
+      "relative": "ocdbt.process_0/d/cc75aced992ac13083581521279e7cc7",
+      "bytes": 2191020032,
+      "allocated_bytes": 2928607232,
+      "device": 52,
+      "inode": 7944293082,
+      "nlink": 1,
+      "uid": 22182,
+      "original_expected_sha256": "02ee4aac43f6281b3ee8f1cf3975a60bb1f88bb175027a43ee69ce35093ed30c",
+      "proposed_large_blob_only": true,
+      "bytes_rehashed_now": false
+    },
+    {
+      "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/recovery-adapt-v65-quota-20261127-01/SLA-HOPPER-V65-RECOVERY-3K-20261127-01-from-2500/run/STEP2800/ocdbt.process_0/d/cd35d6918ef8ddbfd9ebdacdf12b954f",
+      "relative": "ocdbt.process_0/d/cd35d6918ef8ddbfd9ebdacdf12b954f",
+      "bytes": 982,
+      "allocated_bytes": 24576,
+      "device": 52,
+      "inode": 7957853809,
+      "nlink": 1,
+      "uid": 22182,
+      "original_expected_sha256": "79e1b96d3c867347fa92dcb0c0a7cf7c5a8a1b198a8171b3c9dbed8300cbd97e",
+      "proposed_large_blob_only": false,
+      "bytes_rehashed_now": true
+    },
+    {
+      "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/recovery-adapt-v65-quota-20261127-01/SLA-HOPPER-V65-RECOVERY-3K-20261127-01-from-2500/run/STEP2800/ocdbt.process_0/d/d015f32240c39bddaf4350d5adc6ec32",
+      "relative": "ocdbt.process_0/d/d015f32240c39bddaf4350d5adc6ec32",
+      "bytes": 187,
+      "allocated_bytes": 24576,
+      "device": 52,
+      "inode": 7940114431,
+      "nlink": 1,
+      "uid": 22182,
+      "original_expected_sha256": "ad52e262e327f2d4266d02939fc91e7ad92e0e6f75075a068a788e92251e8290",
+      "proposed_large_blob_only": false,
+      "bytes_rehashed_now": true
+    },
+    {
+      "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/recovery-adapt-v65-quota-20261127-01/SLA-HOPPER-V65-RECOVERY-3K-20261127-01-from-2500/run/STEP2800/ocdbt.process_0/d/dcd53749941c21030c7e5b1fb550fa61",
+      "relative": "ocdbt.process_0/d/dcd53749941c21030c7e5b1fb550fa61",
+      "bytes": 2535636992,
+      "allocated_bytes": 3389136896,
+      "device": 52,
+      "inode": 7938413856,
+      "nlink": 1,
+      "uid": 22182,
+      "original_expected_sha256": "f5651694c433e8d64ac32798147bc0bd7c7e9ea13b626464f0fb4ccecfaddc37",
+      "proposed_large_blob_only": true,
+      "bytes_rehashed_now": false
+    },
+    {
+      "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/recovery-adapt-v65-quota-20261127-01/SLA-HOPPER-V65-RECOVERY-3K-20261127-01-from-2500/run/STEP2800/ocdbt.process_0/d/eaa1958c8b5d9179ed9d11ce471895be",
+      "relative": "ocdbt.process_0/d/eaa1958c8b5d9179ed9d11ce471895be",
+      "bytes": 123650048,
+      "allocated_bytes": 165437440,
+      "device": 52,
+      "inode": 7964071909,
+      "nlink": 1,
+      "uid": 22182,
+      "original_expected_sha256": "86073b137c15814a4252a3ef3d5fd9863c0ddc06fa466d1d9a09eb1fffaaa6f0",
+      "proposed_large_blob_only": true,
+      "bytes_rehashed_now": false
+    },
+    {
+      "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/recovery-adapt-v65-quota-20261127-01/SLA-HOPPER-V65-RECOVERY-3K-20261127-01-from-2500/run/STEP2800/ocdbt.process_0/manifest.ocdbt",
+      "relative": "ocdbt.process_0/manifest.ocdbt",
+      "bytes": 360,
+      "allocated_bytes": 24576,
+      "device": 52,
+      "inode": 7919092824,
+      "nlink": 1,
+      "uid": 22182,
+      "original_expected_sha256": "d217eea7fca6d359de0635ff672774c41807bb6599331278994d40dc8426578a",
+      "proposed_large_blob_only": false,
+      "bytes_rehashed_now": true
+    }
+  ],
+  "suggested_minimal_payload": [
+    {
+      "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/recovery-adapt-v65-quota-20261127-01/SLA-HOPPER-V65-RECOVERY-3K-20261127-01-from-2500/run/STEP2800/ocdbt.process_0/d/cc75aced992ac13083581521279e7cc7",
+      "relative": "ocdbt.process_0/d/cc75aced992ac13083581521279e7cc7",
+      "bytes": 2191020032,
+      "allocated_bytes": 2928607232,
+      "device": 52,
+      "inode": 7944293082,
+      "nlink": 1,
+      "uid": 22182,
+      "original_expected_sha256": "02ee4aac43f6281b3ee8f1cf3975a60bb1f88bb175027a43ee69ce35093ed30c",
+      "proposed_large_blob_only": true,
+      "bytes_rehashed_now": false
+    },
+    {
+      "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/recovery-adapt-v65-quota-20261127-01/SLA-HOPPER-V65-RECOVERY-3K-20261127-01-from-2500/run/STEP2800/ocdbt.process_0/d/dcd53749941c21030c7e5b1fb550fa61",
+      "relative": "ocdbt.process_0/d/dcd53749941c21030c7e5b1fb550fa61",
+      "bytes": 2535636992,
+      "allocated_bytes": 3389136896,
+      "device": 52,
+      "inode": 7938413856,
+      "nlink": 1,
+      "uid": 22182,
+      "original_expected_sha256": "f5651694c433e8d64ac32798147bc0bd7c7e9ea13b626464f0fb4ccecfaddc37",
+      "proposed_large_blob_only": true,
+      "bytes_rehashed_now": false
+    },
+    {
+      "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/recovery-adapt-v65-quota-20261127-01/SLA-HOPPER-V65-RECOVERY-3K-20261127-01-from-2500/run/STEP2800/ocdbt.process_0/d/eaa1958c8b5d9179ed9d11ce471895be",
+      "relative": "ocdbt.process_0/d/eaa1958c8b5d9179ed9d11ce471895be",
+      "bytes": 123650048,
+      "allocated_bytes": 165437440,
+      "device": 52,
+      "inode": 7964071909,
+      "nlink": 1,
+      "uid": 22182,
+      "original_expected_sha256": "86073b137c15814a4252a3ef3d5fd9863c0ddc06fa466d1d9a09eb1fffaaa6f0",
+      "proposed_large_blob_only": true,
+      "bytes_rehashed_now": false
+    }
+  ],
+  "preserve_all_other_members": [
+    {
+      "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/recovery-adapt-v65-quota-20261127-01/SLA-HOPPER-V65-RECOVERY-3K-20261127-01-from-2500/run/STEP2800/_CHECKPOINT_METADATA",
+      "relative": "_CHECKPOINT_METADATA",
+      "bytes": 258,
+      "allocated_bytes": 24576,
+      "device": 52,
+      "inode": 7940114394,
+      "nlink": 1,
+      "uid": 22182,
+      "original_expected_sha256": "1315a327d8f76d3b0f4509fa9b6b5f5eb8ecb488dd1dbd44f0ef7162d4b66924",
+      "proposed_large_blob_only": false,
+      "bytes_rehashed_now": true
+    },
+    {
+      "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/recovery-adapt-v65-quota-20261127-01/SLA-HOPPER-V65-RECOVERY-3K-20261127-01-from-2500/run/STEP2800/_METADATA",
+      "relative": "_METADATA",
+      "bytes": 49214,
+      "allocated_bytes": 24576,
+      "device": 52,
+      "inode": 7968197004,
+      "nlink": 1,
+      "uid": 22182,
+      "original_expected_sha256": "44b882eab153c174404e5a6a6ed9f50027ecf286b7c0c0012e2157033d4fde7a",
+      "proposed_large_blob_only": false,
+      "bytes_rehashed_now": true
+    },
+    {
+      "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/recovery-adapt-v65-quota-20261127-01/SLA-HOPPER-V65-RECOVERY-3K-20261127-01-from-2500/run/STEP2800/_sharding",
+      "relative": "_sharding",
+      "bytes": 16247,
+      "allocated_bytes": 24576,
+      "device": 52,
+      "inode": 7949997523,
+      "nlink": 1,
+      "uid": 22182,
+      "original_expected_sha256": "f4e3a5be31071cadf02a97e4c0cae148700c1c8acea70dcf823a93a593f65e58",
+      "proposed_large_blob_only": false,
+      "bytes_rehashed_now": true
+    },
+    {
+      "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/recovery-adapt-v65-quota-20261127-01/SLA-HOPPER-V65-RECOVERY-3K-20261127-01-from-2500/run/STEP2800/array_metadatas/process_0",
+      "relative": "array_metadatas/process_0",
+      "bytes": 18319,
+      "allocated_bytes": 24576,
+      "device": 52,
+      "inode": 7919092823,
+      "nlink": 1,
+      "uid": 22182,
+      "original_expected_sha256": "8e413cad676bdc52916c7b257f811a59038fd68f0c5ed8e6d9bc3490dc7dcead",
+      "proposed_large_blob_only": false,
+      "bytes_rehashed_now": true
+    },
+    {
+      "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/recovery-adapt-v65-quota-20261127-01/SLA-HOPPER-V65-RECOVERY-3K-20261127-01-from-2500/run/STEP2800/d/f2a5ae78cb35ae7f32cdd492bf619023",
+      "relative": "d/f2a5ae78cb35ae7f32cdd492bf619023",
+      "bytes": 3378,
+      "allocated_bytes": 24576,
+      "device": 52,
+      "inode": 7949815501,
+      "nlink": 1,
+      "uid": 22182,
+      "original_expected_sha256": "17d21e118e2343027ad151552dc301d477aabdcf34d0121dc8758e70438da918",
+      "proposed_large_blob_only": false,
+      "bytes_rehashed_now": true
+    },
+    {
+      "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/recovery-adapt-v65-quota-20261127-01/SLA-HOPPER-V65-RECOVERY-3K-20261127-01-from-2500/run/STEP2800/manifest.ocdbt",
+      "relative": "manifest.ocdbt",
+      "bytes": 118,
+      "allocated_bytes": 24576,
+      "device": 52,
+      "inode": 7943534948,
+      "nlink": 1,
+      "uid": 22182,
+      "original_expected_sha256": "62ea3d4fd22b9bd3dda61270588a628e89191237fe72647a91a533cb723d6289",
+      "proposed_large_blob_only": false,
+      "bytes_rehashed_now": true
+    },
+    {
+      "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/recovery-adapt-v65-quota-20261127-01/SLA-HOPPER-V65-RECOVERY-3K-20261127-01-from-2500/run/STEP2800/ocdbt.process_0/d/52dd170e39ae5c0db283b7bded4533ca",
+      "relative": "ocdbt.process_0/d/52dd170e39ae5c0db283b7bded4533ca",
+      "bytes": 262625,
+      "allocated_bytes": 557056,
+      "device": 52,
+      "inode": 7957853810,
+      "nlink": 1,
+      "uid": 22182,
+      "original_expected_sha256": "f3eef6ee8cfc2f2cb4c6d69f0a716f34e061dc8ab1c7417ada1f4b51061e6c5a",
+      "proposed_large_blob_only": false,
+      "bytes_rehashed_now": true
+    },
+    {
+      "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/recovery-adapt-v65-quota-20261127-01/SLA-HOPPER-V65-RECOVERY-3K-20261127-01-from-2500/run/STEP2800/ocdbt.process_0/d/be740d3f5a847b6fc76481b41d1d3bbb",
+      "relative": "ocdbt.process_0/d/be740d3f5a847b6fc76481b41d1d3bbb",
+      "bytes": 3361,
+      "allocated_bytes": 24576,
+      "device": 52,
+      "inode": 7943534947,
+      "nlink": 1,
+      "uid": 22182,
+      "original_expected_sha256": "e7edf894d57e95fef869e7f065880e6e07a28c46e9f44afa2ee7aa4e4358e729",
+      "proposed_large_blob_only": false,
+      "bytes_rehashed_now": true
+    },
+    {
+      "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/recovery-adapt-v65-quota-20261127-01/SLA-HOPPER-V65-RECOVERY-3K-20261127-01-from-2500/run/STEP2800/ocdbt.process_0/d/cd35d6918ef8ddbfd9ebdacdf12b954f",
+      "relative": "ocdbt.process_0/d/cd35d6918ef8ddbfd9ebdacdf12b954f",
+      "bytes": 982,
+      "allocated_bytes": 24576,
+      "device": 52,
+      "inode": 7957853809,
+      "nlink": 1,
+      "uid": 22182,
+      "original_expected_sha256": "79e1b96d3c867347fa92dcb0c0a7cf7c5a8a1b198a8171b3c9dbed8300cbd97e",
+      "proposed_large_blob_only": false,
+      "bytes_rehashed_now": true
+    },
+    {
+      "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/recovery-adapt-v65-quota-20261127-01/SLA-HOPPER-V65-RECOVERY-3K-20261127-01-from-2500/run/STEP2800/ocdbt.process_0/d/d015f32240c39bddaf4350d5adc6ec32",
+      "relative": "ocdbt.process_0/d/d015f32240c39bddaf4350d5adc6ec32",
+      "bytes": 187,
+      "allocated_bytes": 24576,
+      "device": 52,
+      "inode": 7940114431,
+      "nlink": 1,
+      "uid": 22182,
+      "original_expected_sha256": "ad52e262e327f2d4266d02939fc91e7ad92e0e6f75075a068a788e92251e8290",
+      "proposed_large_blob_only": false,
+      "bytes_rehashed_now": true
+    },
+    {
+      "path": "/hpctmp/e1192548/SLA-HOPPER-ARX5-V6-20261126-01/recovery-adapt-v65-quota-20261127-01/SLA-HOPPER-V65-RECOVERY-3K-20261127-01-from-2500/run/STEP2800/ocdbt.process_0/manifest.ocdbt",
+      "relative": "ocdbt.process_0/manifest.ocdbt",
+      "bytes": 360,
+      "allocated_bytes": 24576,
+      "device": 52,
+      "inode": 7919092824,
+      "nlink": 1,
+      "uid": 22182,
+      "original_expected_sha256": "d217eea7fca6d359de0635ff672774c41807bb6599331278994d40dc8426578a",
+      "proposed_large_blob_only": false,
+      "bytes_rehashed_now": true
+    }
+  ],
+  "PBS": {
+    "737920.hopper-m-02": {
+      "returncode": 0,
+      "lines": [
+        "Job Id: 737920.hopper-m-02",
+        "Job_Owner = e1192548@hopper-l-01.cm.cluster",
+        "resources_used.walltime = 00:32:57",
+        "job_state = F",
+        "stime = Sat Nov 28 01:57:13 2026",
+        "obittime = Sat Nov 28 02:30:16 2026",
+        "Exit_status = 0",
+        "project = CFP04-CF-007"
+      ],
+      "stderr": ""
+    },
+    "737978.hopper-m-02": {
+      "returncode": 0,
+      "lines": [
+        "Job Id: 737978.hopper-m-02",
+        "Job_Owner = e1192548@hopper-l-01.cm.cluster",
+        "resources_used.walltime = 00:21:55",
+        "job_state = F",
+        "stime = Sat Nov 28 02:49:11 2026",
+        "obittime = Sat Nov 28 03:11:09 2026",
+        "Exit_status = 0",
+        "project = CFP04-CF-007"
+      ],
+      "stderr": ""
+    }
+  },
+  "current_observed_open_candidate_descriptors": [],
+  "open_reference_errors": [
+    {
+      "pid": 716476,
+      "path": "/proc/716476/fd",
+      "errno": 13,
+      "error": "PermissionError",
+      "comm": "sshd-session",
+      "status_fields": [
+        "Name:\tsshd-session",
+        "State:\tS (sleeping)",
+        "TracerPid:\t0",
+        "Uid:\t22182\t22182\t22182\t22182",
+        "Gid:\t300\t300\t300\t300"
+      ],
+      "descriptor_coverage": "UNKNOWN_NOT_PROVEN_ABSENT"
+    },
+    {
+      "pid": 3284669,
+      "path": "/proc/3284669/fd",
+      "errno": 13,
+      "error": "PermissionError",
+      "comm": "sshd-session",
+      "status_fields": [
+        "Name:\tsshd-session",
+        "State:\tS (sleeping)",
+        "TracerPid:\t0",
+        "Uid:\t22182\t22182\t22182\t22182",
+        "Gid:\t300\t300\t300\t300"
+      ],
+      "descriptor_coverage": "UNKNOWN_NOT_PROVEN_ABSENT"
+    },
+    {
+      "pid": 3767367,
+      "path": "/proc/3767367/fd",
+      "errno": 13,
+      "error": "PermissionError",
+      "comm": "(sd-pam)",
+      "status_fields": [
+        "Name:\t(sd-pam)",
+        "State:\tS (sleeping)",
+        "TracerPid:\t0",
+        "Uid:\t22182\t22182\t22182\t22182",
+        "Gid:\t300\t300\t300\t300"
+      ],
+      "descriptor_coverage": "UNKNOWN_NOT_PROVEN_ABSENT"
+    }
+  ],
+  "proposed_allocated_bytes": 6483181568,
+  "complete_3000_payload_independently_rehashed_or_restored_this_entry": false,
+  "final_3000_successor_contract_bound": true,
+  "current_candidate_large_blob_SHA256_verified": false,
+  "deletion_ready": false,
+  "deleted_files": 0,
+  "moved_files": 0,
+  "model_calls": 0,
+  "optimizer_updates": 0,
+  "PBS_submissions": 0
+}

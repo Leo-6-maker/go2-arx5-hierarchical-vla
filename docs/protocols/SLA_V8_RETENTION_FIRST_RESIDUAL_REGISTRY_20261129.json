@@ -1,0 +1,26 @@
+{
+  "scope": "V8_RETENTION_FIRST_RESIDUAL_POSTTRAIN_V1",
+  "authority": "LATEST_USER_NINE_POINT_V8_INSTRUCTION_20261129",
+  "phase": "AUDIT_AND_ZERO_OPTIMIZER_MECHANISMS_FIRST",
+  "common_parent": {"model": "R4-200", "provider_manifest_sha256": "e825a48ed540b5d4d6c3623da24ac56d5aa3b51f2bf3aa488b313f21e044da5e", "all_base_parameters_frozen": true, "inherit_failed_parameters": false, "inherit_failed_Adam": false},
+  "retired_training_lineages": ["V6.5", "V7-A", "B6", "FROZEN_EXPERT"],
+  "allowed_existing_closure": {"job": "739423.hopper-m-02", "actual_terminal": "F/0", "actual_end_step": 5000, "after_end_training": "PROHIBITED", "custody_and_original_evaluation": true},
+  "resource_accounting": {"old_formal_actual": 10100, "old_formal_cap_for_requested_FE_scope": 10100, "old_engineering_actual": 26, "old_engineering_cap": 26, "student_actual": 46, "student_cap": 50, "recovery_actual": 17, "recovery_cap": 20, "new_V8_formal_allocated": 0, "new_V8_engineering_allocated": 0, "new_native_allocated": 0, "GPU_hour_cap_unchanged": 320, "deadline_sgt": "2026-12-05T12:41:52+08:00", "no_shadow_optimizer": true},
+  "zero_update_mechanism_bounds": {
+    "FE5K_original_closure": {"fixed37_calls": 74, "source42_calls": 42, "maximum_new_generations": 116},
+    "compact_reconstruction": {"endpoints": [250, 1000, 5000], "pre_retirement_conditions_per_model": 37, "post_retirement_anchors_per_model": 4, "maximum_new_generations": 123, "exact_old_output_reuse": true},
+    "IO_counterfactual": {"endpoints": [250, 1000, 5000], "blocks": ["action_in_proj", "action_out_proj", "time_mlp_in", "time_mlp_out"], "directions": ["FE_block_into_R4", "R4_block_into_FE"], "fixed_anchors": ["R4_SAFE_GRASP", "R4_SAFE_LIFT", "TEACHER-2-LIFT", "TEACHER-4-OPEN"], "repetitions": 1, "maximum_new_generations": 96},
+    "FM_generation_trace": {"models": ["R4", "FE250", "FE1000", "FE5000"], "anchors_per_model": 4, "FM_steps": 10, "maximum_new_generations": 16, "maximum_internal_velocity_evaluations": 160, "H40_points_unchanged": 40, "final_original_output_check_required": true},
+    "combined_generation_cap": 351,
+    "new_optimizer_updates": 0,
+    "new_physics_ticks": 0,
+    "gradient_probe": "SEPARATELY_PIN_THREE_ACTUAL_ADJACENT_FE_BATCHES_BEFORE_MODEL_GRADIENTS; NO_OPTIMIZER_OR_SHADOW"
+  },
+  "adapter_prototype": {"kind": "NORMALIZED_FM_VELOCITY_RESIDUAL", "candidate_dimensions": [1024, 64, 7], "candidate_parameter_count": 66055, "final_output_zero_initialization": true, "residual_padding_25": "EXACT_ZERO", "base_padding_velocity": "PRESERVE_ORIGINAL", "base_input_Jacobian": "PRESERVE", "full_SLA_hook_qualified": false, "real_Adam_qualified": false, "fresh_seed_and_Adam_required": true, "training_configuration_status": "NOT_YET_ALLOCATED_OR_SELECTED"},
+  "stage_order": ["BASIC_RESIDUAL", "SELECTIVE_FUNCTION_RETENTION", "A2_MATCHED_CONTEXT", "C1_MATCHED_CORRECTION", "CONDITIONAL_C2"],
+  "checkpoints": [25, 50, 100, 250],
+  "retirement_conditions": ["EXACT_PROJECT_PROVENANCE", "CLOSED_NO_ACTIVE_CONSUMER", "PROTECTED_R4_AND_PRETRAINED_DEPENDENCIES_EXCLUDED", "PHYSICAL_BLOCK_AND_INODE_AUDIT", "SHA256_AND_RECONSTRUCTION_BEFORE_RETIREMENT", "POST_RETIREMENT_ACTUAL_READER_CHECK", "KEEP_ORIGINAL_METADATA_RECEIPTS_AND_REQUIRED_COUNTERFACTUALS"],
+  "frozen_execution_contract": {"H40": 40, "P10": 10, "action_dt_s": 0.05, "physics_dt_s": 0.002, "G7_grip_speed_m_s": 0.04, "WBC": "FROZEN", "L1": "UNCHANGED", "STOP_after_integrations_installations_releases": 0},
+  "Vanda": "PAUSED",
+  "scientific_or_native_promotion": false
+}
