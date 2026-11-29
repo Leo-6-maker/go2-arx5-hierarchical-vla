@@ -1,5 +1,13 @@
 # V9.2 SLA-base first — actual execution
 
+## Actual F4 qualification dispatch — 2026-11-29 19:55 SGT
+
+The existing PBS admission accepted **740362.hopper-m-02**, source08c30f3be585d4a64e9570d74d215d2a52d35465, and the latest scheduler check shows R. This is a singleH200/12CPU/225GB,1h, at most8 engineering applies/0 formal qualification: two fresh-base arms, sampler physical-parity check before updates, full2-update save/reference and cold next replay for each arm. Qualification states cannot parent formal training; no automatic formal successor. Original F_PERF8/8 is not reopened. See [actual PBS receipt](F4_DELTA_QUAL_PBS_ACCEPTED_ACTUAL.json).
+
+Initial submission stopped at expired project-report authentication **before** any capsule/qsub. Existing user-authorized interactive login was refreshed, then actual owner/member/balance/space/caps rechecked and the still-absent capsule admitted once. No duplicate job or permission expansion. First observed R snapshot was still in model initialization, with no optimizer ledger or qualified endpoint. A-engineering before job12; maximum qualification8 reserved, not8 actual updates yet. New formal remains250. Sampler parity allowance2 calls is reserved within fixed-offline114 maximum, not preclaimed completed.
+
+Real FM64+aux4 CPU payload, locked independent auxiliary noise, full40 supported selection and source SHA passed. Hopper's pinned field-extraction/import and sidecar member SHA preflight passed without a model call. All previous diagnostic processes are terminal. Continue other READY preparation while this immutable qualification runs; inspect its first sampler/update/seal/failure events and reconcile terminal before any formal admission.
+
 ## Latest mechanism evidence — 2026-11-29 19:38 SGT
 
 Gradient PBS740303 is F/Exit0,20/20 read-only calls,0 optimizer, frozen bytes unchanged. In the fixed CLOSE batch padded25 contributes0.88% of FM loss/6.04% of effective-channel gradient norm; effective suffix contributes89.21%, and gripper channel accounts for41.49% of total loss. This does not support padding dominance as the first closure repair. Core's earlier managed-OOM remains2 starts/1 complete, no limits changed.
