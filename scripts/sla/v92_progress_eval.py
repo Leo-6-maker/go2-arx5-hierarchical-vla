@@ -25,12 +25,12 @@ def run(root,role,panel,step):
     from v92_provider import Provider
     assert os.getuid()==2009 and os.environ['CUDA_VISIBLE_DEVICES']=='0'
     assert role in('CONTROL','F5')and panel in('FIXED','EXTRA')and step in(100,250)
-    assert role!='CONTROL'or(panel=='EXTRA'and step==250),'Original fixed24Control is already sealed; reuse, never rerun'
+    assert role!='CONTROL'or step==100 or panel=='EXTRA','Original fixed24Control250 is sealed; reuse, never rerun'
     folder=root/('F3_DIAG24_PACKETS'if panel=='FIXED'else'F5_EXTRA24_PACKETS')
     authority=root/f'F5_{role}_{panel}_{step:04d}_AUTHORITY.json';a=json.loads(authority.read_bytes())
     assert a['plan']=='89e03b01fc761acbb27999cf3aa83a591a1c7909'and a['maximum_new_calls']==24
     assert a['offline_attempts_before']+24<=1800
-    checkpoint=root/(f'F5_TREATMENT_STEP{step:04d}_STAGING'if role=='F5'else'F4_CONTROL_STEP0250_STAGING')
+    checkpoint=root/(f'F5_TREATMENT_STEP{step:04d}_STAGING'if role=='F5'else('F5_CONTROL_STEP0100_STAGING'if step==100 else'F4_CONTROL_STEP0250_STAGING'))
     transfer=json.loads((checkpoint/'TRANSFER_ACTUAL.json').read_bytes());assert transfer['files']==63 and transfer['step']==step
     manifest=folder/'ACTOR_MANIFEST.json';actors=json.loads(manifest.read_bytes())['packets']
     context_path=folder/'SCORING_CONTEXT.private.json';contexts=json.loads(context_path.read_bytes())

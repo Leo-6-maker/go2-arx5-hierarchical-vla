@@ -4,14 +4,16 @@ from pathlib import Path
 from v92_inference_transfer import ROOT,DEST,RECEIVER
 
 GETTER=r'''import base64,hashlib,json,pathlib,subprocess,sys
-r=pathlib.Path(sys.argv[1]);step=int(sys.argv[2]);assert step in(0,100,250)
-capsule=r/'F5-TREATMENT-FORMAL-0000-0250-01';s=capsule/f'STEP{step:04d}';h=lambda b:hashlib.sha256(b).hexdigest()
+r=pathlib.Path(sys.argv[1]);step=int(sys.argv[2]);role=sys.argv[3];assert step in(0,100,250)and role in('F5','CONTROL')
+capsule=r/('F5-TREATMENT-FORMAL-0000-0250-01'if role=='F5'else'F4-CONTROL-FORMAL-0000-0250-01');s=capsule/f'STEP{step:04d}';h=lambda b:hashlib.sha256(b).hexdigest()
 a=json.loads((capsule/'ACCEPTED_ACTUAL.json').read_bytes());job=a['job']
 p=json.loads(subprocess.check_output(['/cm/shared/apps/pbspro/current/bin/qstat','-x','-f','-F','json',job+'@hopper-m-02']))['Jobs'][job]
 assert p['job_state']in('R','F')and p['Job_Owner'].split('@')[0]=='e1192548'and p['project']=='CFP04-CF-007'
 if step==250:assert p['job_state']=='F'and p['Exit_status']==0
 binding=(capsule/'BINDING.json').read_bytes();assert h(binding)==a['binding_SHA256']
-b=json.loads(binding);assert b['F5_plan']=='89e03b01fc761acbb27999cf3aa83a591a1c7909'and b['fresh_official_base_Adam_EMA']and b['end_step']==250
+b=json.loads(binding);assert b['fresh_official_base_Adam_EMA']and b['end_step']==250
+if role=='F5':assert b['F5_plan']=='89e03b01fc761acbb27999cf3aa83a591a1c7909'
+else:assert b['arm']=='CONTROL'and p['job_state']=='F'and p['Exit_status']==0
 full=(s/'COMPLETE.json').read_bytes();raw=(s/'INFERENCE.json').read_bytes();m=json.loads(raw)
 assert json.loads(full)['inference_manifest_sha256']==h(raw)and m['step']==step and m['binding_sha256']==h(binding)
 assert m['raw_parameters']and not any(m[k]for k in('optimizer_required','training_dataset_required','EMA_loaded'))
@@ -30,11 +32,11 @@ print(json.dumps(dict(source=str(s),step=step,job=job,files=files,reuse_files=re
 '''
 
 
-def transfer(step,state):
+def transfer(step,state,role='F5'):
     assert not state.exists(),'Reconcile existing or unknown transfer, never duplicate'
-    query=subprocess.run(['ssh','-o','BatchMode=yes','-o','ConnectTimeout=8','nus-hopper',shlex.join(['python3','-c',GETTER,ROOT,str(step)])],capture_output=True,timeout=60)
+    query=subprocess.run(['ssh','-o','BatchMode=yes','-o','ConnectTimeout=8','nus-hopper',shlex.join(['python3','-c',GETTER,ROOT,str(step),role])],capture_output=True,timeout=60)
     if query.returncode:raise RuntimeError(query.stderr.decode(errors='replace'))
-    header=query.stdout;meta=json.loads(header);dest=f'{DEST}/F5_TREATMENT_STEP{step:04d}_STAGING'
+    header=query.stdout;meta=json.loads(header);dest=f'{DEST}/F5_{"TREATMENT"if role=="F5"else"CONTROL"}_STEP{step:04d}_STAGING'
     intent=dict(status='F5_SEALED_RAW_ENDPOINT_TRANSFER_INTENT',source=meta['source'],destination=dest,job=meta['job'],step=step,inference_sha256=meta['inference_sha256'],members=len(meta['files']))
     state.open('x',encoding='utf-8').write(json.dumps(intent,indent=2)+'\n')
     producer=subprocess.Popen(['ssh','-o','BatchMode=yes','-o','ConnectTimeout=8','nus-hopper',shlex.join(['tar','-C',meta['source'],'-cf','-',*[x for x in meta['files']if x not in meta['reuse_files']]])],stdout=subprocess.PIPE,stderr=subprocess.PIPE)
@@ -51,4 +53,4 @@ def transfer(step,state):
 
 
 if __name__=='__main__':
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('step',type=int,choices=(0,100,250));p.add_argument('state',type=Path);transfer(**vars(p.parse_args()))
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('step',type=int,choices=(0,100,250));p.add_argument('state',type=Path);p.add_argument('--role',choices=('F5','CONTROL'),default='F5');transfer(**vars(p.parse_args()))
