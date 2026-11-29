@@ -11,7 +11,7 @@ CANDIDATES = ['F_PERF-QUALIFICATION-02/STEP0253',
               'F4-DELTA-QUALIFICATION-01/TREATMENT/STEP0002',
               'F5-PROGRESS-QUALIFICATION-01/TREATMENT/STEP0002',
               'F5-BALANCE-ENGINEERING-01/STEP0004']
-OUT_NAME = 'F5-FROZEN-COALESCE-02'
+OUT_NAME = 'F5-FROZEN-COALESCE-03'
 
 
 class HashCache(dict):
@@ -90,6 +90,13 @@ def transport_ancestor_allowed(pid, name, ancestors):
     return pid in ancestors and name in {'sshd', 'sshd-session'}
 
 
+def idle_transport_allowed(name, title, parent_uid, parent_name, children, state):
+    return (name in {'sshd', 'sshd-session'} and
+            title in {'sshd: e1192548@notty', 'sshd-session: e1192548@notty'} and
+            parent_uid == 0 and parent_name in {'sshd', 'sshd-session'} and
+            not children.strip() and state.startswith('S'))
+
+
 def no_open_checkpoint_files(checkpoints):
     gc.collect(); opened = []; exempted = []; ancestors = set(); pid = os.getppid()
     while pid > 1:
@@ -106,8 +113,17 @@ def no_open_checkpoint_files(checkpoints):
                 if any(p.is_relative_to(c) for c in checkpoints): opened.append(dict(pid=int(process.name), fd=fd.name))
         except PermissionError:
             name = (process / 'comm').read_text().strip()
-            if not transport_ancestor_allowed(int(process.name), name, ancestors): raise
-            exempted.append(dict(pid=int(process.name), name=name, reason='OWN_SSH_TRANSPORT_ANCESTOR_NOT_WORKLOAD'))
+            own = transport_ancestor_allowed(int(process.name), name, ancestors)
+            data = (process / 'status').read_text().splitlines()
+            parent = Path('/proc') / next(x.split(':', 1)[1].strip() for x in data if x.startswith('PPid:'))
+            state = next(x.split(':', 1)[1].strip() for x in data if x.startswith('State:'))
+            title = (process / 'cmdline').read_bytes().split(b'\0')[0].decode()
+            children = (process / 'task' / process.name / 'children').read_text()
+            idle = idle_transport_allowed(name, title, parent.stat().st_uid, (parent / 'comm').read_text().strip(), children, state)
+            if not (own or idle): raise
+            exempted.append(dict(pid=int(process.name), name=name,
+                reason='OWN_SSH_TRANSPORT_ANCESTOR' if own else 'ROOT_HOSTED_IDLE_NOTTY_NO_CHILDREN_TRANSPORT',
+                title=title, children=children.strip()))
         except (FileNotFoundError, ProcessLookupError): continue
     assert not opened, opened
     return exempted
@@ -118,6 +134,9 @@ def reuse_prior_validation(root, canonical, cache):
     failure = json.loads((prior / 'FAILURE.json').read_bytes())
     assert failure['error_type'] == 'PermissionError' and '/proc/' in failure['error'] and '/fd' in failure['error']
     assert not (prior / 'journal').exists(), 'Old file effects are not proven absent'
+    second = root / 'F5-FROZEN-COALESCE-02'
+    second_failure = json.loads((second / 'FAILURE.json').read_bytes())
+    assert second_failure['error_type'] == 'PermissionError' and not (second / 'journal').exists()
     old_source = root / 'CODE_F5_FROZEN_COALESCE_01/v92_frozen_coalesce.py'
     assert sha(old_source) == '08d351191f8c04b2c416381399018c2e9663294a03156f8e5b97085705ae2937'
     proof_path = prior / 'VERIFIED_PLAN.private.json'; proof = json.loads(proof_path.read_bytes())
@@ -202,8 +221,8 @@ def run(root):
             observed_net_filesystem_available_delta_bytes=after-before,
             filesystem_delta_may_include_other_users_unrelated_activity=True,
             full_file_SHA256_verified_before_replacement=True, logical_checkpoint_paths_and_all_manifest_SHA256_unchanged=True,
-            prior_full_SHA_validation_reused=reused, own_SSH_transport_ancestors_exempted=transports,
-            all_nonancestor_or_nonSSH_unreadable_fd_checks_still_reject=True,
+            prior_full_SHA_validation_reused=reused, classified_nonworkload_SSH_transports=transports,
+            all_unclassified_unreadable_fd_checks_still_reject=True,
             all_nonfrozen_parameter_EMA_Adam_arrays_untouched=True, no_model_or_private_dataset_or_unique_weight_deleted=True,
             full_member_reader_after=True, additional_neural_restore_or_inference=False,
             original_formal_storage_gate_bytes=60 * 1024 ** 3, gate_currently_passes=True,

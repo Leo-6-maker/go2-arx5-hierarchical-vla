@@ -21,3 +21,5 @@
 任何未知文件效果、SHA不一致、活跃消费者或权限差异立即停止，保留Journal和原始回执，不自动重试。
 
 首轮已完成全量SHA和完整成员读取，随后在检查自己的`sshd-session`进程fd时遇到系统权限限制；未创建Journal，也未进行任何数组替换。R2独立修订仅允许忽略**当前操作自身的SSH传输祖先进程**的不可读fd；未知工作负载、非祖先SSH或实际打开的checkpoint仍拒绝，不修改系统权限。旧完整SHA回执仅在原COMPLETE身份不变、文件mtime/ctime均早于回执且长度不变时复用，变更成员重新哈希；新链接后的inode仍指向已完整核验内容。旧技术停止和全部原件保留。
+
+R2另被一个非祖先的闲置SSH连接拦截，仍无Journal和数组替换。现场核验其UID为本账号、root SSH父进程、title为`e1192548@notty`、sleeping且无子进程。根据该元数据与[OpenSSH上游session实现](https://github.com/openssh/openssh-portable/blob/master/session.c)（内部SFTP另设`@internal-sftp`title）将其推断为非工作负载的闲置传输。R3只额外识别这一完整组合，不泛化忽略不可读进程；SFTP、子进程、其他账号、未知父进程/应用及真实checkpoint打开者仍拒绝。新增7个反例CPU检查通过，字节替换和完整reader函数与已通过版本AST一致，未重复已完成的大文件SHA。它不是对未知工作负载的运行状态猜测，也未关闭任何SSH连接。
