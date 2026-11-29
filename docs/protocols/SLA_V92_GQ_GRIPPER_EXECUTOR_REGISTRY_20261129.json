@@ -1,0 +1,337 @@
+{
+  "schema": "V92_GQ_GRIPPER_EXECUTOR_CAPABILITY_V1",
+  "status": "REGISTERED_PLAN_ONLY_NEW_PHYSICS_SCOPE_NOT_AUTOMATICALLY_ADMITTED",
+  "governing_main_plan": "3af4c69f74f1e907bc520fc32655918d72cfdd48",
+  "execution_pr": 531,
+  "plan_pr": 530,
+  "purpose": "Validate actual gripper command capability, reduce unnecessary high-level rejection without removing physical protections, first usable SLA-base high-level policy ASAP.",
+  "integration": "Additive amendment, not supersession of V9.2, F4 or original fixed40 science. Only an independently qualified GQ variant may have its own gate/driver limits. Existing baseline and old course unchanged.",
+  "actual_snapshot": {
+    "sha": "c6405940a726cb865d52e8cfc1dc1292f51b86a0",
+    "time_sgt": "2026-11-29T20:55:00+08:00",
+    "original_SLA250": {
+      "formal_updates": 250,
+      "full_H40_G7_legal": 18,
+      "close_legal": 1,
+      "denominator": 24
+    },
+    "R4": {
+      "legal": 20,
+      "denominator": 24
+    },
+    "teacher_original_M_FREE": {
+      "completed": 6,
+      "success": 6,
+      "physics_ticks": 141968,
+      "hard_STOP": 0
+    },
+    "F4": {
+      "control": {
+        "pbs": "740410.hopper-m-02",
+        "status": "F_EXIT0",
+        "actual": 250
+      },
+      "treatment": {
+        "pbs": "740520.hopper-m-02",
+        "status": "R_INITIALIZING",
+        "confirmed_endpoint": false,
+        "max_updates": 250
+      },
+      "engineering_actual_total_A": 20,
+      "engineering_A_cap": 32,
+      "formal_F4_actual": 250,
+      "formal_F4_reserved": 250,
+      "formal_F4_cap": 1000
+    },
+    "new_student_attempts": 0,
+    "offline_attempts": 114,
+    "offline_confirmed_complete": 113,
+    "live_reconcile_required": true
+  },
+  "identity": {
+    "original_controller_sha256": "9e8ce46837d09bc39ae04d4b49f1ce4dd8c8c2d31bea39eac56c5806d108c1f3",
+    "original_native_sha256": "39e5136603f51c092b2f3e595245468dbb0c12dbca79818b0df08da8dd4af7dd",
+    "original_gripper_overlay_sha256": "1d40b6c8c1060df9010f20cf6fe03bad62ac6ec9e0867e993a95a871108f375e",
+    "original_mobile_safety_sha256": "38635077b1322d08ba798a4197ebc01357e83225205400671ff651d0eb35abf2",
+    "original_provider_weights": "official SLA_base lineage, frozen original250 / F4 Control250 / F4 Treatment250 when sealed; R4 protected evaluation only",
+    "historical_source_not_current_attested": true,
+    "actual_overlay_source_build_binding_required": true
+  },
+  "units": {
+    "coordinate": "single-finger-equivalent slide metres, not full opening gap",
+    "action_to_command": "q_cmd=.002+.040*a9",
+    "state_to_measured": "q_meas=.044*s9",
+    "actual_gap": "g0+qL+qR; report both fingers separately, not mean-only guard",
+    "mechanical_range_m": [
+      0,
+      0.044
+    ],
+    "working_range_m": [
+      0.002,
+      0.042
+    ],
+    "fixed_endpoint_margin_m": 0.002,
+    "command_dt_s": 0.05,
+    "physics_dt_s": 0.002,
+    "H": 40,
+    "P": 10
+  },
+  "variants": {
+    "G40": {
+      "role": "immutable baseline",
+      "raw_gate_m_s": 0.04,
+      "ref_slew_m_s": 0.04,
+      "default": true
+    },
+    "G60": {
+      "role": "first independently qualified candidate",
+      "raw_gate_m_s": 0.06,
+      "ref_slew_m_s": 0.06,
+      "default": false,
+      "qualified": false
+    },
+    "G80": {
+      "role": "optional only after G60 physical+teacher qualification and an evidenced remaining timing bottleneck; no escalation after G60 unsafe or unqualified",
+      "raw_gate_m_s": 0.08,
+      "ref_slew_m_s": 0.08,
+      "default": false,
+      "qualified": false
+    },
+    "other_speed_sweeps": "read-only offline sensitivity only; no physical >=120 or170 from this contract",
+    "soft_training_margin_m_s": 0.038,
+    "soft_training_margin_policy": "historical diagnostic retained; no F4 loss or training margin change by this plan",
+    "native_actual_velocity_stop_historical_m_s": 0.25,
+    "native_force_cap_historical_N_per_finger": 8,
+    "actual_stop_and_force_policy": "bind running original actual values before test; retain exact verified original physical safety, do not assume historical defaults or increase thresholds",
+    "geometry": "exact same scene/model contact and working range, safety and WBC; if margins fail, G60 unqualified, separate review for endpoint decel/new geometry; do not change range automatically"
+  },
+  "safety": {
+    "simulation_only": true,
+    "original_WBC_L1_arm_leg_PD_MPC_unchanged": true,
+    "original_real_contact_and_penetration_guards_unchanged": true,
+    "per_finger_actual_range_velocity_force_finite_original_unchanged": true,
+    "post_STOP_integrations": 0,
+    "hard_stop_on_first_violation": true,
+    "no_actual_state_clamp_no_teleport_no_GT_actor_no_teacher_takeover": true,
+    "no_command_edit_after_final_gate": true,
+    "raw_prediction_immutable": true,
+    "full_H40_non_gripper_envelope_unchanged": true,
+    "full_H40_and_first_seam_gripper_check_candidate_uses_qualified_contract_only": true,
+    "stale_seq_expiry_and_clock_guards_unchanged": true,
+    "baseline_artifacts_immutable": true,
+    "no_hardware_deploy": true
+  },
+  "offline_reanalysis": {
+    "source": "reports/SLA_V92_SLA_BASE_FIRST_POLICY/F3_DIAG_STEP0250_ACTUAL.json",
+    "counts": [
+      {
+        "mm_s": 40,
+        "all": 18,
+        "close": 1
+      },
+      {
+        "mm_s": 50,
+        "all": 19,
+        "close": 2
+      },
+      {
+        "mm_s": 60,
+        "all": 21,
+        "close": 4
+      },
+      {
+        "mm_s": 80,
+        "all": 21,
+        "close": 4
+      },
+      {
+        "mm_s": 120,
+        "all": 23,
+        "close": 5
+      },
+      {
+        "mm_s": 170,
+        "all": 24,
+        "close": 6
+      }
+    ],
+    "meaning": "counterfactual on recorded finite speed fields and unchanged recorded other envelope metrics; no physical or native qualification, no new model calls",
+    "primary_selection_reason": "minimum candidate with material offline sensitivity gain, NOT selection by passing all24; qualification independent of neural metrics"
+  },
+  "qualification": {
+    "profiles": [
+      "FREE_OPEN_CLOSE_REVERSE_HOLD",
+      "ENDPOINT_APPROACH_AND_REVERSAL",
+      "RIGID_OBJECT_CONTACT_HOLD_RELEASE",
+      "OFFSET_LOAD_OR_ASYMMETRIC_CONTACT",
+      "ARM_MOVE_LIFT_REVERSAL_WITH_GRIPPER",
+      "M_FREE_BASE_MOTION_WITH_GRIPPER_AND_REPLAN"
+    ],
+    "seeds_each": 2,
+    "variants_initial": [
+      "G40",
+      "G60"
+    ],
+    "initial_starts_max": 24,
+    "per_start_initialization_max_ticks": 5703,
+    "per_start_profile_max_ticks": 2500,
+    "per_start_total_max_ticks": 8203,
+    "initial_total_ticks_max": 196872,
+    "optional_G80_starts_max": 12,
+    "optional_G80_ticks_max": 98436,
+    "combined_max_starts": 36,
+    "combined_max_ticks": 295308,
+    "proposed_CPU_core_hours": 8,
+    "proposed_new_GPUh": 0,
+    "proposed_new_model_calls": 0,
+    "proposed_new_optimizer_updates": 0,
+    "authority_for_new_physical_diagnostics": "requires separately verified admission; no implicit reclassification as Teacher or student evaluation, do not run if blocked",
+    "optional_G80_scope": "separately admit only if G60 safe, task timing need remains, actual budget permits; not an automatic ladder",
+    "qualification_gate": "pre-register geometry/latency-derived limits, exact role/seed/model/clock before outputs; all required 12/12 each G40/G60 tests safe/complete, no postSTOP integration, actual per-finger limits, contact/clearance/force/impulse/settle/tracking and no degraded grasp or slip relative to prespecified bounds; incomplete data or unsafe baseline block candidate promotion; thresholds chosen before outcome, not modified to pass",
+    "unknown_current_contact_force_cap": "motor input cap is not contact force cap; bind actual native contact guards and derive explicit additional diagnostic limits from geometry/task/force evidence before motion; otherwise blocked"
+  },
+  "paired_task": {
+    "teacher_G60_max": 6,
+    "teacher_original_reuse": 6,
+    "teacher_required": "6/6 original M_FREE HOLD complete, all original scoring and physical guard zero STOP; same exact six locked DEV scenes/reset, original horizon/time cap; no new TRAIN",
+    "teacher_remaining_at_snapshot": 14,
+    "teacher_total_existing_cap": 20,
+    "student_proposal": {
+      "G40_same_candidate_max": 6,
+      "G60_same_candidate_max": 6,
+      "R4_G60_matched_max": 6,
+      "max_additional_if_all_needed": 18
+    },
+    "student_original_cap": 128,
+    "screen_limit": "use existing remaining candidate screen slots <=2x6 and matching R4 <=6 if admitted; no double count with F4/F3; further matched evaluations require separately verified scope; actual role identity and model/seed/scene lock before results",
+    "baseline_rejected": "if G40 original gate fails, record NOT_ADMITTED, do not execute illegally or score as six physical attempts; report asymmetrical admission, no invented paired success difference; optionally preregister a lawful common-eligible frozen policy for true paired comparison",
+    "candidate_native_gate": "GQ qualification PASS plus Teacher6/6, fixed24 all original non-jaw and qualified jaw gate, actual cold ABI, no critical closure/lift/hold intent regression, predeclared native safety and task roster; no automatic admission because threshold rescoring improved",
+    "A_FAST_USABLE_G60": {
+      "min_success": 5,
+      "attempts": 6,
+      "layout_families": 2,
+      "min_each": 2,
+      "grasp": true,
+      "lift_m": 0.02,
+      "hold_s": 1,
+      "directional_base_motion_m": 0.08,
+      "zero_forbidden_contact_STOP": true,
+      "no_teacher_takeover": true,
+      "all_original_metrics": true,
+      "report_original_G40_raw_legal_separately": true
+    },
+    "A_GATE": "original independent 3 layouts x4, 12 candidate +12 matched R4, >=10/12 each>=3/4, direct selected/physical tracking qualification, original task/safety, controller version fixed and actual native budget; new controller results versioned, no bypass B gate"
+  },
+  "authority": {
+    "user_instruction": "Publish detailed plan for evaluating WBC/gripper capacity and revising non-essential 40 mm/s limit",
+    "prior_V9_caps": {
+      "formal": 6000,
+      "conditional": 2000,
+      "engineering": 64,
+      "Hopper_h": 80,
+      "offline_calls": 1800,
+      "student_R4_native": 128,
+      "teacher_eval": 20,
+      "new_training_recovery": 0
+    },
+    "original_total_GPUh_cap": 320,
+    "deadline_sgt": "2026-12-05T12:41:52+08:00",
+    "new_gpu_optimizer_training_grant": 0,
+    "new_physics_diagnostic_grant_from_publication": 0,
+    "new_role_reallocation_not_implicit": true,
+    "teacher_and_student": "Use existing unconsumed role-specific quotas only if original user authorization covers revised scope; bind explicit admission, preserve prior6 teacher and F3 candidate slots; no extra quota. If not covered, consolidate precise request, continue legal CPU/F4.",
+    "owner": "existing #531 single owner; Hopper one optimizer owner, Corelab single native world; Vanda paused",
+    "no_health_job_interrupt": true
+  },
+  "tasks": [
+    {
+      "id": "GQ0_RECONCILE_BIND",
+      "deps": [],
+      "site": "Corelab/coordinator",
+      "kind": "CPU/read-only",
+      "exit": "actual #531 head/queue/owner/ledger + runtime source/build/ABI and all thresholds with direct unit binding; no current binary inferred from old source"
+    },
+    {
+      "id": "GQ1_RAW_AUDIT",
+      "deps": [
+        "GQ0_RECONCILE_BIND"
+      ],
+      "site": "Corelab",
+      "kind": "CPU/archived",
+      "exit": "saved fixed24/available paired F4 raw scores by actual seam, consumed internal and unused suffix; original frozen 40 results exact; sensitivity and closure timing, no new claims"
+    },
+    {
+      "id": "GQ2_ISOLATED_CONTRACT",
+      "deps": [
+        "GQ0_RECONCILE_BIND"
+      ],
+      "site": "Corelab",
+      "kind": "CPU/isolated implementation",
+      "exit": "G40 parity + independently build/hash G60 exact changed parameters, negative tests for old guards and STOP; explicit fixed2–42 range, no hot modification"
+    },
+    {
+      "id": "GQ3_PHYSICAL",
+      "deps": [
+        "GQ1_RAW_AUDIT",
+        "GQ2_ISOLATED_CONTRACT"
+      ],
+      "site": "Corelab",
+      "kind": "new bounded physical diagnostic",
+      "conditional": "actual explicit scope admission + preregistered geometry and physical thresholds + same original runtime proof",
+      "exit": "matched 40/60 physical pass or negative/blocked; optional 80 strictly conditional and separate admission"
+    },
+    {
+      "id": "GQ4_TEACHER",
+      "deps": [
+        "GQ3_PHYSICAL"
+      ],
+      "site": "Corelab",
+      "kind": "native evaluation",
+      "conditional": "G60 qualified plus exact role/remaining permission",
+      "exit": "6/6 matched real Teacher under G60 with old complete task/safety; raw40 comparison unchanged; no training data"
+    },
+    {
+      "id": "GQ5_FROZEN_DEV",
+      "deps": [
+        "GQ4_TEACHER"
+      ],
+      "site": "Corelab",
+      "kind": "native evaluation",
+      "conditional": "F4 original comparison closed/available selected frozen checkpoint, G60 own offline/intent/safety gate and native permission",
+      "exit": "actual candidate and lawful comparators, A_FAST_USABLE only if>=5/6 and each family>=2/3 and matched evaluation plus old task/safety; no false 40 paired score"
+    },
+    {
+      "id": "GQ6_DECIDE",
+      "deps": [
+        "GQ5_FROZEN_DEV"
+      ],
+      "site": "coordinator",
+      "exit": "qualified version adoption proposal or retire G60 and restore original; report raw compliance, requested/slewed/actual and task effects, no automatic new SFT or RL; if evidence negative close with blocker"
+    },
+    {
+      "id": "GQ7_OPTIONAL_TARGET_INTERFACE",
+      "deps": [
+        "GQ6_DECIDE"
+      ],
+      "site": "Corelab",
+      "kind": "future proposal only",
+      "conditional": "speed requalification insufficient and residual/seam timing evidence; separate scope",
+      "exit": "separate goal-vs-dense representation study, reference governor before final gate; no implicit retiming of raw candidate or B unlock"
+    }
+  ],
+  "parallel": "F4 Control/Treatment old 40 complete exact paired scoring and any admitted native evaluation immediately; do not wait on GQ. No F4 extension based solely on new speed threshold. If original A_FAST passes report and continue lawful independent work; GQ is separate evidence. No B GPU until A_GATE_PASS.",
+  "outputs": [
+    "GQ_PLAN_TRANSITION_ACTUAL.json",
+    "GQ_AUTHORITY.json",
+    "GQ_RUNTIME_BINDING_ACTUAL.json",
+    "GQ_RAW_THRESHOLD_AUDIT.json",
+    "GQ_CONTRACT_AND_DIFF.json",
+    "GQ_CPU_PARITY_NEGATIVE_TESTS.json",
+    "GQ_PHYSICAL_REGISTRY.json",
+    "GQ_PHYSICAL_ACTUAL.json",
+    "GQ_TEACHER6_ACTUAL.json",
+    "GQ_FROZEN_PAIRED_ACTUAL.json",
+    "GQ_DECISION.md",
+    "GQ_TASK_LEDGER.jsonl"
+  ]
+}
