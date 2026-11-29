@@ -37,7 +37,11 @@ def run(root,role,panel,step):
     assert contexts['actor_manifest_sha256']==sha(manifest)and len(actors)==len(contexts['rows'])==24
     out=root/f'F5_{role}_{panel}_STEP{step:04d}_01';assert not out.exists(),'Reconcile prior model START; no automatic retry'
     with closing(OwnerLock(LOCK)):
-        resources=check_gpu(GPU,25763516416,36*1024**3);assert jax.default_backend()=='gpu'and len(jax.devices())==1
+        if os.environ.get('V92_SHARED_PROFILE')=='F5_60_Q1':
+            from v92_shared_resource import check
+            resources=check(root,GPU,Path(__import__('v92_provider').__file__))
+        else:resources=check_gpu(GPU,25763516416,36*1024**3)
+        assert jax.default_backend()=='gpu'and len(jax.devices())==1
         out.mkdir(mode=0o700);write(out/'INTENT.json',dict(plan=a['plan'],role=role,panel=panel,step=step,max_new_calls=24,
             authority_SHA256=sha(authority),actor_manifest_SHA256=sha(manifest),scoring_context_SHA256=sha(context_path),
             provider_SHA256=sha(Path(__import__('v92_provider').__file__)),resources=resources,
