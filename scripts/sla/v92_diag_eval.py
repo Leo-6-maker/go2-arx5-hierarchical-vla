@@ -43,20 +43,22 @@ def score(action,packet,context,previous):
         actual_measured_width_mm=float(1000*measured_width),original_H40_G7_scoring_unchanged=True)
     return result
 
-def run(root,step):
+def run(root,step,arm=None):
     from scripts.pi0292.durable import OwnerLock
     from m38_gpu_preflight_v1 import check_gpu
     from v92_provider import Provider
     import jax
     assert os.getuid()==2009 and os.environ['CUDA_VISIBLE_DEVICES']=='0'and step in(100,250,500,1000)
-    folder=root/'F3_DIAG24_PACKETS';authority_path=root/f'F3_DIAG_STEP{step:04d}_AUTHORITY.json'
+    assert arm in(None,'CONTROL','TREATMENT')
+    if arm is not None:assert step==250
+    folder=root/'F3_DIAG24_PACKETS';authority_path=root/(f'F3_DIAG_STEP{step:04d}_AUTHORITY.json'if arm is None else f'F4_{arm}_DIAG_AUTHORITY.json')
     authority=json.loads(authority_path.read_bytes());assert authority['plan']==PLAN and authority['requested_calls']==24 and authority['fixed_offline_cap']==1800
     manifest=folder/'ACTOR_MANIFEST.json';actors=json.loads(manifest.read_bytes())['packets']
     scoring=folder/'SCORING_CONTEXT.private.json';contexts=json.loads(scoring.read_bytes());assert contexts['actor_manifest_sha256']==sha(manifest)
     contract=folder/'EVALUATION_CONTRACT.json';scope=json.loads(contract.read_bytes());assert scope['actor_sha256']==sha(manifest)and scope['scoring_sha256']==sha(scoring)
-    checkpoint=root/f'F3_PROVIDER_STEP{step:04d}_STAGING';transfer=json.loads((checkpoint/'TRANSFER_ACTUAL.json').read_bytes())
+    checkpoint=root/(f'F3_PROVIDER_STEP{step:04d}_STAGING'if arm is None else f'F4_{arm}_STEP{step:04d}_STAGING');transfer=json.loads((checkpoint/'TRANSFER_ACTUAL.json').read_bytes())
     assert transfer['step']==step and transfer['files']==63
-    out=root/f'F3_DIAG_STEP{step:04d}_01';assert not out.exists()
+    out=root/(f'F3_DIAG_STEP{step:04d}_01'if arm is None else f'F4_{arm}_DIAG_STEP{step:04d}_01');assert not out.exists()
     with closing(OwnerLock(LOCK)):
         resource=check_gpu(GPU,25763516416,36*1024**3)
         assert jax.default_backend()=='gpu'and len(jax.devices())==1;out.mkdir(mode=0o700)
@@ -92,7 +94,7 @@ def run(root,step):
                     G7_pass=sum(not r['metrics']['jaw']['original_execution_speed_exceeded']for r in rows),
                     p10_up_mean_mm=float(np.mean([r['metrics']['p10_highest_z_mm']for r in rows])),
                     p10_jaw_change_mean_mm=float(np.mean([r['metrics']['p10_candidate_jaw_change_mm']for r in rows])))
-            write(out/'ACTUAL.json',dict(status='FIXED24_REAL_TARGET_ONLY_RAW_DIAGNOSTIC_COMPLETE_NOT_NATIVE_ADMISSION',plan=PLAN,step=step,
+            write(out/'ACTUAL.json',dict(status='FIXED24_REAL_TARGET_ONLY_RAW_DIAGNOSTIC_COMPLETE_NOT_NATIVE_ADMISSION',plan=PLAN,step=step,arm=arm,
                 time_sgt=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).isoformat(),rows=results,summary=summary,
                 actual_new_model_calls=24,fixed_offline_cumulative=authority['prior_fixed_offline_actual']+24,optimizer_updates=0,physics_ticks=0,native_attempts=0,
                 actual_raw_inference_sha256=transfer['inference_sha256'],R4_matched_baseline='PENDING_SEPARATE_SAME24',
@@ -103,4 +105,5 @@ def run(root,step):
             write(out/'FAILURE.json',dict(error_type=type(e).__name__,error=str(e),ledger=str(out/'MODEL_CALLS.jsonl'),unknown_calls_not_repeated=True,optimizer_updates=0,physics_ticks=0));raise
 
 if __name__=='__main__':
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('root',type=Path);p.add_argument('step',type=int);run(**vars(p.parse_args()))
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('root',type=Path);p.add_argument('step',type=int)
+    p.add_argument('--arm',choices=('CONTROL','TREATMENT'));run(**vars(p.parse_args()))
