@@ -1,6 +1,8 @@
 # V9.2 SLA-base first — actual execution
 
-## F5 adopted; engineering count ceilings removed — 2026-11-30 01:06 SGT
+## F5 accepted by PBS; engineering count ceilings removed — 2026-11-30 00:59 SGT
+
+Actual qualification **740908.hopper-m-02** was acceptedQ and subsequently observedR onHopper-18. This is oneH200/12CPU/225GB/1h, finite10engineering updates maximum/0formal; no aggregate engineering count ceiling. Project-report login expired before capsule creation, was refreshed under existing user authorization, then all admission checks were repeated before one actual submission. No GPU sampler/gradient/optimizer success is claimed before its actual receipts. Existing F4/code/negative states are preserved. Core extra24realactor/scoring packets are now sealed from6episodes with original support40x18,10x5,20x1;0model/physics/updates. Formal250 source/preflight is prepared separately, never hotpatched into the running qualification and never dispatched before real qualification terminal.
 
 Latest explicit user goal adopts PR530 fixedF5 `89e03b01fc761acbb27999cf3aa83a591a1c7909`, read in full and cherry-picked into this existing execution branch. Active engineering aggregate/A/B update caps are now null; old20new/26historical actuals and all original receipts remain. Each qualification still has a finite technical work order; time/GPU/project/offline/formal/physical caps remain. F4 stays negative/closed; its unused500 repair reserve now holds F5first250 plus conditional matchedControl250 only. No GQ completion dependency for isolated offline F5.
 
