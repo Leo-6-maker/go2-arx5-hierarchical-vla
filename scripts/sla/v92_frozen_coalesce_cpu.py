@@ -3,11 +3,14 @@ import argparse, json, os
 from pathlib import Path
 import numpy as np
 from v91_runtime_audit import sha, write
-from v92_frozen_coalesce import replace_identical, read_checkpoint
+from v92_frozen_coalesce import replace_identical, read_checkpoint, transport_ancestor_allowed
 
 
 def run(root):
     out = root / 'F5_FROZEN_COALESCE_CPU_01'; out.mkdir(mode=0o700)
+    assert transport_ancestor_allowed(10, 'sshd-session', {10})
+    assert not transport_ancestor_allowed(10, 'python', {10})
+    assert not transport_ancestor_allowed(20, 'sshd-session', {10})
     source, first, second, bad = (out / x for x in ['source.npy', 'first.npy', 'second.npy', 'bad.npy'])
     array = np.arange(8, dtype=np.float32)
     for p, value in [(source, array), (first, array), (bad, array + 1)]:
@@ -48,6 +51,7 @@ def run(root):
         different_hash_rejected_before_replacement=True, outside_root_rejected=True,
         two_old_shared_links_coalesced_and_bytes_identical=True, already_shared_identity=True,
         full_four_role_member_reader_checks=True, corrupt_optimizer_member_rejected=True,
+        only_own_SSH_ancestor_unreadable_fd_exemption=True,
         only_new_tiny_fixture_files_touched=True, real_checkpoint_mutations=0,
         source_SHA256=sha(Path(__file__)), coalescer_SHA256=sha(Path(__import__('v92_frozen_coalesce').__file__)),
         GPU_jobs=0, model_calls=0, optimizer_updates=0, physics_ticks=0))

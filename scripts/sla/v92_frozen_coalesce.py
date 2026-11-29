@@ -11,6 +11,12 @@ CANDIDATES = ['F_PERF-QUALIFICATION-02/STEP0253',
               'F4-DELTA-QUALIFICATION-01/TREATMENT/STEP0002',
               'F5-PROGRESS-QUALIFICATION-01/TREATMENT/STEP0002',
               'F5-BALANCE-ENGINEERING-01/STEP0004']
+OUT_NAME = 'F5-FROZEN-COALESCE-02'
+
+
+class HashCache(dict):
+    fresh_bytes = 0
+    seeded_unique_files = 0
 
 
 def key(path):
@@ -31,6 +37,7 @@ def verified(path, root, cache):
     if k not in cache:
         value = sha(path); assert key(path) == k
         cache[k] = value
+        if isinstance(cache, HashCache): cache.fresh_bytes += k[2]
     return cache[k]
 
 
@@ -79,8 +86,16 @@ def read_checkpoint(checkpoint, root, cache):
                 full_content_SHA256_verified_by_unchanged_inode_cache=True)
 
 
+def transport_ancestor_allowed(pid, name, ancestors):
+    return pid in ancestors and name in {'sshd', 'sshd-session'}
+
+
 def no_open_checkpoint_files(checkpoints):
-    gc.collect(); opened = []
+    gc.collect(); opened = []; exempted = []; ancestors = set(); pid = os.getppid()
+    while pid > 1:
+        ancestors.add(pid)
+        data = (Path('/proc') / str(pid) / 'status').read_text().splitlines()
+        pid = int(next(x.split(':', 1)[1] for x in data if x.startswith('PPid:')))
     for process in Path('/proc').iterdir():
         if not process.name.isdecimal(): continue
         try:
@@ -89,8 +104,45 @@ def no_open_checkpoint_files(checkpoints):
                 try: p = Path(os.readlink(fd))
                 except FileNotFoundError: continue
                 if any(p.is_relative_to(c) for c in checkpoints): opened.append(dict(pid=int(process.name), fd=fd.name))
+        except PermissionError:
+            name = (process / 'comm').read_text().strip()
+            if not transport_ancestor_allowed(int(process.name), name, ancestors): raise
+            exempted.append(dict(pid=int(process.name), name=name, reason='OWN_SSH_TRANSPORT_ANCESTOR_NOT_WORKLOAD'))
         except (FileNotFoundError, ProcessLookupError): continue
     assert not opened, opened
+    return exempted
+
+
+def reuse_prior_validation(root, canonical, cache):
+    prior = root / 'F5-FROZEN-COALESCE-01'
+    failure = json.loads((prior / 'FAILURE.json').read_bytes())
+    assert failure['error_type'] == 'PermissionError' and '/proc/' in failure['error'] and '/fd' in failure['error']
+    assert not (prior / 'journal').exists(), 'Old file effects are not proven absent'
+    old_source = root / 'CODE_F5_FROZEN_COALESCE_01/v92_frozen_coalesce.py'
+    assert sha(old_source) == '08d351191f8c04b2c416381399018c2e9663294a03156f8e5b97085705ae2937'
+    proof_path = prior / 'VERIFIED_PLAN.private.json'; proof = json.loads(proof_path.read_bytes())
+    cutoff = proof_path.stat().st_mtime_ns
+    def seed(path, expected):
+        s = owned_file(path, root); k = key(path)
+        if s.st_mtime_ns <= cutoff and s.st_ctime_ns <= cutoff and k not in cache:
+            cache[k] = expected; cache.seeded_unique_files += 1
+    for relative in CANDIDATES:
+        cp = root / relative; complete = cp / 'COMPLETE.json'
+        assert sha(complete) == proof['checkpoints_before'][relative]['complete_SHA256']
+        receipt = json.loads(complete.read_bytes())
+        for m in receipt['members']:
+            assert (cp / m['file']).stat().st_size == m['bytes']
+            seed(cp / m['file'], m['sha256'])
+        seed(cp / 'structure.pkl', receipt['structure_sha256'])
+        seed(cp / 'INFERENCE.json', receipt['inference_manifest_sha256'])
+        infer = json.loads((cp / 'INFERENCE.json').read_bytes()); seed(cp / 'inference_tree.pkl', infer['tree_sha256'])
+    for row in proof['files']:
+        destination = Path(row['destination'])
+        assert not list(destination.parent.glob(destination.name + '.F5-coalesce-*'))
+        seed(Path(row['source']), row['expected'])
+    return dict(prior_verified_plan_SHA256=sha(proof_path), prior_source_SHA256=sha(old_source),
+                old_failure_before_journal_and_replacement=True, unchanged_mtime_ctime_size_only=True,
+                seeded_unique_files=cache.seeded_unique_files)
 
 
 def run(root):
@@ -98,16 +150,18 @@ def run(root):
     from scripts.pi0292.durable import OwnerLock
     from scripts.pi0294.e1.journal import Journal
     assert os.getuid() == 22182
-    root = root.resolve(); out = root / 'F5-FROZEN-COALESCE-01'
+    root = root.resolve(); out = root / OUT_NAME
     with closing(OwnerLock(root / 'SUBMIT.lock')):
         assert not out.exists(), 'Reconcile existing or uncertain file-management effects; no replay'
         assert not subprocess.check_output([str(PBS / 'qselect'), '-q', '@hopper-m-02', '-u', 'e1192548'], text=True).split()
         canonical = root / 'F5-TREATMENT-FORMAL-0000-0250-01/STEP0000'
+        assert sha(canonical / 'COMPLETE.json') == '90f9b68338b5a9bc6589dbe0fa8c211b1f4cdbf408f4baf2264d5821eb763951'
         cm = json.loads((canonical / 'COMPLETE.json').read_bytes())
         frozen = {m['tree_path']: m for m in cm['members'] if m['root_role'] == 'frozen'}
         assert len(frozen) == 32
-        plan = []; snapshots = {}; old_inodes = {}; cache = {}; started = time.monotonic()
+        plan = []; snapshots = {}; old_inodes = {}; cache = HashCache(); started = time.monotonic()
         out.mkdir(mode=0o700)
+        reused = reuse_prior_validation(root, canonical, cache)
         for m in frozen.values(): assert verified(canonical / m['file'], root, cache) == m['sha256']
         for relative in CANDIDATES:
             checkpoint = root / relative
@@ -125,7 +179,7 @@ def run(root):
                 old_inodes.setdefault(identity, dict(links=ds.st_nlink, selected_paths=0, allocated_bytes=ds.st_blocks * 512))['selected_paths'] += 1
                 plan.append(dict(source=str(src), destination=str(dst), expected=m['sha256']))
         write(out / 'VERIFIED_PLAN.private.json', dict(files=plan, checkpoints_before=snapshots))
-        no_open_checkpoint_files([canonical, *(root / p for p in CANDIDATES)])
+        transports = no_open_checkpoint_files([canonical, *(root / p for p in CANDIDATES)])
         before = int(subprocess.check_output(['df', '-B1', '--output=avail', str(root)], text=True).splitlines()[-1])
         journal = Journal(out / 'journal', out.name); changed = []
         for index, row in enumerate(plan):
@@ -148,12 +202,15 @@ def run(root):
             observed_net_filesystem_available_delta_bytes=after-before,
             filesystem_delta_may_include_other_users_unrelated_activity=True,
             full_file_SHA256_verified_before_replacement=True, logical_checkpoint_paths_and_all_manifest_SHA256_unchanged=True,
+            prior_full_SHA_validation_reused=reused, own_SSH_transport_ancestors_exempted=transports,
+            all_nonancestor_or_nonSSH_unreadable_fd_checks_still_reject=True,
             all_nonfrozen_parameter_EMA_Adam_arrays_untouched=True, no_model_or_private_dataset_or_unique_weight_deleted=True,
             full_member_reader_after=True, additional_neural_restore_or_inference=False,
             original_formal_storage_gate_bytes=60 * 1024 ** 3, gate_currently_passes=True,
             original_frozen_model_data_scientific_receipts_unchanged=True,
             source_SHA256=sha(Path(__file__)), private_plan_SHA256=sha(out / 'VERIFIED_PLAN.private.json'),
-            actual_hashed_unique_file_bytes=sum(k[2] for k in cache), elapsed_seconds=time.monotonic()-started,
+            actual_fresh_hashed_bytes_this_run=cache.fresh_bytes,
+            validated_unique_file_bytes_including_prior_proof=sum(k[2] for k in cache), elapsed_seconds=time.monotonic()-started,
             GPU_jobs=0, optimizer_updates=0, model_calls=0, physics_ticks=0))
         print(json.dumps(dict(status='FROZEN_COALESCE_COMPLETE', expected_released_bytes=reclaimed,
                               available_before=before, available_after=after,
@@ -165,7 +222,7 @@ if __name__ == '__main__':
     args = p.parse_args()
     try: run(args.root)
     except BaseException as exc:
-        out = args.root / 'F5-FROZEN-COALESCE-01'
+        out = args.root / OUT_NAME
         if out.exists() and not (out / 'FAILURE.json').exists():
             write(out / 'FAILURE.json', dict(error_type=type(exc).__name__, error=str(exc),
                 preserve_journal_and_unknown_effects=True, no_automatic_retry=True))

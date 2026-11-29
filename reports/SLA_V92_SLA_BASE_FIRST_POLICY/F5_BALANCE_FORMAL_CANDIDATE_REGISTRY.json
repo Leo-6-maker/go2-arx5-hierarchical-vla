@@ -1,0 +1,97 @@
+{
+  "status": "CANDIDATE_ONLY_AWAITING_EXPLICIT_FALLBACK_CONTROL250_ROLE_REALLOCATION",
+  "plan": "89e03b01fc761acbb27999cf3aa83a591a1c7909",
+  "formal_updates_max": 250,
+  "offline_calls_max": 96,
+  "physics_ticks": 0,
+  "new_TRAIN": 0,
+  "new_Recovery": 0,
+  "target_ratio": 0.25,
+  "coefficient_max": 1.0,
+  "one_changed_factor": "CURRENT_GLOBAL_FM_AUX_NORM_RATIO_CAP; NO_NEW_STATE_OR_OTHER_LOSS",
+  "fresh_parent": {
+    "repo": "haofuly/SLA_base",
+    "revision": "5bbdf3012ab643554aa2eb83ddeae9ace3dce476",
+    "Adam_EMA": "NEW"
+  },
+  "data_episodes": 20,
+  "data_windows": 1419,
+  "batch": 64,
+  "microbatch": 64,
+  "prefetch": 2,
+  "matched_Control250_seal_SHA256": "1dee5c67ae7733517464279ba3e0e86cfd281fa49663b0bf0ae5a4cdeda46f48",
+  "qualified_balance_source_SHA256": "f8093fd8e123601e2d0fab48a462971d67aefc6ded6f1d1a761af4ecb794c1ca",
+  "qualification_job": "741127.hopper-m-02",
+  "qualification_actual_engineering": 6,
+  "engineering_parent_forbidden": true,
+  "original_seed": 529910,
+  "checkpoints": [
+    0,
+    100,
+    250
+  ],
+  "old_F5_negative_preserved": true,
+  "original_nonjaw_HOLD_LIFT_gates_unchanged": true,
+  "offline_conditions": [
+    {
+      "step": 100,
+      "panel": "FIXED",
+      "calls": 24
+    },
+    {
+      "step": 100,
+      "panel": "EXTRA",
+      "calls": 24
+    },
+    {
+      "step": 250,
+      "panel": "FIXED",
+      "calls": 24
+    },
+    {
+      "step": 250,
+      "panel": "EXTRA",
+      "calls": 24
+    }
+  ],
+  "evaluation_is_TRAIN_mechanism_not_independent_generalization": true,
+  "native_not_admitted": true,
+  "formal_before": 1000,
+  "formal_after_max": 1250,
+  "F4_F5_repair_total_max": 1000,
+  "F5_old_actual": 250,
+  "reallocated_only_if_user_explicitly_approves": true,
+  "no_automatic500_or_next_arm": true,
+  "offline_attempts_before": 458,
+  "offline_complete_before": 457,
+  "offline_attempts_after_max": 554,
+  "offline_cap": 1800,
+  "engineering_actual_unchanged": 36,
+  "historical_engineering_separate": 26,
+  "original_storage_gate_bytes": 64424509440,
+  "original_checkpoint_plus_inflight_GiB": 20,
+  "Hopper_A_cap_hours": 20,
+  "Hopper_total_cap_hours": 80,
+  "total_GPU_cap_hours": 320,
+  "deadline_sgt": "2026-12-05T12:41:52+08:00",
+  "job": {
+    "GPU": "H200",
+    "ngpus": 1,
+    "ncpus": 12,
+    "mem_GB": 225,
+    "max_seconds": 3600,
+    "existing_owner_and_Journal": true
+  },
+  "new_source_SHA256": {
+    "v92_balance_formal_worker.py": "78cf1c6608a84a7ed32532ddf56ca3a267be0e1682ee3ce3f59d704d4dc637e2",
+    "v92_balance_formal_submit.py": "d0ae59663afb4163d61a93844bc289a897dde59c3ab53bf6f9e4c6998cc4163e",
+    "v92_balance_eval.py": "f069673c0634184e3f48229f258c737f53a62727d966a1e5eba3c08b194d8395",
+    "v92_balance_decision.py": "da9e27aa70c5e78afd84cd4035cc284f36e97f8751786ffbb0fe0a354a87be4e",
+    "v92_balance_decision_cpu.py": "92705bdf640f3c6e6754c699e40ddf08df2a323ffd49b55963d87612913b72ac"
+  },
+  "allocation_created": false,
+  "job_submitted": false,
+  "new_actual_updates": 0,
+  "time_sgt": "2026-11-30T03:41:28.294992+08:00",
+  "decision_adapter_CPU_SHA256": "6251a964a6b63bd57ba41b882ddb12c5506fd0f9e258a4573021ec7e12738e31"
+}
