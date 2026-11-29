@@ -1,3 +1,5 @@
+> **2026-11-30 F5 / 最新用户授权（优先于下方历史工程32/64和单次F4储备表述）：** [PLAN](SLA_V92_F5_CONSUMPTION_AWARE_PROGRESS_PLAN_20261130.md) · [REGISTRY](SLA_V92_F5_CONSUMPTION_AWARE_PROGRESS_REGISTRY_20261130.json) · [CODEX_START](SLA_V92_F5_CONSUMPTION_AWARE_PROGRESS_CODEX_START_20261130.md)。工程资格累计更新次数不设上限，原A32/B32/64仅历史；实际账本、有限job、Hopper80h/总320h/截止、正式/离线/物理权限保持。F4阴性关闭，原修复1K内已用500，剩500改F5（Treatment先250，精确Control可复用则余250保留，否则匹配Control250）；F5离线CPU/GPU工程及合格正式不等待完整GQ物理资格，原生仍须实际保护和角色许可。下方所有旧F4/工程上限按此修订解释，不重置实际，不自动扩B/RL。
+
 > **2026-11-29 additive GQ amendment:** [PLAN](SLA_V92_GQ_GRIPPER_EXECUTOR_PLAN_20261129.md) · [REGISTRY](SLA_V92_GQ_GRIPPER_EXECUTOR_REGISTRY_20261129.json) · [CODEX_START](SLA_V92_GQ_GRIPPER_EXECUTOR_CODEX_START_20261129.md). Original V9.2 remains active, including existing F4 matched40 gates. Gripper capability qualification is a priority parallel diagnostic; 40 mm/s stays the immutable original contract until a separately qualified and admitted G60 version is evaluated. No new physics/optimization entitlement from plan publication. Keep original full task and A_GATE/B dependencies.
 
 # Codex start — V9.2 SLA-base first usable high-level policy

@@ -78,7 +78,7 @@
       "student": 46,
       "recovery": 17
     },
-    "latest_user_directive": "SLA-base main weight; first usable high-level policy ASAP; no pi0.5",
+    "latest_user_directive": "2026-11-30 授权不上限的工程预算，新计划推送到github; SLA-base F5 first usable high-level policy; no pi05",
     "reallocation": "within prior ceilings and approved scope after real remaining ledger reconciliation; no new authority created by this PR; original conditional M0 extension not transferable automatically",
     "deadline_sgt": "2026-12-05T12:41:52+08:00",
     "total_GPUh_hard_cap": 320,
@@ -90,7 +90,26 @@
       "RL interaction/optimization/physics/generation/Core GPUh",
       "conditional reallocations and any excess"
     ],
-    "pi05_active_process": "reconcile actual known owned job and stop gracefully if still running under owner authority; if closed record outcome; preserve completed/partial files and receipts; no new download or destructive cleanup"
+    "pi05_active_process": "reconcile actual known owned job and stop gracefully if still running under owner authority; if closed record outcome; preserve completed/partial files and receipts; no new download or destructive cleanup",
+    "historical_pre_f5_engineering_count_grant": {
+      "engineering": 64,
+      "A": 32,
+      "B": 32,
+      "status": "SUPERSEDED_FOR_NEW_ENGINEERING_DISPATCH"
+    },
+    "current_engineering": {
+      "mode": "NO_PRESET_AGGREGATE_COUNT_CAP",
+      "aggregate_optimizer_update_cap": null,
+      "A_cap": null,
+      "B_cap": null,
+      "total_cap": null,
+      "legacy_caps_32_64_superseded_for_new_dispatch": true,
+      "applies": "genuine engineering qualification, restore/next-input, sampler and gradient diagnostics, CPU preparation and numerical/ABI implementation within permitted workflows; all actual invocations counted; no formal learning disguised as engineering",
+      "per_job_resource_watchdog_required": true,
+      "per_qualification_finite_registered_work_required": true,
+      "no_reapproval_for_engineering_update_count": true,
+      "do_not_repeat_scientific_failures": true
+    }
   },
   "fast_track": {
     "data": "reuse A3 20 exact M_FREE blue-HOLD TRAIN episodes; no demand for 50 before launch, no relabel as FLOAT_STAND",
@@ -173,7 +192,7 @@
       "qualification_fresh_adam": true,
       "no_required_io_only_warmup": true
     },
-    "reserve_policy": "one registered matched single-factor <=1000 OR exact A_SLA_FAST 1000→2000 continuation after improving safety/target trend, remaining authority and decision; not both, not blind extension; if early exit preserve actual state and don't spend unused automatically"
+    "reserve_policy": "Original1000 A repair reserve: F4 actual500 CLOSED_NEGATIVE, remaining500 F5 only (250 Treatment; additional250 matched Control if necessary, otherwise retain). No automatic continuation or new formal grant."
   },
   "evaluation": {
     "first_usable_gate": {
@@ -224,9 +243,16 @@
       "conditional_total": 8000
     },
     "engineering": {
-      "A": 32,
-      "B": 32,
-      "total": 64
+      "A": null,
+      "B": null,
+      "total": null,
+      "mode": "NO_PRESET_AGGREGATE_COUNT_CAP",
+      "historical_caps": {
+        "A": 32,
+        "B": 32,
+        "total": 64
+      },
+      "other_resource_caps_unchanged": true
     },
     "hopper_hours": {
       "A": 20,
@@ -416,6 +442,16 @@
       "priority": "P0 parallel CPU/control diagnosis; independent physical admission",
       "status": "G40 remains governing baseline; G60 independently gated; existing F4 and A_GATE unchanged",
       "authority": "no new authorization by publication"
+    },
+    {
+      "id": "V92_F5",
+      "plan": "SLA_V92_F5_CONSUMPTION_AWARE_PROGRESS_PLAN_20261130.md",
+      "registry": "SLA_V92_F5_CONSUMPTION_AWARE_PROGRESS_REGISTRY_20261130.json",
+      "codex_start": "SLA_V92_F5_CONSUMPTION_AWARE_PROGRESS_CODEX_START_20261130.md",
+      "priority": "P0 parallel offline learning; GQ parallel",
+      "engineering": "UNLIMITED_COUNT_UNDER_OTHER_EXISTING_RESOURCE_LIMITS",
+      "formal": "F5 bounded500 from unused F4 reserve, first250",
+      "status": "current for new dispatch"
     }
   ]
 }
