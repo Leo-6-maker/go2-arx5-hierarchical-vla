@@ -81,6 +81,8 @@ def run(root,out,mode):
             active,opt,ema,result=invocation(out,fast,state['parameters'],frozen,state['optimizer'],state['ema'],inputs[2],252,'COLD_RESTORED_NEXT')
             comparisons=dict(parameters=digest_tree(active)==expected['parameters_sha256'],optimizer=digest_tree(opt)==expected['optimizer_sha256'],EMA=digest_tree(ema)==expected['EMA_sha256'],loss=float(result['loss'])==expected['loss'])
             assert all(comparisons.values()),comparisons
+            ledger=[json.loads(s)for s in(out/'OPTIMIZER_INVOCATIONS.jsonl').read_text().splitlines()]
+            assert sum(x['kind']=='START'for x in ledger)==6 and sum(x['kind']=='COMPLETE'for x in ledger)==6
             write(out/'QUALIFICATION.json',dict(status='REAL_PERF6_COLD_NEXT_PASS_REQUIRES_SEPARATE_SCIENTIFIC_ADMISSION',job=os.environ['PBS_JOBID'],
                 actual_engineering_updates=6,formal_updates=0,microbatch=expected['microbatch'],next_comparisons=comparisons,
                 no_formal_parent_changed=True,physics_ticks=0,automatic_continuation=False,
