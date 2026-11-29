@@ -1,5 +1,9 @@
 # CPU Governor findings and actual STOP-card terminal
 
+## Current terminal update 00:36 SGT: native invalid-packet STOP passes both successor cards
+
+User-approved full-entry G40_STOP_LATCH-03 and G60_STOP_LATCH-03 both consumed the registered invalid packet at real call6204 after6203actualticks. Independent archive review confirms0postfaultintegrations,0changedq/v/ctrlfields and0newplanneraccept/install events. Actual post-initialization SIGINT handler and library maps were observed; all processes exit0 and leases CLOSED. Panel2starts/12406ticks, cumulative4starts/21112ticks including the two earlier technical starts. Scope is invalid-packet STOP only; G60 capacity, other native faults/whole-reference expiry, repeated native calls and Governor deployment are not qualified. OriginalG40default/F4 remain unchanged. A separate2510-case CPU audit distinguishes complete-atom TTL admission and receiverHOLD from integratorSTOP. See [complete current native result](GQ_STOP_NATIVE04_RESULT_20261130.md). Earlier sections below are retained historical snapshots.
+
 Actual snapshot 2026-11-30 00:04 SGT. Latest owner review [7257914304](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/pull/531#issuecomment-7257914304) was read in full. F4 stays CLOSED_NEGATIVE at250/arm; no500, new multi-source qualification/training, unmotivated SFT, RL or new data. Execution stays #531 with the existing N1 owner, registry, launcher and Journal.
 
 ## Subsequent actual update 00:20 SGT: movement observed, fault grant rejected, no STOP pass

@@ -16,3 +16,10 @@ reports/PI0266/** -text whitespace=cr-at-eol
 scripts/pi0266_*.py text eol=lf
 reports/PI0288/execution/** -text whitespace=cr-at-eol
 reports/PI0294/tf-r2-20261016/*.pdf binary
+
+# Preserve exact site receipt/source bytes for the independently reviewed STOP panel.
+reports/SLA_V92_SLA_BASE_FIRST_POLICY/GQ/GQ_STOP_NATIVE04*.json -text
+reports/SLA_V92_SLA_BASE_FIRST_POLICY/GQ/GQ_STOP_NATIVE_ENTRY04_CPU_ACTUAL.json -text
+reports/SLA_V92_SLA_BASE_FIRST_POLICY/GQ/GQ_REFERENCE_EXPIRY_CPU_ACTUAL.json -text
+scripts/sla/gq_stop_terminal_review.py -text
+scripts/sla/gq_reference_expiry_cpu.py -text

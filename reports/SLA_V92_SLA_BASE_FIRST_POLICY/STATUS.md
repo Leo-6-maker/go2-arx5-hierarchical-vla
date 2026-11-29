@@ -1,5 +1,13 @@
 # V9.2 SLA-base first — actual execution
 
+## Native invalid-packet STOP passes both cards — 2026-11-30 00:36 SGT
+
+The explicitly allocated full-entry successor completed **G40_STOP_LATCH-03 and G60_STOP_LATCH-03, both PASS for invalid-packet STOP only**. Each completed5703startup+500unloaded-motion ticks. On actual call6204 the driver consumed the registered43mm invalid packet and raised INVALID_GRIPPER_PACKET: **0 further integrations, 0 changed q/v/ctrl fields and 0 new planner accept/install events**. Original inner tokens, outer observations and driver journals agree on6203actualticks per card. Actual post-initialization SIGINT handler and loaded libraries were observed. All owned processes exit0, case/parent leases CLOSED; service04 terminal success/MainPID0.
+
+This panel used2starts/12406ticks within12408. Including both earlier technical interruptions, GQ cumulative is **4starts/21112ticks**, two real driver-fault entries. Old2503+6203 negatives remain; neither unstartedG60 was silently reused. No Teacher/student reassignment, new model call, optimizer update or TRAIN data. Original G40 default/WBC/L1/physical bounds/F4 results remain unchanged. This does not qualify G60 speed, contact, arm/base coupling, other native fault classes, repeated native calls after STOP or Governor deployment.
+
+An additional2510-case original-source CPU TTL audit passes. Normal legal complete-atom windows end before reference expiry; the receiver's expiry action is HOLD, not an integrator-STOP primitive. Deliberate whole-reference expiry remains separately untested. F4 stays CLOSED_NEGATIVE; no blind continuation or new multi-source work. See [native STOP result and limits](GQ/GQ_STOP_NATIVE04_RESULT_20261130.md) and [independent terminal review](GQ/GQ_STOP_NATIVE04_INDEPENDENT_TERMINAL_ACTUAL.json). First usable policy/A_GATE remain unachieved.
+
 ## Actual unloaded motion; fault clock gate technical rejection — 2026-11-30 00:20 SGT
 
 The allocated successor G40 completed5703startup+500motion ticks, actual6203, final fingers22.919/23.020mm. Its intended invalid packet never reached the driver: original complete25tick EEF freshness validation rejected the proposed one-tick fault clock grant before ENTER. G60unstarted, all children exit0/leases CLOSED. GQ cumulative2technicalstarts/8706ticks,0driverfaultentries, no native STOP PASS or unsafe violation. Both negative panels are closed without retry.

@@ -1,5 +1,13 @@
 # GQ actual progress; G40 unchanged and G60 not deployed
 
+## Update 2026-11-30 00:36 SGT: both actual invalid-packet STOP cards PASS
+
+The latest user allocation was executed once through the existing owner/registry/launcher. G40_STOP_LATCH-03 and G60_STOP_LATCH-03 each complete6203realintegrations, then consume the registered43mm invalid packet at call6204. Independent raw review confirms0integrations,0changedq/v/ctrlfields and0newplanneraccept/install events after that fault. Real post-initialization SIGINT handler, actual loaded libraries, original inner tokens and outer/driver counts agree; all processes exit0 and leases CLOSED. Parent service04 is terminal success/MainPID0. Panel2starts/12406ticks, cumulative with two technical starts **4starts/21112ticks**. Earlier negative/unstarted conditions remain closed and preserved.
+
+Qualification is **invalid-packet native STOP for the isolated repaired G40/G60R2 variants only**. Repeated post-STOP requests were refused by a closed owner, not repeated native-step tests. Stale/reordered/whole-reference expiry, speed/contact/arm/base capacity and native Governor remain unqualified. G40 default and all physical bounds/WBC/L1 are unchanged. New model/optimizer/TRAIN=0.
+
+Original-source TTL CPU audit checks2510age/duration combinations:700accepted,1810rejected; every accepted complete-atom window ends before expiry. Receiver HOLD and driver valid-expiry hold are distinct from invalid-packet STOP; no new native expiry experiment or TTL relaxation. See GQ_STOP_NATIVE04_RESULT_20261130.md, GQ_STOP_NATIVE04_INDEPENDENT_TERMINAL_ACTUAL.json and GQ_REFERENCE_EXPIRY_CPU_ACTUAL.json. All sections below are historical snapshots; they do not supersede this current terminal result.
+
 ## Update 2026-11-30 00:20 SGT: second G40 technical terminal at6203; full clock-entry CPU fix checked
 
 At00:23the closed case's actual post5703controller/driver/guard mappings and SIGINT handler are independently read back and hash-bound. Handler resolves to pinned native signalHandler at11.406s; no bad packet was consumed and no STOP pass follows. This specific G40R2runtime gap is closed, not the historical/G60or directselected-reference gaps. Next overlay must match the complete CPU-rehearsed advance-source hash exactly.
