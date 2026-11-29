@@ -1,5 +1,17 @@
 # V9.2 SLA-base first — actual execution
 
+## F5 final240 matched generations and30 real gradient diagnostics complete — 2026-11-30
+
+**Local CLOSE learning is positive; retention and native promotion are negative.** All10current shared-profile conditions completed24START/COMPLETE each,240raw files SHA-verified. Fixed/extra250 CLOSE MAE Control5.975/2.682mm versus F5.815/.983mm (86.36/63.34percent reduction), bothF5closingdirections6/6. Yet rawG40jointlegal17/12 ->2/3 of24, nonjaw24/24 ->6/8 of24 and HOLD6/6 ->0/3 of6.100alsofails. Both paired prelocked decisions are negative; no automatic500/1K or native launch.
+
+Hopper readonly **741075 F/Exit0**,30forward/backward calls,zerooptimizerapplies,unchangedparameter/frozenfingerprints/inputhashes. F5_250 samepresealedbanks382/527 nowaux/FMnormratio42.30/24.13,cosine-.212/-.222,versusinitial~.1. Actualformalcurve retains183/250clipped and third-update7709norm spike. Initialbalancing didnotpersist; no claimfixednewlambda curesbehavior. Allsource/rawnegative outcomes preserved.
+
+Completed576CPUchannelcounterfactualreferences and30CPUscalargradientcounterfactuals,0newmodel/physics/updates. JawGovernor alonecannotrepairnonjawdefects. ControlEEF+F5jawcanbecome24/24referencelegal onlyunderexplicitinternal-referencehypotheses, notonepolicy/nativequalification; F5jawstill~2mmwiderthanTeacherinLIFT/HOLD. Nooutputfusiondeployed, noTeacherphaseoracle. Sameprevious-commandanchorcancelsinendpointloss; Actorhasnotreceivednewconsumed-commandconditioning.
+
+Finaloffline458attempts/457confirmed (originalhistoricalmissing1kept), formalnew1000=fourseparate250courses,engineeringnew30/history26separate,aggregatecapnull. This diagnosticadds0native/physics/TRAIN/Recovery. SharedCoreunitExit0/MainPID0/inactive, ownGPUcomputereleased; Hoppernoliveself-ownedPBS. Otheruserjobsuntouched. ExistingGQbadpacketSTOP2/2result remains limitedscope; fullG60/Governor/selectedWBCreferencephysicalqualificationisnotclaimed. Longgoalnotachieved.
+
+See [complete F5 decision](F5_DECISION.md), [computed paired source-hash summary](F5_FIXED24_AND_EXTRA_MATCHED_ACTUAL.json), [final250 gates](F5_MATCHED_STEP0250_DECISION_ACTUAL.json), [actual separate gradients](F5_POSTTRAIN_GRADIENT_ACTUAL.json), [terminal reconciliation](F5_POSTTRAIN_GRADIENT_TERMINAL_ACTUAL.json). Older sections below are historical snapshots, not current pending jobs or additive usage.
+
 ## Actual matched250: closure improves86.36percent; execution/retention still fails
 
 Samecurrentprofile24actors/actualnoisetensors: Control250 CLOSE P10endpointMAE5.97518mm versus F5_2500.814841mm (86.36percentreduction), closingdirection5/6->6/6. DIAG06F5error1.479mm andDIAG11.424mm, with correctclosure. This is real offlineTRAINmechanism improvement, not grasp success. Original rawG40 jointlegal17/24->2/24, nonjaw24/24->6/24, jaw17/24->11/24, HOLD6/6->0/6. F5has18linearacceleration illegalwindows, one additionallylinearvelocity/angularacceleration. JawGovernor alone cannot repair this. No nativeadmission orautomatictrainingextension.

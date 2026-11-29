@@ -1,0 +1,624 @@
+{
+  "status": "EXISTING48_ROWS_LIFT_HOLD_JAW_INTENT_RETENTION_CPU_DIAGNOSTIC_COMPLETE",
+  "results": {
+    "FIXED": {
+      "CONTROL": {
+        "source_SHA256": "c1fdad82674b65eb5df8486e79760b71f9c12267aabea95dc8487edb8b83639d",
+        "groups": {
+          "LIFT": {
+            "rows": [
+              {
+                "id": "DIAG12",
+                "signed_endpoint_error_mm": -0.0019123813528523215,
+                "absolute_endpoint_error_mm": 0.0019123813528523215,
+                "predicted_delta_mm": -17.31748988679744,
+                "teacher_delta_mm": -17.315577505444587
+              },
+              {
+                "id": "DIAG13",
+                "signed_endpoint_error_mm": -0.0002463472551745838,
+                "absolute_endpoint_error_mm": 0.0002463472551745838,
+                "predicted_delta_mm": -16.9719892452587,
+                "teacher_delta_mm": -16.971742898003527
+              },
+              {
+                "id": "DIAG14",
+                "signed_endpoint_error_mm": -0.00016972610162468982,
+                "absolute_endpoint_error_mm": 0.00016972610162468982,
+                "predicted_delta_mm": -17.0844000590444,
+                "teacher_delta_mm": -17.084230332942774
+              },
+              {
+                "id": "DIAG15",
+                "signed_endpoint_error_mm": -0.00020634815614783975,
+                "absolute_endpoint_error_mm": 0.00020634815614783975,
+                "predicted_delta_mm": -17.23987739003847,
+                "teacher_delta_mm": -17.23967104188232
+              },
+              {
+                "id": "DIAG16",
+                "signed_endpoint_error_mm": -0.00024440579891660263,
+                "absolute_endpoint_error_mm": 0.00024440579891660263,
+                "predicted_delta_mm": -17.077600371879136,
+                "teacher_delta_mm": -17.07735596608022
+              },
+              {
+                "id": "DIAG17",
+                "signed_endpoint_error_mm": 4.806429432235859e-05,
+                "absolute_endpoint_error_mm": 4.806429432235859e-05,
+                "predicted_delta_mm": -17.215607785474475,
+                "teacher_delta_mm": -17.215655849768797
+              }
+            ],
+            "endpoint_MAE_mm": 0.0004712121598397327,
+            "signed_endpoint_error_mean_mm": -0.0004551907283989465
+          },
+          "HOLD": {
+            "rows": [
+              {
+                "id": "DIAG18",
+                "signed_endpoint_error_mm": -9.636531386547631e-05,
+                "absolute_endpoint_error_mm": 9.636531386547631e-05,
+                "predicted_delta_mm": -17.07662263616366,
+                "teacher_delta_mm": -17.076526270849794
+              },
+              {
+                "id": "DIAG19",
+                "signed_endpoint_error_mm": -0.00016383453045420993,
+                "absolute_endpoint_error_mm": 0.00016383453045420993,
+                "predicted_delta_mm": -17.08007730978356,
+                "teacher_delta_mm": -17.079913475253107
+              },
+              {
+                "id": "DIAG20",
+                "signed_endpoint_error_mm": -0.00016126465535393208,
+                "absolute_endpoint_error_mm": 0.00016126465535393208,
+                "predicted_delta_mm": -17.08090298682978,
+                "teacher_delta_mm": -17.080741722174427
+              },
+              {
+                "id": "DIAG21",
+                "signed_endpoint_error_mm": 9.938071144688365e-05,
+                "absolute_endpoint_error_mm": 9.938071144688365e-05,
+                "predicted_delta_mm": -17.208418810345538,
+                "teacher_delta_mm": -17.208518191056985
+              },
+              {
+                "id": "DIAG22",
+                "signed_endpoint_error_mm": -0.0001551954555694124,
+                "absolute_endpoint_error_mm": 0.0001551954555694124,
+                "predicted_delta_mm": -16.94851640687597,
+                "teacher_delta_mm": -16.9483612114204
+              },
+              {
+                "id": "DIAG23",
+                "signed_endpoint_error_mm": -0.00019841419888422251,
+                "absolute_endpoint_error_mm": 0.00019841419888422251,
+                "predicted_delta_mm": -17.10117603255319,
+                "teacher_delta_mm": -17.100977618354307
+              }
+            ],
+            "endpoint_MAE_mm": 0.00014574247759568948,
+            "signed_endpoint_error_mean_mm": -0.0001126155737800616
+          }
+        }
+      },
+      "F5": {
+        "source_SHA256": "72da94c5864268c6eff86fdf7b37e9c7b8291efa2217064baef97db7baa4d442",
+        "groups": {
+          "LIFT": {
+            "rows": [
+              {
+                "id": "DIAG12",
+                "signed_endpoint_error_mm": 2.4505969927479843,
+                "absolute_endpoint_error_mm": 2.4505969927479843,
+                "predicted_delta_mm": -14.864980512696603,
+                "teacher_delta_mm": -17.315577505444587
+              },
+              {
+                "id": "DIAG13",
+                "signed_endpoint_error_mm": 2.8104376819977865,
+                "absolute_endpoint_error_mm": 2.8104376819977865,
+                "predicted_delta_mm": -14.16130521600574,
+                "teacher_delta_mm": -16.971742898003527
+              },
+              {
+                "id": "DIAG14",
+                "signed_endpoint_error_mm": 2.7280500909358896,
+                "absolute_endpoint_error_mm": 2.7280500909358896,
+                "predicted_delta_mm": -14.356180242006884,
+                "teacher_delta_mm": -17.084230332942774
+              },
+              {
+                "id": "DIAG15",
+                "signed_endpoint_error_mm": 2.3907383957288477,
+                "absolute_endpoint_error_mm": 2.3907383957288477,
+                "predicted_delta_mm": -14.848932646153473,
+                "teacher_delta_mm": -17.23967104188232
+              },
+              {
+                "id": "DIAG16",
+                "signed_endpoint_error_mm": 1.3941235156389187,
+                "absolute_endpoint_error_mm": 1.3941235156389187,
+                "predicted_delta_mm": -15.6832324504413,
+                "teacher_delta_mm": -17.07735596608022
+              },
+              {
+                "id": "DIAG17",
+                "signed_endpoint_error_mm": 2.5184160428983287,
+                "absolute_endpoint_error_mm": 2.5184160428983287,
+                "predicted_delta_mm": -14.697239806870469,
+                "teacher_delta_mm": -17.215655849768797
+              }
+            ],
+            "endpoint_MAE_mm": 2.382060453324626,
+            "signed_endpoint_error_mean_mm": 2.382060453324626
+          },
+          "HOLD": {
+            "rows": [
+              {
+                "id": "DIAG18",
+                "signed_endpoint_error_mm": 3.1439525437098634,
+                "absolute_endpoint_error_mm": 3.1439525437098634,
+                "predicted_delta_mm": -13.93257372713993,
+                "teacher_delta_mm": -17.076526270849794
+              },
+              {
+                "id": "DIAG19",
+                "signed_endpoint_error_mm": 1.0550687611651348,
+                "absolute_endpoint_error_mm": 1.0550687611651348,
+                "predicted_delta_mm": -16.024844714087973,
+                "teacher_delta_mm": -17.079913475253107
+              },
+              {
+                "id": "DIAG20",
+                "signed_endpoint_error_mm": 2.0809628077837203,
+                "absolute_endpoint_error_mm": 2.0809628077837203,
+                "predicted_delta_mm": -14.999778914390706,
+                "teacher_delta_mm": -17.080741722174427
+              },
+              {
+                "id": "DIAG21",
+                "signed_endpoint_error_mm": 1.4603960474959852,
+                "absolute_endpoint_error_mm": 1.4603960474959852,
+                "predicted_delta_mm": -15.748122143561,
+                "teacher_delta_mm": -17.208518191056985
+              },
+              {
+                "id": "DIAG22",
+                "signed_endpoint_error_mm": 2.749765311873194,
+                "absolute_endpoint_error_mm": 2.749765311873194,
+                "predicted_delta_mm": -14.198595899547207,
+                "teacher_delta_mm": -16.9483612114204
+              },
+              {
+                "id": "DIAG23",
+                "signed_endpoint_error_mm": 2.6153747064320534,
+                "absolute_endpoint_error_mm": 2.6153747064320534,
+                "predicted_delta_mm": -14.485602911922253,
+                "teacher_delta_mm": -17.100977618354307
+              }
+            ],
+            "endpoint_MAE_mm": 2.1842533630766585,
+            "signed_endpoint_error_mean_mm": 2.1842533630766585
+          }
+        }
+      },
+      "R4": {
+        "source_SHA256": "7bc7a682d68184231c6423492e924de2a90cc6ef8b45f7c7c68327eddf21f7c8",
+        "groups": {
+          "LIFT": {
+            "rows": [
+              {
+                "id": "DIAG12",
+                "signed_endpoint_error_mm": 0.3954556020865603,
+                "absolute_endpoint_error_mm": 0.3954556020865603,
+                "predicted_delta_mm": -16.920121903358027,
+                "teacher_delta_mm": -17.315577505444587
+              },
+              {
+                "id": "DIAG13",
+                "signed_endpoint_error_mm": 0.04087257776990327,
+                "absolute_endpoint_error_mm": 0.04087257776990327,
+                "predicted_delta_mm": -16.930870320233623,
+                "teacher_delta_mm": -16.971742898003527
+              },
+              {
+                "id": "DIAG14",
+                "signed_endpoint_error_mm": 0.02007950108060541,
+                "absolute_endpoint_error_mm": 0.02007950108060541,
+                "predicted_delta_mm": -17.064150831862168,
+                "teacher_delta_mm": -17.084230332942774
+              },
+              {
+                "id": "DIAG15",
+                "signed_endpoint_error_mm": 0.09063468282639064,
+                "absolute_endpoint_error_mm": 0.09063468282639064,
+                "predicted_delta_mm": -17.14903635905593,
+                "teacher_delta_mm": -17.23967104188232
+              },
+              {
+                "id": "DIAG16",
+                "signed_endpoint_error_mm": 0.011330823593894479,
+                "absolute_endpoint_error_mm": 0.011330823593894479,
+                "predicted_delta_mm": -17.066025142486325,
+                "teacher_delta_mm": -17.07735596608022
+              },
+              {
+                "id": "DIAG17",
+                "signed_endpoint_error_mm": 0.18828379595968414,
+                "absolute_endpoint_error_mm": 0.18828379595968414,
+                "predicted_delta_mm": -17.027372053809113,
+                "teacher_delta_mm": -17.215655849768797
+              }
+            ],
+            "endpoint_MAE_mm": 0.12444283055283971,
+            "signed_endpoint_error_mean_mm": 0.12444283055283971
+          },
+          "HOLD": {
+            "rows": [
+              {
+                "id": "DIAG18",
+                "signed_endpoint_error_mm": 0.033391758532868465,
+                "absolute_endpoint_error_mm": 0.033391758532868465,
+                "predicted_delta_mm": -17.043134512316925,
+                "teacher_delta_mm": -17.076526270849794
+              },
+              {
+                "id": "DIAG19",
+                "signed_endpoint_error_mm": 0.013261616810982702,
+                "absolute_endpoint_error_mm": 0.013261616810982702,
+                "predicted_delta_mm": -17.066651858442125,
+                "teacher_delta_mm": -17.079913475253107
+              },
+              {
+                "id": "DIAG20",
+                "signed_endpoint_error_mm": 0.010586029419908272,
+                "absolute_endpoint_error_mm": 0.010586029419908272,
+                "predicted_delta_mm": -17.07015569275452,
+                "teacher_delta_mm": -17.080741722174427
+              },
+              {
+                "id": "DIAG21",
+                "signed_endpoint_error_mm": 0.022365913504547308,
+                "absolute_endpoint_error_mm": 0.022365913504547308,
+                "predicted_delta_mm": -17.186152277552438,
+                "teacher_delta_mm": -17.208518191056985
+              },
+              {
+                "id": "DIAG22",
+                "signed_endpoint_error_mm": 0.016793182753087166,
+                "absolute_endpoint_error_mm": 0.016793182753087166,
+                "predicted_delta_mm": -16.931568028667314,
+                "teacher_delta_mm": -16.9483612114204
+              },
+              {
+                "id": "DIAG23",
+                "signed_endpoint_error_mm": 0.0575148046579379,
+                "absolute_endpoint_error_mm": 0.0575148046579379,
+                "predicted_delta_mm": -17.04346281369637,
+                "teacher_delta_mm": -17.100977618354307
+              }
+            ],
+            "endpoint_MAE_mm": 0.025652217613221968,
+            "signed_endpoint_error_mean_mm": 0.025652217613221968
+          }
+        }
+      }
+    },
+    "EXTRA": {
+      "CONTROL": {
+        "source_SHA256": "1b865a06bc7f4804d8966e455a447fab8ecda71341ff9ad6c05e036d7341c57d",
+        "groups": {
+          "LIFT": {
+            "rows": [
+              {
+                "id": "EXTRA12",
+                "signed_endpoint_error_mm": -0.002164046115275653,
+                "absolute_endpoint_error_mm": 0.002164046115275653,
+                "predicted_delta_mm": -17.1203465743123,
+                "teacher_delta_mm": -17.118182528197025
+              },
+              {
+                "id": "EXTRA13",
+                "signed_endpoint_error_mm": 0.4152081508943404,
+                "absolute_endpoint_error_mm": 0.4152081508943404,
+                "predicted_delta_mm": -16.951197247137497,
+                "teacher_delta_mm": -17.366405398031837
+              },
+              {
+                "id": "EXTRA14",
+                "signed_endpoint_error_mm": -0.002219375727939621,
+                "absolute_endpoint_error_mm": 0.002219375727939621,
+                "predicted_delta_mm": -17.229055114325778,
+                "teacher_delta_mm": -17.22683573859784
+              },
+              {
+                "id": "EXTRA15",
+                "signed_endpoint_error_mm": -0.0021070906851079485,
+                "absolute_endpoint_error_mm": 0.0021070906851079485,
+                "predicted_delta_mm": -17.317867188902408,
+                "teacher_delta_mm": -17.3157600982173
+              },
+              {
+                "id": "EXTRA16",
+                "signed_endpoint_error_mm": -0.002054683867701357,
+                "absolute_endpoint_error_mm": 0.002054683867701357,
+                "predicted_delta_mm": -17.327440726238063,
+                "teacher_delta_mm": -17.32538604237036
+              },
+              {
+                "id": "EXTRA17",
+                "signed_endpoint_error_mm": -0.0022855909692509613,
+                "absolute_endpoint_error_mm": 0.0022855909692509613,
+                "predicted_delta_mm": -17.317341226328214,
+                "teacher_delta_mm": -17.315055635358963
+              }
+            ],
+            "endpoint_MAE_mm": 0.07100648970993599,
+            "signed_endpoint_error_mean_mm": 0.06739622725484413
+          },
+          "HOLD": {
+            "rows": [
+              {
+                "id": "EXTRA18",
+                "signed_endpoint_error_mm": -8.827866416893926e-05,
+                "absolute_endpoint_error_mm": 8.827866416893926e-05,
+                "predicted_delta_mm": -16.949703709215196,
+                "teacher_delta_mm": -16.949615430551027
+              },
+              {
+                "id": "EXTRA19",
+                "signed_endpoint_error_mm": -8.832590272334073e-05,
+                "absolute_endpoint_error_mm": 8.832590272334073e-05,
+                "predicted_delta_mm": -16.97119913280659,
+                "teacher_delta_mm": -16.971110806903866
+              },
+              {
+                "id": "EXTRA20",
+                "signed_endpoint_error_mm": -7.90045821190688e-05,
+                "absolute_endpoint_error_mm": 7.90045821190688e-05,
+                "predicted_delta_mm": -17.07701122721412,
+                "teacher_delta_mm": -17.076932222632
+              },
+              {
+                "id": "EXTRA21",
+                "signed_endpoint_error_mm": -0.00016628484043579306,
+                "absolute_endpoint_error_mm": 0.00016628484043579306,
+                "predicted_delta_mm": -17.080358136551926,
+                "teacher_delta_mm": -17.08019185171149
+              },
+              {
+                "id": "EXTRA22",
+                "signed_endpoint_error_mm": -6.570663635585561e-05,
+                "absolute_endpoint_error_mm": 6.570663635585561e-05,
+                "predicted_delta_mm": -17.080885182631302,
+                "teacher_delta_mm": -17.080819475994947
+              },
+              {
+                "id": "EXTRA23",
+                "signed_endpoint_error_mm": -0.00019653146620868256,
+                "absolute_endpoint_error_mm": 0.00019653146620868256,
+                "predicted_delta_mm": -17.080351919076044,
+                "teacher_delta_mm": -17.080155387609835
+              }
+            ],
+            "endpoint_MAE_mm": 0.00011402201533528,
+            "signed_endpoint_error_mean_mm": -0.00011402201533528
+          }
+        }
+      },
+      "F5": {
+        "source_SHA256": "47fc84916f717f95d3d4fea3be066835f2d6b65aff06f368ebd5fdc7a9cb4068",
+        "groups": {
+          "LIFT": {
+            "rows": [
+              {
+                "id": "EXTRA12",
+                "signed_endpoint_error_mm": 2.8674824018068286,
+                "absolute_endpoint_error_mm": 2.8674824018068286,
+                "predicted_delta_mm": -14.250700126390196,
+                "teacher_delta_mm": -17.118182528197025
+              },
+              {
+                "id": "EXTRA13",
+                "signed_endpoint_error_mm": 2.901222102996604,
+                "absolute_endpoint_error_mm": 2.901222102996604,
+                "predicted_delta_mm": -14.465183295035233,
+                "teacher_delta_mm": -17.366405398031837
+              },
+              {
+                "id": "EXTRA14",
+                "signed_endpoint_error_mm": 2.328625287630718,
+                "absolute_endpoint_error_mm": 2.328625287630718,
+                "predicted_delta_mm": -14.89821045096712,
+                "teacher_delta_mm": -17.22683573859784
+              },
+              {
+                "id": "EXTRA15",
+                "signed_endpoint_error_mm": 2.252554786663376,
+                "absolute_endpoint_error_mm": 2.252554786663376,
+                "predicted_delta_mm": -15.063205311553924,
+                "teacher_delta_mm": -17.3157600982173
+              },
+              {
+                "id": "EXTRA16",
+                "signed_endpoint_error_mm": 0.4698633665000038,
+                "absolute_endpoint_error_mm": 0.4698633665000038,
+                "predicted_delta_mm": -16.855522675870358,
+                "teacher_delta_mm": -17.32538604237036
+              },
+              {
+                "id": "EXTRA17",
+                "signed_endpoint_error_mm": 1.6663364391336088,
+                "absolute_endpoint_error_mm": 1.6663364391336088,
+                "predicted_delta_mm": -15.648719196225354,
+                "teacher_delta_mm": -17.315055635358963
+              }
+            ],
+            "endpoint_MAE_mm": 2.0810140641218564,
+            "signed_endpoint_error_mean_mm": 2.0810140641218564
+          },
+          "HOLD": {
+            "rows": [
+              {
+                "id": "EXTRA18",
+                "signed_endpoint_error_mm": 3.9920714950365745,
+                "absolute_endpoint_error_mm": 3.9920714950365745,
+                "predicted_delta_mm": -12.957543935514453,
+                "teacher_delta_mm": -16.949615430551027
+              },
+              {
+                "id": "EXTRA19",
+                "signed_endpoint_error_mm": 2.309848499013505,
+                "absolute_endpoint_error_mm": 2.309848499013505,
+                "predicted_delta_mm": -14.661262307890361,
+                "teacher_delta_mm": -16.971110806903866
+              },
+              {
+                "id": "EXTRA20",
+                "signed_endpoint_error_mm": 1.327936564779888,
+                "absolute_endpoint_error_mm": 1.327936564779888,
+                "predicted_delta_mm": -15.748995657852111,
+                "teacher_delta_mm": -17.076932222632
+              },
+              {
+                "id": "EXTRA21",
+                "signed_endpoint_error_mm": 1.4804207080488858,
+                "absolute_endpoint_error_mm": 1.4804207080488858,
+                "predicted_delta_mm": -15.599771143662604,
+                "teacher_delta_mm": -17.08019185171149
+              },
+              {
+                "id": "EXTRA22",
+                "signed_endpoint_error_mm": 1.2735293681640059,
+                "absolute_endpoint_error_mm": 1.2735293681640059,
+                "predicted_delta_mm": -15.80729010783094,
+                "teacher_delta_mm": -17.080819475994947
+              },
+              {
+                "id": "EXTRA23",
+                "signed_endpoint_error_mm": 1.1327608629256396,
+                "absolute_endpoint_error_mm": 1.1327608629256396,
+                "predicted_delta_mm": -15.947394524684196,
+                "teacher_delta_mm": -17.080155387609835
+              }
+            ],
+            "endpoint_MAE_mm": 1.9194279163280832,
+            "signed_endpoint_error_mean_mm": 1.9194279163280832
+          }
+        }
+      },
+      "R4": {
+        "source_SHA256": "f86a4a4796d8ee31944164d23d68c90409022be8ceade6401bf148912b1f3f26",
+        "groups": {
+          "LIFT": {
+            "rows": [
+              {
+                "id": "EXTRA12",
+                "signed_endpoint_error_mm": 0.18764723044834497,
+                "absolute_endpoint_error_mm": 0.18764723044834497,
+                "predicted_delta_mm": -16.93053529774868,
+                "teacher_delta_mm": -17.118182528197025
+              },
+              {
+                "id": "EXTRA13",
+                "signed_endpoint_error_mm": 0.6507141683765383,
+                "absolute_endpoint_error_mm": 0.6507141683765383,
+                "predicted_delta_mm": -16.7156912296553,
+                "teacher_delta_mm": -17.366405398031837
+              },
+              {
+                "id": "EXTRA14",
+                "signed_endpoint_error_mm": 0.0814030259449332,
+                "absolute_endpoint_error_mm": 0.0814030259449332,
+                "predicted_delta_mm": -17.145432712652905,
+                "teacher_delta_mm": -17.22683573859784
+              },
+              {
+                "id": "EXTRA15",
+                "signed_endpoint_error_mm": 0.49976382002318687,
+                "absolute_endpoint_error_mm": 0.49976382002318687,
+                "predicted_delta_mm": -16.815996278194113,
+                "teacher_delta_mm": -17.3157600982173
+              },
+              {
+                "id": "EXTRA16",
+                "signed_endpoint_error_mm": 0.0704622066727758,
+                "absolute_endpoint_error_mm": 0.0704622066727758,
+                "predicted_delta_mm": -17.254923835697586,
+                "teacher_delta_mm": -17.32538604237036
+              },
+              {
+                "id": "EXTRA17",
+                "signed_endpoint_error_mm": 0.30204103511921687,
+                "absolute_endpoint_error_mm": 0.30204103511921687,
+                "predicted_delta_mm": -17.013014600239746,
+                "teacher_delta_mm": -17.315055635358963
+              }
+            ],
+            "endpoint_MAE_mm": 0.2986719144308327,
+            "signed_endpoint_error_mean_mm": 0.2986719144308327
+          },
+          "HOLD": {
+            "rows": [
+              {
+                "id": "EXTRA18",
+                "signed_endpoint_error_mm": 0.022150407507378844,
+                "absolute_endpoint_error_mm": 0.022150407507378844,
+                "predicted_delta_mm": -16.92746502304365,
+                "teacher_delta_mm": -16.949615430551027
+              },
+              {
+                "id": "EXTRA19",
+                "signed_endpoint_error_mm": 0.011514867887068903,
+                "absolute_endpoint_error_mm": 0.011514867887068903,
+                "predicted_delta_mm": -16.959595939016797,
+                "teacher_delta_mm": -16.971110806903866
+              },
+              {
+                "id": "EXTRA20",
+                "signed_endpoint_error_mm": 0.03616178993226882,
+                "absolute_endpoint_error_mm": 0.03616178993226882,
+                "predicted_delta_mm": -17.04077043269973,
+                "teacher_delta_mm": -17.076932222632
+              },
+              {
+                "id": "EXTRA21",
+                "signed_endpoint_error_mm": 0.016769032593487054,
+                "absolute_endpoint_error_mm": 0.016769032593487054,
+                "predicted_delta_mm": -17.063422819118003,
+                "teacher_delta_mm": -17.08019185171149
+              },
+              {
+                "id": "EXTRA22",
+                "signed_endpoint_error_mm": 0.016623395227721716,
+                "absolute_endpoint_error_mm": 0.016623395227721716,
+                "predicted_delta_mm": -17.064196080767225,
+                "teacher_delta_mm": -17.080819475994947
+              },
+              {
+                "id": "EXTRA23",
+                "signed_endpoint_error_mm": 0.00921984445292523,
+                "absolute_endpoint_error_mm": 0.00921984445292523,
+                "predicted_delta_mm": -17.07093554315691,
+                "teacher_delta_mm": -17.080155387609835
+              }
+            ],
+            "endpoint_MAE_mm": 0.018739889600141762,
+            "signed_endpoint_error_mean_mm": 0.018739889600141762
+          }
+        }
+      }
+    }
+  },
+  "positive_error_means_wider_than_teacher_not_proof_of_actual_release": true,
+  "command_delta_relative_same_observation_anchor_not_new_robot_motion": true,
+  "posthoc_mechanism_not_preregistered_success": true,
+  "reference_legal_not_HOLD_task_success": true,
+  "new_model_calls": 0,
+  "optimizer_updates": 0,
+  "physics_ticks": 0,
+  "native_admitted": false,
+  "source_SHA256": "f477ede09170c633b9273c9f4f589511f6a706a892491c3cc16cd4c9c6dd7427"
+}

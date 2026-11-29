@@ -1,0 +1,306 @@
+{
+  "status": "F5_COMPLETE250_AND_CURRENT_MATCHED240_CLOSURE_POSITIVE_RETENTION_NEGATIVE",
+  "plan": "89e03b01fc761acbb27999cf3aa83a591a1c7909",
+  "source_receipt_SHA256": {
+    "F5_ALL_MATCHED_PANELS_TERMINAL_ACTUAL.json": "8b8154fae0f272ae654b75f4d891e2897979c99319ca1bda58862a022b5cb84e",
+    "F5_MATCHED_STEP0100_DECISION_ACTUAL.json": "398d6a58f9414f90991c8fe4b1a79cc8af29ee6eb4a32ee371e9510760be9b74",
+    "F5_CURRENT_CONTROL100_FIXED24_ACTUAL.json": "8b0cfe3f6fb6bb76136104460c4661dc756e244daad59e8f9c96a887e8bdb17f",
+    "F5_CURRENT_STEP0100_FIXED24_ACTUAL.json": "c9dc6cba73a7c1eccca3ea9c39534a8bbe56014f68a21494b85294c1b75df9d3",
+    "F5_CURRENT_CONTROL_EXTRA_STEP0100_ACTUAL.json": "677cb661a1f7c836811017ca38977b810cdeb2be1f7b601e189d15789096bafe",
+    "F5_CURRENT_F5_EXTRA_STEP0100_ACTUAL.json": "45db79381eb068dd042fe35bfbe23dfb2c13ca0d9a1e278d8b186ab79160c37c",
+    "F5_MATCHED_STEP0250_DECISION_ACTUAL.json": "72de7a02f81a37fafa4f0787e1faebd54a225d2e8b51046a072575ac58ae9460",
+    "F5_CURRENT_CONTROL250_FIXED24_ACTUAL.json": "c1fdad82674b65eb5df8486e79760b71f9c12267aabea95dc8487edb8b83639d",
+    "F5_CURRENT_STEP0250_FIXED24_ACTUAL.json": "72da94c5864268c6eff86fdf7b37e9c7b8291efa2217064baef97db7baa4d442",
+    "F5_CURRENT_R4_FIXED_STEP0250_ACTUAL.json": "7bc7a682d68184231c6423492e924de2a90cc6ef8b45f7c7c68327eddf21f7c8",
+    "F5_CURRENT_CONTROL_EXTRA_STEP0250_ACTUAL.json": "1b865a06bc7f4804d8966e455a447fab8ecda71341ff9ad6c05e036d7341c57d",
+    "F5_CURRENT_F5_EXTRA_STEP0250_ACTUAL.json": "47fc84916f717f95d3d4fea3be066835f2d6b65aff06f368ebd5fdc7a9cb4068",
+    "F5_CURRENT_R4_EXTRA_STEP0250_ACTUAL.json": "f86a4a4796d8ee31944164d23d68c90409022be8ceade6401bf148912b1f3f26",
+    "F5_POSTTRAIN_GRADIENT_ACTUAL.json": "e9fdd2c2e4385bba730e6c7d5f653bd2fa694c17617c7f227ff51646eba61729",
+    "F5_POSTTRAIN_GRADIENT_TERMINAL_ACTUAL.json": "bbd12632a5b59a057359a9bed540528f63d50b3bb35590a529c0d1867244f222",
+    "F5_JAW_INTENT_RETENTION_CPU_ACTUAL.json": "2d5b93ad1c37a59c9d039365499c3dd4de19a61fe388f17af551d6e8ef680b71",
+    "F5_GRADIENT_BALANCE_CPU_ACTUAL.json": "a8a804511772189df1f3a01b9e62b9ffc3e6fe6fafe2aceec23426d375231850",
+    "F5_CHANNEL_COUNTERFACTUAL_CPU_ACTUAL.json": "07d7e9ad38fa7b1982daa3fbdc73745e9b6a98e822eebc6710a9dfa148947a1e",
+    "F5_SHARED_GPU_RELEASE_ACTUAL.json": "3bbf6b73a4dc442c32ce0cd8ba9352e9182b895af1abd144ab3acdfca63acd26"
+  },
+  "results": [
+    {
+      "panel": "FIXED",
+      "step": 100,
+      "CONTROL": {
+        "joint_legal": 14,
+        "nonjaw_legal": 21,
+        "CLOSE_MAE_mm": 12.751878575474354,
+        "by_group": {
+          "APPROACH_DESCEND": {
+            "n": 6,
+            "joint_legal": 4
+          },
+          "CLOSE": {
+            "n": 6,
+            "joint_legal": 1
+          },
+          "LIFT": {
+            "n": 6,
+            "joint_legal": 3
+          },
+          "HOLD": {
+            "n": 6,
+            "joint_legal": 6
+          }
+        }
+      },
+      "F5": {
+        "joint_legal": 0,
+        "nonjaw_legal": 3,
+        "CLOSE_MAE_mm": 17.825838429957873,
+        "by_group": {
+          "APPROACH_DESCEND": {
+            "n": 6,
+            "joint_legal": 0
+          },
+          "CLOSE": {
+            "n": 6,
+            "joint_legal": 0
+          },
+          "LIFT": {
+            "n": 6,
+            "joint_legal": 0
+          },
+          "HOLD": {
+            "n": 6,
+            "joint_legal": 0
+          }
+        }
+      },
+      "CLOSE_reduction_fraction": -0.3978990095029802
+    },
+    {
+      "panel": "EXTRA",
+      "step": 100,
+      "CONTROL": {
+        "joint_legal": 13,
+        "nonjaw_legal": 24,
+        "CLOSE_MAE_mm": 5.9542362508604345,
+        "by_group": {
+          "APPROACH_DESCEND": {
+            "n": 6,
+            "joint_legal": 6
+          },
+          "CLOSE": {
+            "n": 6,
+            "joint_legal": 2
+          },
+          "LIFT": {
+            "n": 6,
+            "joint_legal": 0
+          },
+          "HOLD": {
+            "n": 6,
+            "joint_legal": 5
+          }
+        }
+      },
+      "F5": {
+        "joint_legal": 3,
+        "nonjaw_legal": 4,
+        "CLOSE_MAE_mm": 10.062308994958244,
+        "by_group": {
+          "APPROACH_DESCEND": {
+            "n": 6,
+            "joint_legal": 2
+          },
+          "CLOSE": {
+            "n": 6,
+            "joint_legal": 1
+          },
+          "LIFT": {
+            "n": 6,
+            "joint_legal": 0
+          },
+          "HOLD": {
+            "n": 6,
+            "joint_legal": 0
+          }
+        }
+      },
+      "CLOSE_reduction_fraction": -0.6899411731444414
+    },
+    {
+      "panel": "FIXED",
+      "step": 250,
+      "CONTROL": {
+        "joint_legal": 17,
+        "nonjaw_legal": 24,
+        "CLOSE_MAE_mm": 5.975180009288112,
+        "by_group": {
+          "APPROACH_DESCEND": {
+            "n": 6,
+            "joint_legal": 6
+          },
+          "CLOSE": {
+            "n": 6,
+            "joint_legal": 0
+          },
+          "LIFT": {
+            "n": 6,
+            "joint_legal": 5
+          },
+          "HOLD": {
+            "n": 6,
+            "joint_legal": 6
+          }
+        }
+      },
+      "F5": {
+        "joint_legal": 2,
+        "nonjaw_legal": 6,
+        "CLOSE_MAE_mm": 0.8148408849446332,
+        "by_group": {
+          "APPROACH_DESCEND": {
+            "n": 6,
+            "joint_legal": 0
+          },
+          "CLOSE": {
+            "n": 6,
+            "joint_legal": 0
+          },
+          "LIFT": {
+            "n": 6,
+            "joint_legal": 2
+          },
+          "HOLD": {
+            "n": 6,
+            "joint_legal": 0
+          }
+        }
+      },
+      "R4": {
+        "joint_legal": 20,
+        "nonjaw_legal": 24,
+        "CLOSE_MAE_mm": 1.7553194221548754,
+        "by_group": {
+          "APPROACH_DESCEND": {
+            "n": 6,
+            "joint_legal": 6
+          },
+          "CLOSE": {
+            "n": 6,
+            "joint_legal": 3
+          },
+          "LIFT": {
+            "n": 6,
+            "joint_legal": 5
+          },
+          "HOLD": {
+            "n": 6,
+            "joint_legal": 6
+          }
+        }
+      },
+      "CLOSE_reduction_fraction": 0.8636290649523521
+    },
+    {
+      "panel": "EXTRA",
+      "step": 250,
+      "CONTROL": {
+        "joint_legal": 12,
+        "nonjaw_legal": 24,
+        "CLOSE_MAE_mm": 2.6822106866746465,
+        "by_group": {
+          "APPROACH_DESCEND": {
+            "n": 6,
+            "joint_legal": 6
+          },
+          "CLOSE": {
+            "n": 6,
+            "joint_legal": 0
+          },
+          "LIFT": {
+            "n": 6,
+            "joint_legal": 0
+          },
+          "HOLD": {
+            "n": 6,
+            "joint_legal": 6
+          }
+        }
+      },
+      "F5": {
+        "joint_legal": 3,
+        "nonjaw_legal": 8,
+        "CLOSE_MAE_mm": 0.9834053073989332,
+        "by_group": {
+          "APPROACH_DESCEND": {
+            "n": 6,
+            "joint_legal": 0
+          },
+          "CLOSE": {
+            "n": 6,
+            "joint_legal": 0
+          },
+          "LIFT": {
+            "n": 6,
+            "joint_legal": 0
+          },
+          "HOLD": {
+            "n": 6,
+            "joint_legal": 3
+          }
+        }
+      },
+      "R4": {
+        "joint_legal": 17,
+        "nonjaw_legal": 24,
+        "CLOSE_MAE_mm": 1.0746791914794906,
+        "by_group": {
+          "APPROACH_DESCEND": {
+            "n": 6,
+            "joint_legal": 6
+          },
+          "CLOSE": {
+            "n": 6,
+            "joint_legal": 5
+          },
+          "LIFT": {
+            "n": 6,
+            "joint_legal": 0
+          },
+          "HOLD": {
+            "n": 6,
+            "joint_legal": 6
+          }
+        }
+      },
+      "CLOSE_reduction_fraction": 0.6333601561262362
+    }
+  ],
+  "actual_offline_attempts_cumulative": 458,
+  "actual_offline_completed_cumulative": 457,
+  "earlier_incomplete_attempt_retained": true,
+  "Core_matched_calls": 240,
+  "readonly_Hopper_forward_backward_calls": 30,
+  "actual_formal_new_cumulative": 1000,
+  "independent_formal_courses_of250": 4,
+  "F5_formal_updates": 250,
+  "F5_remaining250_conditional_control_not_automatic_extension": true,
+  "engineering_new_cumulative": 30,
+  "historical_engineering_separate": 26,
+  "engineering_aggregate_cap": null,
+  "F5_250_aux_FM_ratios": [
+    42.29532535147801,
+    24.12710820961627
+  ],
+  "F5_250_cosines": [
+    -0.2124427688448544,
+    -0.22193865571986637
+  ],
+  "matched_one_training_seed_TRAIN_mechanism_not_independent_test": true,
+  "usable_mobile_grasp_policy_achieved": false,
+  "native_admitted": false,
+  "no_automatic_training_extension": true,
+  "new_native_or_TRAIN_or_recovery": 0,
+  "new_calls_from_closeout": 0,
+  "updates_from_closeout": 0,
+  "physics_ticks_from_closeout": 0,
+  "source_SHA256": "358163e8bbdb97cec503966640e0effd12824667ce9d484c7015c7fec3c368fd"
+}
