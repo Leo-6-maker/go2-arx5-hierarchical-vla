@@ -1,5 +1,9 @@
 # V9.2 SLA-base first — actual execution
 
+## F5 real GPU initialization and10-step sampler parity pass
+
+PBS740908 is actuallyR onHopper-18 and initialized the pinned official base. Ordinary and differentiable ten-step generation on the same4realobservations/noise match with0normalized/TCP/jaw differences and2.78e-17degreeSO3 difference;2sampler calls/8trajectory visits. Actual device-memory live14.04GB/initial peak27.68GB, reserved pool135.10GB: pool reservation is not live model usage. No new engineering apply or selectedlambda/cold qualification is claimed by this milestone. Four sealed TRAIN gradient batches run next. Formal250 remains gated on actual qualification; independent masked data/extra24 evaluation/transfer source preparation continues without new native starts. See F5_GPU_STARTED_ACTUAL.json and F5_SAMPLER_PARITY_ACTUAL.json.
+
 ## F5 accepted by PBS; engineering count ceilings removed — 2026-11-30 00:59 SGT
 
 Actual qualification **740908.hopper-m-02** was acceptedQ and subsequently observedR onHopper-18. This is oneH200/12CPU/225GB/1h, finite10engineering updates maximum/0formal; no aggregate engineering count ceiling. Project-report login expired before capsule creation, was refreshed under existing user authorization, then all admission checks were repeated before one actual submission. No GPU sampler/gradient/optimizer success is claimed before its actual receipts. Existing F4/code/negative states are preserved. Core extra24realactor/scoring packets are now sealed from6episodes with original support40x18,20x6;0model/physics/updates. Formal250 source/preflight is prepared separately, never hotpatched into the running qualification and never dispatched before real qualification terminal.
