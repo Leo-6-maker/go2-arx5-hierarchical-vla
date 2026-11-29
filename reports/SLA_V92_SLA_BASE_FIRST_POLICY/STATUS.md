@@ -1,5 +1,9 @@
 # V9.2 SLA-base first — actual execution
 
+## Current shared-profile Control100 first24 complete; F5pending
+
+The running matched panel actually completed its first24Control100 generations, allactualSTART/COMPLETE, same locked actors/noise and original rawG40 gates. Jointlegal14/24, CLOSE endpointMAE12.7518786mm; same-step relative25percent gate is9.5639089mm by the preregistered formula, originalControl250absolute4.467296mm promotion benchmark unchanged. This is the100-stepControl, not the250-step17/24result and not F5 improvement. Offline snapshot212attempts/211complete; no newoptimizer orphysics. F5fixed100 is next/actuallystarted loading under the same owner.
+
 ## SharedGPU current-profile matched240 panel actually accepted
 
 R4originalprovider/loader restored and completed one knownDIAG06 generation under own24GiBcgroup/.60pool. ActualRSSpeak10.886GB/GPUpeak9.733GB, oldR4normalized/physical output bitwiseequal (TCP/jaw/SO3difference0). This is memory/one-point restore evidence, not newtasksuccess. Total4knownresource/cold probes complete, offline188attempts/187confirmed, optimizer/physics0.
