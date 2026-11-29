@@ -1,0 +1,50 @@
+{
+  "status": "PRECISION_DIAGNOSTIC8_PREREGISTERED_NOT_EXECUTED",
+  "plan": "3af4c69f74f1e907bc520fc32655918d72cfdd48",
+  "actor_manifest_SHA256": "6ae0d7f544fc01a966a7e271df6797d4d64278e63c3e097dcf0f1440c61a8d95",
+  "rows": [
+    {
+      "id": "DIAG08",
+      "file": "ACTOR08.npz",
+      "sha256": "8f4026290e59cfaf624daf86fa2758da8f0e9e8f0ebb43c2fcd8ae439bc84da7",
+      "prompt": "Grasp the blue cube, lift it, and hold it for one second while moving in the task direction.",
+      "noise_id": 1911576728,
+      "previous_reference": {
+        "width_m": 0.041999999999999996,
+        "source_native_s": 40.356000000003355,
+        "query_native_s": 40.40600000000342
+      }
+    },
+    {
+      "id": "DIAG11",
+      "file": "ACTOR11.npz",
+      "sha256": "d452734371fa386e69bb32f0b1f6939a0a75540cd350f23ba4abd910dd660e1e",
+      "prompt": "Grasp the blue cube, lift it, and hold it for one second while moving in the task direction.",
+      "noise_id": 1781807730,
+      "previous_reference": {
+        "width_m": 0.02387187734375,
+        "source_native_s": 40.85600000000397,
+        "query_native_s": 40.90600000000403
+      }
+    }
+  ],
+  "processes": [
+    "DEFAULT_A",
+    "DEFAULT_B",
+    "HIGHEST_A",
+    "HIGHEST_B"
+  ],
+  "maximum_new_model_calls": 8,
+  "fixed_offline_upper_before": 104,
+  "fixed_offline_cap": 1800,
+  "inference_SHA256": "470da454684b5564214300f8ed12bdc786d1598cf611f29948079b77b2f134c6",
+  "weights_step": 250,
+  "only_factor": "JAX_DEFAULT_MATMUL_PRECISION",
+  "baseline_precision": null,
+  "baseline_cache_dir": null,
+  "no_shared_cache_change": true,
+  "old_cold_max_abs_gate": 1e-06,
+  "no_optimizer_or_native": true,
+  "source_SHA256": "9b07f2ccee8c15f226d381709fb7ea9b25e5f58bbb948507dbf9ba1153cff745",
+  "provider_source_SHA256": "262fe4b487375fe630cf522a5b56e17c93434a4ef38abbf7cb1a8ac188497b8e"
+}
