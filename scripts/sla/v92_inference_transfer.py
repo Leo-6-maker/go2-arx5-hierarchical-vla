@@ -29,12 +29,19 @@ assert m['binding_sha256']==a['binding_sha256']and m['raw_parameters']and not an
 assert len(m['members'])==61 and set(x['root_role']for x in m['members'])=={'parameters','frozen'}
 files={x['file']:x['sha256']for x in m['members']}
 files.update({'INFERENCE.json':h(raw),'inference_tree.pkl':m['tree_sha256']})
+reuse={};base_identity=None
+if step>0:
+ base=(capsule/'STEP0000/INFERENCE.json').read_bytes();base_identity=h(base);base_rows={x['file']:x for x in json.loads(base)['members']}
+ for x in m['members']:
+  if x['root_role']=='frozen':
+   prior=base_rows[x['file']];assert x['sha256']==prior['sha256']and x['shape']==prior['shape']and x['dtype']==prior['dtype']
+   reuse[x['file']]=x['sha256']
 for name in files:
  q=pathlib.PurePosixPath(name);assert len(q.parts)==1 and not q.is_absolute()and q.name!='..'
  assert(s/name).is_file()
 metadata={'SOURCE_BINDING.json':binding,'SOURCE_COMPLETE.json':complete,
  'PRODUCER.json':(json.dumps(dict(job=job,owner='e1192548',state=p['job_state'],step=step,full_state_not_transferred=True,source_complete_sha256=h(complete)))+'\n').encode()}
-print(json.dumps(dict(source=str(s),step=step,job=job,files=files,bytes=sum(x['bytes']for x in m['members']),
+print(json.dumps(dict(source=str(s),step=step,job=job,files=files,reuse_files=reuse,initial_inference_sha256=base_identity,bytes=sum(x['bytes']for x in m['members']),
  inference_sha256=h(raw),metadata={k:base64.b64encode(v).decode()for k,v in metadata.items()})))
 '''
 
@@ -50,7 +57,17 @@ def exact(n):
 n=struct.unpack('>Q',exact(8))[0];assert n<4*1024**2;header=json.loads(exact(n))
 dest=pathlib.Path(sys.argv[1]);assert not dest.exists()
 assert shutil.disk_usage(dest.parent).free>2*header['bytes']+1024**3
-dest.mkdir(mode=0o700);expected=header['files'];seen={};total=0
+dest.mkdir(mode=0o700);expected=header['files'];seen={};total=0;reused=0
+if header.get('reuse_files'):
+ base=dest.parent/'F3_PROVIDER_STEP0000_STAGING';proof=json.loads((base/'TRANSFER_ACTUAL.json').read_bytes())
+ assert proof['inference_sha256']==header['initial_inference_sha256']and proof['files']==63
+ assert hashlib.sha256((base/'INFERENCE.json').read_bytes()).hexdigest()==header['initial_inference_sha256']
+ for name,digest in header['reuse_files'].items():
+  assert name in expected and expected[name]==digest
+  source=base/name
+  with source.open('rb')as f:assert hashlib.file_digest(f,'sha256').hexdigest()==digest
+  os.link(source,dest/name);assert source.stat().st_ino==(dest/name).stat().st_ino
+  seen[name]=digest;reused+=source.stat().st_size
 for name,encoded in header['metadata'].items():
  q=pathlib.PurePosixPath(name);assert len(q.parts)==1 and q.name not in('.','..')
  (dest/name).open('xb').write(base64.b64decode(encoded))
@@ -69,7 +86,7 @@ with tarfile.open(fileobj=stream,mode='r|')as archive:
   seen[member.name]=digest.hexdigest();assert seen[member.name]==expected[member.name]
 assert seen==expected
 actual=dict(status='RAW_INFERENCE_SUBSET_ALL_MEMBERS_SHA_VERIFIED_NOT_FULL_TRAINING_STATE',
- step=header['step'],job=header['job'],files=len(seen),bytes=total,seconds=time.monotonic()-start,
+ step=header['step'],job=header['job'],files=len(seen),bytes=total,reused_frozen_bytes_SHA_verified=reused,seconds=time.monotonic()-start,
  inference_sha256=header['inference_sha256'],optimizer_transferred=False,EMA_transferred=False,
  new_neural_calls=0,new_optimizer_updates=0,physics_ticks=0,actual_reader_qualification='PENDING_REAL_PROVIDER_LOAD')
 (dest/'TRANSFER_ACTUAL.json').open('x').write(json.dumps(actual,indent=2)+'\n');print(json.dumps(actual),flush=True)
@@ -84,7 +101,7 @@ def transfer(step,state):
         step=step,job=metadata['job'],inference_sha256=metadata['inference_sha256'],members=len(metadata['files']),bytes=metadata['bytes'])
     state.open('x',encoding='utf-8').write(json.dumps(intent,indent=2)+'\n')
     producer=subprocess.Popen(['ssh','-o','BatchMode=yes','-o','ConnectTimeout=8','nus-hopper',
-        shlex.join(['tar','-C',metadata['source'],'-cf','-',*metadata['files']])],stdout=subprocess.PIPE,stderr=subprocess.PIPE)
+        shlex.join(['tar','-C',metadata['source'],'-cf','-',*[n for n in metadata['files']if n not in metadata.get('reuse_files',{})]])],stdout=subprocess.PIPE,stderr=subprocess.PIPE)
     inner=shlex.join(['ssh','-o','BatchMode=yes','-o','ConnectTimeout=8','corelab-4080s',shlex.join(['python3','-c',RECEIVER,dest])])
     consumer=subprocess.Popen(['ssh','-o','BatchMode=yes','-o','ConnectTimeout=8','corelab-amd-server',inner],stdin=subprocess.PIPE,stdout=subprocess.PIPE,stderr=subprocess.PIPE)
     intent.update(producer_pid=producer.pid,consumer_pid=consumer.pid)
