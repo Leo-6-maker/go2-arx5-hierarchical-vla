@@ -1,12 +1,16 @@
 # V9.2 SLA-base first — actual execution
 
-## Balanced250 scientific successor ready; explicit remaining250 role pending — 2026-11-30
+## 当前状态：梯度平衡后继已准备，待剩余250步用途确认 · 2026-11-30
 
-Freshofficialbase/AdamEMA,onefactorauxgradientratio.25,formal250andcandidate-only96offlinecalls are implemented and CPU-prepared; no newPBSorupdates. ActualHopperprepare verifies qualification6/cold,controlseal,all13oldPBSlifecycles,originalcaps/deadline and source identity. Missingallocationnegativeentry rejects beforeprojectgrant/qsub/capsule; crossFSlogicaljobdiscoverytestedonce,fictionalmarkerremoved. Core originalprovider877f7ee/currentresource and correctednonjawscorer930e3f identitiesmatch;16gateadapterCPUcomparisons useoldF5privatefixtures,notnewresults.
+原F5正式250和240次匹配评价已完成：CLOSE误差改善86.36%/63.34%，但非jaw、接近/抬升及HOLD能力保持门失败，未开放原生、未自动续训。独立30次梯度计算确认后期辅助/FM失衡；新的全局0.25比例方案已通过6次H200工程更新和完整冷恢复，尚无新课程的科学结果。
 
-Actualexistinguser-scratch accountview1TiB/free281794314240B(~262.44GiB),newoutputparentwrite/fsync/read/hashpass. Sourcecode/data stayhpctmp; declaredoutputrealNFSscratch,oneoriginalowneralias,no new scheduler. Original60GiB+checkpoint/inflightgatepasses. Deep-path/--output/-PglobalPBviewnotusedasuserquota. Projectmembershipbalanceprobe refreshedexistingauthorizedsession,854329.351units vs100required,read-only/noreservation.
+从官方SLA-base fresh参数/新AdamEMA开始的单变量250步及最多96次离线前向，代码、固定合同、原对照复用、存储写读、Core评价入口和16项判定验证均已准备。账户scratch实测可用约262.44GiB，保留原60GiB门和在途预留。沿用现役owner/PBS/Journal，未创建生产胶囊或新调度器。
 
-Frozen-copycoalescing3technicalstops allbeforeJournal/replacement:0arrays/weights/Adamchanged,0actualfreed. FullSHAproofandfailurespreserved; cleanupnottrainingprerequisiteonceexistingstorageavailable,systempermissions/sessionprocessesuntouched. Formalnew1000,engineering36/history26,offline458/457unchanged;0newphysics. RemainingF5_250isfallbackControl-onlyunderfixedplan andneeds explicituse-reallocation for this newsciencearm. See [actual readiness and exact outstanding decision](F5_BALANCE_FORMAL_READINESS_20261130.md). No usableautonomouspolicyorA_GATEclaim.
+固定F5计划将剩余250仅留作无法复用Control时的补训。该对照已严格复用，现已向用户提出一次科研用途重分配确认；这不是工程次数或GPU共享申请。分配前不提交新PBS，不伪造授权回执。见[完整合同](F5_BALANCE_FORMAL_CANDIDATE.md)和[真实准备回执](F5_BALANCE_FORMAL_READINESS_20261130.md)。
+
+等待期间新增[已有六批梯度的参数组分解](F5_GRADIENT_GROUP_DECOMPOSITION_20261130.md)：F5_250 bank382/527的IO分别占全局负点积约99.69%/52.73%，后者Expert也占约47.24%；不支持将冲突统一归于LoRA。全局0.25限制不是逐组限制，更不直接保证Adam更新或策略行为保持。仅CPU标量分析，0新增模型调用/更新/物理。
+
+当前累计正式新1000（四条独立250）、工程新36/历史26、离线458尝试/457确认；本准备阶段新增原生/积分/TRAIN/Recovery均0。冻结副本合并三次均在数组替换前停止，实际删除/替换/释放0；现有scratch空间已足够，不使清理继续阻塞训练。首版可用自主移动抓取、A_FAST与A_GATE仍未完成。以下段落均保留各自历史时点，不叠加计数。
 
 ## Actual balanced-gradient engineering6/cold complete;1419-row control-state audit — 2026-11-30
 
