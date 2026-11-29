@@ -1,0 +1,411 @@
+{
+  "schema": "SLA_V91_TASK_MASTERY_FIRST_V1",
+  "status": "REVISED_CURRENT_PLAN_NEW_DISPATCH_GATED",
+  "supersedes": {
+    "pr": 530,
+    "sha": "9df4a3a999890a02ae43fec7292b7f143c1500ef",
+    "policy": "Historical V9 remains immutable at pinned SHA; this revision controls all new dispatch. Existing bound jobs are reconciled, not silently cancelled or relabelled."
+  },
+  "actual_execution": {
+    "pr": 531,
+    "branch": "experiment/sla-v9-base-multisource",
+    "snapshot_sha": "7b121d13ccf6617bd16056743d87b34598de68c0",
+    "status_url": "https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/blob/7b121d13ccf6617bd16056743d87b34598de68c0/reports/SLA_V9_BASE_MULTISOURCE/STATUS.md",
+    "last_published": {
+      "official_base_revision": "5bbdf3012ab643554aa2eb83ddeae9ace3dce476",
+      "teacher_revision": "4a0917605798f1e8a645153ab8cdfb12aa453354",
+      "target_rows_read": 8245,
+      "numeric_sealing": "FAILED_ASSERTION_RECOVERY_PENDING",
+      "gpu_calls": 0,
+      "engineering_updates": 0,
+      "formal_updates": 0,
+      "native_attempts": 0,
+      "qualification_pbs": "NOT_SUBMITTED",
+      "fe5k_source42": "COMPLETE_NO_SOURCE_WARNING_NOT_NATIVE_ADMITTED"
+    },
+    "live_reconcile_required": true
+  },
+  "scope": {
+    "simulation_only": true,
+    "baseline": "R4-200 and original WBC/L1 immutable",
+    "fresh_SFT": [
+      "official SLA_base",
+      "official pi0.5 base if accessible and exact revision verified"
+    ],
+    "no_failed_weight_continuation": true,
+    "parallel_cpu_trackB": true,
+    "trackB_new_formal_requires": "A_GATE_PASS + fresh budget/scope reconciliation",
+    "old_v8_diagnostics": "independent only if lawful; not new optimization"
+  },
+  "authority": {
+    "old_actual": {
+      "formal": 10100,
+      "engineering": 26,
+      "student": 46,
+      "recovery": 17
+    },
+    "previous_v9_grant": {
+      "formal_base": 6000,
+      "conditional": 2000,
+      "formal_max": 8000,
+      "engineering": 64,
+      "hopper_gpu_h": 80,
+      "offline_calls": 1800,
+      "native_student_R4": 128,
+      "teacher_eval": 20,
+      "new_training_recovery": 0
+    },
+    "reallocation": "Proposed task allocations within existing V9 ceilings; preserve previously confirmed authority, reconcile new scope against actual user authorization. Do not assume the old conditional M0 extension is automatically transferable. No additional entitlement from publishing.",
+    "project_gpu_h_cap": 320,
+    "deadline_sgt": "2026-12-05T12:41:52+08:00",
+    "hopper_reserve_fraction": 0.2,
+    "hopper_single_owner": true,
+    "vanda": "PAUSED",
+    "new_scope_requires_separate_admission": [
+      "controller/Oracle physical diagnostic runs beyond existing role quota",
+      "new teacher TRAIN collection",
+      "RL environment transitions/optimizer/GPUh/VLA generation caps",
+      "extra native/TEST attempts",
+      "conditional formal reallocation outside original grant"
+    ],
+    "no_shadow_optimizer_without_allocation": true
+  },
+  "tracks": {
+    "A": {
+      "name": "Task Mastery",
+      "primary": "single-object GRASP + LIFT >=20mm + HOLD >=1s; no teacher takeover",
+      "diagnostic_modes": [
+        "FIXED_ARM_ONLY_DIAGNOSTIC",
+        "FLOAT_STAND",
+        "M_FREE_WITHIN_REACH"
+      ],
+      "mobility_challenge": "M_FREE starting offset requiring >=80mm base task-direction displacement plus same grasp/lift/hold; separate roster, do not mix denominator",
+      "paired_conditions_per_mode": 6,
+      "teacher_diagnostic": 18,
+      "r4_diagnostic": 18,
+      "controller_tracking_proposed": {
+        "modes": 3,
+        "profiles": 4,
+        "reps": 2,
+        "max_short_runs": 24,
+        "authorized": false
+      },
+      "oracle_followup_proposed": {
+        "max_runs": 16,
+        "authorized": false
+      },
+      "single_task_sft": {
+        "data_preferred_independent_episodes": 50,
+        "minimum_if_pre_registered": 20,
+        "reuse_existing_qualified_only": true,
+        "arms": [
+          {
+            "id": "A_SLA",
+            "parent": "official SLA_base",
+            "max_steps": 1000
+          },
+          {
+            "id": "A_PI05",
+            "parent": "official pi0.5 base",
+            "max_steps": 1000
+          }
+        ],
+        "same_target_data": true,
+        "FM_only": true,
+        "seed": 529910,
+        "checkpoints": [
+          0,
+          100,
+          250,
+          500,
+          1000
+        ],
+        "dev_per_arm": 6,
+        "engineering_from_existing_cap": true
+      },
+      "rl": {
+        "controller": {
+          "proposed": true,
+          "actor": "bounded task-space reference correction; no task reward",
+          "algorithm": "SAC or equivalent preregistered",
+          "max_env_decisions": 20000,
+          "max_actual_physics_ticks": 1000000,
+          "max_episodes": 200,
+          "max_optimizer_steps": 20000,
+          "max_vla_calls": 0
+        },
+        "task": {
+          "proposed": true,
+          "actor": "bounded residual around frozen qualified SFT or R4",
+          "algorithm": "demo-seeded SAC",
+          "max_env_decisions": 10000,
+          "max_actual_physics_ticks": 500000,
+          "max_episodes": 100,
+          "max_optimizer_steps": 10000,
+          "max_vla_calls": 2000,
+          "matched_arms": [
+            "FROZEN_BASE",
+            "RESIDUAL_BC",
+            "RESIDUAL_RL"
+          ],
+          "dev_per_arm": 6
+        },
+        "combined_proposed_Core_GPU_h": 20,
+        "existing_grant_for_rl": false,
+        "step_counts": "Separate RL transitions/actor+critic optimizer invocations, native training rollouts, model calls, physics, hours. Never hide as SFT or fixed offline evaluation. Each cap hard; no unregistered expansion."
+      },
+      "final_test": {
+        "layouts": 3,
+        "noises_per_layout": 4,
+        "candidate": 12,
+        "matched_baseline": 12,
+        "minimum_success": 10,
+        "min_success_per_layout": 3,
+        "zero_contact_STOP": true,
+        "require_real_m_free_mobility": true,
+        "independent_from_training_dev": true
+      },
+      "gate": "physical controller capability documented with causal logs and geometry-derived tolerances; qualified Teacher + independent autonomous M_FREE single task gate including mobility; no new contact STOP; no hidden teacher/GT. If not pass, keep B formal blocked."
+    },
+    "B": {
+      "name": "Multisource Generalization",
+      "reference_plan_sha": "9df4a3a999890a02ae43fec7292b7f143c1500ef",
+      "prepare_cpu_now": true,
+      "formal_after_A_gate": true,
+      "base_arms": [
+        {
+          "id": "M0",
+          "steps": 2000,
+          "align": true
+        },
+        {
+          "id": "C0",
+          "steps": 2000,
+          "align": false
+        }
+      ],
+      "conditional_arm": {
+        "id": "M1",
+        "steps": 2000,
+        "align": true,
+        "requires_conditional_reallocation": true
+      },
+      "no_M0_4k_by_default": true,
+      "retain_original_batch": {
+        "target": 64,
+        "robodojo": 32,
+        "ville": 16,
+        "libero": 16
+      },
+      "native_dev_max": 32,
+      "original_full_test": {
+        "layouts": 10,
+        "noises_per_layout": 4,
+        "paired_attempts": 80,
+        "status": "DEFERRED_UNTIL_SEPARATE_REMAINING_NATIVE_SCOPE_APPROVED"
+      },
+      "transfer_claim": "Only same scoring, independent layouts and fixed source/target comparisons; if controller version changed, requalify labels/replay and match baseline on new controller; do not mix old and new data implicitly."
+    }
+  },
+  "proposed_reallocation": {
+    "formal": {
+      "A_SLA": 1000,
+      "A_PI05": 1000,
+      "M0": 2000,
+      "C0": 2000,
+      "conditional_M1": 2000,
+      "base_sum": 6000,
+      "conditional_total": 8000
+    },
+    "engineering": {
+      "A_and_control_interface": 32,
+      "B": 32,
+      "total": 64
+    },
+    "hopper_working_h": {
+      "A": 20,
+      "B": 44,
+      "reserve": 16,
+      "total": 80
+    },
+    "native": {
+      "A_R4_modes": 18,
+      "A_SFT_dev": 12,
+      "A_RL_dev": 18,
+      "A_final_paired": 24,
+      "A_sum": 72,
+      "B_dev": 32,
+      "unallocated": 16,
+      "technical_retry_reserve": 8,
+      "total": 128
+    },
+    "teacher_eval": {
+      "A_modes": 18,
+      "reserve": 2,
+      "total": 20
+    },
+    "offline_total_unchanged": 1800,
+    "strict_no_double_count": true
+  },
+  "safety": {
+    "original_physics_dt": 0.002,
+    "original_command_dt": 0.05,
+    "original_horizon": 40,
+    "original_prefix": 10,
+    "hard_gripper_m_s": 0.04,
+    "hard_stop_post_integrations": 0,
+    "original_WBC_and_L1_baseline_frozen": true,
+    "alternative_controller_is_separately_versioned_diagnostic": true,
+    "no_gt_actor": true,
+    "privileged_critic_reward_only": true,
+    "post_gate_action_mutation_forbidden": true,
+    "one_sim_world_until_multiworld_qualification": true
+  },
+  "tasks": [
+    {
+      "id": "R0_RECONCILE",
+      "deps": [],
+      "site": "coordinator",
+      "exit": "actual #531 heads, old receipts, queue/owners, authorization, plan transition receipt"
+    },
+    {
+      "id": "A0_LOG",
+      "deps": [
+        "R0_RECONCILE"
+      ],
+      "site": "Corelab",
+      "exit": "real runtime hashes, passive direct selected-reference/controller policy IDs and joint/base/PD/actual timestamps; baseline invariance and honest missing evidence"
+    },
+    {
+      "id": "A1_TRACK",
+      "deps": [
+        "A0_LOG"
+      ],
+      "site": "Corelab",
+      "kind": "bounded diagnostic",
+      "exit": "geometry-derived tracking thresholds preregistered; matched fixed/float/free short physical tracking results with actual budget/qualifications"
+    },
+    {
+      "id": "A2_MODE",
+      "deps": [
+        "A0_LOG"
+      ],
+      "site": "Corelab",
+      "kind": "native",
+      "exit": "18 Teacher + 18 R4 maximum matched cases, score task only and separate mobility, conditional missing/blocked recorded"
+    },
+    {
+      "id": "A3_DATA",
+      "deps": [
+        "R0_RECONCILE"
+      ],
+      "site": "Corelab",
+      "kind": "data/CPU",
+      "exit": "single-task 50 or preregistered 20 distinct qualified TRAIN episodes, no eval leak, actual teacher label/codec replay, independently locked DEV/TEST"
+    },
+    {
+      "id": "A4_SFT_QUAL",
+      "deps": [
+        "A3_DATA",
+        "A0_LOG"
+      ],
+      "site": "Hopper",
+      "kind": "engineering",
+      "exit": "official base and Pi05 exact asset allowlist, target-only full FM backward/update/restore, deploy ABI, real costs"
+    },
+    {
+      "id": "A5_SFT",
+      "deps": [
+        "A4_SFT_QUAL",
+        "A2_MODE"
+      ],
+      "site": "Hopper",
+      "kind": "formal",
+      "exit": "two 1K arms or bounded negative/blocked closure; same protocol and data; complete actual restore"
+    },
+    {
+      "id": "A6_SFT_DEV",
+      "deps": [
+        "A5_SFT",
+        "A1_TRACK"
+      ],
+      "site": "Corelab",
+      "kind": "native",
+      "exit": "2x6 matched eligible DEV, no safety bypass; select qualified base or report blocked"
+    },
+    {
+      "id": "A7_CTRL_RL",
+      "deps": [
+        "A0_LOG",
+        "A1_TRACK",
+        "A2_MODE"
+      ],
+      "site": "Corelab",
+      "kind": "conditional separate RL",
+      "exit": "if tracking deficiency localized, preregister approved bounded control RL; held-out tracking and unchanged baseline comparator"
+    },
+    {
+      "id": "A8_TASK_RL",
+      "deps": [
+        "A6_SFT_DEV"
+      ],
+      "site": "Corelab",
+      "kind": "conditional separate RL",
+      "exit": "qualified frozen base + separate residual BC/RL comparison, actual rollout/reward/effect ledgers; if controller fails fix/qualify first"
+    },
+    {
+      "id": "A9_GATE",
+      "deps": [
+        "A1_TRACK",
+        "A2_MODE",
+        "A6_SFT_DEV"
+      ],
+      "conditional": "if A7/A8 needed, close/verify them first; no-pass remains BLOCKED, not success",
+      "site": "Corelab",
+      "exit": "locked candidate vs matched baseline 12+12 on new real M_FREE mobility challenge; >=10/12, each layout>=3/4, zero contact STOP; track evidence and selected ref gate"
+    },
+    {
+      "id": "B0_PREP",
+      "deps": [
+        "R0_RECONCILE"
+      ],
+      "site": "Corelab",
+      "kind": "CPU/data/code",
+      "exit": "reuse V9 P1/P2/P3/P4, finish numeric sealing, official alignment/native graphs and rosters; no model/optimizer dispatch"
+    },
+    {
+      "id": "B1_QUAL",
+      "deps": [
+        "A9_GATE",
+        "B0_PREP"
+      ],
+      "site": "Hopper",
+      "kind": "engineering",
+      "exit": "A_GATE_PASS plus original V9 all-domain FM/align qualification and exact restore"
+    },
+    {
+      "id": "B2_FORMAL",
+      "deps": [
+        "B1_QUAL"
+      ],
+      "site": "Hopper",
+      "kind": "formal",
+      "exit": "M0/C0 2K each; conditional M1 only under separately verified scope, no blind extension"
+    },
+    {
+      "id": "B3_DEV",
+      "deps": [
+        "B2_FORMAL"
+      ],
+      "site": "Corelab",
+      "kind": "native",
+      "exit": "original eligible matched DEV up to32; full TEST blocked unless actual native allocation; no claims on missing test"
+    },
+    {
+      "id": "CLOSE",
+      "deps": [],
+      "site": "coordinator",
+      "exit": "all authorized READY exhausted or hard limit; evidence tables, failures, exact missing scope, next registered task, no fake completion"
+    }
+  ]
+}

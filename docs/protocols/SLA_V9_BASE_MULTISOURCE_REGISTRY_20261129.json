@@ -1,6 +1,6 @@
 {
   "schema": "SLA_V9_BASE_MULTISOURCE_GOAL_V1",
-  "status": "PROPOSED_EXECUTION_CONTRACT_NO_NEW_ALLOCATION_OR_EXECUTION",
+  "status": "SUPERSEDED_FOR_NEW_DISPATCH_BY_V91",
   "date_sgt": "2026-11-29",
   "reference_execution_sha": "0d58b5b3d979b718cf09498287693afda842af4f",
   "previous_pr": 529,
@@ -450,5 +450,10 @@
     "CLOSED"
   ],
   "no_duplicate_unknown_jobs": true,
-  "not_actual_results": true
+  "not_actual_results": true,
+  "superseded_by": {
+    "registry": "SLA_V91_TASK_MASTERY_FIRST_REGISTRY_20261129.json",
+    "goal": "SLA_V91_TASK_MASTERY_FIRST_GOAL_20261129.md",
+    "note": "Historical original numeric plan remains at 9df4a3a9. Do not dispatch from this registry; actual authority and V9.1 gates govern new jobs."
+  }
 }

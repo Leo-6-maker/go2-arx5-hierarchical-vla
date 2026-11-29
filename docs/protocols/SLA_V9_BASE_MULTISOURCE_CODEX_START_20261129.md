@@ -1,3 +1,5 @@
+> **2026-11-29 revision notice — superseded for new dispatch.** Current plan: [GOAL](SLA_V91_TASK_MASTERY_FIRST_GOAL_20261129.md), [PLAN](SLA_V91_TASK_MASTERY_FIRST_PLAN_20261129.md), [REGISTRY](SLA_V91_TASK_MASTERY_FIRST_REGISTRY_20261129.json), [RUNBOOK](SLA_V91_TASK_MASTERY_FIRST_RUNBOOK_20261129.md), [CODEX_START](SLA_V91_TASK_MASTERY_FIRST_CODEX_START_20261129.md). Historical original remains pinned at `9df4a3a999890a02ae43fec7292b7f143c1500ef`. Track A mastery gate precedes new Track B GPU qualification/formal training; do not continue reading the historical instructions below as current authorization.
+
 # Codex start prompt — V9 fresh SLA-base multisource goal
 Copy the following into the existing GR00T+WBC Codex session (or its Goal mode if available). This is an execution instruction, not a claim an agent is already running.
 
