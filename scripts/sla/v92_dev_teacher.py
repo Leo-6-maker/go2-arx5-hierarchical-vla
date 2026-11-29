@@ -72,8 +72,12 @@ def stage(root,code_commit):
         c=copy.deepcopy(clusters[row['original_population_id']])
         assert c['scene']==row['scene']and c['family']==row['family']and sha(Path(c['scene']['path']))==c['scene']['sha256']
         name=row['id']+'-TEACHER';c.update(id=name,split='QUAL',stage='QUAL',reset=row['reset'],scene_seed=row['reset'])
-        template=next(r for r in oldpop['conditions']['TRAIN']if r['family']==row['family']and r['instruction']=='HOLD-blue')
-        condition=dict(template,id=name,condition_id=name,split='QUAL',role='teacher_evaluation',
+        # This qualified production capsule contains two F1 blue rows only.
+        # Row fields are the generic HOLD contract; family-specific dynamics,
+        # direction and runtime template come from the exact protected cluster
+        # and the original two-family interface, rather than a fabricated row.
+        template=next(r for r in oldpop['conditions']['TRAIN']if r['instruction']=='HOLD-blue')
+        condition=dict(template,id=name,condition_id=name,split='QUAL',role='teacher_evaluation',family=row['family'],
             scene_family=name,cluster=name,reset=row['reset'],reset_seed=row['reset'],scene_seed=row['reset'],
             native_max_ticks=TICKS,max_queries_or_generations=180)
         newclusters.append(c);conditions.append(condition)
