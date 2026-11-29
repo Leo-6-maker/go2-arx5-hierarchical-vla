@@ -92,16 +92,25 @@ def save(path,graph,parameters,frozen,opt_state,ema,step,binding):
     import jax
     path.mkdir(mode=0o700);members=[]
     tree=dict(parameters=parameters,frozen=frozen,optimizer=opt_state,ema=ema)
-    leaves,definition=jax.tree.flatten(tree)
+    pairs,definition=jax.tree_util.tree_flatten_with_path(tree);leaves=[v for _,v in pairs]
     # NNX graph contains local initializer closures. Recreate it from pinned
     # config/source on restore; pickle only array-tree metadata, never closures.
     with(path/'structure.pkl').open('xb')as f:pickle.dump(definition,f,protocol=5)
     for i,value in enumerate(leaves):
         p=path/f'{i:06d}.npy';a=np.asarray(value)
         with p.open('xb')as f:np.save(f,a,allow_pickle=False)
-        members.append(dict(file=p.name,sha256=sha(p),bytes=p.stat().st_size,shape=list(a.shape),dtype=str(a.dtype)))
+        members.append(dict(file=p.name,sha256=sha(p),bytes=p.stat().st_size,shape=list(a.shape),dtype=str(a.dtype),
+            tree_path=jax.tree_util.keystr(pairs[i][0]),root_role=pairs[i][0][0].key))
+    # A deployment reader needs no optimizer, EMA or training dataset. Preserve
+    # a separately hashed inference-only tree map while full restore stays above.
+    _,inference_definition=jax.tree.flatten((parameters,frozen))
+    with(path/'inference_tree.pkl').open('xb')as f:pickle.dump(inference_definition,f,protocol=5)
+    inference_members=[m for role in('parameters','frozen')for m in members if m['root_role']==role]
+    write(path/'INFERENCE.json',dict(step=step,binding_sha256=binding,tree_sha256=sha(path/'inference_tree.pkl'),
+        members=inference_members,raw_parameters=True,optimizer_required=False,training_dataset_required=False,
+        EMA_loaded=False,graph_config='PINNED_V92_SLA_BASE_H40'))
     write(path/'COMPLETE.json',dict(schema='V92_FULL_MODEL_ADAM_EMA_STATE',step=step,binding_sha256=binding,structure_sha256=sha(path/'structure.pkl'),
-        members=members,next_bank_step=step,randomness='FIXED_SEALED_RNG_KEYS2000; cursor=step',frozen_included=True,optimizer_complete=True,EMA_complete=True))
+        members=members,inference_manifest_sha256=sha(path/'INFERENCE.json'),next_bank_step=step,randomness='FIXED_SEALED_RNG_KEYS2000; cursor=step',frozen_included=True,optimizer_complete=True,EMA_complete=True))
     return sha(path/'COMPLETE.json')
 
 def restore(path,binding):

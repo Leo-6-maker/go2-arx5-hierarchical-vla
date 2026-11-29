@@ -1,5 +1,7 @@
 # V9.1 Task Mastery First — actual execution
 
+**Current direction is V9.2** at PR #530 SHA `3af4c69f74f1e907bc520fc32655918d72cfdd48`. See [live execution status](../SLA_V92_SLA_BASE_FIRST_POLICY/STATUS.md). pi0.5 successors are canceled; SLA-base-only F1 has a real H200 PBS job. The earlier snapshots below and all failure receipts remain historical evidence. Later D0 receipts close private-header rebuild/ROS CPU/archived PD gaps without claiming native observer qualification.
+
 Current governing plan: PR #530, `4f8d815afabaf3d410cea78176c5cdb53d4a11c7`. GOAL, PLAN, REGISTRY, RUNBOOK and CODEX_START were read in full. Execution remains PR #531 / `experiment/sla-v9-base-multisource`; the pinned plan was merged without replacing the existing scheduler or resetting accounting. This is an execution checkpoint, not completion of Task Mastery.
 
 ## Actual progress on 2026-11-29, Singapore time

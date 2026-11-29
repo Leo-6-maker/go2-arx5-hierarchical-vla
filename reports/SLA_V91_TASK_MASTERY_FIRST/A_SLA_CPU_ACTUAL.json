@@ -1,0 +1,715 @@
+{
+  "status": "SLA_BASE_ONLY_TARGET20_REAL_SHAPE_AND_CPU_MATH_PASS_NOT_GPU_QUALIFIED",
+  "code_sha256": "4e03093f5739fa45ebfd4dfbe285f617187a27d430a581207f1f5f81f5723d71",
+  "implementation_sha256": "02dc5af961453b11c9e5b1e80bbf7140baed02317afed7e9e1c7dc6d27c87359",
+  "parent": "haofuly/SLA_base@5bbdf3012ab643554aa2eb83ddeae9ace3dce476",
+  "upstream": "db09d6141f58b113261aaba840a835df5883c2cc",
+  "actual_source_modules": [
+    {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v9-base-multisource-20261129-01/P1_ASSETS/UPSTREAM/SLA/src/openpi/models/pi0.py",
+      "sha256": "24b32d7c6ed5e409459afa8ca5af96a4dae09c2dcdf48e828907e411f4f12342"
+    },
+    {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v9-base-multisource-20261129-01/P1_ASSETS/UPSTREAM/SLA/src/openpi/models/pi0_align.py",
+      "sha256": "5c159cd90d0a27fa925137a9df27b607e4664e988d9765c65cfd9eb67f2013ba"
+    },
+    {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v9-base-multisource-20261129-01/P1_ASSETS/UPSTREAM/SLA/src/openpi/models/gemma.py",
+      "sha256": "3db92e5efa7bfddf9f3c17cf1bc61e817a7449b00dfa6892d26149b24d136de8"
+    }
+  ],
+  "seed": 529910,
+  "effective_batch": 64,
+  "microbatch_candidate": 8,
+  "formal_steps_cap": 1000,
+  "pi05_weight_comparison": "DEFERRED_BY_USER",
+  "checks": [
+    "Alignment-only projector is not in inference/prefix/suffix methods",
+    "Single real upstream model graph; fullExpert+oneIO+VLM LoRA; frozenSigLIP/nonLoRA",
+    "All32 FM noise/loss channels; unsupported-time loss gradient zero",
+    "64 real samples accumulated once, incomplete batch rejected",
+    "100 warmup/1K cosine endpoint and deterministic uniform-window epoch cursor"
+  ],
+  "partitions": {
+    "expert": {
+      "leaves": 11,
+      "parameters": 427932672
+    },
+    "frozen": {
+      "leaves": 32,
+      "parameters": 2923335408
+    },
+    "io": {
+      "leaves": 8,
+      "parameters": 2165792
+    },
+    "vlm_lora": {
+      "leaves": 10,
+      "parameters": 27869184
+    }
+  },
+  "layers": [
+    {
+      "part": "expert",
+      "path": "PaliGemma/llm/final_norm_1/Dense_0/bias",
+      "shape": [
+        3072
+      ],
+      "dtype": "float32",
+      "parameters": 3072
+    },
+    {
+      "part": "expert",
+      "path": "PaliGemma/llm/final_norm_1/Dense_0/kernel",
+      "shape": [
+        1024,
+        3072
+      ],
+      "dtype": "float32",
+      "parameters": 3145728
+    },
+    {
+      "part": "expert",
+      "path": "PaliGemma/llm/layers/attn/attn_vec_einsum_1/w",
+      "shape": [
+        18,
+        8,
+        256,
+        1024
+      ],
+      "dtype": "float32",
+      "parameters": 37748736
+    },
+    {
+      "part": "expert",
+      "path": "PaliGemma/llm/layers/attn/kv_einsum_1/w",
+      "shape": [
+        18,
+        2,
+        1,
+        1024,
+        256
+      ],
+      "dtype": "float32",
+      "parameters": 9437184
+    },
+    {
+      "part": "expert",
+      "path": "PaliGemma/llm/layers/attn/q_einsum_1/w",
+      "shape": [
+        18,
+        8,
+        1024,
+        256
+      ],
+      "dtype": "float32",
+      "parameters": 37748736
+    },
+    {
+      "part": "expert",
+      "path": "PaliGemma/llm/layers/mlp_1/gating_einsum",
+      "shape": [
+        18,
+        2,
+        1024,
+        4096
+      ],
+      "dtype": "float32",
+      "parameters": 150994944
+    },
+    {
+      "part": "expert",
+      "path": "PaliGemma/llm/layers/mlp_1/linear",
+      "shape": [
+        18,
+        4096,
+        1024
+      ],
+      "dtype": "float32",
+      "parameters": 75497472
+    },
+    {
+      "part": "expert",
+      "path": "PaliGemma/llm/layers/pre_attention_norm_1/Dense_0/bias",
+      "shape": [
+        18,
+        3072
+      ],
+      "dtype": "float32",
+      "parameters": 55296
+    },
+    {
+      "part": "expert",
+      "path": "PaliGemma/llm/layers/pre_attention_norm_1/Dense_0/kernel",
+      "shape": [
+        18,
+        1024,
+        3072
+      ],
+      "dtype": "float32",
+      "parameters": 56623104
+    },
+    {
+      "part": "expert",
+      "path": "PaliGemma/llm/layers/pre_ffw_norm_1/Dense_0/bias",
+      "shape": [
+        18,
+        3072
+      ],
+      "dtype": "float32",
+      "parameters": 55296
+    },
+    {
+      "part": "expert",
+      "path": "PaliGemma/llm/layers/pre_ffw_norm_1/Dense_0/kernel",
+      "shape": [
+        18,
+        1024,
+        3072
+      ],
+      "dtype": "float32",
+      "parameters": 56623104
+    },
+    {
+      "part": "frozen",
+      "path": "PaliGemma/img/Transformer/encoder_norm/bias",
+      "shape": [
+        1152
+      ],
+      "dtype": "float32",
+      "parameters": 1152
+    },
+    {
+      "part": "frozen",
+      "path": "PaliGemma/img/Transformer/encoder_norm/scale",
+      "shape": [
+        1152
+      ],
+      "dtype": "float32",
+      "parameters": 1152
+    },
+    {
+      "part": "frozen",
+      "path": "PaliGemma/img/Transformer/encoderblock/LayerNorm_0/bias",
+      "shape": [
+        27,
+        1152
+      ],
+      "dtype": "float32",
+      "parameters": 31104
+    },
+    {
+      "part": "frozen",
+      "path": "PaliGemma/img/Transformer/encoderblock/LayerNorm_0/scale",
+      "shape": [
+        27,
+        1152
+      ],
+      "dtype": "float32",
+      "parameters": 31104
+    },
+    {
+      "part": "frozen",
+      "path": "PaliGemma/img/Transformer/encoderblock/LayerNorm_1/bias",
+      "shape": [
+        27,
+        1152
+      ],
+      "dtype": "float32",
+      "parameters": 31104
+    },
+    {
+      "part": "frozen",
+      "path": "PaliGemma/img/Transformer/encoderblock/LayerNorm_1/scale",
+      "shape": [
+        27,
+        1152
+      ],
+      "dtype": "float32",
+      "parameters": 31104
+    },
+    {
+      "part": "frozen",
+      "path": "PaliGemma/img/Transformer/encoderblock/MlpBlock_0/Dense_0/bias",
+      "shape": [
+        27,
+        4304
+      ],
+      "dtype": "float32",
+      "parameters": 116208
+    },
+    {
+      "part": "frozen",
+      "path": "PaliGemma/img/Transformer/encoderblock/MlpBlock_0/Dense_0/kernel",
+      "shape": [
+        27,
+        1152,
+        4304
+      ],
+      "dtype": "float32",
+      "parameters": 133871616
+    },
+    {
+      "part": "frozen",
+      "path": "PaliGemma/img/Transformer/encoderblock/MlpBlock_0/Dense_1/bias",
+      "shape": [
+        27,
+        1152
+      ],
+      "dtype": "float32",
+      "parameters": 31104
+    },
+    {
+      "part": "frozen",
+      "path": "PaliGemma/img/Transformer/encoderblock/MlpBlock_0/Dense_1/kernel",
+      "shape": [
+        27,
+        4304,
+        1152
+      ],
+      "dtype": "float32",
+      "parameters": 133871616
+    },
+    {
+      "part": "frozen",
+      "path": "PaliGemma/img/Transformer/encoderblock/MultiHeadDotProductAttention_0/key/bias",
+      "shape": [
+        27,
+        16,
+        72
+      ],
+      "dtype": "float32",
+      "parameters": 31104
+    },
+    {
+      "part": "frozen",
+      "path": "PaliGemma/img/Transformer/encoderblock/MultiHeadDotProductAttention_0/key/kernel",
+      "shape": [
+        27,
+        1152,
+        16,
+        72
+      ],
+      "dtype": "float32",
+      "parameters": 35831808
+    },
+    {
+      "part": "frozen",
+      "path": "PaliGemma/img/Transformer/encoderblock/MultiHeadDotProductAttention_0/out/bias",
+      "shape": [
+        27,
+        1152
+      ],
+      "dtype": "float32",
+      "parameters": 31104
+    },
+    {
+      "part": "frozen",
+      "path": "PaliGemma/img/Transformer/encoderblock/MultiHeadDotProductAttention_0/out/kernel",
+      "shape": [
+        27,
+        16,
+        72,
+        1152
+      ],
+      "dtype": "float32",
+      "parameters": 35831808
+    },
+    {
+      "part": "frozen",
+      "path": "PaliGemma/img/Transformer/encoderblock/MultiHeadDotProductAttention_0/query/bias",
+      "shape": [
+        27,
+        16,
+        72
+      ],
+      "dtype": "float32",
+      "parameters": 31104
+    },
+    {
+      "part": "frozen",
+      "path": "PaliGemma/img/Transformer/encoderblock/MultiHeadDotProductAttention_0/query/kernel",
+      "shape": [
+        27,
+        1152,
+        16,
+        72
+      ],
+      "dtype": "float32",
+      "parameters": 35831808
+    },
+    {
+      "part": "frozen",
+      "path": "PaliGemma/img/Transformer/encoderblock/MultiHeadDotProductAttention_0/value/bias",
+      "shape": [
+        27,
+        16,
+        72
+      ],
+      "dtype": "float32",
+      "parameters": 31104
+    },
+    {
+      "part": "frozen",
+      "path": "PaliGemma/img/Transformer/encoderblock/MultiHeadDotProductAttention_0/value/kernel",
+      "shape": [
+        27,
+        1152,
+        16,
+        72
+      ],
+      "dtype": "float32",
+      "parameters": 35831808
+    },
+    {
+      "part": "frozen",
+      "path": "PaliGemma/img/embedding/bias",
+      "shape": [
+        1152
+      ],
+      "dtype": "float32",
+      "parameters": 1152
+    },
+    {
+      "part": "frozen",
+      "path": "PaliGemma/img/embedding/kernel",
+      "shape": [
+        14,
+        14,
+        3,
+        1152
+      ],
+      "dtype": "float32",
+      "parameters": 677376
+    },
+    {
+      "part": "frozen",
+      "path": "PaliGemma/img/head/bias",
+      "shape": [
+        2048
+      ],
+      "dtype": "float32",
+      "parameters": 2048
+    },
+    {
+      "part": "frozen",
+      "path": "PaliGemma/img/head/kernel",
+      "shape": [
+        1152,
+        2048
+      ],
+      "dtype": "float32",
+      "parameters": 2359296
+    },
+    {
+      "part": "frozen",
+      "path": "PaliGemma/img/pos_embedding",
+      "shape": [
+        1,
+        256,
+        1152
+      ],
+      "dtype": "float32",
+      "parameters": 294912
+    },
+    {
+      "part": "frozen",
+      "path": "PaliGemma/llm/embedder/input_embedding",
+      "shape": [
+        257152,
+        2048
+      ],
+      "dtype": "float32",
+      "parameters": 526647296
+    },
+    {
+      "part": "frozen",
+      "path": "PaliGemma/llm/final_norm/scale",
+      "shape": [
+        2048
+      ],
+      "dtype": "float32",
+      "parameters": 2048
+    },
+    {
+      "part": "frozen",
+      "path": "PaliGemma/llm/layers/attn/attn_vec_einsum/w",
+      "shape": [
+        18,
+        8,
+        256,
+        2048
+      ],
+      "dtype": "float32",
+      "parameters": 75497472
+    },
+    {
+      "part": "frozen",
+      "path": "PaliGemma/llm/layers/attn/kv_einsum/w",
+      "shape": [
+        18,
+        2,
+        1,
+        2048,
+        256
+      ],
+      "dtype": "float32",
+      "parameters": 18874368
+    },
+    {
+      "part": "frozen",
+      "path": "PaliGemma/llm/layers/attn/q_einsum/w",
+      "shape": [
+        18,
+        8,
+        2048,
+        256
+      ],
+      "dtype": "float32",
+      "parameters": 75497472
+    },
+    {
+      "part": "frozen",
+      "path": "PaliGemma/llm/layers/mlp/gating_einsum",
+      "shape": [
+        18,
+        2,
+        2048,
+        16384
+      ],
+      "dtype": "float32",
+      "parameters": 1207959552
+    },
+    {
+      "part": "frozen",
+      "path": "PaliGemma/llm/layers/mlp/linear",
+      "shape": [
+        18,
+        16384,
+        2048
+      ],
+      "dtype": "float32",
+      "parameters": 603979776
+    },
+    {
+      "part": "frozen",
+      "path": "PaliGemma/llm/layers/pre_attention_norm/scale",
+      "shape": [
+        18,
+        2048
+      ],
+      "dtype": "float32",
+      "parameters": 36864
+    },
+    {
+      "part": "frozen",
+      "path": "PaliGemma/llm/layers/pre_ffw_norm/scale",
+      "shape": [
+        18,
+        2048
+      ],
+      "dtype": "float32",
+      "parameters": 36864
+    },
+    {
+      "part": "io",
+      "path": "action_in_proj/bias",
+      "shape": [
+        1024
+      ],
+      "dtype": "float32",
+      "parameters": 1024
+    },
+    {
+      "part": "io",
+      "path": "action_in_proj/kernel",
+      "shape": [
+        32,
+        1024
+      ],
+      "dtype": "float32",
+      "parameters": 32768
+    },
+    {
+      "part": "io",
+      "path": "action_out_proj/bias",
+      "shape": [
+        32
+      ],
+      "dtype": "float32",
+      "parameters": 32
+    },
+    {
+      "part": "io",
+      "path": "action_out_proj/kernel",
+      "shape": [
+        1024,
+        32
+      ],
+      "dtype": "float32",
+      "parameters": 32768
+    },
+    {
+      "part": "io",
+      "path": "time_mlp_in/bias",
+      "shape": [
+        1024
+      ],
+      "dtype": "float32",
+      "parameters": 1024
+    },
+    {
+      "part": "io",
+      "path": "time_mlp_in/kernel",
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "float32",
+      "parameters": 1048576
+    },
+    {
+      "part": "io",
+      "path": "time_mlp_out/bias",
+      "shape": [
+        1024
+      ],
+      "dtype": "float32",
+      "parameters": 1024
+    },
+    {
+      "part": "io",
+      "path": "time_mlp_out/kernel",
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "float32",
+      "parameters": 1048576
+    },
+    {
+      "part": "vlm_lora",
+      "path": "PaliGemma/llm/layers/attn/attn_vec_einsum/lora_a",
+      "shape": [
+        18,
+        8,
+        256,
+        16
+      ],
+      "dtype": "float32",
+      "parameters": 589824
+    },
+    {
+      "part": "vlm_lora",
+      "path": "PaliGemma/llm/layers/attn/attn_vec_einsum/lora_b",
+      "shape": [
+        18,
+        8,
+        16,
+        2048
+      ],
+      "dtype": "float32",
+      "parameters": 4718592
+    },
+    {
+      "part": "vlm_lora",
+      "path": "PaliGemma/llm/layers/attn/kv_einsum/lora_a",
+      "shape": [
+        18,
+        2,
+        1,
+        2048,
+        16
+      ],
+      "dtype": "float32",
+      "parameters": 1179648
+    },
+    {
+      "part": "vlm_lora",
+      "path": "PaliGemma/llm/layers/attn/kv_einsum/lora_b",
+      "shape": [
+        18,
+        2,
+        1,
+        16,
+        256
+      ],
+      "dtype": "float32",
+      "parameters": 147456
+    },
+    {
+      "part": "vlm_lora",
+      "path": "PaliGemma/llm/layers/attn/q_einsum/lora_a",
+      "shape": [
+        18,
+        8,
+        2048,
+        16
+      ],
+      "dtype": "float32",
+      "parameters": 4718592
+    },
+    {
+      "part": "vlm_lora",
+      "path": "PaliGemma/llm/layers/attn/q_einsum/lora_b",
+      "shape": [
+        18,
+        8,
+        16,
+        256
+      ],
+      "dtype": "float32",
+      "parameters": 589824
+    },
+    {
+      "part": "vlm_lora",
+      "path": "PaliGemma/llm/layers/mlp/gating_einsum_lora_a",
+      "shape": [
+        18,
+        2,
+        2048,
+        16
+      ],
+      "dtype": "float32",
+      "parameters": 1179648
+    },
+    {
+      "part": "vlm_lora",
+      "path": "PaliGemma/llm/layers/mlp/gating_einsum_lora_b",
+      "shape": [
+        18,
+        2,
+        16,
+        16384
+      ],
+      "dtype": "float32",
+      "parameters": 9437184
+    },
+    {
+      "part": "vlm_lora",
+      "path": "PaliGemma/llm/layers/mlp/linear_lora_a",
+      "shape": [
+        18,
+        16384,
+        16
+      ],
+      "dtype": "float32",
+      "parameters": 4718592
+    },
+    {
+      "part": "vlm_lora",
+      "path": "PaliGemma/llm/layers/mlp/linear_lora_b",
+      "shape": [
+        18,
+        16,
+        2048
+      ],
+      "dtype": "float32",
+      "parameters": 589824
+    }
+  ],
+  "checkpoint_weights_loaded": false,
+  "neural_policy_calls": 0,
+  "optimizer_updates": 0,
+  "physics_ticks": 0
+}

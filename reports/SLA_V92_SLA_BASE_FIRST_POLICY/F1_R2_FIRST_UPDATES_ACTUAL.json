@@ -1,0 +1,100 @@
+{
+  "job": "739989.hopper-m-02",
+  "status": "ACTUAL_ENGINEERING_PROGRESS_NOT_QUALIFICATION_PASS",
+  "completed_optimizer_invocations": 2,
+  "actual_updates": [
+    {
+      "kind": "COMPLETE",
+      "phase": "ENGINEERING",
+      "logical_step": 0,
+      "loss": 0.06495095556601882,
+      "gradient_norm": 0.2349633127450943,
+      "clip_multiplier": 1.0,
+      "group_gradient_norms": {
+        "expert": 0.1650809943675995,
+        "io": 0.16670134663581848,
+        "vlm_lora": 0.012910766527056694
+      },
+      "real_samples": 64,
+      "unique_windows": 64,
+      "phase_visits": {
+        "CLOSE": 16,
+        "DESCEND": 11,
+        "LIFT": 16,
+        "HOLD": 16,
+        "PREGRASP": 5
+      },
+      "episode_visits": {
+        "EF5_T_MOBILE_12": 3,
+        "CHV1-TRAIN-F2-HOLD-blue-16": 3,
+        "CHV1-TRAIN-F1-HOLD-blue-02": 4,
+        "CHV1-TRAIN-F2-HOLD-blue-02": 2,
+        "EF5_T_MOBILE_01": 4,
+        "MEV1-TRAIN-F1-NEAR_NEG-00-HOLD-blue": 1,
+        "CHV1-TRAIN-F2-HOLD-blue-15": 3,
+        "MEV1-TRAIN-F2-NEAR_NEG-00-HOLD-blue": 4,
+        "CHV1-TRAIN-F1-HOLD-blue-06": 3,
+        "MEV1-TRAIN-F1-NEAR_NEG-01-HOLD-blue": 4,
+        "CHV1-TRAIN-F1-HOLD-blue-09": 3,
+        "CHV1-TRAIN-F1-HOLD-blue-03": 4,
+        "CHV1-TRAIN-F2-HOLD-blue-12": 4,
+        "CHV1-TRAIN-F2-HOLD-blue-14": 4,
+        "MEV1-TRAIN-F2-NEAR_NEG-01-HOLD-blue": 2,
+        "CHV1-TRAIN-F2-HOLD-blue-08": 4,
+        "CHV1-TRAIN-F1-HOLD-blue-05": 3,
+        "EF5_T_MOBILE_11": 3,
+        "CHV1-TRAIN-F2-HOLD-blue-00": 3,
+        "CHV1-TRAIN-F2-HOLD-blue-07": 3
+      },
+      "wall_seconds": 49.19355292012915
+    },
+    {
+      "kind": "COMPLETE",
+      "phase": "ENGINEERING",
+      "logical_step": 1,
+      "loss": 0.04969697119668126,
+      "gradient_norm": 0.2186444252729416,
+      "clip_multiplier": 1.0,
+      "group_gradient_norms": {
+        "expert": 0.1472049057483673,
+        "io": 0.16100041568279266,
+        "vlm_lora": 0.014662059023976326
+      },
+      "real_samples": 64,
+      "unique_windows": 64,
+      "phase_visits": {
+        "LIFT": 16,
+        "CLOSE": 16,
+        "DESCEND": 5,
+        "PREGRASP": 11,
+        "HOLD": 16
+      },
+      "episode_visits": {
+        "CHV1-TRAIN-F2-HOLD-blue-00": 3,
+        "CHV1-TRAIN-F2-HOLD-blue-14": 3,
+        "MEV1-TRAIN-F1-NEAR_NEG-00-HOLD-blue": 4,
+        "CHV1-TRAIN-F2-HOLD-blue-16": 4,
+        "CHV1-TRAIN-F2-HOLD-blue-12": 4,
+        "MEV1-TRAIN-F2-NEAR_NEG-00-HOLD-blue": 2,
+        "CHV1-TRAIN-F2-HOLD-blue-07": 4,
+        "MEV1-TRAIN-F1-NEAR_NEG-01-HOLD-blue": 3,
+        "CHV1-TRAIN-F2-HOLD-blue-08": 4,
+        "MEV1-TRAIN-F2-NEAR_NEG-01-HOLD-blue": 1,
+        "EF5_T_MOBILE_11": 3,
+        "CHV1-TRAIN-F2-HOLD-blue-15": 3,
+        "CHV1-TRAIN-F2-HOLD-blue-02": 4,
+        "CHV1-TRAIN-F1-HOLD-blue-09": 3,
+        "EF5_T_MOBILE_01": 4,
+        "CHV1-TRAIN-F1-HOLD-blue-05": 1,
+        "CHV1-TRAIN-F1-HOLD-blue-06": 3,
+        "EF5_T_MOBILE_12": 4,
+        "CHV1-TRAIN-F1-HOLD-blue-02": 4,
+        "CHV1-TRAIN-F1-HOLD-blue-03": 3
+      },
+      "wall_seconds": 26.032300857827067
+    }
+  ],
+  "source_sha256": "be8173aa427001c23bcebb88671899e7edf1f57cc300ed8efe966df9c8f02aa7",
+  "model_FM_microbatch8": true,
+  "physics_ticks": 0
+}

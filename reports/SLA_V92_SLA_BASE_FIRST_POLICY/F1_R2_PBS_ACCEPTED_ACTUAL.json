@@ -1,0 +1,26 @@
+{
+  "job": "739989.hopper-m-02",
+  "state_at_acceptance": "R",
+  "owner": "e1192548",
+  "project": "CFP04-CF-007",
+  "code_commit": "22791a6cb036d8d025de8abe486ed5f826f8bd2f",
+  "binding_sha256": "3aae6a14d0570ca6461ea8fcb3b39b4e3a34906d7bdb74c9cc2ce268af0a46d1",
+  "exec_host": "hopper-19/2*12",
+  "resources": {
+    "am_job_cache": "{\"job.ngpus\": 1.0, \"job.walltime\": 3600, \"job.ncpus\": 12.0, \"job.queue_charge_rate\": 1.0, \"am_cloud_enabled\": false}",
+    "mem": "225gb",
+    "ncpus": 12,
+    "ngpus": 1,
+    "nodect": 1,
+    "nodes": 1,
+    "place": "free",
+    "queue_charge_rate": 1,
+    "select": "1:ngpus=1:gpu_model=H200:ncpus=12:mem=225GB",
+    "walltime": "01:00:00"
+  },
+  "reserved_wall_seconds": 3600,
+  "engineering_updates_max": 4,
+  "formal_updates": 0,
+  "prior_failed_job": "739984.hopper-m-02",
+  "prior_optimizer_updates": 0
+}
