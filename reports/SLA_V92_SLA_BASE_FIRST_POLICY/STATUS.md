@@ -1,5 +1,17 @@
 # V9.2 SLA-base first — actual execution
 
+## Latest actual snapshot — 2026-11-29 19:05 SGT
+
+**Performance engineering passed; policy science gate has not.** Formal250 job740019 is F/Exit0 with the complete raw/Adam/EMA endpoint and16000 FM visits. New performance job740235 is F/Exit0: micro64 full-step JIT/donation/prefetch median2.29917s per real compiled end-to-end update versus original formal28.3011s, an observed cross-job12.309x ratio. Micro32 is2.30019s, effectively tied over3 updates per arm. Eight actual engineering invocations completed, including the fresh-process next-update repeat; parameters/Adam/EMA/loss/frozen fingerprints matched exactly. Actual H200 update telemetry median100%GPU utilization;0.90 pool configured. Pool reservation is not live tensor use. Kernel traces/TensorCore occupancy remain unmeasured. Full report: [F_PERF_END_TO_END_ACTUAL_20261129.md](F_PERF_END_TO_END_ACTUAL_20261129.md).
+
+The first performance job740191 failed before any optimizer update; its257s and negative are retained. R2 spent446s conservative actual time: combined703/3600s and8/8 performance updates. New engineering cumulative12 (F1 four plus performance eight), formal250, fixed offline82, Teacher6/141968ticks, student/R4 native0. No quota reset or extra engineering allocation.
+
+The fixed24 matched original H40/G7 diagnostic improved14/24 at100 to18/24 at250; protected R4 is20/24. Approach and HOLD now6/6, lift5/6, but CLOSE1/6 versus R4's3/6. DIAG08 andDIAG11 remain new illegal CLOSE cases where same-input/same-actual-noise R4 is legal. Original40mm/s and full-H40 gate remain. Candidate250 is not native-admitted; no formal500 was submitted. The corrected physical jaw-delta rescore changes no original gate value or decision. All6 DEV Teacher tasks did succeed under the original executor; this is not student success. See [matched comparison](F3_FIXED24_100_250_R4_COMPARISON.json).
+
+The actual inactive camera is right_wrist_0_rgb in this SLA-base input mapping. CPU-only structural removal preserves retained masks/positions in48/48 real row/dropout cases (1008→752 tokens); full model/gradient/action equivalence and GPU benefit remain NOT_RUN. Fused attention and changed Remat are not enabled. Scientific follow-up prioritizes closure/previous actual command mechanisms and one bounded registered repair, rather than automatic extra steps or more speculative performance spending. WBC/L1/safety, A_GATE/B_GPU lock and Vanda pause remain unchanged.
+
+The sections below retain dated historical snapshots. Their earlier RUNNING/PENDING counts are not the current state and must not be added together.
+
 Governing plan: PR #530, `3af4c69f74f1e907bc520fc32655918d72cfdd48`. All five files were read in full and merged into the existing execution branch/PR #531. The active Goal uses V9.2. The only new base is official `haofuly/SLA_base@5bbdf3012ab643554aa2eb83ddeae9ace3dce476`; R4 remains a protected comparison model. The original single PBS admission/Journal is reused.
 
 ## Live training entry
