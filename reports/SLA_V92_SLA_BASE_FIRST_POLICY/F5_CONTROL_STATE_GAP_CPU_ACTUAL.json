@@ -1,0 +1,201 @@
+{
+  "status": "ACTUAL1419_MODEL_STATE_VS_REAL_CONSUMED_COMMAND_SCALAR_AUDIT_COMPLETE",
+  "windows": 1419,
+  "episodes": 20,
+  "all_P10_supported": true,
+  "state_fraction_to_measured_width_scale_m": 0.044,
+  "decoded_model_state_vs_recorded_measured_max_error_m": 6.437880332998969e-10,
+  "all_query_previous_command_offsets_s": 0.05,
+  "groups": {
+    "APPROACH_DESCEND": {
+      "n": 1139,
+      "measured_minus_previous_command": {
+        "n": 1139,
+        "signed_mean_mm": 0.00011678902430638061,
+        "absolute_mean_mm": 0.0010758931321830298,
+        "absolute_p50_mm": 7.27666427044471e-05,
+        "absolute_p95_mm": 0.006504956298629404,
+        "absolute_max_mm": 0.024906692878558234,
+        "abs_gt_1mm": 0,
+        "abs_gt_5mm": 0
+      },
+      "teacher_endpoint_minus_previous_command": {
+        "n": 1139,
+        "signed_mean_mm": -0.004000961780548096,
+        "absolute_mean_mm": 0.004000961780548096,
+        "absolute_p50_mm": 0.004000961780548096,
+        "absolute_p95_mm": 0.004000961780548096,
+        "absolute_max_mm": 0.004000961780548096,
+        "abs_gt_1mm": 0,
+        "abs_gt_5mm": 0
+      },
+      "teacher_endpoint_minus_measured_state": {
+        "n": 1139,
+        "signed_mean_mm": -0.004117750804854476,
+        "absolute_mean_mm": 0.004477670266991358,
+        "absolute_p50_mm": 0.004052467640000557,
+        "absolute_p95_mm": 0.007851042106233462,
+        "absolute_max_mm": 0.02890765465910633,
+        "abs_gt_1mm": 0,
+        "abs_gt_5mm": 0
+      }
+    },
+    "CLOSE": {
+      "n": 60,
+      "measured_minus_previous_command": {
+        "n": 60,
+        "signed_mean_mm": 0.12697694045077132,
+        "absolute_mean_mm": 0.1604998785813558,
+        "absolute_p50_mm": 0.049688003346672754,
+        "absolute_p95_mm": 0.40296227658079,
+        "absolute_max_mm": 0.9682308919003457,
+        "abs_gt_1mm": 0,
+        "abs_gt_5mm": 0
+      },
+      "teacher_endpoint_minus_previous_command": {
+        "n": 60,
+        "signed_mean_mm": -11.578423281510672,
+        "absolute_mean_mm": 11.578423281510672,
+        "absolute_p50_mm": 14.971209689974785,
+        "absolute_p95_mm": 16.607148572802544,
+        "absolute_max_mm": 16.607148572802544,
+        "abs_gt_1mm": 60,
+        "abs_gt_5mm": 40
+      },
+      "teacher_endpoint_minus_measured_state": {
+        "n": 60,
+        "signed_mean_mm": -11.705400066741014,
+        "absolute_mean_mm": 11.705400066741014,
+        "absolute_p50_mm": 14.921521686628113,
+        "absolute_p95_mm": 17.010110383722047,
+        "absolute_max_mm": 17.575378999041604,
+        "abs_gt_1mm": 60,
+        "abs_gt_5mm": 40
+      }
+    },
+    "LIFT": {
+      "n": 180,
+      "measured_minus_previous_command": {
+        "n": 180,
+        "signed_mean_mm": 16.57035817534335,
+        "absolute_mean_mm": 16.57035817534335,
+        "absolute_p50_mm": 17.089333009292066,
+        "absolute_p95_mm": 17.241845656077068,
+        "absolute_max_mm": 17.278393340724897,
+        "abs_gt_1mm": 180,
+        "abs_gt_5mm": 180
+      },
+      "teacher_endpoint_minus_previous_command": {
+        "n": 180,
+        "signed_mean_mm": -0.581414516394337,
+        "absolute_mean_mm": 0.5876364238146278,
+        "absolute_p50_mm": 0.003999797627329826,
+        "absolute_p95_mm": 5.25871105492115,
+        "absolute_max_mm": 5.25871105492115,
+        "abs_gt_1mm": 20,
+        "abs_gt_5mm": 20
+      },
+      "teacher_endpoint_minus_measured_state": {
+        "n": 180,
+        "signed_mean_mm": -17.151772691737687,
+        "absolute_mean_mm": 17.151772691737687,
+        "absolute_p50_mm": 17.127747553967403,
+        "absolute_p95_mm": 17.316241526808934,
+        "absolute_max_mm": 17.413244797094848,
+        "abs_gt_1mm": 180,
+        "abs_gt_5mm": 180
+      }
+    },
+    "HOLD": {
+      "n": 40,
+      "measured_minus_previous_command": {
+        "n": 40,
+        "signed_mean_mm": 17.077965851581272,
+        "absolute_mean_mm": 17.077965851581272,
+        "absolute_p50_mm": 17.082077829566895,
+        "absolute_p95_mm": 17.211148726468586,
+        "absolute_max_mm": 17.212517955404603,
+        "abs_gt_1mm": 40,
+        "abs_gt_5mm": 40
+      },
+      "teacher_endpoint_minus_previous_command": {
+        "n": 40,
+        "signed_mean_mm": 0.003999797627329826,
+        "absolute_mean_mm": 0.003999797627329826,
+        "absolute_p50_mm": 0.003999797627329826,
+        "absolute_p95_mm": 0.003999797627329826,
+        "absolute_max_mm": 0.003999797627329826,
+        "abs_gt_1mm": 0,
+        "abs_gt_5mm": 0
+      },
+      "teacher_endpoint_minus_measured_state": {
+        "n": 40,
+        "signed_mean_mm": -17.073966053953942,
+        "absolute_mean_mm": 17.073966053953942,
+        "absolute_p50_mm": 17.078078031939565,
+        "absolute_p95_mm": 17.207148928841256,
+        "absolute_max_mm": 17.208518157777274,
+        "abs_gt_1mm": 40,
+        "abs_gt_5mm": 40
+      }
+    }
+  },
+  "overall_measured_minus_command": {
+    "n": 1419,
+    "signed_mean_mm": 2.588819411381808,
+    "absolute_mean_mm": 2.5910067234795573,
+    "absolute_p50_mm": 0.00011670830091931039,
+    "absolute_p95_mm": 17.158335258171313,
+    "absolute_max_mm": 17.278393340724897,
+    "abs_gt_1mm": 220,
+    "abs_gt_5mm": 220
+  },
+  "measured_jaw_only_0p1mm_bins_with_previous_command_spread_gt1mm": [
+    {
+      "measured_jaw_bin_center_mm": 19.3,
+      "rows": 19,
+      "previous_command_spread_mm": 5.264729261398315,
+      "groups": [
+        "LIFT"
+      ]
+    },
+    {
+      "measured_jaw_bin_center_mm": 19.200000000000003,
+      "rows": 66,
+      "previous_command_spread_mm": 5.264729261398315,
+      "groups": [
+        "HOLD",
+        "LIFT"
+      ]
+    },
+    {
+      "measured_jaw_bin_center_mm": 19.1,
+      "rows": 102,
+      "previous_command_spread_mm": 5.264729261398315,
+      "groups": [
+        "HOLD",
+        "LIFT"
+      ]
+    }
+  ],
+  "no_claim_identical_full_state_RGB_history_or_prompts": true,
+  "no_claim_missing_control_state_is_unique_cause_of_F5_failure": true,
+  "no_new_consumed_command_conditioning_or_label_rewrite": true,
+  "original_endpoint_loss_same_anchor_cancels": true,
+  "source_SHA256": "7acddec581fb2594d704370fbcbd646a514ffaad942f8f1ba0e039ca983873bc",
+  "sources_SHA256": {
+    "F4_PREVIOUS_COMMAND_INVENTORY_01/CAUSAL_CONTEXT.private.json": "5e65845e407b375fbd2a5813f82bc94088738dc0e7be2964904bea9033edfe1d",
+    "F5_PROGRESS_DATA/ACTUAL.json": "2a939a06848df1594b62e40fbc79913d854cf6acabb98cbc43ab1bc276251024",
+    "F0/PACKAGE/state.npy": "d055b09e9ef0597c6f3a50d3d331bbee2d840b2dc628905394b9e526ae66a452",
+    "F0/PACKAGE/ROWS.jsonl": "b12d08920320283f1d39015a83321caf9d175d4fc8439f1577b0ed40c3c1dc9e",
+    "F0/PACKAGE/STATISTICS.json": "517edb65b91f73298b07df351ab809a679ffab378579a06dd374f914d6580505",
+    "F0/PACKAGE/support.npy": "eeafedc946d1fd44d2d9d95dc3052de8ee9aec2a264d59c347b9f8d12f2929fc",
+    "F5_PROGRESS_DATA/PREVIOUS_WIDTH.npy": "1f228b61928a09885f7aafbb6b24cf37a2f83e2b715923173360aed324c459a5",
+    "F5_PROGRESS_DATA/TEACHER_ENDPOINT.npy": "13574527fee282524680c9e13687116c2f1540926a67103ce992d4616062490e"
+  },
+  "new_model_calls": 0,
+  "optimizer_updates": 0,
+  "physics_ticks": 0,
+  "full8245_or_RGB_reader_not_repeated": true,
+  "no_native_or_training_admission": true
+}

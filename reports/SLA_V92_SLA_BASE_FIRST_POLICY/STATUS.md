@@ -1,5 +1,13 @@
 # V9.2 SLA-base first — actual execution
 
+## Actual balanced-gradient engineering6/cold complete;1419-row control-state audit — 2026-11-30
+
+**741127 F/Exit0**,8m1s,Hopper-19. Finiteengineering6actualSTART/COMPLETE fromfreshofficialbase/newAdamEMA:4consecutive+reference/coldnext. Actualweightedaux/FMratio max.25,allfinite,all16auxsupported,parameters/Adam/EMA/loss/coefficient/frozen coldexact. All6actualparameterchangeshave negativeFM/auxprojections; no behavior-retention claim or formal/native parent. No newformalcourse. Engineeringnew36/history26,formalnew1000,offline458/457unchanged;30modelbackwardcomputations belongtothesixengineeringapplies,notnewevaluationcalls. H200released/noliveself-ownedPBS.
+
+Core1419rowscalarread confirms measuredopening isnotpreviousconsumedcommand: LIFT180rowsmeanabsgap16.57mm,HOLD40rows17.08mm,all220>5mm. Originalcodec0.044*observedfraction matchesrecordedmeasurementwithin1.81e-9m; actioncodecunchanged. Phaseinventorycountsarenotbankexposure (still16/phase/64). ThisdoesnotproveidenticalfullRGB/stateoruniquecausalreason. CPUreference-typesubstitutionlikewiseprovesall220LIFT/HOLDfirstintervals emptyifmeasurementismistakenforbothinternalreferencesunderG40/G60; notnativefailures,realinternaltelemetrynotclaimed.
+
+Boundedread-only4closedengineeringcheckpointfrozen-copyaudit finds25.17GBunsharedallocatedcandidates,**0actuallyfreed**. FullfileSHA/readerchecksrequiredbeforeanyrebinding;originalbase/R4/formal/Adamprotected. CurrentHopperavailable27.42GBsnapshot. Nextlegalpreparationisboundedstorageverificationandconcreteformalsuccessorcontract;remaining250roleisnotautomaticallyrepurposed. See [engineering and control-state results](F5_BALANCE_ENGINEERING_RESULT_20261130.md). OriginalF5scientificnegativeandallGQphysicalscopeconstraintsremain.
+
 ## F5 final240 matched generations and30 real gradient diagnostics complete — 2026-11-30
 
 **Local CLOSE learning is positive; retention and native promotion are negative.** All10current shared-profile conditions completed24START/COMPLETE each,240raw files SHA-verified. Fixed/extra250 CLOSE MAE Control5.975/2.682mm versus F5.815/.983mm (86.36/63.34percent reduction), bothF5closingdirections6/6. Yet rawG40jointlegal17/12 ->2/3 of24, nonjaw24/24 ->6/8 of24 and HOLD6/6 ->0/3 of6.100alsofails. Both paired prelocked decisions are negative; no automatic500/1K or native launch.
