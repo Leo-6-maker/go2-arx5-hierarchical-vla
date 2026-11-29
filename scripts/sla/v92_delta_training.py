@@ -15,11 +15,12 @@ def load_aux(root):
     return {p.stem:np.load(p,allow_pickle=False,mmap_mode='r')for p in folder.glob('*.npy')}
 
 
-def make_inputs(data,aux,step):
+def make_inputs(data,aux,step,payload_rows=None):
     global _PREPROCESS
     import jax, jax.numpy as jnp
     from v92_perf_kernels import host_payload,make_preprocess
-    payload,rows=host_payload(data,step)
+    payload,rows=host_payload(data,step)if payload_rows is None else payload_rows
+    assert np.array_equal(rows,np.asarray(data[0]['BANK2000'][step]))
     if _PREPROCESS is None:_PREPROCESS=make_preprocess()
     values,drop=_PREPROCESS(jax.device_put(payload))
     fm=({f.name:getattr(values[0],f.name)for f in dataclasses.fields(values[0])},*values[1:])

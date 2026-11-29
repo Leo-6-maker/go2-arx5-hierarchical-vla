@@ -1,5 +1,11 @@
 # V9.2 SLA-base first — actual execution
 
+## F4 real qualification complete — 2026-11-29 20:08 SGT
+
+Job740362 is F/Exit0. Both arms completed exactly4 engineering START/COMPLETE invocations,8 total: two updates, next reference and restored next replay each. In the exec-restarted interpreter phase, parameters/Adam/EMA/loss/frozen fingerprints matched both reference witnesses. Ordinary/cached H40 physical parity passed before updates, all three active gradient groups finite/nonzero, frozen bytes unchanged. This is an engineering qualification, not a task result. New engineering cumulative20/32A, remaining12; formal still250. See F4_DELTA_QUALIFICATION_ACTUAL.json and F4_DELTA_QUAL_TERMINAL_ACTUAL.json.
+
+The formal host pipeline now accepts the original two-batch/two-worker prefetch without changing model update/step/sampler functions. Real banks0/1/2 CPU inputs, all leaves and evidence hashes match the qualified direct path exactly; function-source hashes for the neural kernels are identical. The running qualification's immutable CODE_F4_DELTA_Q1 was never edited. Full formal0/100/250 writer/metrics and single-arm existing-PBS admission are prepared; they require the terminal qualification, fresh budget/site and source checks. No formal admission is claimed until a real Job ID exists. Each formal arm will initialize official base and new Adam/EMA; qualification states are not parents.
+
 ## Actual F4 qualification dispatch — 2026-11-29 19:55 SGT
 
 First real GPU/sampler milestone: official-base initialization completed. Ordinary and differentiable cached10-step samplers were compared on the four same real auxiliary observations/noise. Normalized/TCP/jaw maximum differences are0, SO(3)2.78e-17degree; the preregistered physical parity gate passed. Two sampler calls/eight trajectory visits completed, not a task success. CONTROL has begun its first actual engineering invocation; update/cold qualification is still pending, so do not count the reserved8 as completed or dispatch formal training. See F4_DELTA_SAMPLER_PARITY_ACTUAL.json and F4_DELTA_GPU_STARTED_ACTUAL.json.
