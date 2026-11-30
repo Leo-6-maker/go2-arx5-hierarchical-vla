@@ -1,0 +1,56 @@
+# V9.5 详细推进计划 — Safe Exploration / P10 / RECAP
+2026-11-30 SGT。[GOAL](SLA_V95_SAFE_EXPLORATION_RECAP_GOAL_20261130.md) · [PLAN](SLA_V95_SAFE_EXPLORATION_RECAP_PLAN_20261130.md) · [REGISTRY](SLA_V95_SAFE_EXPLORATION_RECAP_REGISTRY_20261130.json) · [RUNBOOK](SLA_V95_SAFE_EXPLORATION_RECAP_RUNBOOK_20261130.md) · [CODEX_START](SLA_V95_SAFE_EXPLORATION_RECAP_CODEX_START_20261130.md)。继承V9.4 a816f0a36885347155cc8283438271321ba737e9 及其[真实用户批准](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/blob/43fde7d039d24d68c4b80bba4ea5756c623ada7e/reports/SLA_V92_SLA_BASE_FIRST_POLICY/V94_USER_BUNDLED_ALLOCATION_ACTUAL.json)、V9.3科学合同00e59ac5。继续现役#531单一owner、admission/Journal/WorldLock。仅修改上层科研优先级和提出新有限角色，不修改历史科学判定、WBC/MPC/L1/PD/driver/G40/H40/P10/2ms/50ms、原全部物理/几何/时钟/STOP/权限和截止。停止主动底层研究、pi0.5、Vanda、完整SLA RECAP、新SAC/RLPD及B多源在A_GATE前锁定。
+
+## 1. 当前真实事实和问题
+最新执行快照43fde7d039d24d68c4b80bba4ea5756c623ada7e。[F7 A/B结项](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/blob/43fde7d039d24d68c4b80bba4ea5756c623ada7e/reports/SLA_V92_SLA_BASE_FIRST_POLICY/F7_AB_CLOSED_AND_D8_DATA_ONLY_20261130.md)、[D8结项](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/blob/43fde7d039d24d68c4b80bba4ea5756c623ada7e/reports/SLA_V92_SLA_BASE_FIRST_POLICY/D8_DATA_ONLY_NEGATIVE_CLOSEOUT_20261130.md)、[R4经验入口](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/blob/43fde7d039d24d68c4b80bba4ea5756c623ada7e/reports/SLA_V92_SLA_BASE_FIRST_POLICY/REC_R4_DIAGNOSTIC_EXPERIENCE_ENTRY_20261130.md)。
+- F7-A742151和B742166各4真实工程+250正式，A180/180、B179/179组件（B7完整/8 live尝试），F7-B因果state使固定/额外/头留出CLOSE P10相对A改善，但额外3.359仍差于Control2.682mm，完整意图/LIFT/HOLD门阴性。两臂原78完整工作域/G40/首缝及原48几何门通过，同请求EEF前九维逐位不变，不证明真实任务安全或成功。
+- 两臂250均18个HOLD窗、290个真实支持点严格clamp到2.000mm，Teacher约2.004mm，严格区间外对该knot logit局部导数0；各6 CLOSE窗P10无闭合（Teacher约−3.157mm）。不能将局部导数断言为整个网络/时间递归梯度为0或唯一原因。原数值非劣门继续作为历史科学门。
+- D8 job742266 F/Exit0，4工程+250fresh head，12000旧+4000新增真实访问，354训练/456 cache，204匹配头评价+7真实冷请求；新增留出4 CLOSE H40支持MAE2.758→2.174mm（−21.18%），P10端点1.707→1.795（+5.16%），旧额外3.359→4.118、LIFT退化，两个端点阴性。D8 418尝试/417完整（预检拒绝1网络前，无未知D8）。这是同任务少数新事件的数据因素，不说明一般新增数据无用。所有失败/冷漂移保留。
+- 当前正式2250/6750，工程52/历史26，fixed2184/2182 of5520（legacy未知1、D8已解释预检1），原A_FAST与修复2K、D8 250均用完，剩formal4500=REC_HEAD500+B4000。固定余3336中3300为REC_HEAD角色，36全局余非自动授权。GQ6/33518，经验采集/价值/RECAP head实际0，已准备Teacher HOLD2轨迹140 return行、自主0/0。
+- R4两次实际服务都在网络前退出：一为原site要求科学deadline后≥60s清理余量，已恢复+120s不延科学deadline；二为实际worker缺module，旧ACTIVE lease在MainPID0、空cgroup、PID不存在、neural lock空、无组件账后真实关闭。最新完整真实worker解释器及单bundle导入、原native12/12预检、site fixture通过，尚无下一服务实际接收回执。两次0卡/0tick/0模型不算任务失败，真实GPU秒计账。下次先对账最新实际，不能重复未知或已开始卡。
+
+## 2. 主线调整与执行依赖
+P0并行：R4_R1实际采集（原V9.4已批准，按实际准入）、DIAG_P10_CLIP既有输出CPU、SE0上层TRAIN-only探索资格CPU、REC0行为动作兼容/价值数据准备。F7/D8阴性关闭、不续500/1K、不新增数据或全模型SFT。B原A_GATE前锁。F8仅一项新单因素条件提案，不能成为经验采集前置，不能以工程次数不限替代正式学习。原A_FAST和A_GATE仍是发布门；只要最早某候选完整通过原门就按真实已有角色尽快DEV，不等全部消融。
+冻结底层不意味着忽略实际保护：必要的原固定接口实际资格、实时ACK、原TTL/whole-step STOP、实际接触/控制链身份必须满足；若原执行依赖缺失记BLOCKED_EXTERNAL_EXECUTOR，继续其他合法任务，不擅自修改WBC/driver/安全链。已有GQ unloaded通过不自动转移到接触或TTL资格。
+
+## 3. R4已批准经验：先完成固定首轮，再决定第二轮
+R4冻结原provider manifest e825a48e…、inference identity3eae531b…、25冻结依赖+4关键native源码、原M_FREE/L1 contract。旧R4 DEV2/4仅历史资格证据，绝不转TRAIN。使用[预锁24卡名册](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/blob/43fde7d039d24d68c4b80bba4ea5756c623ada7e/reports/SLA_V92_SLA_BASE_FIRST_POLICY/REC_R4_DIAGNOSTIC_TRAIN_ROSTER.json)。R1固定4 critic TRAIN场景×3，共12自然蓝HOLD，120 query/35703tick/card、无Teacher接管、采集0优化。第五场景留作R2 critic holdout。不要因已见结果调整R1名册或增加卡。每个真实启动、模型请求/组件、部分消费、实际tick/时间、完整/拒绝/STOP/未知/终态、owner租约计账。前两次0卡技术停止保留。当前第三个有限后继仅在现场确认原服务均终态、无新在途/未知、完整实际解释器/依赖/原12卡native guard和原site、资源、租约均通过后通过现役runner启动。若已有健康后继则监测，不抢占；若再次pre-provider/entry失败，暂停反复派发、系统性整包检查、独立复核根因再决定，原预算/截止不延。清理120s余量不增加科研时长。
+R1真实结项后先汇总每scene/seed/行为的自然成功、任务失败、安全拒绝、STOP、技术/行政截断、有效transition和终态证据。原R2名册为6个第五整场景heldout+6个TRAIN（原固定顺序0,1,2,3,0,2），最多12，若确有数据需要并真实权限/安全/资源符合可按既有名册继续。**不同时执行两个第二轮、不按第一轮结果挑R4成功卡或将新R2卡悄悄替换已锁名册。** 当前24总回合只保证上限，不保证达到6+6 TRAIN、2+2 heldout；R2原单一holdout场景是pilot局限，报告场景聚类。若需更多困难/容易场景、不同初始模式或F7行为，先锁新分层场景和角色、取得明确用途变更；第一轮数据不丢、不伪造失败、不改历史角色。若已在执行R2，合法健康任务继续，不追溯重分配。
+R4只产生独立diagnostic经验，不称新的SLA自主任务成果、不替换RECAP Head的冻结Control250 motion、不重启R4训练。
+
+## 4. 分级资格：安全训练探索与模型发布独立
+L1 Safe Exploration（新TRAIN-only科研角色）：允许有界任务失败，但从不放宽原全部物理、状态、速度、工作域、几何、限位、时钟、接触、STOP、固定接口及原实际native guard。此层不是A_FAST，更不是A_GATE。F7-B/D8旧意图失败永久保留，不宣布旧门通过，不因78窗合法直接准许物理。禁止把训练角色写为原发布资格PASS或改旧guard；若原执行器科学准入耦合，另登记严格新TRAIN诊断入口并实际验证原硬安全完整保留。所有新增原生角色/物理范围须明确批准。
+L2 Usable Policy：原A_FAST 6自然DEV≥5/6，F1/F2各≥2/3，正确物体/真实方向移动80mm/物体抬升20mm/保持1s、无接管、零非法接触STOP，原科学资格与原安全保持。
+L3 Robust Policy：原A_GATE独立12 candidate+12 matched R4，3新布局×4，≥10/12且每布局≥3/4，原direct-selected实际跟踪资格及原门不变，B才解锁。不得以L1成功或critic holdout替代。
+### SE0 CPU最小资格（现在可准备，无新模型/物理）
+选择冻结F7-B250作为**拟独立诊断行为**（已知其P10相对A改善且原额外优于D8，并读因果上一消费命令；明确是事后选择下一新研究行为，不是旧实验科学晋级）。固定原Control250 raw、F7-B head、decoder、统计、普通SLA provider、实际噪声/观测输入及完整checkpoint/hash。原F7/D8禁止晋级保持。D8不作为不登记的fallback。
+复核旧78/48实际原门、同请求非jaw、真实部署/cold状态、完整H40首缝、安全参考、原固定执行器实际接触/移动模式及Teacher可行性，逐项证明真实native admission，原G40及所有物理限制不变。完整实际解释器/worker/lease/ROS/solver/clock/guard/STOP身份、GPU与时间/存储预检；真实消费ACK及prev，不以测量替命令、无GT/Teacher phase，不使用未合格读取/TTL或新driver。若要求真实内部reference/direct-selected等不可用则标明原硬依赖，不能假设或绕过；本计划不扩底层控制研究。检查拒绝/异常/过期/STOP的原执行入口与mock，任何实际新物理资格另登记。原硬门逐项明示，不能只以offline样本代替实际链。
+### SE-TRAIN 新角色具体申请（未获批准）
+建议仅将**尚未使用的原V9.4第二轮最多12 TRAIN卡**重绑定为F7-B诊断探索，不新增全局24/856872/2880/8700/12h额度，不动旧Teacher20/student128或原R4 R1。只有R1已结算、原R2未启动且数据/credit确有需要、用户明确批准此新训练用途、SE0实际资格全部通过才派发。若R2已耗用，另提新有限范围；不追溯挪用。所有上限取新角色与原经验实时剩余较小者：12 starts，428436 ticks（每卡≤35703，含初始化/接近），1440组合请求（每卡120），4350组件=4320普通+最多12终态prefix+18余量，6 Core GPUh；实际前轮GPU/模型/feature开销继续占原总cap，不承诺24卡全部可跑。采集期间冻结策略、0 optimizer。
+先预锁完整新名册/独立场景/role/seed/任务及物理资格：建议6自然TRAIN（3个既有R4 TRAIN场景各2，覆盖F1/F2）＋6自然critic HELDOUT（2个完整独立scene各3，既有第五R4 heldout若未用于train＋一个新的已物理验证Teacher TRAIN scene，其hash与critic TRAIN全不重合）。按身份/几何可行性而非新策略结果选场景，预锁难度与实际初始状态，不能事后分配标签。前2个TRAIN资格卡一F1一F2，依次单卡真实执行（包含在12内）；首卡全链实际安全、ACK、消费、终止核验且零非法接触/硬STOP才次卡。两卡同样安全结算、有真实有效消费经验再继续余10，**不要求成功**。重复首缝/立即拒绝导致无有效transition时暂停，不把空回合凑数据。任何未知状态/物理硬STOP/禁碰/故障立即按原链终止、禁止后续积分并暂停剩余待独立审计；安全任务失败或普通清洁策略拒绝单列真实终态、可在真实清洁关闭后依合同继续，无动作拒绝不伪造post或actor label。辅助近抓取/纠正若需要再独立登记，不用中途修改状态/接管冒充自然结果。
+若只想维持现有V9.4，原R4 R2仍按原合同执行；新SE角色在实际批准前不派发。此新资格研究不意味着降低旧F7评价或把原D8改成成功。
+
+## 5. P0 CPU科研机制：消费窗口与饱和（无新增训练/前向）
+对现有F7-A/B100/250、D8 100/250、原raw Control/新零头decoder实际封存输出与相同Teacher/support/actual prev/scene匹配。逐窗/phase/family/episode分解P10(k0..9)和suffix(k10..39)支持点数、MAE、原Huber5mm逐行均值及各段贡献、P10端点误差/闭爪signed progress、零闭合/过欠闭合、first seam/饱和比例与真实mask；报告旧78及新12的真实分母，不能把同4个新增CLOSE当泛化证明。分析D8整体H40改善而实际P10不改善由哪些行/阶段贡献。
+从保存logits/interval fraction/decoder原数学验证strict clip局部导数、tanh饱和、递归链对早期与后期output loss的Jacobian/有限差分；只用保存变量对logit做局部反事实，不冒充新神经网络梯度/新策略前向。若缺具体原数组记缺失，不重新跑整批、不开未批准科学调用。报告零闭合是否位于饱和区、边界向内是否可学习、HOLD 2.000与真实2.004mm差异、P10和suffix的误差/导数方向；原门不重写，4微米差异不是已经发生的实际抓持失败。必须分开工作域安全、数值等价、任务意图、真实性能。可提出将来的任务非劣校准，但不得凭4微米或Teacher TCP历史误差放宽当前安全/发布门，任何新科学标准需独立证据和事前登记。
+D8显示时域失配线索，不证明唯一根因。若非饱和失败prefix仍因suffix主导或局部方向冲突，优先F8-P；若失败prefix主要strict clip且无直接向内梯度，则先F8-S CPU数学；混合/证据不足不正式。锁单因素、只比较既有同数据B，不将两种改变混成成功解释。
+
+## 6. F8 单因素后继（新条件科学角色申请，不自动执行）
+现原A/修复2K＋D8已用完。剩4500 formal只属于REC_HEAD500/B4000；fixed余3336含REC_HEAD3300，36全局余量不是新role。拟新增**一个**250正式＋180固定组件角色（F8-P或F8-S二择一，证据触发后再明确批准），若批准base6750→7000，fixed5520→5700，条件2000/B4000/原总GPUh和截止不变。禁止挪用REC_HEAD或B、不以不限工程训练，不同因素第二臂需新批准。此角色非R4或RECAP经验的前置；有实际RECAP进展优先。
+F8-P Consumption-aware：采用F7-B冻结Control250 raw、原320808 Head、真实Actor prev、原360 cache/282 train、原250实际batch/seed/LR/AdamW、原递归有界decoder与全H40 safety。fresh零头/new Adam，只修改原全支持H40物理Huber的时间权重。每行计算真实mask的prefix和suffix独立均值：两段均有支持时 L=.75 L_prefix+.25 L_suffix；仅prefix时 L=L_prefix；实际训练行无prefix支持先核对并阻断/预登记，不伪造监督；行间等权。固定.75来自实际P10消费优先假设，不扫alpha、不引入可微10步SLA生成或新梯度aux。保留suffix真实支持，不把未来预测后缀当实际执行。先CPU对mask/NaN/原loss、梯度/权重和原门；明确实际250/180新分配后有限真实工程/冷恢复、fresh250，0/25/50/100/250；100/250×原78=156头，≤8×3=24真实冷检查，总180，复用旧cache/B对照，任何技术尝试计入。比较旧raw/zero/new、原F7全部意图及保持门、原安全，以及相对B的P10 supported/endpoint与suffix；要求extra相对B改善且原raw25%门、全正确方向、DIAG06/11、头留出及原LIFT/HOLD门通过，不挑面板。失败关闭，不续500。L1/L2原生另按真实角色和资格。
+F8-S Smooth-bounded：CPU研究将base在可行区间的fraction映射到有限logit，加入head输出后 sigmoid 再映回同一递归区间，或其他事前锁定的向内可学习映射。有限sigmoid不能准确到边界、也会饱和；显式预先登记epsilon/零头投影差及真实Teacher逆编码，不能把零头改变冒充原raw identity。所有支持Teacher点可表达性、工作域/速率/首缝/端点数值/NaN/有效梯度、CPU/JAX/部署一致、同请求EEF逐位、真实原门必须验证；标签不可逆或不可学就BLOCKED，不裁标签、不改原门。若CPU证据优先选择S且取得同一个250/180角色，保持F7-B原全H40 loss/数据/采样/状态，仅decoder因子，其他与F8-P相同。两者不能同时训练或叠加并声称单变量。F8不覆盖旧科学门，也不作为L1必经。
+
+## 7. RECAP保留主线，加强行为策略差异与动作信用归因
+原V9.4经验采集24/856872/2880/8700/12GPUh、value1000 applies/12000 forwards/2GPUh、REC_HEAD500/3300继续有效；原reward(实际时间成本、失败−240、norm360、gamma1)、MC/episode-scene cross-fit、原6+6 TRAIN、2+2 holdout、MAE优于时间基准/AUC≥.70，以及P10一步优势、TRAIN task60分位、30%condition dropout、正条件推理不放大CFG保持。只计真实自然同任务同合法contract、已知终态且有可用实际观测/消费transition的episode。Teacher不算自主、0卡技术失败不算任务、未知/行政截断不造失败；已知清洁拒绝可给先前有效return终端罚，但拒绝无真实动作不能入policy。不同任务/行为/scene和纠正分层报告。若24上限内无法得到两类训练/留出，记BLOCKED_DATA，不重标或重用保护DEV。价值critic可以按原合法混合行为return学习，但报告R4与F7-B各自分布和校准，不能把价值预测当因果解释。
+**REC_HEAD前新增动作兼容门（科研归因保护，不是放宽任何旧门）：** R4优势由完整EEF+旋转+jaw动作产生，Control冻结EEF的夹爪Head不能学习R4的不可表达运动收益。对每个真实合法消费P10，按相同实际观测/时钟/坐标/codec/ACK和固定基准noise重建Control250 base/decoder，优先复用身份匹配记录，新ordinary/prefix/头调用在实际批准的experience或REC_HEAD3300下明确计数、只记一次。以**实际消费参考**而非achieved TCP/未执行H40后缀进行比较。主夹爪策略数据仅接受同非jaw参考逐值语义一致，或事前严格等价筛查每一消费atom位置≤0.1mm且SO3≤0.1°（表征匹配诊断，不是物理阈值或任务非劣；原物理门不变）、同实际时间/其他通道/控制mode和可逆合法jaw/支持mask。R4不满足的动作不可直接作Head监督或把其高优势转成jaw正标签；可留作独立value/诊断数据。F7-B采集更接近同冻结运动，仍逐条核对。不把该筛查当严格因果识别，报告混合行为的限制。
+训练前封存兼容数据门：原value 6+6/2+2保持；另对policy实际兼容有效动作要求至少6个成功、6个失败TRAIN episode贡献有效动作、至少2+2 heldout episode；至少12个CLOSE transition各正/负I且各来自≥3个TRAIN episode。所有阈值先于新value/Head结果锁定；按行为/scene/phase/outcome/条件及真实有效点报告覆盖。负例来自实际合法动作及真实回报，不是强制制造失败；Teacher或合法纠正标正按原规则，不冒充自主。若原value通过但兼容门不满足，BLOCKED_POLICY_SUPPORT，不启动Head或挪用R4运动组件；优先已批准同基座采集/新用途申请，或另行提出全动作蒸馏/REC_FULL，不自动启动。两臂mixed-BC与AC必须使用**完全相同的兼容动作数据、mask、seed、曝光及冻结基座**，只改变优势条件，0/100/250、原RECAP 3300 role和旧原生匹配门；未消费后缀不训练。完整SLA RECAP仍未来独立批准。
+注意：新增兼容门和样本门是未来新训练准入，不追溯修改REC0历史准备或已有grant，不声称需要新科研权限来做CPU核对。若需更大特征预算或新增真实交互/角色，集中提出具体缺口。
+
+## 8. 资源与自治、长期里程碑
+已实际批准V9.4范围在真实准入后自主推进，不逐job重复问；新SE重绑定和F8额外role待明确批准。既有工程次数null/GPU共享、正式6750+条件2000、fixed5520、Hopper A20/B44/reserve16=80h、总320GPUh、Teacher20/student&R4 eval128、TRAIN Recovery一般0及截止2026-12-05 12:41:52SGT保持。实际R4前置失败GPU秒/本地/全局余量重新核实，不把预留时长称实耗。任何cap/截止先到封存、退出，不建第二owner，不打断健康任务，不伪造许可/JobID/任务结果。原A_FAST/A_GATE后完整PLACE→局部及完整PEG→任务条件化Replay/能力保持，多源原B M0/C0匹配与条件M1不变且A_GATE前锁；新任务真实范围另行确认。保持RECAP长期上层主线。
+每阶段#531追加真实V95切换、R4 per-card/round terminal、R2决策、SE0资格/明确allocation、P10_SUFFIX_CLAMP_CPU、REC行为动作兼容/价值/Head及阻塞回执、STATUS/TASK_LEDGER。旧科学阴性、技术失败、未知/解释预检、零物理退出均保留不重写。合格A优先真实评价，不等待非必要消融；先推进合法READY，再明确最小外部或科学权限缺口。
+
+## 9. 集中条件授权请求（仅新的两项，未批准）
+A. 是否批准在原R4 R1真实结算后、原R2未启动且确有数据/credit需求时，将原V9.4未消费第二轮最多12卡重绑定F7-B TRAIN-only L1诊断（12/428436/1440/4350/6h且取全局余量较小者；首2资格卡含内；原全部实际安全、24/856872/2880/8700/12h不变，不是A_FAST或A_GATE通过）。仅原固定安全资格、预锁名册与实际新角色通过才运行。未批准则保持原R4 R2。
+B. 是否批准额外一个F8科学250步+180组件（base6750→7000，fixed5520→5700，原条件2000/B/总GPUh/截止不变），根据只读机制证据在prefix权重F8-P和平滑decoder F8-S二择一、单因素预注册、真实工程/冷恢复后执行。没有足够证据则不使用；另一臂不在范围。
+已有V9.4各实际授权继续，不重复问。发布本计划不代表A/B批准，不创建新回执、不派发未批准的新物理或正式任务。
