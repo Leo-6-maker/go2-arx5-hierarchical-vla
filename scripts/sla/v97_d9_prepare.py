@@ -27,7 +27,7 @@ def roster(root):
 
 
 def prepare(root):
-    o=root/'V97/D9_ENTRY_01';assert not o.exists()
+    o=root/'V97/D9_ENTRY_02';assert not o.exists()
     rp=root/'V97/D9_ROSTER.json';r=read(rp)
     m=entry();_,base,template=historical_ref();m.bind_native(template)
     from go2arx5_vla.world_model.mfree_unattended_runtime_v1 import dirs
@@ -44,7 +44,13 @@ def prepare(root):
     identity=component_manifest(reg)['checkpoint_sha256']
     for row in reg['schedule']:row['checkpoint']=identity
     write(o/'COMPARISON.json',reg)
-    deadline=1796445712
+    old=read(root/'V97/D9_ENTRY_01/STAGE_CLOSE_ACTUAL.json')
+    assert old['started_cards']==[] and old['known_native_ticks']==0 and old['component_counts']==dict(START=0,COMPLETE=0)
+    assert old['unknown_native_results']==0
+    assert all(read(p)['status']=='CLOSED' for p in (root/'V97/D9_ENTRY_01').rglob('LEASE.json'))
+    remaining=int(6000-old['model_process_seconds']-old['noise_GPU_seconds'])
+    assert remaining>5400
+    deadline=min(time.time()+remaining,1796445712)
     authority=dict(read(ORIGINAL/'ORIGINAL_CONTRACT.private.json'),deadline_epoch=deadline,
         actual_V97_user_allocation=r['actual_grant'],V97_roster=ref(rp),
         new_scientific_role='V97_D9_ASSISTED_CORRECTION_NOT_NATURAL',compatibility_only_original_native_ABI=True,
@@ -55,7 +61,7 @@ def prepare(root):
         comparison_registration=ref(o/'COMPARISON.json'),sim_only_project_authorization=ref(o/'AUTHORITY_ABI_COMPAT.json'),
         comparison_model=model,v97_roster=ref(rp),v97_root=str(root))
     worker=dict(read(ORIGINAL/'worker/EXECUTION_SPEC.json'),**changes,registered_root=str(o/'worker'),live_root=str(o/'worker'),
-        ipc_root=str(o/'worker/ipc'),max_walltime_s=6000,max_gpu_hours=6000/3600,unified_requests_budget=120,
+        ipc_root=str(o/'worker/ipc'),max_walltime_s=remaining,max_gpu_hours=remaining/3600,unified_requests_budget=120,
         new_complete_generations_budget=120,comparison_noise_cardinality=360,compilation_cache_dir=str(o/'worker/cache'))
     site=read(ORIGINAL/'worker/SITE.json');site.update(allocation=dict(site['allocation'],campaign_root=str(o)),
         allocation_deadline_epoch=deadline+120,paths=dict(site['paths'],compilation_cache_dir=str(o/'worker/cache')))
@@ -85,7 +91,7 @@ def prepare(root):
 
 
 def native_preflight(root):
-    o=root/'V97/D9_ENTRY_01';m=entry();p=read(o/'STATIC_PREPARED.json')
+    o=root/'V97/D9_ENTRY_02';m=entry();p=read(o/'STATIC_PREPARED.json')
     for row in p['cases']:
         f=Path(row['spec']['path']);assert sha(f)==row['spec']['sha256'];assert m.case_main(f,None,preflight=True)==0
     write(o/'NATIVE_INTERPRETER_CPU_ACTUAL.json',dict(status='V97_D9_THREE_ORIGINAL_ENTRY_CPU_PASS_NOT_PHYSICS',
@@ -123,7 +129,7 @@ def noise(root):
 
 
 def seal(root):
-    o=root/'V97/D9_ENTRY_01';w=read(o/'WORKER_CANDIDATE.json');w['sample_noise']=ref(root/'V97/D9_CUDA_NOISE.json')
+    o=root/'V97/D9_ENTRY_02';w=read(o/'WORKER_CANDIDATE.json');w['sample_noise']=ref(root/'V97/D9_CUDA_NOISE.json')
     write(o/'WORKER_PREPARED.json',w);p=read(o/'PARENT_CANDIDATE.json');p['resident_server_spec']=ref(o/'WORKER_PREPARED.json')
     write(o/'PARENT_PREPARED.json',p);rows=[]
     for c in read(o/'STATIC_PREPARED.json')['cases']:

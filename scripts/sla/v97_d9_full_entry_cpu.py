@@ -14,7 +14,7 @@ from v97_d9_boundary import ProposedD9,complete_boundary
 
 
 def run(root):
-    out=root/'V97/D9_ENTRY_01';target=out/'WORKER_BUNDLE_CPU_02_ACTUAL.json';assert not target.exists()
+    out=root/'V97/D9_ENTRY_02';target=out/'WORKER_BUNDLE_CPU_03_ACTUAL.json';assert not target.exists()
     import v96_f7b_provider as prior
     import v97_d9_provider as current
     assert current.Provider.predict is prior.Provider.predict

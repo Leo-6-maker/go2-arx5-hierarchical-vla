@@ -18,9 +18,9 @@ from v97_d9_native_entry import PLAN,entry,role,validate_case
 
 def run(root):
     assert os.getuid()==2009
-    out=root/'V97/D9_ENTRY_01';prepared=read(out/'PREPARED_ENTRY.json');reg=read(out/'COMPARISON.json');roster=role(reg)
+    out=root/'V97/D9_ENTRY_02';prepared=read(out/'PREPARED_ENTRY.json');reg=read(out/'COMPARISON.json');roster=role(reg)
     assert not(out/'EXECUTION_SPEC.json').exists()and not(out/'control/LEASE.json').exists()
-    proof=read(out/'WORKER_BUNDLE_CPU_02_ACTUAL.json')
+    proof=read(out/'WORKER_BUNDLE_CPU_03_ACTUAL.json')
     assert proof['actual_worker_imports_and_scope_CPU_pass']and proof['frozen_prediction_same_function_object']
     for n,d in proof['runtime_files'].items():assert sha(Path(__file__).parent/n)==d
     for r in [prepared['parent'],prepared['worker']]+[c['spec']for c in prepared['cases']]:assert sha(Path(r['path']))==r['sha256']
@@ -50,7 +50,7 @@ def run(root):
     with closing(OwnerLock(Path(template['mobile_world_lock']))):check_occupancy(template)
     with closing(OwnerLock(Path(worker['neural_owner_lock']))):pass
     write(out/'LIVE_ADMISSION_ACTUAL.json',dict(plan=PLAN,actual_grant=roster['actual_grant'],roster=reg['v97_roster'],
-        prepared=ref(out/'PREPARED_ENTRY.json'),worker_CPU=ref(out/'WORKER_BUNDLE_CPU_02_ACTUAL.json'),
+        prepared=ref(out/'PREPARED_ENTRY.json'),worker_CPU=ref(out/'WORKER_BUNDLE_CPU_03_ACTUAL.json'),
         resource=resources,HDD_free_bytes=disk.free,conservative_global_GPU_seconds_before=conservative_global,
         cap_GPU_seconds=6000,cap_starts=3,cap_ticks=107109,cap_requests=120,cap_components=360,
         all_original_controls_frozen=True,no_old_World_reopen=True,source=ref(Path(__file__))))
@@ -58,7 +58,15 @@ def run(root):
     write(out/'SUPERVISOR.private.json',dict(pid=os.getpid(),epoch=time.time(),source=ref(Path(__file__))))
     model=None;child=None;values=[];started=[];gpu_clock=None;reason='NOT_STARTED';worker_code=None
     noise=read(root/'V97/D9_CUDA_NOISE.json')
+    old_entry=read(root/'V97/D9_ENTRY_01/STAGE_CLOSE_ACTUAL.json')
+    assert old_entry['started_cards']==[] and old_entry['component_counts']==dict(START=0,COMPLETE=0)
+    prior_model_seconds=old_entry['model_process_seconds']
     try:
+        from go2arx5_vla.sla_adapter.site_v2 import validate as validate_actual_site
+        os.environ['CUDA_VISIBLE_DEVICES']=worker['GPU_uuid']
+        actual_site=validate_actual_site(worker)
+        write(out/'ACTUAL_REGISTERED_SITE_ENTRY_PASS.json',dict(epoch=time.time(),deadline_epoch=worker['deadline_epoch'],
+            resource=actual_site,new_native_starts=0,new_neural_calls=0))
         env=dict(os.environ,**worker['gpu_environment']);env['PYTHONPATH']=os.environ['V97_DEPLOY_PYTHONPATH']
         env.update(JAX_PLATFORMS='cuda',PYTHONDONTWRITEBYTECODE='1');env.pop('JAX_ENABLE_X64',None);env.pop('XLA_PYTHON_CLIENT_PREALLOCATE',None)
         with(out/'worker/logs/worker.log').open('xb')as log:
@@ -74,7 +82,7 @@ def run(root):
         for index,locked in enumerate(prepared['cases']):
             assert model.poll()is None
             if index>0:assert values[0]['bidirectional_handoff']and values[0]['actual_ACK_trace_integrity']and values[0]['safe_terminal']
-            deadline=min(parent['deadline_epoch'],gpu_clock+6000-noise['measured_GPU_seconds'])-180
+            deadline=min(parent['deadline_epoch'],gpu_clock+6000-noise['measured_GPU_seconds']-prior_model_seconds)-180
             if time.time()+240>=deadline:reason='FINITE_WALL_INSUFFICIENT_FOR_NEXT_CARD';break
             with TemporaryDirectory(prefix='sla-v97-d9-',dir='/dev/shm')as tmp:
                 fence=Path(tmp)/'terminal';fence.write_bytes(OPEN);fence.chmod(0o600)
@@ -127,11 +135,14 @@ def run(root):
                 assert model.poll()is not None
                 write(out/'WORKER_EXIT_RECONCILIATION.json',dict(pid=model.pid,actual_exit=worker_code,no_replay=True))
                 close(worker,worker_code,reason='OWN_RECORDED_WORKER_TERMINAL_RECONCILED')
+        elif read(out/'worker/control/LEASE.json')['status']=='ACTIVE':
+            close(worker,1,reason='PRE_WORKER_ACTUAL_SITE_REJECTION_ZERO_MODEL_PROCESS')
         calls=[json.loads(x)for x in(out/'COMPONENT_CALLS.jsonl').read_text().splitlines()]if(out/'COMPONENT_CALLS.jsonl').exists()else[]
         counts={k:sum(x['kind']==k for x in calls)for k in ['START','COMPLETE']}
         write(out/'STAGE_CLOSE_ACTUAL.json',dict(status='V97_D9_FINITE_STAGE_TERMINAL',reason=reason,started_cards=started,results=values,
             known_native_ticks=sum(x['native_ticks']for x in values),unknown_native_results=len(started)-len(values),component_counts=counts,
             model_process_seconds=0 if gpu_clock is None else time.time()-gpu_clock,noise_GPU_seconds=noise['measured_GPU_seconds'],
+            prior_zero_native_entry_model_seconds=prior_model_seconds,noise_reused_charge_only_once=True,
             worker_exit=worker_code,no_automatic_F9_training_without_data_admission=True,source=ref(Path(__file__))))
         close(parent,0 if reason.startswith('D9_THREE')else 1,stage_reason=reason)
 
