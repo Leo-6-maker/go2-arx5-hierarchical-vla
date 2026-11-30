@@ -1,28 +1,38 @@
-# 当前入口 · 2026-11-11
+# 当前工作入口 · 2026-11-30
 
-## 先读什么
+先区分三类材料：**计划定义要做什么，实际授权定义允许做什么，执行回执记录已经发生什么。** 当前研究是 SLA V9.6；历史 GR00T／ARX5 首轮路线可从页末追溯。
 
-1. [原生机身＋腕部／公开 ARX5 迁移 V1](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/blob/research/native-camera-arx5-transfer-v1-20261111/docs/protocols/NATIVE_CAMERA_PUBLIC_ARX5_TRANSFER_V1_20261111.md)：本轮具体设计与实现交接。
-2. [CURRENT_SCIENCE_STATUS.md](CURRENT_SCIENCE_STATUS.md)：已核验事实、用户提供的最新结果、待补回执。
-3. [AGENTS.md](AGENTS.md)：最新首轮范围与持续有效的工程／数据约束。
-4. [docs/CODE_MAP.md](docs/CODE_MAP.md)：已有实现在哪一个固定版本。
-5. [整合状态](docs/maintenance/2026-11-11/REPOSITORY_INTEGRATION_STATUS.md)：main 与执行分支的关系。
+## 阅读顺序
 
-## 本轮下一步
+1. [科学状态与证据边界](CURRENT_SCIENCE_STATUS.md)：固定提交与较新运行观察分别列出。
+2. [V9.6 PLAN](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/blob/1b8072ae8484c16a6801aa449219ae0056f784f8/docs/protocols/SLA_V96_GUARDED_EXPERIENCE_AGENTIC_PLAN_20261130.md) 与 [REGISTRY](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/blob/1b8072ae8484c16a6801aa449219ae0056f784f8/docs/protocols/SLA_V96_GUARDED_EXPERIENCE_AGENTIC_REGISTRY_20261130.json)：研究问题、固定身份、阶段条件和停止条件。
+3. [实际用户授权](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/blob/04ca26332828760d484fe406162338fd8267236e/reports/SLA_V92_SLA_BASE_FIRST_POLICY/V96_USER_ALLOCATION_ACTUAL.json) 与 [实际 16 卡名册](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/blob/04ca26332828760d484fe406162338fd8267236e/reports/SLA_V92_SLA_BASE_FIRST_POLICY/V96_ACTUAL_GRANTED_ROSTER16.json)：已批准范围晚于计划中的待批准状态。
+4. [PR #531](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/pull/531) 与 [22:52 中途进度](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/blob/04ca26332828760d484fe406162338fd8267236e/reports/SLA_V92_SLA_BASE_FIRST_POLICY/V96_PROGRESS_AG0_F9_ACTUAL_20261130.md)：核对后续运行、结算与阻塞；该回执晚于累计 STATUS 的入口修复段。
+5. [代码地图](docs/CODE_MAP.md)、[AGENTS.md](AGENTS.md) 和 [仓库工作流](docs/REPOSITORY_WORKFLOW.md)：确认源码来源及维护方式。
 
-先建立新相机版本并检查 TRAIN100 全阶段覆盖；用封存实际状态重渲染机身图，复用原腕图与原标签。公开 Table30 ARX5 的 episode 清单、时钟转换和分层划分可并行准备。相机通过后做四个 TRAIN 布局的 SFT2000 整机诊断，完成新官方起点／新缓存／GPU 常驻训练资格，再执行预注册 A/B。
+## 按工作目的查找
 
-不得把计划 JSON 当作已经满足准入的运行胶囊。现场路径、文件、GPU 所有权、完整端点、源数据时间约定和新 DEV 身份需要执行端提供实际回执。
+| 目的 | 阅读入口 |
+| --- | --- |
+| 了解研究路线和下一阶段 | [实验路线图](docs/EXPERIMENT_ROADMAP.md) |
+| 找当前推理、采集、解码或 RECAP 代码 | [代码地图](docs/CODE_MAP.md) |
+| 找已有成功、失败、阴性对照和缺口 | [研究索引](docs/RESEARCH_INDEX.md) |
+| 找模型身份、实际批准和原始流水 | [报告索引](reports/README.md) |
+| 了解目录职责、分支和保存方式 | [仓库指南](docs/REPOSITORY_GUIDE.md) |
+| 查看可展示的历史结果 | [项目概览与演示](docs/PROJECT_OVERVIEW.md) |
 
-## 固定代码与历史
+## 版本关系
 
-当前参考执行 SHA：`f0e19c8812896f98053e74b165d6c52e85327b69`，来自 [PR #371](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/pull/371)。它的 base 是另一执行分支，并非 main；main 整理不等于合并这条执行栈。新工作采用独立 checkout／worktree 与明确代码来源，不改变运行中的胶囊。
+| 角色 | 审计时固定身份 | 用途 |
+| --- | --- | --- |
+| 整理前 `main` | [`a718abb5`](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/tree/a718abb5a18a299e116326af59ead3ccb1db4e9a) | 已整合源码与历史证据 |
+| 计划 PR #530 | [`1b8072ae`](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/tree/1b8072ae8484c16a6801aa449219ae0056f784f8) | V9.6 计划定义 |
+| 执行 PR #531 | [`04ca2633`](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/tree/04ca26332828760d484fe406162338fd8267236e) | 实际授权、运行入口修复和截至该提交的回执 |
 
-本轮不承接旧文档中的自动 Vanda/Hopper、WM 或扩大 Teacher 作业优先级；也不干预此前已授权且仍健康运行的作业。开工前只读核对实际状态。
+分支和 PR 会继续变化；引用实验结论使用固定提交，查进展使用最新 PR。`main`、计划、执行分支不能互当部署版本。当前采集由原 #531 owner 负责；维护 checkout 不接管它的调度、租约或正在使用的文件。
 
-- [整理前 START_HERE 全文](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/blob/0a27753bbda8ed75ab6b74aeb64755e0427362c7/START_HERE.md)
-- [整理前 CURRENT_SCIENCE_STATUS 全文](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/blob/0a27753bbda8ed75ab6b74aeb64755e0427362c7/CURRENT_SCIENCE_STATUS.md)
-- [固定执行快照的状态记录](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/blob/f0e19c8812896f98053e74b165d6c52e85327b69/CURRENT_SCIENCE_STATUS.md)
-- [V2 文档 PR #372](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/pull/372)；[V3/V3.1 文档 PR #373](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/pull/373)
+## 历史入口
 
-上述历史用于追溯，不应被当作当前机器状态或本轮已取得的实验结果。
+[2026-11-11 START_HERE](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/blob/a718abb5a18a299e116326af59ead3ccb1db4e9a/START_HERE.md) · [2026-11-11 状态页](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/blob/a718abb5a18a299e116326af59ead3ccb1db4e9a/CURRENT_SCIENCE_STATUS.md) · [旧 GR00T 代码地图](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/blob/a718abb5a18a299e116326af59ead3ccb1db4e9a/docs/CODE_MAP.md) · [Stage19–45A 时间线](docs/RESEARCH_TIMELINE.md)
+
+历史文件里的“当前”“下一步”和资源门描述其原时点，不是今天的机器状态。科学结论和原始限制保留，不通过入口整理重新解释。

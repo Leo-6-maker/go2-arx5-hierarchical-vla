@@ -1,3 +1,19 @@
+# Agent navigation · current SLA V9.6
+
+Updated 2026-11-30. Start with [START_HERE.md](START_HERE.md), [CURRENT_SCIENCE_STATUS.md](CURRENT_SCIENCE_STATUS.md), [the code map](docs/CODE_MAP.md), and [the repository workflow](docs/REPOSITORY_WORKFLOW.md).
+
+The current research plan is [V9.6 at 1b8072ae](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/blob/1b8072ae8484c16a6801aa449219ae0056f784f8/docs/protocols/SLA_V96_GUARDED_EXPERIENCE_AGENTIC_PLAN_20261130.md). Its later [actual allocation](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/blob/04ca26332828760d484fe406162338fd8267236e/reports/SLA_V92_SLA_BASE_FIRST_POLICY/V96_USER_ALLOCATION_ACTUAL.json) and [fixed roster](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/blob/04ca26332828760d484fe406162338fd8267236e/reports/SLA_V92_SLA_BASE_FIRST_POLICY/V96_ACTUAL_GRANTED_ROSTER16.json) record the granted 16-card scope. The plan's earlier pending/Blocked wording does not undo that later grant. Follow [execution PR #531](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/pull/531) for subsequent actual observations and settlement; do not infer live state from a historical root entry.
+
+Current scope is upper VLA post-training and embodiment adaptation with the original lower-controller and safety contracts frozen. Repository navigation does not allocate experiments, reopen closed roles, or replace the existing execution owner. Current SLA code is not fully integrated into main and still uses sealed runtime dependencies. Maintenance uses an independent branch; active source bundles and already-authorized jobs keep their actual identities.
+
+## Historical instructions retained below
+
+The complete 2026-11-11 entry and retained V7 text follow unchanged for traceability. Their dated first-round tasks, queues and future priorities describe those original cohorts. General scientific, evidence, ownership and operational constraints continue in their applicable scope; current task scope comes from the current user instruction and the exact later plan/allocation, not from replaying an older queue. This navigation update creates no new permission and adds no repeated approval requirement for already-granted work.
+
+[Original entry at a718abb5](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/blob/a718abb5a18a299e116326af59ead3ccb1db4e9a/AGENTS.md).
+
+---
+
 # GR00T + WBC agent entry · native camera / public ARX5 pilot
 
 ## Latest bounded first-round mandate · 2026-11-11

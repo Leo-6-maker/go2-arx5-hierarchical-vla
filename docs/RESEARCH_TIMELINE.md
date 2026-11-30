@@ -1,3 +1,5 @@
+> **历史阶段时间线。** 以下 Stage19–45A 内容保留原定义与来源。当前 SLA V9.6 入口见 [当前状态](../CURRENT_SCIENCE_STATUS.md) 与 [研究索引](RESEARCH_INDEX.md)；这里的旧 gate／下一步描述其原时点。
+
 # Research timeline: Stage19–Stage45A
 
 This is a navigation index, not a replacement for the stage reports or the

@@ -1,43 +1,35 @@
-# Scripts index
+# 脚本索引
 
-`scripts/` contains both reusable audit helpers and historical stage runners.
-The stage names are part of the provenance contract: reports, manifests, and
-Issue #11 comments refer to them by path. They are not interchangeable public
-APIs, and this consolidation does not move or delete them.
+先看 [代码地图](../docs/CODE_MAP.md)。脚本通常绑定某个实验阶段、模型和运行环境；其路径是报告和封存 manifest 的来源标识。
 
-## Reusable boundaries
+## 当前 SLA
 
-- `native_reference_trace.py` and `audit_native_reference_binding.py` — native
-  reference/placement checks.
-- `native_wbc_benchmark.py` and `analyze_stage16.py` — native benchmark and
-  descriptive analysis surfaces.
-- `stage40_corelab_evidence.py` and `stage40_corelab_phase.py` — sealed
-  execution-bundle and lifecycle helpers.
-- `stage40_d1_offline_parity.py` and `stage40_structured_decode.py` —
-  CPU/read-only interface parity and decode checks.
+当前 SLA 代码位于 [执行快照的 scripts/sla/](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/tree/04ca26332828760d484fe406162338fd8267236e/scripts/sla)，尚未集成到本次整理前的 main。重点阅读：
 
-## Stage runner families
+| 目的 | 固定入口 |
+| --- | --- |
+| 模型定义与训练 | [v91_sla_single_task.py](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/blob/04ca26332828760d484fe406162338fd8267236e/scripts/sla/v91_sla_single_task.py) · [v92_fast_worker.py](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/blob/04ca26332828760d484fe406162338fd8267236e/scripts/sla/v92_fast_worker.py) |
+| 推理和冻结 F7-B | [v92_provider.py](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/blob/04ca26332828760d484fe406162338fd8267236e/scripts/sla/v92_provider.py) · [v96_f7b_provider.py](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/blob/04ca26332828760d484fe406162338fd8267236e/scripts/sla/v96_f7b_provider.py) |
+| 夹爪表示与历史对照 | [f7_bounded_decoder.py](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/blob/04ca26332828760d484fe406162338fd8267236e/scripts/sla/f7_bounded_decoder.py) · [f8_smooth_bounded_decoder.py](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/blob/04ca26332828760d484fe406162338fd8267236e/scripts/sla/f8_smooth_bounded_decoder.py) |
+| 有条件采集和原生绑定 | [v96_run.py](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/blob/04ca26332828760d484fe406162338fd8267236e/scripts/sla/v96_run.py) · [v96_native_entry.py](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/blob/04ca26332828760d484fe406162338fd8267236e/scripts/sla/v96_native_entry.py) |
+| RECAP | [v94_recap_reward.py](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/blob/04ca26332828760d484fe406162338fd8267236e/scripts/sla/v94_recap_reward.py) · [v95_action_credit_compatibility.py](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/blob/04ca26332828760d484fe406162338fd8267236e/scripts/sla/v95_action_credit_compatibility.py) |
 
-| Family | Representative paths | Boundary |
-| --- | --- | --- |
-| Stage19–24 | `stage19_*`, `stage20s_*`, `stage20t_*`, `stage21_*`, `stage22_*`, `stage23_*`, `stage24_*` | Data readiness, adaptation diagnostics, and provenance audits; some historical runners contain gated GPU/PBS entry points. |
-| Stage25–32 | `stage25_*` through `stage32_*` | Checkpoint/optimizer/sampler diagnostics and posthoc analyses; use only the exact stage gate and external artifact identities recorded in the reports. |
-| Stage33–39 | `stage33_*` through `stage39_*` | Bottleneck, Motion API, oracle, codec, offline, and sealed native replay stages. Historical PBS wrappers are under `hpc/`. |
-| Stage40 | `stage40_*` | Runtime/evidence/lifecycle code for the accepted GR00T→WBC engineering baseline. The consolidation task does not invoke any of these runners. |
-| Stage41–44R | `stage41_*`, `stage42_*`, `stage43_*`, `stage44_*`, `stage44r_corelab_attribution_repair.py` | Long-horizon, causality, controlled-cohort, attribution, and zero-forward repair evidence. Stage44R is the accepted source tip. |
+当前执行环境还需要封存的 SLA／M38 运行来源，见 [依赖说明](../docs/CODE_MAP.md#运行端依赖)。这些链接供源码阅读，不能当作新运行命令。
 
-## Stage44R boundary
+## main 中的历史和维护脚本
 
-`stage44r_corelab_attribution_repair.py` is a zero-forward posthoc analyzer.
-It consumes sealed Stage43/Stage44 artifacts and must not be repurposed for a
-new model call, WBC step, reference update, training run, or data-generation
-job. Its accepted result is the narrow diagnosis
-`STAGE44_TINY1_SINGLE_SAMPLE_COVERAGE_LIMITATION_SUPPORTED`.
+| 路径／族 | 用途 |
+| --- | --- |
+| [maintenance/](maintenance/) · [operations/](operations/) · [workspace_consolidation/](workspace_consolidation/) | 各时期维护与操作工具；先读其精确作用和适用时点 |
+| [pi0294/](pi0294/) · [pi0292/](pi0292/) | 历史适配、资格、审计与研究实现 |
+| `pi0268_execution/` 至 `pi0291_*` 等目录 | 各阶段的执行和数据路径；使用对应协议和回执定位 |
+| `stage19_*` 至 `stage45*` 等脚本 | 早期实验、原生接口及归因研究；从 [历史时间线](../docs/RESEARCH_TIMELINE.md) 查科学角色 |
+| [visualization/](visualization/) | 已有可视化工具 |
 
-## Running a script
+同名功能或相同文件内容不表示可互换版本。保留原路径，不批量合并、改名或删除已封存 runner。
 
-Read the corresponding report and gate before invoking any historical runner.
-Most scripts require node-local model/WBC/data paths that are intentionally
-not present in this checkout. For repository maintenance, limit execution to
-`--help`, static parsing, or explicit CPU/self-test modes that do not import a
-model or simulator.
+## 阅读与验证
+
+源码阅读不需要执行脚本。`--help`、`*_cpu`、`qualify` 等命名不保证没有导入或运行副作用；当前采集入口可以创建模型和推进物理，必须按其已有授权及原 owner 执行。
+
+[研究索引](../docs/RESEARCH_INDEX.md) · [仓库工作流](../docs/REPOSITORY_WORKFLOW.md) · [整理前脚本索引](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/blob/a718abb5a18a299e116326af59ead3ccb1db4e9a/scripts/README.md)

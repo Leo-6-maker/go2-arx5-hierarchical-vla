@@ -1,25 +1,27 @@
-# 实验路线图 · 原生相机与公开 ARX5 迁移
+# 当前实验路线 · SLA V9.6
 
-更新：2026-11-11。具体数值、准入与停止规则以 [首轮 V1 协议](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/blob/research/native-camera-arx5-transfer-v1-20261111/docs/protocols/NATIVE_CAMERA_PUBLIC_ARX5_TRANSFER_V1_20261111.md) 为准。
+本页只整理已发布方案与实际批准之间的关系，不新增研究因素。完整科学合同见 [固定 PLAN](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/blob/1b8072ae8484c16a6801aa449219ae0056f784f8/docs/protocols/SLA_V96_GUARDED_EXPERIENCE_AGENTIC_PLAN_20261130.md)、[REGISTRY](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/blob/1b8072ae8484c16a6801aa449219ae0056f784f8/docs/protocols/SLA_V96_GUARDED_EXPERIENCE_AGENTIC_REGISTRY_20261130.json) 和 [实际授权](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/blob/04ca26332828760d484fe406162338fd8267236e/reports/SLA_V92_SLA_BASE_FIRST_POLICY/V96_USER_ALLOCATION_ACTUAL.json)。
 
-| 阶段 | 工作 | 产物／继续条件 |
-|---|---|---|
-| P0 | 固定官方起点、执行代码来源与新观测／标签合同 | 文件身份、依赖清单、未决事实清单 |
-| P1 | TRAIN100 全阶段相机覆盖；实际状态重渲染 | 覆盖报告；100 回合／1,450 监督窗口及非视觉数据不变 |
-| P2（可并行） | Table30 ARX5 元数据／归档预算、episode split、时间与坐标转换 | 源 manifest、≤3,200 TRAIN／≤400 保留窗口；真实数量与全部排除原因 |
-| P3 | SFT2000 四 TRAIN 布局诊断；新起点与缓存训练资格 | 原生诊断、参数白名单、GPU 显存／吞吐、完整恢复与普通推理验证 |
-| P4 | A：官方→目标500；B：官方→源500→目标500 | 三个有限训练阶段；目标配对随机输入；250／500 完整端点 |
-| P5 | 新 DEV 四布局×两重启／方法 | 16 请求完整分母；同一 endpoint-basis，原始 H40 指标另列 |
-| P6（有条件） | B 比 A 多≥2/8 成功且无新增硬安全／技术问题，接续其余布局 | 新增64请求；最终40／方法；首筛8直接计入；分阶段报告 |
-| P7 | 失败谱系、成本与决策 | QUESTION / CHANGED / ACTUAL / NEGATIVE / DECISION / NEXT |
+## 工作包与继续条件
 
-目标阶段保持纯目标数据；本轮不加 WM、视觉解冻、公开回放、更多同分布更新或新大卡。后继实验必须由失败机制与本轮证据决定。
+| 工作包 | 当前角色 | 继续条件与结果入口 |
+| --- | --- | --- |
+| 冻结 F7-B 自然经验采集 | 已批准 16 张条件卡，原单一执行 owner | [固定名册](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/blob/04ca26332828760d484fe406162338fd8267236e/reports/SLA_V92_SLA_BASE_FIRST_POLICY/V96_ACTUAL_GRANTED_ROSTER16.json)；两张 F1 → 一张 F2-G02 → S1 余卡 → 条件 S2；任一真实非法接触、硬 STOP 或 UNKNOWN 暂停余批 |
+| F2-G00 三张卡 | 03／14／18 保持隔离 | 不因 CPU 通过、静态净空或更换 seed 自动释放 |
+| AG0 | 已做旧回合 CPU 回顾，仍为无控制影子 | [预锁配置](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/blob/04ca26332828760d484fe406162338fd8267236e/reports/SLA_V92_SLA_BASE_FIRST_POLICY/V96_AG0_PRESEALED_CONFIG.json)；只读因果观测及已有输出，真实进度由后续执行审计记录 |
+| F9 | 上层 SE(3)＋jaw 全动作适配、必要时 P10 时序因素的 CPU 准备 | [PLAN](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/blob/1b8072ae8484c16a6801aa449219ae0056f784f8/docs/protocols/SLA_V96_GUARDED_EXPERIENCE_AGENTIC_PLAN_20261130.md)；F9 正式训练和 AG1 实控不是已获批准角色 |
+| Value／RECAP-Head | 保留原条件授权 | 必须满足真实样本、整回合／跨场景价值验证、实际动作兼容与 policy support 门 |
+| A_FAST／A_GATE | 原发布门 | TRAIN 诊断成功、CPU 入口或零后续积分均不能替代原任务与安全资格 |
+| 多源 B 阶段及后续任务 | 仍依赖原发布门及后续范围 | 不以剩余预算自动开始；具体判断沿原计划和最新实际回执 |
 
-## 历史路线
+## 对旧路线如何处理
 
-- [旧 Goal V7](protocols/GR00T_WBC_SCIENCE_GOAL_V7_20261031.md)
-- [整理前路线图](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/blob/0a27753bbda8ed75ab6b74aeb64755e0427362c7/docs/EXPERIMENT_ROADMAP.md)
-- [V2 PR #372](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/pull/372)
-- [V3/V3.1 PR #373](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/pull/373)
+F7、D8、F8-S 的阴性结项、R4 与 SE 的成功／STOP 全部保留。V9.6 使用冻结 F7-B 采集经验属于独立获批的诊断用途，不是把旧 F7-B 科学门改成通过。原 DATA19 的“已知非法接触后可继续下一卡”提案没有被采用。
 
-历史协议及已运行实验的原始定义保持有效；旧路线不自动成为本轮追加作业。
+当前研究聚焦上层 VLA 后训练和本体适配，保持底层 WBC／MPC／L1／PD／driver 和原物理保护。历史 GR00T、公开 ARX5 迁移、多源 SLA 及控制接口研究从 [研究索引](RESEARCH_INDEX.md) 追溯，不自动变成新的作业队列。
+
+## 从哪里看实际推进
+
+[PR #531](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/pull/531) 汇总当前执行观察；[最新纳入的中途报告](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/blob/04ca26332828760d484fe406162338fd8267236e/reports/SLA_V92_SLA_BASE_FIRST_POLICY/V96_PROGRESS_AG0_F9_ACTUAL_20261130.md) 和原始终态记录封存事实。未结算查询不计作成功，未知状态不按“没发生”重派。
+
+[开始阅读](../START_HERE.md) · [科学状态](../CURRENT_SCIENCE_STATUS.md) · [整理前 11/11 路线](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/blob/a718abb5a18a299e116326af59ead3ccb1db4e9a/docs/EXPERIMENT_ROADMAP.md)
