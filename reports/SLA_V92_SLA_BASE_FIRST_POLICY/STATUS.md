@@ -1,5 +1,15 @@
 # V9.2 SLA-base first — actual execution
 
+## V9.5两张原生资格已结算：首个F7-B TRAIN HOLD成功＋F2真实STOP；余10未启动 · 2026-11-30
+
+冻结Control250＋F7-B250：F1自主正确蓝块抓持、沿方向移动108.898mm、抬升25.141mm、保持1.144s，26703tick/84请求；F2在抓持前x5_link6碰蓝块于18094tick触发原STOP，之后0积分，50请求。合计44797tick/134组合/402组件，服务、全部子进程和4租约CLOSED。首张安全消费通过，次张失败；原两卡条件未满足，剩余10不启动、不重试。TRAIN已见场景，不是官方PT零目标域训练迁移；旧F7/D8/F8阴性和A_FAST/A_GATE保持。
+
+132完整P10转移、134真实查询观测已封存；STOP尾16未完整确认tick和终态缺RGB不伪造。CPU静态FK显示末约1s浮动底座贡献F7-B TCP下降9.184mm，但accepted reference末1.95s自己下降9.245mm，不单独归责WBC。134次原Control normalized可原codec直接重建，132/132非jaw消费参考等价，129段动作表示候选；3段严格逆编码/完整消费逆映射未证保留排除，Actor实际准入0。F2的50次预测P10始终约42mm张开，21次只在后缀出现闭爪；这是时序证据，不是额外训练因素授权。
+
+独立经验累计5启动/110600tick/329组合/597组件；3自然TRAIN成功、2安全失败、0heldout，132+192=324完整转移。value/RECAP更新0，原6+6/2+2数据门不足；至少还缺11个分类/分配合格回合，数目不自动授权新增样本。formal2500/7000、engineering56＋历史26、fixed2364/2362 of5700不变。Hopper无live PBS，Core模型/原生均退出，不为等待数据重复派发训练。
+
+[本轮完整实绩与边界](V95_SE_QUALIFICATION_RESULT_AND_RECAP_READINESS_20261130.md) · [两卡终态](V95_SE_FIRST_TWO_TERMINAL_ACTUAL.json) · [当前准入](V95_SE_RECAP_READINESS_ACTUAL.json)。长期目标未完成。以下历史时点保留，不覆盖旧运行中快照。
+
 ## 首个F7-B真实TRAIN移动HOLD成功；第二资格卡运行中 · 2026-11-30
 
 V95_F7B_SE_R2_01自然自主成功：移动108.898mm、蓝块抬升25.141mm、保持1.144s；26703tick/84组合252组件/840真实消费atom，非法接触和STOP均无，原trace/ACK及安全消费资格通过、case租约CLOSED。冻结Control250＋F7-B250，实际RGB/state/真实前耗命令，无Teacher/GT actor；已见TRAIN场景，不是官方PT零目标训练迁移或A_FAST/A_GATE晋级。第二张原固定F2卡在首卡实际安全结算后运行，结果仍待。余10未派发。

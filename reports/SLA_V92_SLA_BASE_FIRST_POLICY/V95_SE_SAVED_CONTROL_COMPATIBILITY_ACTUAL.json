@@ -1,0 +1,79 @@
+{
+  "status": "REAL_SAVED_NORMALIZED_CONTROL_REDECODE_AND_CONSUMED_NONJAW_COMPATIBILITY_CPU",
+  "episodes": [
+    {
+      "episode": "V95_F7B_SE_R2_01",
+      "queries": 84,
+      "complete_transitions": 83,
+      "compatible_complete_transitions": 82,
+      "nonjaw_equivalent_complete_transitions": 83,
+      "strict_inverse_rejected": 1,
+      "outcome": "SUCCESS",
+      "critic_role": "TRAIN",
+      "actual_prefix_closure_over_0p1mm_queries": 8,
+      "suffix_only_closure_over_0p1mm_queries": 32,
+      "descriptive_0p1mm_cut_not_a_safety_or_admission_gate": true,
+      "minimum_prefix_width_mm": 2.0,
+      "minimum_suffix_width_mm": 2.0
+    },
+    {
+      "episode": "V95_F7B_SE_R2_02",
+      "queries": 50,
+      "complete_transitions": 49,
+      "compatible_complete_transitions": 47,
+      "nonjaw_equivalent_complete_transitions": 49,
+      "strict_inverse_rejected": 0,
+      "outcome": "FAILURE",
+      "critic_role": "TRAIN",
+      "actual_prefix_closure_over_0p1mm_queries": 0,
+      "suffix_only_closure_over_0p1mm_queries": 21,
+      "descriptive_0p1mm_cut_not_a_safety_or_admission_gate": true,
+      "minimum_prefix_width_mm": 41.99999999999999,
+      "minimum_suffix_width_mm": 32.562697227024344
+    }
+  ],
+  "compatible_transitions": 129,
+  "complete_transitions": 132,
+  "queries_redecoded": 134,
+  "nonjaw_equivalent_transitions": 132,
+  "actual_jaw_Actor_labels_admitted": 0,
+  "advantage_indicators_created": 0,
+  "value_gate_passed": false,
+  "policy_support_gate_passed": false,
+  "compatible_TRAIN_success_episodes": 1,
+  "compatible_TRAIN_failure_episodes": 1,
+  "compatible_HELDOUT_episodes": 0,
+  "source_statistics": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/F0/PACKAGE/STATISTICS.json",
+    "sha256": "517edb65b91f73298b07df351ab809a679ffab378579a06dd374f914d6580505"
+  },
+  "source_decoder": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V95/CODE_SE_RUNTIME_01/f7_bounded_decoder.py",
+    "sha256": "c4e342e4406902c4956a34e48f91043bb88c1729dff495c81e55ac37de6c8002"
+  },
+  "source_compiler": {
+    "path": "/var/tmp/sla-interface-v1-e0.zR0vKd/v61-corrected-retention-20261126-01/HOLD-OVERLAY-02/scripts/sla/m38_native_link_v1.py",
+    "sha256": "b9e33038d6a8328120cfa9ffaab73a7242a86b976b1f48dc6c9b9c90c4201804"
+  },
+  "ACTION_COMPATIBILITY": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V95/SE_SAVED_CONTROL_COMPAT_06/ACTION_COMPATIBILITY.json",
+    "sha256": "13917d5fb8d2fa741bad6ab35f3fb090c1b2991378a88f609697cf43dc562cb0"
+  },
+  "PREFIX_SUFFIX": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V95/SE_SAVED_CONTROL_COMPAT_06/PREFIX_SUFFIX_DIAGNOSTICS.json",
+    "sha256": "e9f3d9971a0b38032f0c1ed5fe236e8c30b3eee799f075c9e14206a87effc79f"
+  },
+  "source": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V95/CODE_CPU_04/v95_se_saved_control_compatibility_v6.py",
+    "sha256": "916d709efac6186a6f2df04451d2555faffaa9726b920e56c11aba68e2ff2c02"
+  },
+  "new_model_calls": 0,
+  "optimizer_updates": 0,
+  "new_physics_ticks": 0,
+  "earlier_raw_Control_not_archived_statement_refined": true,
+  "normalized_Control_was_archived_and_deterministically_recovers_raw": true,
+  "prefix_features_and_actual_head_logits_remain_missing": true,
+  "no_R4_motion_or_teacher_labels_silently_transferred": true,
+  "exact_controller_selected_policy_still_not_exported": true,
+  "no_causal_head_improvement_or_A_GATE_claim": true
+}

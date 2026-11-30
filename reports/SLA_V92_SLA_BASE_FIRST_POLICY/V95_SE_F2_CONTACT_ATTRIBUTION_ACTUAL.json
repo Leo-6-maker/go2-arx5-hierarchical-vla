@@ -1,0 +1,1979 @@
+{
+  "status": "TWO_EXISTING_F2_CONTACT_STOPS_INDEPENDENTLY_REPLAYED_ZERO_NEW_PHYSICS",
+  "cases": [
+    {
+      "case": "V95_F7B_SE_R2_02",
+      "result": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V95/SE_QUALIFICATION_01/V95_F7B_SE_R2_02/RESULT.private.json",
+        "sha256": "38928ac9b5dd6744e8eb484d476c7d26c4bf4ab248ff7476c78651163e687dd5"
+      },
+      "scene": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-geometries-20261121-01/population/CHV1-TRAIN-F2-G00/SCENE.private.mjb",
+        "sha256": "ccd1854c196ff477692f0dc585324293ca512d88d6e81974fdbbb213f7a0e85c"
+      },
+      "physics": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V95/SE_QUALIFICATION_01/V95_F7B_SE_R2_02/native-01/physics.jsonl",
+        "sha256": "87c15530e0b6fe985023207ede7b5911c46c9ff5416c37508bbf53118325071b"
+      },
+      "terminal_tick": 18094,
+      "recorded_integrations_after_STOP": 0,
+      "unconfirmed_physics_ticks_after_last_full_atom": 16,
+      "contact_geoms": [
+        {
+          "id": 73,
+          "geom": "",
+          "body": "x5_link6"
+        },
+        {
+          "id": 79,
+          "geom": "task_blue_cube_geom",
+          "body": "task_blue_cube"
+        }
+      ],
+      "contact_distance_mm": -0.09785207880868077,
+      "contact_normal_force_N": 5.156978333377051,
+      "contact_evaluation_time_s": 36.18599999999826,
+      "logged_post_step_time_s": 36.18799999999826,
+      "contact_and_logged_post_state_one_tick_offset_not_hidden": true,
+      "geometry_anchor_tick": 17593,
+      "geometry_interval_s": 1.002,
+      "actual_TCP_delta_mm": [
+        -1.326222646103603,
+        0.5503179420459497,
+        -8.17860769239942
+      ],
+      "floating_base_static_FK_contribution_mm": [
+        -2.7090397662575816,
+        0.217645818889195,
+        -9.184178049443382
+      ],
+      "six_arm_joints_static_FK_contribution_mm": [
+        1.3828171201539785,
+        0.33267212315675476,
+        1.0055703570439611
+      ],
+      "other_joints_FK_residual_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "actual_base_z_delta_mm": -7.83122951570242,
+      "geometric_link6_blue_clearance_mm": {
+        "earlier": 7.074749827435042,
+        "actual_post_contact": -0.3293003707360159,
+        "restore_earlier_base_only": 7.08119063163673,
+        "restore_earlier_arm_only": -0.0829094319093164
+      },
+      "last_confirmed_atom": {
+        "tick": 18078,
+        "accepted_reference_xyz_m": [
+          0.2879202663898468,
+          0.07830066233873367,
+          0.6594167351722717
+        ],
+        "actual_TCP_xyz_m": [
+          0.30126092566440804,
+          0.07127252045961917,
+          0.6601986803287012
+        ],
+        "TCP_minus_accepted_mm": [
+          13.34065927456124,
+          -7.028141879114505,
+          0.7819451564294866
+        ],
+        "base_world_z_m": 0.33651635317730555,
+        "actual_previous_command_width_m": 0.04199999999999999,
+        "exact_solver_target_identity": "12664306f0f05869f32e825d6e812c7a2aa6021d97612686651a2990c45db7fe",
+        "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+      },
+      "accepted_reference_delta_over_saved_last_window_mm": [
+        -3.848642110824585,
+        0.6826668977737427,
+        -9.244680404663086
+      ],
+      "achieved_TCP_delta_over_saved_last_window_mm": [
+        -2.5054283674630917,
+        -0.1651083738420378,
+        -8.35743789313348
+      ],
+      "last_window_start_tick": 17103,
+      "last_window_end_tick": 18078,
+      "tracking": [
+        {
+          "tick": 17103,
+          "accepted_reference_xyz_m": [
+            0.2917689085006714,
+            0.07761799544095993,
+            0.6686614155769348
+          ],
+          "actual_TCP_xyz_m": [
+            0.30376635403187113,
+            0.0714376288334612,
+            0.6685561182218347
+          ],
+          "TCP_minus_accepted_mm": [
+            11.997445531199746,
+            -6.1803666074987245,
+            -0.10529735510012017
+          ],
+          "base_world_z_m": 0.33994577500742845,
+          "actual_previous_command_width_m": 0.04199999999999999,
+          "exact_solver_target_identity": "4517469e432f86e4e7558229b4359c2745c0ab6dc539a65fb73a7a97bad6ffce",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 17128,
+          "accepted_reference_xyz_m": [
+            0.291687935590744,
+            0.07772190123796463,
+            0.6682986617088318
+          ],
+          "actual_TCP_xyz_m": [
+            0.30374632879508967,
+            0.07144152295601804,
+            0.6682152932306368
+          ],
+          "TCP_minus_accepted_mm": [
+            12.058393204345652,
+            -6.280378281946594,
+            -0.0833684781950117
+          ],
+          "base_world_z_m": 0.33994080261853826,
+          "actual_previous_command_width_m": 0.04199999999999999,
+          "exact_solver_target_identity": "4517469e432f86e4e7558229b4359c2745c0ab6dc539a65fb73a7a97bad6ffce",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 17153,
+          "accepted_reference_xyz_m": [
+            0.2915913164615631,
+            0.07780591398477554,
+            0.6679264307022095
+          ],
+          "actual_TCP_xyz_m": [
+            0.30372187959780234,
+            0.07144790428301911,
+            0.6679273771917096
+          ],
+          "TCP_minus_accepted_mm": [
+            12.130563136239225,
+            -6.358009701756428,
+            0.0009464895001087825
+          ],
+          "base_world_z_m": 0.3399355627983606,
+          "actual_previous_command_width_m": 0.04199999999999999,
+          "exact_solver_target_identity": "888dd5aed7cb448f6f4a36f38d6e4debd1a3876f3ac34266d53672f2f9ed2ab7",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 17178,
+          "accepted_reference_xyz_m": [
+            0.2914663553237915,
+            0.07791948318481445,
+            0.6676305532455444
+          ],
+          "actual_TCP_xyz_m": [
+            0.3036954416265837,
+            0.07145557374652096,
+            0.6677593968604598
+          ],
+          "TCP_minus_accepted_mm": [
+            12.22908630279218,
+            -6.463909438293489,
+            0.12884361491538598
+          ],
+          "base_world_z_m": 0.3399300536132449,
+          "actual_previous_command_width_m": 0.04199999999999999,
+          "exact_solver_target_identity": "888dd5aed7cb448f6f4a36f38d6e4debd1a3876f3ac34266d53672f2f9ed2ab7",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 17203,
+          "accepted_reference_xyz_m": [
+            0.29132458567619324,
+            0.07801172137260437,
+            0.6673246026039124
+          ],
+          "actual_TCP_xyz_m": [
+            0.30366440441391485,
+            0.07146049416319791,
+            0.667593621618491
+          ],
+          "TCP_minus_accepted_mm": [
+            12.339818737721608,
+            -6.551227209406457,
+            0.26901901457865307
+          ],
+          "base_world_z_m": 0.3399263659760333,
+          "actual_previous_command_width_m": 0.04199999999999999,
+          "exact_solver_target_identity": "89abd5f085875b0ce089f8065ded0fee1f7e8b29059fb18c304bc87bc1604ec2",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 17228,
+          "accepted_reference_xyz_m": [
+            0.2913818061351776,
+            0.07794290781021118,
+            0.6673591732978821
+          ],
+          "actual_TCP_xyz_m": [
+            0.3036310604860014,
+            0.07151477067567975,
+            0.6674246991224346
+          ],
+          "TCP_minus_accepted_mm": [
+            12.2492543508238,
+            -6.428137134531428,
+            0.06552582455254807
+          ],
+          "base_world_z_m": 0.33992145303700444,
+          "actual_previous_command_width_m": 0.04199999999999999,
+          "exact_solver_target_identity": "dbed38bf74f63c743e31fc1d0716d2caa07b6cfe220b6593ad57601fcbd49f21",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 17253,
+          "accepted_reference_xyz_m": [
+            0.2913205921649933,
+            0.07783713936805725,
+            0.6671852469444275
+          ],
+          "actual_TCP_xyz_m": [
+            0.3035933751511328,
+            0.07156206274721048,
+            0.6673241349754284
+          ],
+          "TCP_minus_accepted_mm": [
+            12.272782986139541,
+            -6.275076620846767,
+            0.13888803100092773
+          ],
+          "base_world_z_m": 0.33991728786284253,
+          "actual_previous_command_width_m": 0.04199999999999999,
+          "exact_solver_target_identity": "c394581c0161171cea0060f32812bc29f0a17039dc39154af6ae048851f5a96e",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 17278,
+          "accepted_reference_xyz_m": [
+            0.29121634364128113,
+            0.07771211862564087,
+            0.6669456362724304
+          ],
+          "actual_TCP_xyz_m": [
+            0.30356644401135346,
+            0.07156752296822212,
+            0.6672035308666023
+          ],
+          "TCP_minus_accepted_mm": [
+            12.350100370072337,
+            -6.144595657418747,
+            0.2578945941719146
+          ],
+          "base_world_z_m": 0.339913959120617,
+          "actual_previous_command_width_m": 0.04199999999999999,
+          "exact_solver_target_identity": "c394581c0161171cea0060f32812bc29f0a17039dc39154af6ae048851f5a96e",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 17303,
+          "accepted_reference_xyz_m": [
+            0.2912168800830841,
+            0.07765448838472366,
+            0.6666697859764099
+          ],
+          "actual_TCP_xyz_m": [
+            0.3035430112748922,
+            0.07155363452843978,
+            0.6670256087376958
+          ],
+          "TCP_minus_accepted_mm": [
+            12.326131191808088,
+            -6.10085385628388,
+            0.3558227612858733
+          ],
+          "base_world_z_m": 0.33990944284891356,
+          "actual_previous_command_width_m": 0.04199999999999999,
+          "exact_solver_target_identity": "9342d6dae53bf3cdadb2c31af2e2e0a0f248d7a641516542f07ba46eaeb2139a",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 17328,
+          "accepted_reference_xyz_m": [
+            0.2912003695964813,
+            0.07756824046373367,
+            0.6664725542068481
+          ],
+          "actual_TCP_xyz_m": [
+            0.3035265932526083,
+            0.07153516707914741,
+            0.6668378892764016
+          ],
+          "TCP_minus_accepted_mm": [
+            12.326223656126956,
+            -6.033073384586266,
+            0.36533506955349626
+          ],
+          "base_world_z_m": 0.3399044795105917,
+          "actual_previous_command_width_m": 0.04199999999999999,
+          "exact_solver_target_identity": "9342d6dae53bf3cdadb2c31af2e2e0a0f248d7a641516542f07ba46eaeb2139a",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 17353,
+          "accepted_reference_xyz_m": [
+            0.2911694347858429,
+            0.07745371758937836,
+            0.6661373376846313
+          ],
+          "actual_TCP_xyz_m": [
+            0.3035089525638394,
+            0.07151340436255382,
+            0.6666322426288219
+          ],
+          "TCP_minus_accepted_mm": [
+            12.339517777996523,
+            -5.940313226824534,
+            0.4949049441905773
+          ],
+          "base_world_z_m": 0.3398994329953815,
+          "actual_previous_command_width_m": 0.04199999999999999,
+          "exact_solver_target_identity": "f797303c14944dea668102ebf1dc5aa94c9f824838f9b6123a069b62dba97fac",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 17378,
+          "accepted_reference_xyz_m": [
+            0.2911188304424286,
+            0.07731444388628006,
+            0.6658856868743896
+          ],
+          "actual_TCP_xyz_m": [
+            0.3034916551506697,
+            0.07148784504482093,
+            0.6664462288951034
+          ],
+          "TCP_minus_accepted_mm": [
+            12.372824708241136,
+            -5.826598841459127,
+            0.5605420207137612
+          ],
+          "base_world_z_m": 0.3398944579850001,
+          "actual_previous_command_width_m": 0.04199999999999999,
+          "exact_solver_target_identity": "f797303c14944dea668102ebf1dc5aa94c9f824838f9b6123a069b62dba97fac",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 17403,
+          "accepted_reference_xyz_m": [
+            0.2910010814666748,
+            0.07716682553291321,
+            0.6655900478363037
+          ],
+          "actual_TCP_xyz_m": [
+            0.303473786749453,
+            0.07146000915954542,
+            0.6662974769014813
+          ],
+          "TCP_minus_accepted_mm": [
+            12.472705282778218,
+            -5.706816373367785,
+            0.7074290651776227
+          ],
+          "base_world_z_m": 0.3398894104973184,
+          "actual_previous_command_width_m": 0.04199999999999999,
+          "exact_solver_target_identity": "521a02f5ea221ae27edb626f8030e04f022dc3820879beff714fdddea0c24fc1",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 17428,
+          "accepted_reference_xyz_m": [
+            0.2909926772117615,
+            0.0770370364189148,
+            0.6653252840042114
+          ],
+          "actual_TCP_xyz_m": [
+            0.3034571204698866,
+            0.07142808073642162,
+            0.6661527517890519
+          ],
+          "TCP_minus_accepted_mm": [
+            12.464443258125124,
+            -5.608955682493172,
+            0.827467784840441
+          ],
+          "base_world_z_m": 0.3398846526972249,
+          "actual_previous_command_width_m": 0.04199999999999999,
+          "exact_solver_target_identity": "521a02f5ea221ae27edb626f8030e04f022dc3820879beff714fdddea0c24fc1",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 17453,
+          "accepted_reference_xyz_m": [
+            0.29091137647628784,
+            0.07688958942890167,
+            0.6650621891021729
+          ],
+          "actual_TCP_xyz_m": [
+            0.30343515212147626,
+            0.07139312341474639,
+            0.6659628838276999
+          ],
+          "TCP_minus_accepted_mm": [
+            12.523775645188417,
+            -5.4964660141552795,
+            0.900694725527007
+          ],
+          "base_world_z_m": 0.33987952745501593,
+          "actual_previous_command_width_m": 0.04199999999999999,
+          "exact_solver_target_identity": "962d5ebda1ca85d2c8f090ef4c6bd721990f6911909f9b2d390b8da88902c11e",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 17478,
+          "accepted_reference_xyz_m": [
+            0.290834903717041,
+            0.07699541002511978,
+            0.6649749875068665
+          ],
+          "actual_TCP_xyz_m": [
+            0.3034001566777389,
+            0.07141776785418774,
+            0.6657134254485368
+          ],
+          "TCP_minus_accepted_mm": [
+            12.565252960697881,
+            -5.57764217093204,
+            0.738437941670389
+          ],
+          "base_world_z_m": 0.3398737785010444,
+          "actual_previous_command_width_m": 0.04199999999999999,
+          "exact_solver_target_identity": "4d41e9882578389887c747d13a0ec335167566ee8054cca919e3998f1e16c3fd",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 17503,
+          "accepted_reference_xyz_m": [
+            0.2907605469226837,
+            0.07712153345346451,
+            0.6649127006530762
+          ],
+          "actual_TCP_xyz_m": [
+            0.30333508509853047,
+            0.07148157252133797,
+            0.6653515545554185
+          ],
+          "TCP_minus_accepted_mm": [
+            12.574538175846751,
+            -5.639960932126542,
+            0.4388539023423288
+          ],
+          "base_world_z_m": 0.3398679208801808,
+          "actual_previous_command_width_m": 0.04199999999999999,
+          "exact_solver_target_identity": "0c1d217e8c7702f72a0c3356a86eb8c0a86c5f95141ff3e02584bf89ba73a1d1",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 17528,
+          "accepted_reference_xyz_m": [
+            0.290620356798172,
+            0.07721290737390518,
+            0.664766252040863
+          ],
+          "actual_TCP_xyz_m": [
+            0.30326072441527685,
+            0.07150827028275676,
+            0.6651649429619233
+          ],
+          "TCP_minus_accepted_mm": [
+            12.640367617104854,
+            -5.70463709114842,
+            0.39869092106026294
+          ],
+          "base_world_z_m": 0.33986041459890354,
+          "actual_previous_command_width_m": 0.04199999999999999,
+          "exact_solver_target_identity": "0c1d217e8c7702f72a0c3356a86eb8c0a86c5f95141ff3e02584bf89ba73a1d1",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 17553,
+          "accepted_reference_xyz_m": [
+            0.29052555561065674,
+            0.07734332233667374,
+            0.6646415591239929
+          ],
+          "actual_TCP_xyz_m": [
+            0.30318877003944866,
+            0.07153333382161128,
+            0.665018251651182
+          ],
+          "TCP_minus_accepted_mm": [
+            12.663214428791925,
+            -5.809988515062453,
+            0.37669252718908197
+          ],
+          "base_world_z_m": 0.33985533684757624,
+          "actual_previous_command_width_m": 0.04199999999999999,
+          "exact_solver_target_identity": "8ad62fe49f5669b6c1df04f9c315e12240157f1b8d47abcf4dfee872dfba2ea7",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 17578,
+          "accepted_reference_xyz_m": [
+            0.29037222266197205,
+            0.07742790132761002,
+            0.6644128561019897
+          ],
+          "actual_TCP_xyz_m": [
+            0.3031223547868278,
+            0.07157207371712997,
+            0.664845660508554
+          ],
+          "TCP_minus_accepted_mm": [
+            12.750132124855762,
+            -5.855827610480049,
+            0.4328044065642356
+          ],
+          "base_world_z_m": 0.33985012657432384,
+          "actual_previous_command_width_m": 0.04199999999999999,
+          "exact_solver_target_identity": "8ad62fe49f5669b6c1df04f9c315e12240157f1b8d47abcf4dfee872dfba2ea7",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 17603,
+          "accepted_reference_xyz_m": [
+            0.2902986705303192,
+            0.07751954346895218,
+            0.6642292141914368
+          ],
+          "actual_TCP_xyz_m": [
+            0.30305559641658564,
+            0.07162037597739512,
+            0.6647292097656086
+          ],
+          "TCP_minus_accepted_mm": [
+            12.756925886266423,
+            -5.899167491557056,
+            0.4999955741717965
+          ],
+          "base_world_z_m": 0.3398432794800619,
+          "actual_previous_command_width_m": 0.04199999999999999,
+          "exact_solver_target_identity": "070bd305d74c845c02a17d9aa5deb76084c49fe5f9f7ccdd1d3e9c2583e4b9f0",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 17628,
+          "accepted_reference_xyz_m": [
+            0.29012322425842285,
+            0.07757437974214554,
+            0.6640003323554993
+          ],
+          "actual_TCP_xyz_m": [
+            0.30299289564146914,
+            0.07166875089953698,
+            0.6646620254338083
+          ],
+          "TCP_minus_accepted_mm": [
+            12.869671383046288,
+            -5.905628842608563,
+            0.6616930783089892
+          ],
+          "base_world_z_m": 0.33983691389794846,
+          "actual_previous_command_width_m": 0.04199999999999999,
+          "exact_solver_target_identity": "070bd305d74c845c02a17d9aa5deb76084c49fe5f9f7ccdd1d3e9c2583e4b9f0",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 17653,
+          "accepted_reference_xyz_m": [
+            0.28995999693870544,
+            0.0776488184928894,
+            0.6637865304946899
+          ],
+          "actual_TCP_xyz_m": [
+            0.30292964686234514,
+            0.07171884199911539,
+            0.6645733702375035
+          ],
+          "TCP_minus_accepted_mm": [
+            12.969649923639693,
+            -5.929976493774011,
+            0.786839742813572
+          ],
+          "base_world_z_m": 0.33985052477442346,
+          "actual_previous_command_width_m": 0.04199999999999999,
+          "exact_solver_target_identity": "e6ed8c996dd49def2572e2dd5cdc4b8b580e10567d529e1b690fbf1288bef747",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 17678,
+          "accepted_reference_xyz_m": [
+            0.2898222506046295,
+            0.07771781831979752,
+            0.6635419726371765
+          ],
+          "actual_TCP_xyz_m": [
+            0.30276776452698123,
+            0.0718401514105714,
+            0.6644861566206307
+          ],
+          "TCP_minus_accepted_mm": [
+            12.945513922351715,
+            -5.8776669092261145,
+            0.9441839834541943
+          ],
+          "base_world_z_m": 0.34055932947465745,
+          "actual_previous_command_width_m": 0.04199999999999999,
+          "exact_solver_target_identity": "e6ed8c996dd49def2572e2dd5cdc4b8b580e10567d529e1b690fbf1288bef747",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 17703,
+          "accepted_reference_xyz_m": [
+            0.2896788418292999,
+            0.07779482007026672,
+            0.6633100509643555
+          ],
+          "actual_TCP_xyz_m": [
+            0.302075084220354,
+            0.07201558591457291,
+            0.6650185616658488
+          ],
+          "TCP_minus_accepted_mm": [
+            12.39624239105408,
+            -5.779234155693813,
+            1.7085107014933598
+          ],
+          "base_world_z_m": 0.3416078239973154,
+          "actual_previous_command_width_m": 0.04199999999999999,
+          "exact_solver_target_identity": "579d40b2a1bafb25d93cdbcc053dff124fe48afc82ce267a4b45621c060296fc",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 17728,
+          "accepted_reference_xyz_m": [
+            0.2897490859031677,
+            0.07797420024871826,
+            0.6634845733642578
+          ],
+          "actual_TCP_xyz_m": [
+            0.30087300939461836,
+            0.07109864625026772,
+            0.6662771523142764
+          ],
+          "TCP_minus_accepted_mm": [
+            11.123923491450638,
+            -6.875553998450537,
+            2.7925789500186093
+          ],
+          "base_world_z_m": 0.3411700504423198,
+          "actual_previous_command_width_m": 0.04199999999999999,
+          "exact_solver_target_identity": "35404440b833823e4c79dacc4665e0e2e6b8b0278df990c9411772550ac10dac",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 17753,
+          "accepted_reference_xyz_m": [
+            0.28977230191230774,
+            0.07800206542015076,
+            0.6633958220481873
+          ],
+          "actual_TCP_xyz_m": [
+            0.300290165829442,
+            0.06933776698242507,
+            0.6656964731627683
+          ],
+          "TCP_minus_accepted_mm": [
+            10.517863917134274,
+            -8.664298437725689,
+            2.3006511145809982
+          ],
+          "base_world_z_m": 0.34019316127011784,
+          "actual_previous_command_width_m": 0.04199999999999999,
+          "exact_solver_target_identity": "728b1b67d107e35c30f1542af84a314e91361da858e98325fbb88007c93355f5",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 17778,
+          "accepted_reference_xyz_m": [
+            0.28970322012901306,
+            0.07796734571456909,
+            0.663159191608429
+          ],
+          "actual_TCP_xyz_m": [
+            0.30037228237534996,
+            0.0682307150249601,
+            0.6638805734342484
+          ],
+          "TCP_minus_accepted_mm": [
+            10.669062246336903,
+            -9.73663068960899,
+            0.7213818258194893
+          ],
+          "base_world_z_m": 0.3394938507707332,
+          "actual_previous_command_width_m": 0.04199999999999999,
+          "exact_solver_target_identity": "728b1b67d107e35c30f1542af84a314e91361da858e98325fbb88007c93355f5",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 17803,
+          "accepted_reference_xyz_m": [
+            0.28972434997558594,
+            0.07805764675140381,
+            0.6628464460372925
+          ],
+          "actual_TCP_xyz_m": [
+            0.30045875110637565,
+            0.06839189237884963,
+            0.6627156070079734
+          ],
+          "TCP_minus_accepted_mm": [
+            10.734401130789717,
+            -9.665754372554181,
+            -0.1308390293190964
+          ],
+          "base_world_z_m": 0.33917972254026246,
+          "actual_previous_command_width_m": 0.04199999999999999,
+          "exact_solver_target_identity": "59a6d733898009a9a9a7fd90e7b6bd88b37a2cb51d1035eeb3866ca20f141668",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 17828,
+          "accepted_reference_xyz_m": [
+            0.28963953256607056,
+            0.07805854827165604,
+            0.6625418066978455
+          ],
+          "actual_TCP_xyz_m": [
+            0.30046280813740317,
+            0.06889499406960439,
+            0.6627435419529335
+          ],
+          "TCP_minus_accepted_mm": [
+            10.823275571332614,
+            -9.163554202051644,
+            0.20173525508804246
+          ],
+          "base_world_z_m": 0.3391553549408107,
+          "actual_previous_command_width_m": 0.04199999999999999,
+          "exact_solver_target_identity": "59a6d733898009a9a9a7fd90e7b6bd88b37a2cb51d1035eeb3866ca20f141668",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 17853,
+          "accepted_reference_xyz_m": [
+            0.28955593705177307,
+            0.07807543128728867,
+            0.6622275710105896
+          ],
+          "actual_TCP_xyz_m": [
+            0.3005528028497588,
+            0.06918570547035004,
+            0.6629190907156197
+          ],
+          "TCP_minus_accepted_mm": [
+            10.996865797985755,
+            -8.889725816938629,
+            0.6915197050301192
+          ],
+          "base_world_z_m": 0.3391257635979418,
+          "actual_previous_command_width_m": 0.04199999999999999,
+          "exact_solver_target_identity": "2ac3065cb7033d3b8a79ff408d19d2134a531c6da28a55ef03698f2a6f96de7c",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 17878,
+          "accepted_reference_xyz_m": [
+            0.28942757844924927,
+            0.07808563858270645,
+            0.6618025898933411
+          ],
+          "actual_TCP_xyz_m": [
+            0.3006486847033436,
+            0.06944991978514846,
+            0.6626926985112729
+          ],
+          "TCP_minus_accepted_mm": [
+            11.221106254094337,
+            -8.635718797557992,
+            0.8901086179318174
+          ],
+          "base_world_z_m": 0.33899628263456577,
+          "actual_previous_command_width_m": 0.04199999999999999,
+          "exact_solver_target_identity": "2ac3065cb7033d3b8a79ff408d19d2134a531c6da28a55ef03698f2a6f96de7c",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 17903,
+          "accepted_reference_xyz_m": [
+            0.289318710565567,
+            0.07808206975460052,
+            0.6614404320716858
+          ],
+          "actual_TCP_xyz_m": [
+            0.30058966075528193,
+            0.06969638037024103,
+            0.6623615823853447
+          ],
+          "TCP_minus_accepted_mm": [
+            11.270950189714913,
+            -8.385689384359491,
+            0.9211503136589139
+          ],
+          "base_world_z_m": 0.3389302289524214,
+          "actual_previous_command_width_m": 0.04199999999999999,
+          "exact_solver_target_identity": "e3de1e11767663e0c6e31cf20359ad453c2233176746c8d666cc534ee64a4623",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 17928,
+          "accepted_reference_xyz_m": [
+            0.28918367624282837,
+            0.07812436670064926,
+            0.6610508561134338
+          ],
+          "actual_TCP_xyz_m": [
+            0.300474295908815,
+            0.06984067488204224,
+            0.6621940924024554
+          ],
+          "TCP_minus_accepted_mm": [
+            11.290619665986657,
+            -8.283691818607025,
+            1.1432362890215764
+          ],
+          "base_world_z_m": 0.33894541780403226,
+          "actual_previous_command_width_m": 0.04199999999999999,
+          "exact_solver_target_identity": "e3de1e11767663e0c6e31cf20359ad453c2233176746c8d666cc534ee64a4623",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 17953,
+          "accepted_reference_xyz_m": [
+            0.28901156783103943,
+            0.0781356543302536,
+            0.6605885028839111
+          ],
+          "actual_TCP_xyz_m": [
+            0.30036042030747,
+            0.06996169675651565,
+            0.6620806822889422
+          ],
+          "TCP_minus_accepted_mm": [
+            11.348852476430583,
+            -8.173957573737955,
+            1.4921794050311021
+          ],
+          "base_world_z_m": 0.33899772944192025,
+          "actual_previous_command_width_m": 0.04199999999999999,
+          "exact_solver_target_identity": "36484b1f5ae6437f0acb889fc8c841cabc67f65f024f732cb65fb4ef2738a554",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 17978,
+          "accepted_reference_xyz_m": [
+            0.2886105477809906,
+            0.07801778614521027,
+            0.6605800986289978
+          ],
+          "actual_TCP_xyz_m": [
+            0.30034021763761465,
+            0.07007505871368953,
+            0.6618630437647439
+          ],
+          "TCP_minus_accepted_mm": [
+            11.729669856624048,
+            -7.942727431520733,
+            1.2829451357461163
+          ],
+          "base_world_z_m": 0.3389928571847529,
+          "actual_previous_command_width_m": 0.04199999999999999,
+          "exact_solver_target_identity": "d9c9266f8aab9cbff38c7fb6c4331418eaefd0a89f32b1d6d2a3a9cb0614bb1e",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 18003,
+          "accepted_reference_xyz_m": [
+            0.2884511351585388,
+            0.07808996737003326,
+            0.66042560338974
+          ],
+          "actual_TCP_xyz_m": [
+            0.30034118490653716,
+            0.07014498273078339,
+            0.6616273274815171
+          ],
+          "TCP_minus_accepted_mm": [
+            11.890049747998344,
+            -7.944984639249878,
+            1.201724091777101
+          ],
+          "base_world_z_m": 0.338983250928133,
+          "actual_previous_command_width_m": 0.04199999999999999,
+          "exact_solver_target_identity": "630ad203f1fc51b006b626922af76e252d0baee200635384b6db1fad360f5d46",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 18028,
+          "accepted_reference_xyz_m": [
+            0.28826263546943665,
+            0.0781347006559372,
+            0.6601436138153076
+          ],
+          "actual_TCP_xyz_m": [
+            0.30034868524205877,
+            0.07021378467781418,
+            0.6613867233905465
+          ],
+          "TCP_minus_accepted_mm": [
+            12.08604977262212,
+            -7.920915978123014,
+            1.2431095752388766
+          ],
+          "base_world_z_m": 0.3389698501500545,
+          "actual_previous_command_width_m": 0.04199999999999999,
+          "exact_solver_target_identity": "630ad203f1fc51b006b626922af76e252d0baee200635384b6db1fad360f5d46",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 18053,
+          "accepted_reference_xyz_m": [
+            0.2881045639514923,
+            0.07820785045623779,
+            0.6597837209701538
+          ],
+          "actual_TCP_xyz_m": [
+            0.30035183421405,
+            0.07030789702119156,
+            0.6611975523313492
+          ],
+          "TCP_minus_accepted_mm": [
+            12.247270262557674,
+            -7.899953435046236,
+            1.413831361195439
+          ],
+          "base_world_z_m": 0.3389541460361988,
+          "actual_previous_command_width_m": 0.04199999999999999,
+          "exact_solver_target_identity": "12664306f0f05869f32e825d6e812c7a2aa6021d97612686651a2990c45db7fe",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 18078,
+          "accepted_reference_xyz_m": [
+            0.2879202663898468,
+            0.07830066233873367,
+            0.6594167351722717
+          ],
+          "actual_TCP_xyz_m": [
+            0.30126092566440804,
+            0.07127252045961917,
+            0.6601986803287012
+          ],
+          "TCP_minus_accepted_mm": [
+            13.34065927456124,
+            -7.028141879114505,
+            0.7819451564294866
+          ],
+          "base_world_z_m": 0.33651635317730555,
+          "actual_previous_command_width_m": 0.04199999999999999,
+          "exact_solver_target_identity": "12664306f0f05869f32e825d6e812c7a2aa6021d97612686651a2990c45db7fe",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        }
+      ],
+      "geometry_is_static_not_real_counterfactual_or_proof_of_unique_dynamic_cause": true,
+      "exact_controller_selected_policy_identity_still_not_exported": true
+    },
+    {
+      "case": "V94_R4_DIAG_R1_03",
+      "result": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V93/REC_R4_ROUND01_TECH02/V94_R4_DIAG_R1_03/RESULT.private.json",
+        "sha256": "a97486fd8d031ff7861bf11f5c2a0db3ee6619fb5031d4b5f75b8e29507abd1b"
+      },
+      "scene": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-geometries-20261121-01/population/CHV1-TRAIN-F2-G00/SCENE.private.mjb",
+        "sha256": "ccd1854c196ff477692f0dc585324293ca512d88d6e81974fdbbb213f7a0e85c"
+      },
+      "physics": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V93/REC_R4_ROUND01_TECH02/V94_R4_DIAG_R1_03/native-01/physics.jsonl",
+        "sha256": "02297eef2345491ecac54b3e7c9565125aecec9ffbc26cc13fb75d2c8f893600"
+      },
+      "terminal_tick": 16647,
+      "recorded_integrations_after_STOP": 0,
+      "unconfirmed_physics_ticks_after_last_full_atom": 19,
+      "contact_geoms": [
+        {
+          "id": 73,
+          "geom": "",
+          "body": "x5_link6"
+        },
+        {
+          "id": 79,
+          "geom": "task_blue_cube_geom",
+          "body": "task_blue_cube"
+        }
+      ],
+      "contact_distance_mm": -0.0056942267519753675,
+      "contact_normal_force_N": 5.969389743008335,
+      "contact_evaluation_time_s": 33.29199999999472,
+      "logged_post_step_time_s": 33.293999999994725,
+      "contact_and_logged_post_state_one_tick_offset_not_hidden": true,
+      "geometry_anchor_tick": 16147,
+      "geometry_interval_s": 1.0,
+      "actual_TCP_delta_mm": [
+        4.306056908348454,
+        -1.3727029427793718,
+        -21.157160777335648
+      ],
+      "floating_base_static_FK_contribution_mm": [
+        3.231725655644918,
+        -0.9368715692683951,
+        -21.560841300034326
+      ],
+      "six_arm_joints_static_FK_contribution_mm": [
+        1.0743312527035365,
+        -0.4358313735109767,
+        0.4036805226986795
+      ],
+      "other_joints_FK_residual_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "actual_base_z_delta_mm": -15.788490013722011,
+      "geometric_link6_blue_clearance_mm": {
+        "earlier": 20.87755730348079,
+        "actual_post_contact": -0.29290514091160486,
+        "restore_earlier_base_only": 20.382504711220744,
+        "restore_earlier_arm_only": 0.309944867004034
+      },
+      "last_confirmed_atom": {
+        "tick": 16628,
+        "accepted_reference_xyz_m": [
+          0.2867017090320587,
+          0.09527185559272766,
+          0.6750131845474243
+        ],
+        "actual_TCP_xyz_m": [
+          0.3012377264163431,
+          0.08238859774145131,
+          0.6630289122670366
+        ],
+        "TCP_minus_accepted_mm": [
+          14.536017384284394,
+          -12.88325785127635,
+          -11.984272280387675
+        ],
+        "base_world_z_m": 0.3301194729493181,
+        "actual_previous_command_width_m": 0.04199489591821079,
+        "exact_solver_target_identity": "17068a84138acee1a989670d9b46f07d338d224cd8f347e13480283bb2c486d6",
+        "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+      },
+      "accepted_reference_delta_over_saved_last_window_mm": [
+        -3.322899341583252,
+        0.35084038972854614,
+        -13.164341449737549
+      ],
+      "achieved_TCP_delta_over_saved_last_window_mm": [
+        1.4621015851395414,
+        -2.766845148036559,
+        -19.857205030555324
+      ],
+      "last_window_start_tick": 15653,
+      "last_window_end_tick": 16628,
+      "tracking": [
+        {
+          "tick": 15653,
+          "accepted_reference_xyz_m": [
+            0.29002460837364197,
+            0.09492101520299911,
+            0.6881775259971619
+          ],
+          "actual_TCP_xyz_m": [
+            0.29977562483120357,
+            0.08515544288948787,
+            0.682886117297592
+          ],
+          "TCP_minus_accepted_mm": [
+            9.751016457561601,
+            -9.765572313511244,
+            -5.2914086995698995
+          ],
+          "base_world_z_m": 0.34026391105413223,
+          "actual_previous_command_width_m": 0.041994396269354334,
+          "exact_solver_target_identity": "712f81c8a91970124d3b3c2be65ecf6d79bd244200f967bc089261fe6128e408",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 15678,
+          "accepted_reference_xyz_m": [
+            0.2900015413761139,
+            0.09496482461690903,
+            0.6877769827842712
+          ],
+          "actual_TCP_xyz_m": [
+            0.299781566292406,
+            0.08518296943331356,
+            0.6825019529734446
+          ],
+          "TCP_minus_accepted_mm": [
+            9.780024916292096,
+            -9.781855183595464,
+            -5.275029810826615
+          ],
+          "base_world_z_m": 0.3402591167432902,
+          "actual_previous_command_width_m": 0.04199480122918837,
+          "exact_solver_target_identity": "712f81c8a91970124d3b3c2be65ecf6d79bd244200f967bc089261fe6128e408",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 15703,
+          "accepted_reference_xyz_m": [
+            0.28990185260772705,
+            0.09496819972991943,
+            0.6873580813407898
+          ],
+          "actual_TCP_xyz_m": [
+            0.2997839930192458,
+            0.08521106137320668,
+            0.6821798850523726
+          ],
+          "TCP_minus_accepted_mm": [
+            9.882140411518748,
+            -9.757138356712755,
+            -5.178196288417203
+          ],
+          "base_world_z_m": 0.3402538617771231,
+          "actual_previous_command_width_m": 0.041994562902326914,
+          "exact_solver_target_identity": "0d94434b4499dc7bcde51434d575ca78c1f41eef9ebe183b642fd8fc9ba0fea2",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 15728,
+          "accepted_reference_xyz_m": [
+            0.2897212505340576,
+            0.09524659812450409,
+            0.6870944499969482
+          ],
+          "actual_TCP_xyz_m": [
+            0.29976635128371837,
+            0.08527570193769789,
+            0.6819293824429082
+          ],
+          "TCP_minus_accepted_mm": [
+            10.045100749660751,
+            -9.970896186806202,
+            -5.165067554040004
+          ],
+          "base_world_z_m": 0.3402475627400693,
+          "actual_previous_command_width_m": 0.04199506246659224,
+          "exact_solver_target_identity": "08d8986721d993ab22215ae11a39db9e95d85c6147f5feebb6300e3e7f6c5f35",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 15753,
+          "accepted_reference_xyz_m": [
+            0.2895737588405609,
+            0.09514520317316055,
+            0.6868128776550293
+          ],
+          "actual_TCP_xyz_m": [
+            0.2997404464194532,
+            0.08533943643145306,
+            0.6817128023460859
+          ],
+          "TCP_minus_accepted_mm": [
+            10.166687578892276,
+            -9.805766741707494,
+            -5.100075308943408
+          ],
+          "base_world_z_m": 0.3402441464710932,
+          "actual_previous_command_width_m": 0.04199473748566489,
+          "exact_solver_target_identity": "54c3c91f50f532b49045b3d2d9e3e9cafafa2476365104fc2638ebd8488f8443",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 15778,
+          "accepted_reference_xyz_m": [
+            0.28938910365104675,
+            0.09506438672542572,
+            0.6866281032562256
+          ],
+          "actual_TCP_xyz_m": [
+            0.29971306681395704,
+            0.08537424813421236,
+            0.6815580728817076
+          ],
+          "TCP_minus_accepted_mm": [
+            10.323963162910289,
+            -9.690138591213357,
+            -5.070030374518031
+          ],
+          "base_world_z_m": 0.3402393177767345,
+          "actual_previous_command_width_m": 0.04199465109108015,
+          "exact_solver_target_identity": "54c3c91f50f532b49045b3d2d9e3e9cafafa2476365104fc2638ebd8488f8443",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 15803,
+          "accepted_reference_xyz_m": [
+            0.2892056405544281,
+            0.09501342475414276,
+            0.6862830519676208
+          ],
+          "actual_TCP_xyz_m": [
+            0.29968360221515145,
+            0.08539004083912947,
+            0.6813395046489353
+          ],
+          "TCP_minus_accepted_mm": [
+            10.477961660723345,
+            -9.623383915013287,
+            -4.943547318685515
+          ],
+          "base_world_z_m": 0.3402364188393761,
+          "actual_previous_command_width_m": 0.04199464326381654,
+          "exact_solver_target_identity": "a18615a4e196e31c3752650e3c26293c0ba78aabc10cb8a7eed339d8bea8a792",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 15828,
+          "accepted_reference_xyz_m": [
+            0.2890162169933319,
+            0.0950695127248764,
+            0.6860423684120178
+          ],
+          "actual_TCP_xyz_m": [
+            0.29965133186207105,
+            0.0854045147522569,
+            0.6810170095501683
+          ],
+          "TCP_minus_accepted_mm": [
+            10.635114868739137,
+            -9.664997972619508,
+            -5.025358861849516
+          ],
+          "base_world_z_m": 0.3402327177254965,
+          "actual_previous_command_width_m": 0.041994917886142,
+          "exact_solver_target_identity": "a18615a4e196e31c3752650e3c26293c0ba78aabc10cb8a7eed339d8bea8a792",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 15853,
+          "accepted_reference_xyz_m": [
+            0.2888442873954773,
+            0.09500788152217865,
+            0.6856802701950073
+          ],
+          "actual_TCP_xyz_m": [
+            0.2996162928704114,
+            0.08542324165890311,
+            0.6807698100521572
+          ],
+          "TCP_minus_accepted_mm": [
+            10.77200547493412,
+            -9.584639863275541,
+            -4.910460142850126
+          ],
+          "base_world_z_m": 0.34022775085112283,
+          "actual_previous_command_width_m": 0.04199503443392372,
+          "exact_solver_target_identity": "75cff08655bf866dd4ba26bc7ce61cf36c8797f7ec12daefafeb3adcbb2c00ea",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 15878,
+          "accepted_reference_xyz_m": [
+            0.28873613476753235,
+            0.09502366930246353,
+            0.6853743195533752
+          ],
+          "actual_TCP_xyz_m": [
+            0.29957840619886744,
+            0.0854384072721231,
+            0.680517409706462
+          ],
+          "TCP_minus_accepted_mm": [
+            10.842271431335092,
+            -9.585262030340436,
+            -4.856909846913227
+          ],
+          "base_world_z_m": 0.3402238233690755,
+          "actual_previous_command_width_m": 0.04199506897229616,
+          "exact_solver_target_identity": "75cff08655bf866dd4ba26bc7ce61cf36c8797f7ec12daefafeb3adcbb2c00ea",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 15903,
+          "accepted_reference_xyz_m": [
+            0.2886480391025543,
+            0.09501558542251587,
+            0.6850639581680298
+          ],
+          "actual_TCP_xyz_m": [
+            0.29953895078723325,
+            0.08545273545913987,
+            0.6803161568683239
+          ],
+          "TCP_minus_accepted_mm": [
+            10.890911684678928,
+            -9.562849963376003,
+            -4.747801299705867
+          ],
+          "base_world_z_m": 0.3402195233230973,
+          "actual_previous_command_width_m": 0.04199480048719564,
+          "exact_solver_target_identity": "3ca902ab2012f06045fa98209df474f79fdfaca438848732d6a26ee16f402564",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 15928,
+          "accepted_reference_xyz_m": [
+            0.2884478271007538,
+            0.09496799111366272,
+            0.6847317218780518
+          ],
+          "actual_TCP_xyz_m": [
+            0.29949956480889794,
+            0.08546607553997608,
+            0.68015309872411
+          ],
+          "TCP_minus_accepted_mm": [
+            11.05173770814416,
+            -9.50191557368664,
+            -4.578623153941752
+          ],
+          "base_world_z_m": 0.3402152235500178,
+          "actual_previous_command_width_m": 0.041994868996490985,
+          "exact_solver_target_identity": "3ca902ab2012f06045fa98209df474f79fdfaca438848732d6a26ee16f402564",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 15953,
+          "accepted_reference_xyz_m": [
+            0.2882988452911377,
+            0.09492095559835434,
+            0.6843509674072266
+          ],
+          "actual_TCP_xyz_m": [
+            0.2994553348743966,
+            0.08547739334115331,
+            0.6800131640571548
+          ],
+          "TCP_minus_accepted_mm": [
+            11.156489583258878,
+            -9.443562257201027,
+            -4.337803350071723
+          ],
+          "base_world_z_m": 0.3402110249670599,
+          "actual_previous_command_width_m": 0.04199470650415919,
+          "exact_solver_target_identity": "6d55e16e74e6658210e4092c30a89308db29649cbaec0cebfd6343c4e6b8657d",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 15978,
+          "accepted_reference_xyz_m": [
+            0.28837254643440247,
+            0.09502379596233368,
+            0.6839283108711243
+          ],
+          "actual_TCP_xyz_m": [
+            0.29942790788437007,
+            0.08548047567937297,
+            0.6798184670681894
+          ],
+          "TCP_minus_accepted_mm": [
+            11.055361449967604,
+            -9.543320282960705,
+            -4.109843802934887
+          ],
+          "base_world_z_m": 0.34020720167378915,
+          "actual_previous_command_width_m": 0.04199457798251709,
+          "exact_solver_target_identity": "b78063b0e6d3964cc5e339200ed3f59878bf97b9e50c5ebdeced9d569274c642",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 16003,
+          "accepted_reference_xyz_m": [
+            0.28826063871383667,
+            0.09488213807344437,
+            0.6836205720901489
+          ],
+          "actual_TCP_xyz_m": [
+            0.29941419261545205,
+            0.08546521446270951,
+            0.6794797483305722
+          ],
+          "TCP_minus_accepted_mm": [
+            11.153553901615377,
+            -9.416923610734859,
+            -4.140823759576695
+          ],
+          "base_world_z_m": 0.3402035418305558,
+          "actual_previous_command_width_m": 0.04199464277570277,
+          "exact_solver_target_identity": "c44ae55d46f5c35d993adfb32d0473dc3f37fae8fd020c05b881842f3f9786a8",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 16028,
+          "accepted_reference_xyz_m": [
+            0.2882009744644165,
+            0.09477750211954117,
+            0.6833174824714661
+          ],
+          "actual_TCP_xyz_m": [
+            0.2994040312647741,
+            0.08545467892475483,
+            0.6791720917541937
+          ],
+          "TCP_minus_accepted_mm": [
+            11.203056800357603,
+            -9.322823194786334,
+            -4.145390717272379
+          ],
+          "base_world_z_m": 0.340196493726603,
+          "actual_previous_command_width_m": 0.041994799568119405,
+          "exact_solver_target_identity": "c44ae55d46f5c35d993adfb32d0473dc3f37fae8fd020c05b881842f3f9786a8",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 16053,
+          "accepted_reference_xyz_m": [
+            0.2881653606891632,
+            0.09475011378526688,
+            0.6829661726951599
+          ],
+          "actual_TCP_xyz_m": [
+            0.2993963547215921,
+            0.08544792589148693,
+            0.6789522707663281
+          ],
+          "TCP_minus_accepted_mm": [
+            11.230994032428887,
+            -9.302187893779942,
+            -4.013901928831776
+          ],
+          "base_world_z_m": 0.3401902706723005,
+          "actual_previous_command_width_m": 0.04199478581970921,
+          "exact_solver_target_identity": "c9c434d4b0d0ef492e3d2d541bbf28e537880f8613b6ff0266e01d23a7a17f3c",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 16078,
+          "accepted_reference_xyz_m": [
+            0.28808701038360596,
+            0.09472044557332993,
+            0.6826079487800598
+          ],
+          "actual_TCP_xyz_m": [
+            0.2993920442762463,
+            0.08544508618475687,
+            0.6787991342554243
+          ],
+          "TCP_minus_accepted_mm": [
+            11.30503389264037,
+            -9.27535938857306,
+            -3.808814524635551
+          ],
+          "base_world_z_m": 0.3401840633031223,
+          "actual_previous_command_width_m": 0.041994952054830705,
+          "exact_solver_target_identity": "c9c434d4b0d0ef492e3d2d541bbf28e537880f8613b6ff0266e01d23a7a17f3c",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 16103,
+          "accepted_reference_xyz_m": [
+            0.28808581829071045,
+            0.094663105905056,
+            0.682290256023407
+          ],
+          "actual_TCP_xyz_m": [
+            0.29938501225582914,
+            0.08544543512650285,
+            0.6785913003672509
+          ],
+          "TCP_minus_accepted_mm": [
+            11.299193965118693,
+            -9.217670778553149,
+            -3.6989556561560777
+          ],
+          "base_world_z_m": 0.3401778726432989,
+          "actual_previous_command_width_m": 0.04199507361475201,
+          "exact_solver_target_identity": "d45d09b0cc4f45a7dcb59e3ba044cc2104b6f1089cd3f09cf484dc82bbacc21b",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 16128,
+          "accepted_reference_xyz_m": [
+            0.2880053222179413,
+            0.09463775902986526,
+            0.6819124221801758
+          ],
+          "actual_TCP_xyz_m": [
+            0.29937933438874165,
+            0.08544860866797688,
+            0.6783478445244643
+          ],
+          "TCP_minus_accepted_mm": [
+            11.374012170800363,
+            -9.189150361888387,
+            -3.5645776557114983
+          ],
+          "base_world_z_m": 0.34017121253091714,
+          "actual_previous_command_width_m": 0.041995019354730066,
+          "exact_solver_target_identity": "d45d09b0cc4f45a7dcb59e3ba044cc2104b6f1089cd3f09cf484dc82bbacc21b",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 16153,
+          "accepted_reference_xyz_m": [
+            0.2879945635795593,
+            0.09464825689792633,
+            0.6814761757850647
+          ],
+          "actual_TCP_xyz_m": [
+            0.2993723548039149,
+            0.08545393294288199,
+            0.6780092745468873
+          ],
+          "TCP_minus_accepted_mm": [
+            11.37779122435556,
+            -9.19432395504434,
+            -3.466901238177389
+          ],
+          "base_world_z_m": 0.3401646809865979,
+          "actual_previous_command_width_m": 0.04199501098196728,
+          "exact_solver_target_identity": "44112669a54805e55ee41e4b7c20dd441f473433fddb7d0e19eedc519d567e23",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 16178,
+          "accepted_reference_xyz_m": [
+            0.28786900639533997,
+            0.09463547170162201,
+            0.6810916662216187
+          ],
+          "actual_TCP_xyz_m": [
+            0.2993621576491383,
+            0.08546509076559476,
+            0.6776939439966638
+          ],
+          "TCP_minus_accepted_mm": [
+            11.49315125379835,
+            -9.170380936027248,
+            -3.3977222249548245
+          ],
+          "base_world_z_m": 0.3401563472356782,
+          "actual_previous_command_width_m": 0.041995133431574946,
+          "exact_solver_target_identity": "44112669a54805e55ee41e4b7c20dd441f473433fddb7d0e19eedc519d567e23",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 16203,
+          "accepted_reference_xyz_m": [
+            0.2877340316772461,
+            0.09463422745466232,
+            0.6806727647781372
+          ],
+          "actual_TCP_xyz_m": [
+            0.29934543753210074,
+            0.08547502316513753,
+            0.6773147168232625
+          ],
+          "TCP_minus_accepted_mm": [
+            11.61140585485465,
+            -9.159204289524798,
+            -3.35804795487471
+          ],
+          "base_world_z_m": 0.3401492522707383,
+          "actual_previous_command_width_m": 0.04199488642863037,
+          "exact_solver_target_identity": "cfbb69f187db47c60280dde7ce16260bc106cfe003aa2602274d12833e35e868",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 16228,
+          "accepted_reference_xyz_m": [
+            0.28787320852279663,
+            0.09472918510437012,
+            0.6802724599838257
+          ],
+          "actual_TCP_xyz_m": [
+            0.29932544724840005,
+            0.0855107079078914,
+            0.6769693599123144
+          ],
+          "TCP_minus_accepted_mm": [
+            11.452238725603415,
+            -9.21847719647871,
+            -3.3031000715112446
+          ],
+          "base_world_z_m": 0.34013993558506384,
+          "actual_previous_command_width_m": 0.0419947531819682,
+          "exact_solver_target_identity": "e30c17cc2f05e5b195591127b41f34133dbc6c9bd3925c38383e2cc0182e0460",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 16253,
+          "accepted_reference_xyz_m": [
+            0.2877711057662964,
+            0.09458035230636597,
+            0.6800221800804138
+          ],
+          "actual_TCP_xyz_m": [
+            0.29930130774406893,
+            0.08554341345126866,
+            0.6767360824566573
+          ],
+          "TCP_minus_accepted_mm": [
+            11.530201977772547,
+            -9.036938855097306,
+            -3.2860976237565342
+          ],
+          "base_world_z_m": 0.3401308899872596,
+          "actual_previous_command_width_m": 0.04199487285916717,
+          "exact_solver_target_identity": "c024ea0d37b475588e2b4a6392fa231b59cbeff24c333142c7eb018495387957",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 16278,
+          "accepted_reference_xyz_m": [
+            0.2877287268638611,
+            0.0945439338684082,
+            0.6797158718109131
+          ],
+          "actual_TCP_xyz_m": [
+            0.29928457002877906,
+            0.08555313519462547,
+            0.6765228720093936
+          ],
+          "TCP_minus_accepted_mm": [
+            11.555843164917977,
+            -8.990798673782733,
+            -3.192999801519436
+          ],
+          "base_world_z_m": 0.3401227378074433,
+          "actual_previous_command_width_m": 0.04199495020357255,
+          "exact_solver_target_identity": "c024ea0d37b475588e2b4a6392fa231b59cbeff24c333142c7eb018495387957",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 16303,
+          "accepted_reference_xyz_m": [
+            0.28768661618232727,
+            0.0945257768034935,
+            0.6793459057807922
+          ],
+          "actual_TCP_xyz_m": [
+            0.2992737310182929,
+            0.08555651812101632,
+            0.676270814937711
+          ],
+          "TCP_minus_accepted_mm": [
+            11.58711483596564,
+            -8.96925868247718,
+            -3.0750908430812185
+          ],
+          "base_world_z_m": 0.34011419449167946,
+          "actual_previous_command_width_m": 0.0419945738500631,
+          "exact_solver_target_identity": "a4c33d3f66da6406268fe1012afc5a294089202eed848aa13f1f979479409e90",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 16328,
+          "accepted_reference_xyz_m": [
+            0.28762516379356384,
+            0.09448638558387756,
+            0.67903733253479
+          ],
+          "actual_TCP_xyz_m": [
+            0.2992675101817803,
+            0.08556528913934755,
+            0.675950538722525
+          ],
+          "TCP_minus_accepted_mm": [
+            11.642346388216485,
+            -8.921096444530013,
+            -3.086793812265065
+          ],
+          "base_world_z_m": 0.34010398975587053,
+          "actual_previous_command_width_m": 0.04199465255888606,
+          "exact_solver_target_identity": "a4c33d3f66da6406268fe1012afc5a294089202eed848aa13f1f979479409e90",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 16353,
+          "accepted_reference_xyz_m": [
+            0.2876729965209961,
+            0.09448201954364777,
+            0.6786721348762512
+          ],
+          "actual_TCP_xyz_m": [
+            0.2992681553244524,
+            0.08557558770285598,
+            0.6756965959585866
+          ],
+          "TCP_minus_accepted_mm": [
+            11.595158803456297,
+            -8.90643184079179,
+            -2.9755389176646663
+          ],
+          "base_world_z_m": 0.3400935339994244,
+          "actual_previous_command_width_m": 0.041994732740447654,
+          "exact_solver_target_identity": "4b6f500b90c24a60c8e3c1328dc9209e2adc1a61b49a72ceeac0825f8844db34",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 16378,
+          "accepted_reference_xyz_m": [
+            0.28766152262687683,
+            0.09446120262145996,
+            0.678267240524292
+          ],
+          "actual_TCP_xyz_m": [
+            0.2992653586556049,
+            0.08558675567688069,
+            0.6754905640670785
+          ],
+          "TCP_minus_accepted_mm": [
+            11.603836028728054,
+            -8.87444694457927,
+            -2.7766764572134672
+          ],
+          "base_world_z_m": 0.34008276229570916,
+          "actual_previous_command_width_m": 0.041994540257317504,
+          "exact_solver_target_identity": "4b6f500b90c24a60c8e3c1328dc9209e2adc1a61b49a72ceeac0825f8844db34",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 16403,
+          "accepted_reference_xyz_m": [
+            0.28757521510124207,
+            0.09446143358945847,
+            0.6778911352157593
+          ],
+          "actual_TCP_xyz_m": [
+            0.29926264993217966,
+            0.08559692747881528,
+            0.6752343800400387
+          ],
+          "TCP_minus_accepted_mm": [
+            11.687434830937594,
+            -8.864506110643184,
+            -2.6567551757206154
+          ],
+          "base_world_z_m": 0.34007295605758553,
+          "actual_previous_command_width_m": 0.04199448072955519,
+          "exact_solver_target_identity": "32e38d07a7fa303b1aedc6b116f7b4bfc188015d9536dccd8ce7a205223bd331",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 16428,
+          "accepted_reference_xyz_m": [
+            0.28753527998924255,
+            0.09442783892154694,
+            0.6775175929069519
+          ],
+          "actual_TCP_xyz_m": [
+            0.2992615021034879,
+            0.0856041267623445,
+            0.6748539230668117
+          ],
+          "TCP_minus_accepted_mm": [
+            11.726222114245344,
+            -8.82371215920244,
+            -2.663669840140215
+          ],
+          "base_world_z_m": 0.34006333500894104,
+          "actual_previous_command_width_m": 0.04199497460326934,
+          "exact_solver_target_identity": "32e38d07a7fa303b1aedc6b116f7b4bfc188015d9536dccd8ce7a205223bd331",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 16453,
+          "accepted_reference_xyz_m": [
+            0.28751394152641296,
+            0.09447154402732849,
+            0.6771569848060608
+          ],
+          "actual_TCP_xyz_m": [
+            0.29925612058801854,
+            0.08562020673082935,
+            0.6745303606819639
+          ],
+          "TCP_minus_accepted_mm": [
+            11.742179061605572,
+            -8.851337296499146,
+            -2.6266241240968657
+          ],
+          "base_world_z_m": 0.34005043127681417,
+          "actual_previous_command_width_m": 0.04199489416968415,
+          "exact_solver_target_identity": "1f2d8e0fb1981e611f2d24fec13c2512d30aef16fd024e13351668ab31ab2dff",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 16478,
+          "accepted_reference_xyz_m": [
+            0.2874399423599243,
+            0.0948418527841568,
+            0.6768580079078674
+          ],
+          "actual_TCP_xyz_m": [
+            0.2992441614253176,
+            0.085666431846218,
+            0.6743688991850215
+          ],
+          "TCP_minus_accepted_mm": [
+            11.804219065393307,
+            -9.1754209379388,
+            -2.489108722845912
+          ],
+          "base_world_z_m": 0.34003855899177327,
+          "actual_previous_command_width_m": 0.041994659493220926,
+          "exact_solver_target_identity": "716fd58a92478e87bcc96a3f43eb783e51565f77477581a25c412825fa75f071",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 16503,
+          "accepted_reference_xyz_m": [
+            0.28730183839797974,
+            0.09485554695129395,
+            0.6766655445098877
+          ],
+          "actual_TCP_xyz_m": [
+            0.29924332559185807,
+            0.08574889774386377,
+            0.6741090922601247
+          ],
+          "TCP_minus_accepted_mm": [
+            11.94148719387833,
+            -9.106649207430179,
+            -2.556452249762975
+          ],
+          "base_world_z_m": 0.34026603509171033,
+          "actual_previous_command_width_m": 0.04199496800069714,
+          "exact_solver_target_identity": "62a6ed2082390fc0668d9ee27631f8ef764e981028d5f4b5442264ac8c5d704e",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 16528,
+          "accepted_reference_xyz_m": [
+            0.28714123368263245,
+            0.09486939013004303,
+            0.6763719320297241
+          ],
+          "actual_TCP_xyz_m": [
+            0.2992494063792029,
+            0.08626200143407323,
+            0.673933339315557
+          ],
+          "TCP_minus_accepted_mm": [
+            12.10817269657044,
+            -8.607388695969803,
+            -2.4385927141671315
+          ],
+          "base_world_z_m": 0.3412658733356895,
+          "actual_previous_command_width_m": 0.0419945347523408,
+          "exact_solver_target_identity": "62a6ed2082390fc0668d9ee27631f8ef764e981028d5f4b5442264ac8c5d704e",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 16553,
+          "accepted_reference_xyz_m": [
+            0.2869877219200134,
+            0.09496332705020905,
+            0.6760796308517456
+          ],
+          "actual_TCP_xyz_m": [
+            0.298086816279748,
+            0.08663458957682027,
+            0.6746427224664437
+          ],
+          "TCP_minus_accepted_mm": [
+            11.09909435973455,
+            -8.328737473388776,
+            -1.4369083853018605
+          ],
+          "base_world_z_m": 0.3417952107927232,
+          "actual_previous_command_width_m": 0.041994763562670456,
+          "exact_solver_target_identity": "db775457f1744e11971088b5f8cdfece40c840a09990b3899252bd3c8be50d63",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 16578,
+          "accepted_reference_xyz_m": [
+            0.28688332438468933,
+            0.09505155682563782,
+            0.6757447123527527
+          ],
+          "actual_TCP_xyz_m": [
+            0.29708314733225644,
+            0.08474855370777619,
+            0.6754171217515536
+          ],
+          "TCP_minus_accepted_mm": [
+            10.199822947567105,
+            -10.303003117861628,
+            -0.32759060119913475
+          ],
+          "base_world_z_m": 0.33916930123556327,
+          "actual_previous_command_width_m": 0.041994856126229635,
+          "exact_solver_target_identity": "db775457f1744e11971088b5f8cdfece40c840a09990b3899252bd3c8be50d63",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 16603,
+          "accepted_reference_xyz_m": [
+            0.2867690622806549,
+            0.09520135074853897,
+            0.6753794550895691
+          ],
+          "actual_TCP_xyz_m": [
+            0.29811786026866177,
+            0.082017550365263,
+            0.670019619557828
+          ],
+          "TCP_minus_accepted_mm": [
+            11.348797988006865,
+            -13.183800383275976,
+            -5.359835531741131
+          ],
+          "base_world_z_m": 0.3342898525996114,
+          "actual_previous_command_width_m": 0.041994891046626556,
+          "exact_solver_target_identity": "17068a84138acee1a989670d9b46f07d338d224cd8f347e13480283bb2c486d6",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        },
+        {
+          "tick": 16628,
+          "accepted_reference_xyz_m": [
+            0.2867017090320587,
+            0.09527185559272766,
+            0.6750131845474243
+          ],
+          "actual_TCP_xyz_m": [
+            0.3012377264163431,
+            0.08238859774145131,
+            0.6630289122670366
+          ],
+          "TCP_minus_accepted_mm": [
+            14.536017384284394,
+            -12.88325785127635,
+            -11.984272280387675
+          ],
+          "base_world_z_m": 0.3301194729493181,
+          "actual_previous_command_width_m": 0.04199489591821079,
+          "exact_solver_target_identity": "17068a84138acee1a989670d9b46f07d338d224cd8f347e13480283bb2c486d6",
+          "controller_selected_reference": "DERIVED_ONLY_NO_SELECTED_POLICY_ID_EXPORTED"
+        }
+      ],
+      "geometry_is_static_not_real_counterfactual_or_proof_of_unique_dynamic_cause": true,
+      "exact_controller_selected_policy_identity_still_not_exported": true
+    }
+  ],
+  "same_scene_different_behavior_and_noise_not_a_matched_policy_comparison": true,
+  "first_two_SE_qualification_not_passed_remaining10_still_blocked": true,
+  "no_guard_or_reference_repair_or_new_physical_successor_authorized": true,
+  "new_model_calls": 0,
+  "new_optimizer_updates": 0,
+  "new_native_integrations": 0,
+  "source": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V95/CODE_CPU_04/v95_se_contact_attribution_v2.py",
+    "sha256": "7c35584abfc8fe359c92462e7065ac78d903e7d29721d7c79242b1806509ab44"
+  }
+}

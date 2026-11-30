@@ -1,0 +1,71 @@
+{
+  "status": "SE_FIRST_TWO_STAGE_TERMINAL",
+  "reason": "PHYSICAL_STOP_OR_TECHNICAL_FAILURE_REMAINDER_BLOCKED",
+  "started_cards": [
+    "V95_F7B_SE_R2_01",
+    "V95_F7B_SE_R2_02"
+  ],
+  "results": [
+    {
+      "id": "V95_F7B_SE_R2_01",
+      "result": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V95/SE_QUALIFICATION_01/V95_F7B_SE_R2_01/RESULT.private.json",
+        "sha256": "91430ee536cadfda262cc6d9e518090b53eb6db79201601e671d3749801f73c0"
+      },
+      "spec": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V95/SE_QUALIFICATION_01/V95_F7B_SE_R2_01/EXECUTION_SPEC.json",
+        "sha256": "ccf961638cb2925b6c4d48fd78b61d5a0fb2aed964241739221a5337b47d749d"
+      },
+      "code": 0,
+      "native_ticks": 26703,
+      "model_requests": 84,
+      "unsafe": false,
+      "technical_failure": false,
+      "shutdown_clean": true,
+      "task_success": true,
+      "terminal_reason": "TASK_SUCCESS",
+      "actual_task_atoms": 840,
+      "clean_safe_native_terminal": true,
+      "behavior": "F7_B250_TRAIN_ONLY_DIAGNOSTIC",
+      "old_A_FAST_A_GATE_not_promoted": true
+    },
+    {
+      "id": "V95_F7B_SE_R2_02",
+      "result": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V95/SE_QUALIFICATION_01/V95_F7B_SE_R2_02/RESULT.private.json",
+        "sha256": "38928ac9b5dd6744e8eb484d476c7d26c4bf4ab248ff7476c78651163e687dd5"
+      },
+      "spec": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V95/SE_QUALIFICATION_01/V95_F7B_SE_R2_02/EXECUTION_SPEC.json",
+        "sha256": "5f8552007b873ec6cf03fa9221d0ff053f00ba0e607dd301ba95ec04187dc584"
+      },
+      "code": 2,
+      "native_ticks": 18094,
+      "model_requests": 50,
+      "unsafe": true,
+      "technical_failure": false,
+      "shutdown_clean": true,
+      "task_success": false,
+      "terminal_reason": null,
+      "actual_task_atoms": 495,
+      "clean_safe_native_terminal": false,
+      "behavior": "F7_B250_TRAIN_ONLY_DIAGNOSTIC",
+      "old_A_FAST_A_GATE_not_promoted": true
+    }
+  ],
+  "known_native_ticks": 44797,
+  "unknown_native_results": 0,
+  "component_counts": {
+    "START": 402,
+    "COMPLETE": 402
+  },
+  "model_process_seconds": 746.9759068489075,
+  "prior_noise_GPU_seconds": 0.7419270230457187,
+  "worker_exit": 0,
+  "remaining10_not_started": true,
+  "no_automatic_native_release_or_training": true,
+  "source": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V95/CODE_SE_RUNTIME_01/v95_se_qualification_run.py",
+    "sha256": "c5eaa1ae6dcb1c3dcccbc90bb08c8fdb8d6ed6c2af4e953c8b3bfb54849b3fde"
+  }
+}

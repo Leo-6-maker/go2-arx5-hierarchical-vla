@@ -1,0 +1,106 @@
+{
+  "status": "F7B_SE_FIRST_TWO_CLOSED_ONE_TRAIN_SUCCESS_ONE_PHYSICAL_STOP_REMAINDER_BLOCKED",
+  "stage_close": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V95/SE_QUALIFICATION_01/STAGE_CLOSE_ACTUAL.json",
+    "sha256": "d418a71a5c2ec868f6f155e5bfe8a874be4ac2f06d78945738d016002ea31154"
+  },
+  "episodes": [
+    {
+      "id": "V95_F7B_SE_R2_01",
+      "closed": true,
+      "behavior": "F7_B250_DIAGNOSTIC",
+      "natural": true,
+      "Teacher_takeover": false,
+      "split": "TRAIN",
+      "critic_role": "TRAIN",
+      "scene_SHA256": "ba55a65ce2d5a57917ec4f1d49ee38af15c4e495d10a5b8781d06ce6e787f723",
+      "outcome": "SUCCESS",
+      "terminal_and_consumption_verified": true,
+      "complete_real_transitions": 83,
+      "real_value_observations": 84,
+      "native_ticks": 26703,
+      "known_consumed_tail_atoms": 10,
+      "unconfirmed_final_ticks": 0,
+      "original_result": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V95/SE_QUALIFICATION_01/V95_F7B_SE_R2_01/RESULT.private.json",
+        "sha256": "91430ee536cadfda262cc6d9e518090b53eb6db79201601e671d3749801f73c0"
+      },
+      "old_A_FAST_A_GATE_not_promoted": true
+    },
+    {
+      "id": "V95_F7B_SE_R2_02",
+      "closed": true,
+      "behavior": "F7_B250_DIAGNOSTIC",
+      "natural": true,
+      "Teacher_takeover": false,
+      "split": "TRAIN",
+      "critic_role": "TRAIN",
+      "scene_SHA256": "ccd1854c196ff477692f0dc585324293ca512d88d6e81974fdbbb213f7a0e85c",
+      "outcome": "FAILURE",
+      "terminal_and_consumption_verified": true,
+      "complete_real_transitions": 49,
+      "real_value_observations": 50,
+      "native_ticks": 18094,
+      "known_consumed_tail_atoms": 5,
+      "unconfirmed_final_ticks": 16,
+      "original_result": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V95/SE_QUALIFICATION_01/V95_F7B_SE_R2_02/RESULT.private.json",
+        "sha256": "38928ac9b5dd6744e8eb484d476c7d26c4bf4ab248ff7476c78651163e687dd5"
+      },
+      "old_A_FAST_A_GATE_not_promoted": true
+    }
+  ],
+  "TRANSITIONS": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V95/SE_REAL_REPLAY_02/TRANSITIONS.jsonl",
+    "sha256": "da6442bd8b32c5ac201b10e921716d68da012deafcd7a95a76b2180f957c9720"
+  },
+  "VALUE_OBSERVATIONS": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V95/SE_REAL_REPLAY_02/VALUE_OBSERVATIONS.jsonl",
+    "sha256": "f8664340efe24fa03cf57f13bd86d592b5951c046de5f7b13ed2f271b6b4f0e3"
+  },
+  "EPISODES": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V95/SE_REAL_REPLAY_02/EPISODES.json",
+    "sha256": "50c4e8e2dc34eceb8374d41264999a5867847845903c96d25ca734b5fe403b07"
+  },
+  "TAILS": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V95/SE_REAL_REPLAY_02/TAILS.json",
+    "sha256": "85cf6879e0cee43431b1cde5025c9482c65aa58644f639a5ad05962bcb941287"
+  },
+  "SE_starts": 2,
+  "SE_success": 1,
+  "SE_physical_safety_failures": 1,
+  "SE_safe_task_failures": 0,
+  "SE_ticks": 44797,
+  "SE_combo_requests": 134,
+  "SE_components": {
+    "START": 402,
+    "COMPLETE": 402
+  },
+  "SE_GPU_seconds_conservative": 747.7178338719532,
+  "SE_complete_transitions": 132,
+  "SE_value_observations": 134,
+  "unconfirmed_final_physics_ticks": 16,
+  "zero_integration_after_STOP": true,
+  "combined_experience_starts": 5,
+  "combined_experience_ticks": 110600,
+  "combined_experience_base_requests": 329,
+  "combined_experience_components": 597,
+  "combined_experience_GPU_seconds_conservative": 2041.420014133677,
+  "combined_natural_TRAIN_success": 3,
+  "combined_natural_TRAIN_failure": 2,
+  "combined_HELDOUT": 0,
+  "value_data_adequacy": false,
+  "value_updates": 0,
+  "REC_HEAD_updates": 0,
+  "actual_jaw_Actor_labels_admitted": 0,
+  "SE_remaining10_not_started": true,
+  "no_automatic_physical_successor": true,
+  "original_R4_nine_not_restarted": true,
+  "no_A_FAST_A_GATE_promotion": true,
+  "no_new_model_calls": 0,
+  "no_new_physics_ticks": 0,
+  "source": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V95/CODE_CPU_04/v95_se_terminal_archive.py",
+    "sha256": "87697ed27eda3ca049234c7e9f098fd111a95cc6d229879aef4610f80b25ae45"
+  }
+}
