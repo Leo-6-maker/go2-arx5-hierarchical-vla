@@ -1,5 +1,13 @@
 # V9.2 SLA-base first — actual execution
 
+## Goal服务实际Blocked，未完成：第三次连续STOP/数据阻塞核验完成 · 2026-11-30
+
+Goal API已实际返回blocked、epoch1796052630，objective未修改。本波3卡终态、753组件、5个已退出记录PID、5租约CLOSED及剩余13未启动均再次核对，冻结bundle哈希保持；同一单元inactive/MainPID0/空cgroup，Hopper本用户无live PBS。原16卡及7R4＋9SE槽绑定保持，G00三槽不释放。
+
+固定机读计划17工作包逐项核验：AG0自然8回合/Teacher20支持与F9全部获批CPU准备已交付；新F2非法接触要求暂停余13；value TRAIN5S3F/heldout0、自身Actor3S2F/heldout0与信用门不足；F9正式/新纠正/Agent实控未授权；A_FAST/A_GATE及B/PLACE/PEG后继未达。原条件性value/REC_HEAD授权保留，正式/固定/经验/GPU预算不重置。未新增任何前向/优化/积分或第二调度器，不以余额继续危险卡或失败谱系。
+
+[完整阻塞与17项核验](V96_GOAL_BLOCKED_AUDIT_20261130.md) · [真实Goal服务状态](V96_GOAL_SERVICE_BLOCKED_ACTUAL.json) · [第三次现场审计](V96_POST_STOP_GOAL_AUDIT03_ACTUAL.json)。以下历史active/blocked快照按原时间保留。
+
 ## V9.6停止后补充：Teacher进度组件与8条自然经验的跨场景准入已完成 · 2026-11-30
 
 原3卡终态/753组件哈希不变，同一单元inactive/MainPID0、5租约CLOSED，余13暂停和G00隔离保持。新增CPU实绩：复用原20条Teacher的1419查询，封存AG0本体进度计算AST/阈值不变，真实抓持220个查询中TP180/FN40、非抓持TN1199/FP0，20条检测延迟均1s；终末HOLD的可评价查询为0，不补终态或假图，不以Teacher成功补自主分母。

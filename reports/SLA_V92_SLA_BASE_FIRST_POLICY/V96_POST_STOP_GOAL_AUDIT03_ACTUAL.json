@@ -1,0 +1,224 @@
+{
+  "schema": "V96_THIRD_CONSECUTIVE_POST_STOP_GOAL_BLOCK_AUDIT",
+  "epoch": 1796052625.1171772,
+  "previous_goal_turn": "PROGRESS_TEACHER_PROGRESS_AND_NATURAL_SCENE_CONTINGENCY_COMPLETED",
+  "current_turn": "AUTHORITATIVE_BLOCKER_AND_ALL17_PLAN_TASK_READINESS_REVALIDATION_NOT_VERIFIED_WAIT",
+  "same_genuine_blocker_goal_turns": 3,
+  "fresh_blocked_audit_after_user_resumed_prior_goal": true,
+  "full_objective_not_achieved": true,
+  "no_authorized_meaningful_READY_work_remaining": true,
+  "reason": "New G02 physical STOP requires remainder pause; eligible value/Actor data absent; CPU preparation completed; no F9 or agent-control or new correction grant.",
+  "blocked_status_update_eligible_not_yet_called": true,
+  "items": [
+    {
+      "task": "V96_RECONCILE",
+      "original_dependencies": [],
+      "actual": "VERIFIED_EXISTING_OWNER_CURRENT_IDLE_LEASES_CAPS_GRANT_AND_FIXED_PLAN"
+    },
+    {
+      "task": "AG0",
+      "original_dependencies": [
+        "V96_RECONCILE"
+      ],
+      "actual": "CPU_BASELINES_EVALUATED_NATURAL8_TEACHER20_RISK_NEGATIVE_NO_LIVE_CONTROL"
+    },
+    {
+      "task": "F9_PREP",
+      "original_dependencies": [
+        "V96_RECONCILE"
+      ],
+      "actual": "CPU_DESIGN_AND360_REAL_TEACHER_ACTION_SUPPORT_PREPARED_NO_FITTING"
+    },
+    {
+      "task": "DATA_PILOT_F1",
+      "original_dependencies": [
+        "V96_RECONCILE"
+      ],
+      "actual": "PASSED_TWO_ACTUAL_SAFE_SUCCESSES"
+    },
+    {
+      "task": "DATA_PILOT_F2",
+      "original_dependencies": [
+        "DATA_PILOT_F1"
+      ],
+      "actual": "FAILED_ACTUAL_ILLEGAL_CONTACT_STOP_SCOPE_TERMINAL"
+    },
+    {
+      "task": "DATA_S1",
+      "original_dependencies": [
+        "DATA_PILOT_F2"
+      ],
+      "actual": "BLOCKED_ANY_STOP_REMAINDER_PAUSED"
+    },
+    {
+      "task": "DATA_S2",
+      "original_dependencies": [
+        "DATA_S1"
+      ],
+      "actual": "BLOCKED_ANY_STOP_AND_S1_HELDOUT_GATE"
+    },
+    {
+      "task": "Q_G00",
+      "original_dependencies": [
+        "V96_RECONCILE"
+      ],
+      "actual": "QUARANTINED_NO_EXECUTION_OR_REBIND_AUTHORITY"
+    },
+    {
+      "task": "REC_VALUE",
+      "original_dependencies": [
+        "V96_RECONCILE"
+      ],
+      "actual": "BLOCKED_TRAIN5S3F_HELDOUT0_ORIGINAL_GATE_NOT_PASSED"
+    },
+    {
+      "task": "REC_HEAD",
+      "original_dependencies": [
+        "REC_VALUE"
+      ],
+      "actual": "BLOCKED_OWN3S2F_HELDOUT0_VALUE_CREDIT_AND_CLOSE_ADVANTAGE"
+    },
+    {
+      "task": "F9_FORMAL",
+      "original_dependencies": [
+        "F9_PREP"
+      ],
+      "actual": "NO_NEW_FORMAL_OR_NATIVE_ALLOCATION"
+    },
+    {
+      "task": "AG1",
+      "original_dependencies": [
+        "AG0"
+      ],
+      "actual": "NO_REAL_AGENT_CONTROL_GRANT_RISK_MONITOR_NOT_QUALIFIED"
+    },
+    {
+      "task": "A_FAST",
+      "original_dependencies": [
+        "V96_RECONCILE"
+      ],
+      "actual": "NO_PASSED_CANDIDATE_OR_QUALIFIED_NEW_DEV_EVALUATION_TRAIN_ONLY_NOT_PROMOTION"
+    },
+    {
+      "task": "A_GATE",
+      "original_dependencies": [
+        "A_FAST"
+      ],
+      "actual": "BLOCKED_ORIGINAL_A_FAST_AND_INDEPENDENT_NATIVE_GATE"
+    },
+    {
+      "task": "PLACE",
+      "original_dependencies": [
+        "A_GATE"
+      ],
+      "actual": "BLOCKED_HOLD_RELEASE_AND_NEW_TASK_SCOPE"
+    },
+    {
+      "task": "PEG",
+      "original_dependencies": [
+        "PLACE"
+      ],
+      "actual": "BLOCKED_PLACE_AND_NEW_TASK_SCOPE"
+    },
+    {
+      "task": "B_MULTISOURCE",
+      "original_dependencies": [
+        "A_GATE"
+      ],
+      "actual": "LOCKED_ORIGINAL_A_GATE"
+    }
+  ],
+  "evidence": {
+    "V96/USER_ALLOCATION_ACTUAL.json": {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/USER_ALLOCATION_ACTUAL.json",
+      "sha256": "f20a009fd42aa6c5e8974ce979bee76c833cb66d6b28853d921542c0b37f65ab"
+    },
+    "V96/ROSTER.json": {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/ROSTER.json",
+      "sha256": "91222459fa3085f838d48ce0b478a18dde5a939d91d794e1251518f19b645020"
+    },
+    "V96/ENTRY02_TERMINAL_VERIFIED_ACTUAL.json": {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/ENTRY02_TERMINAL_VERIFIED_ACTUAL.json",
+      "sha256": "64ac51caebf9660615f4b2a22628c9c67d0faab5405419dc9593e66f10670c1f"
+    },
+    "V96/AG0_OLD5_01/ACTUAL.json": {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/AG0_OLD5_01/ACTUAL.json",
+      "sha256": "ad9bc69ad9fcc42c9763b686ebdc5528ffbc82bcbf460ea3c033e1d9b7270ec6"
+    },
+    "V96/AG0_NEW3_01/ACTUAL.json": {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/AG0_NEW3_01/ACTUAL.json",
+      "sha256": "a5ee5b0d4ce7451ac468cd74b2c1ab49f7fe384cb824cb9eb7a703209bd3dd65"
+    },
+    "V96/AG0_TEACHER_PROGRESS_01/ACTUAL.json": {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/AG0_TEACHER_PROGRESS_01/ACTUAL.json",
+      "sha256": "5d31f391aafea66b9a6c0bb1f59bff02748a3d5d0cac45c6c4ecfadee0c99773"
+    },
+    "V96/F9_CPU_03/ACTUAL.json": {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/F9_CPU_03/ACTUAL.json",
+      "sha256": "5bdf5666f171c976a5c15b5cd874a235b20f288081c02b6cc59ff8d851b3137a"
+    },
+    "V96/F9_ZERO_JACOBIAN_CPU_ACTUAL.json": {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/F9_ZERO_JACOBIAN_CPU_ACTUAL.json",
+      "sha256": "3a743bc38d8e46926a1fc695fee2857bcc570f7ed57a5559f7f1783198ef2baa"
+    },
+    "V96/RECAP_REAL_ARCHIVE_01/ACTUAL.json": {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/RECAP_REAL_ARCHIVE_01/ACTUAL.json",
+      "sha256": "ce54c7797ca9ce1e67e3c6df8379acbba0d57188a56f7b9476925c276fc47255"
+    },
+    "V96/VALUE_SCENE_SUPPORT_01/ACTUAL.json": {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/VALUE_SCENE_SUPPORT_01/ACTUAL.json",
+      "sha256": "d83aa29eafdf1889213e1aa73f18d419b381640d004e1b4d802248d21c7796a4"
+    },
+    "V96/POST_STOP_GOAL_AUDIT02_ACTUAL.json": {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/POST_STOP_GOAL_AUDIT02_ACTUAL.json",
+      "sha256": "9e5622158a0682cd5ac07b6dec0384c06833e3c142b4f708cb85d9ef3e958664"
+    }
+  },
+  "original_slot_rebind_counts": {
+    "SE": 9,
+    "R4": 7
+  },
+  "current_actual_unit": "MainPID=0\nControlGroup=\nActiveState=inactive\n",
+  "recorded_processes_absent": true,
+  "all5_leases_CLOSED": true,
+  "closed3_unchanged": true,
+  "actual_native_ticks": 79665,
+  "actual_combo_requests": 251,
+  "component_START": 753,
+  "component_COMPLETE": 753,
+  "unstarted13": [
+    "V95X_F7B_DATA_04",
+    "V95X_F7B_DATA_05",
+    "V95X_F7B_DATA_06",
+    "V95X_F7B_DATA_07",
+    "V95X_F7B_DATA_08",
+    "V95X_F7B_DATA_09",
+    "V95X_F7B_DATA_10",
+    "V95X_F7B_DATA_12",
+    "V95X_F7B_DATA_13",
+    "V95X_F7B_DATA_15",
+    "V95X_F7B_DATA_16",
+    "V95X_F7B_DATA_17",
+    "V95X_F7B_DATA_19"
+  ],
+  "G00_quarantine": [
+    3,
+    14,
+    18
+  ],
+  "immutable_frozen_runtime_bundle_hashes_unchanged": true,
+  "original_formal_cap": 7000,
+  "formal_actual": 2500,
+  "fixed_cap": 5700,
+  "fixed_START": 2364,
+  "fixed_COMPLETE": 2362,
+  "original_value_and_head_conditional_grants_preserved_not_reset": true,
+  "deadline": "2026-12-05T12:41:52+08:00",
+  "new_model_calls": 0,
+  "new_optimizer_updates": 0,
+  "new_physics_ticks": 0,
+  "no_stopped_World_restart": true,
+  "no_budget_or_scope_expansion": true,
+  "no_original98_or8245_or_old324_replay_repeated": true,
+  "no_second_scheduler_or_healthy_unknown_job_repeated": true
+}
