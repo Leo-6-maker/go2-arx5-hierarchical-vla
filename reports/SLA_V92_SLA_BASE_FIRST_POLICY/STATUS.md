@@ -1,5 +1,13 @@
 # V9.2 SLA-base first — actual execution
 
+## V9.6停止后补充：Teacher进度组件与8条自然经验的跨场景准入已完成 · 2026-11-30
+
+原3卡终态/753组件哈希不变，同一单元inactive/MainPID0、5租约CLOSED，余13暂停和G00隔离保持。新增CPU实绩：复用原20条Teacher的1419查询，封存AG0本体进度计算AST/阈值不变，真实抓持220个查询中TP180/FN40、非抓持TN1199/FP0，20条检测延迟均1s；终末HOLD的可评价查询为0，不补终态或假图，不以Teacher成功补自主分母。
+
+另从原spec/result/登记核对8条自然经验，4个TRAIN场景与2个critic-heldout场景无重叠，四个按场景fold的训练子集均有两类，但原6+6/2+2总类数不通过。当前结果完全按family分离：F1五成功零失败、F2零成功三失败；这是样本混杂提示，不能将未来value分数直接当jaw信用，未拟合新模型或AUC。F9原CPU合同保持，无正式/原生授权扩展。
+
+本回合0新前向/优化/物理，未提交PBS或新调度器；Hopper本用户无live PBS。正式2500、fixed2364/2362、经验8启动190265tick/580组合/1350组件均不变。相同安全/数据阻塞第二次复核，Goal未完成且服务保持active。详见[新CPU结论与完整工作包边界](V96_TEACHER_PROGRESS_AND_VALUE_SCENE_AUDIT_20261130.md)。
+
 ## V9.6首三卡已结算：2个F1成功，F2-G02触发原非法接触STOP，余13卡暂停 · 2026-11-30
 
 DATA01/02成功保持原记录；DATA11 F2-G02在20759tick、61查询触发x5_link6–蓝块非法接触（穿透0.126237mm、法向7.319389N）。本波3启动79665tick、251组合/753组件全部已知；0普通安全任务失败、0技术原生失败、0未知。STOP后0积分，最后6tick无完整原子监督，未伪造终端post RGB。单元inactive/MainPID0/空cgroup，全部5租约CLOSED，记录PID均不存在。余13卡无NATIVE_REQUEST/native-01，G00三槽隔离；不重启World、不自动进入S1/S2。

@@ -1,0 +1,282 @@
+{
+  "schema": "V96_NATURAL_VALUE_WHOLE_SCENE_SUPPORT_CPU_ONLY",
+  "source": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/CODE_CPU_05/v96_value_scene_support.py",
+    "sha256": "8b1406c9e8dda2f5990d7fbc61cfc530bc9db0ad9600340b2fe3a5f0def13844"
+  },
+  "episodes": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/VALUE_SCENE_SUPPORT_01/EPISODES_WITH_ADMISSION.json",
+    "sha256": "da035a16c7983d7e631cad5e7e02e55d61c90b5964dac6cd111ada4d19653cd6"
+  },
+  "source_episode_archives": [
+    {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V95/R4_REAL_REPLAY_01/EPISODES.json",
+      "sha256": "bf8580698c76f8fbc5d92c7679603260e73a28d532ea00d59ca9e7c9398fae05"
+    },
+    {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V95/SE_REAL_REPLAY_02/EPISODES.json",
+      "sha256": "50c4e8e2dc34eceb8374d41264999a5867847845903c96d25ca734b5fe403b07"
+    },
+    {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/RECAP_REAL_ARCHIVE_01/EPISODES.json",
+      "sha256": "6f9a7e6fe306e323f2d6ec3ade83f91885660e8369d538f0bc784960ad33ff27"
+    }
+  ],
+  "original_scene_catalog": [
+    {
+      "scene_SHA256": "ba55a65ce2d5a57917ec4f1d49ee38af15c4e495d10a5b8781d06ce6e787f723",
+      "scene_name": "CHV1-TRAIN-F1-G02",
+      "critic_role": "TRAIN",
+      "family": "F1"
+    },
+    {
+      "scene_SHA256": "30ddc30db168df862036b38e72dc0ec1af8188a47d26aa4e0757679a0f1e2e13",
+      "scene_name": "CHV1-TRAIN-F1-G03",
+      "critic_role": "TRAIN",
+      "family": "F1"
+    },
+    {
+      "scene_SHA256": "ccd1854c196ff477692f0dc585324293ca512d88d6e81974fdbbb213f7a0e85c",
+      "scene_name": "CHV1-TRAIN-F2-G00",
+      "critic_role": "TRAIN",
+      "family": "F2"
+    },
+    {
+      "scene_SHA256": "9bf333de0c825720de884e965781f525bb431bf24ee222341a9af3c58e84ca07",
+      "scene_name": "CHV1-TRAIN-F2-G02",
+      "critic_role": "TRAIN",
+      "family": "F2"
+    },
+    {
+      "scene_SHA256": "e97ec0d209c77cc63217311a4bbbc5987e358a9196b87720a33c0e00bdefdf89",
+      "scene_name": "CHV1-TRAIN-F2-G07",
+      "critic_role": "HELDOUT",
+      "family": "F2"
+    },
+    {
+      "scene_SHA256": "76196c90890b1d1884d7486e5f8595592e2574fa5bbfb5c337575a34f3fbb796",
+      "scene_name": "CHV1-TRAIN-F1-G05",
+      "critic_role": "HELDOUT",
+      "family": "F1"
+    }
+  ],
+  "four_preregistered_train_scene_folds": [
+    {
+      "excluded_scene": {
+        "scene_SHA256": "30ddc30db168df862036b38e72dc0ec1af8188a47d26aa4e0757679a0f1e2e13",
+        "scene_name": "CHV1-TRAIN-F1-G03",
+        "critic_role": "TRAIN",
+        "family": "F1"
+      },
+      "training_episode_ids": [
+        "V94_R4_DIAG_R1_01",
+        "V94_R4_DIAG_R1_03",
+        "V95_F7B_SE_R2_01",
+        "V95_F7B_SE_R2_02",
+        "V95X_F7B_DATA_02",
+        "V95X_F7B_DATA_11"
+      ],
+      "validation_episode_ids": [
+        "V94_R4_DIAG_R1_02",
+        "V95X_F7B_DATA_01"
+      ],
+      "training_classes": {
+        "SUCCESS": 3,
+        "FAILURE": 3
+      },
+      "both_training_classes_present": true
+    },
+    {
+      "excluded_scene": {
+        "scene_SHA256": "9bf333de0c825720de884e965781f525bb431bf24ee222341a9af3c58e84ca07",
+        "scene_name": "CHV1-TRAIN-F2-G02",
+        "critic_role": "TRAIN",
+        "family": "F2"
+      },
+      "training_episode_ids": [
+        "V94_R4_DIAG_R1_01",
+        "V94_R4_DIAG_R1_02",
+        "V94_R4_DIAG_R1_03",
+        "V95_F7B_SE_R2_01",
+        "V95_F7B_SE_R2_02",
+        "V95X_F7B_DATA_01",
+        "V95X_F7B_DATA_02"
+      ],
+      "validation_episode_ids": [
+        "V95X_F7B_DATA_11"
+      ],
+      "training_classes": {
+        "SUCCESS": 5,
+        "FAILURE": 2
+      },
+      "both_training_classes_present": true
+    },
+    {
+      "excluded_scene": {
+        "scene_SHA256": "ba55a65ce2d5a57917ec4f1d49ee38af15c4e495d10a5b8781d06ce6e787f723",
+        "scene_name": "CHV1-TRAIN-F1-G02",
+        "critic_role": "TRAIN",
+        "family": "F1"
+      },
+      "training_episode_ids": [
+        "V94_R4_DIAG_R1_02",
+        "V94_R4_DIAG_R1_03",
+        "V95_F7B_SE_R2_02",
+        "V95X_F7B_DATA_01",
+        "V95X_F7B_DATA_11"
+      ],
+      "validation_episode_ids": [
+        "V94_R4_DIAG_R1_01",
+        "V95_F7B_SE_R2_01",
+        "V95X_F7B_DATA_02"
+      ],
+      "training_classes": {
+        "SUCCESS": 2,
+        "FAILURE": 3
+      },
+      "both_training_classes_present": true
+    },
+    {
+      "excluded_scene": {
+        "scene_SHA256": "ccd1854c196ff477692f0dc585324293ca512d88d6e81974fdbbb213f7a0e85c",
+        "scene_name": "CHV1-TRAIN-F2-G00",
+        "critic_role": "TRAIN",
+        "family": "F2"
+      },
+      "training_episode_ids": [
+        "V94_R4_DIAG_R1_01",
+        "V94_R4_DIAG_R1_02",
+        "V95_F7B_SE_R2_01",
+        "V95X_F7B_DATA_01",
+        "V95X_F7B_DATA_02",
+        "V95X_F7B_DATA_11"
+      ],
+      "validation_episode_ids": [
+        "V94_R4_DIAG_R1_03",
+        "V95_F7B_SE_R2_02"
+      ],
+      "training_classes": {
+        "SUCCESS": 5,
+        "FAILURE": 1
+      },
+      "both_training_classes_present": true
+    }
+  ],
+  "no_train_heldout_scene_overlap": true,
+  "mixed_counts": {
+    "TRAIN": {
+      "SUCCESS": 5,
+      "FAILURE": 3
+    },
+    "HELDOUT": {
+      "SUCCESS": 0,
+      "FAILURE": 0
+    }
+  },
+  "own_F7B_before_Actor_credit_counts": {
+    "TRAIN": {
+      "SUCCESS": 3,
+      "FAILURE": 2
+    },
+    "HELDOUT": {
+      "SUCCESS": 0,
+      "FAILURE": 0
+    }
+  },
+  "mixed_class_gate_pass": false,
+  "own_class_gate_pass": false,
+  "all_four_fold_training_sets_have_both_classes": true,
+  "value_ready": false,
+  "value_gate_MAE_AUC_not_measured": true,
+  "behavior_family_scene_contingency": [
+    {
+      "behavior": "F7_B250_DIAGNOSTIC",
+      "family": "F1",
+      "scene": "CHV1-TRAIN-F1-G02",
+      "outcomes": {
+        "SUCCESS": 2
+      }
+    },
+    {
+      "behavior": "F7_B250_DIAGNOSTIC",
+      "family": "F1",
+      "scene": "CHV1-TRAIN-F1-G03",
+      "outcomes": {
+        "SUCCESS": 1
+      }
+    },
+    {
+      "behavior": "F7_B250_DIAGNOSTIC",
+      "family": "F2",
+      "scene": "CHV1-TRAIN-F2-G00",
+      "outcomes": {
+        "FAILURE": 1
+      }
+    },
+    {
+      "behavior": "F7_B250_DIAGNOSTIC",
+      "family": "F2",
+      "scene": "CHV1-TRAIN-F2-G02",
+      "outcomes": {
+        "FAILURE": 1
+      }
+    },
+    {
+      "behavior": "R4_200_DIAGNOSTIC",
+      "family": "F1",
+      "scene": "CHV1-TRAIN-F1-G02",
+      "outcomes": {
+        "SUCCESS": 1
+      }
+    },
+    {
+      "behavior": "R4_200_DIAGNOSTIC",
+      "family": "F1",
+      "scene": "CHV1-TRAIN-F1-G03",
+      "outcomes": {
+        "SUCCESS": 1
+      }
+    },
+    {
+      "behavior": "R4_200_DIAGNOSTIC",
+      "family": "F2",
+      "scene": "CHV1-TRAIN-F2-G00",
+      "outcomes": {
+        "FAILURE": 1
+      }
+    }
+  ],
+  "family_contingency": {
+    "F1": {
+      "SUCCESS": 5
+    },
+    "F2": {
+      "FAILURE": 3
+    }
+  },
+  "observed_family_outcome_perfect_separation": true,
+  "leave_whole_family_class_coverage_diagnostic": {
+    "F1": {
+      "FAILURE": 3
+    },
+    "F2": {
+      "SUCCESS": 5
+    }
+  },
+  "family_diagnostic_does_not_replace_or_change_original_four_scene_gate": true,
+  "no_classifier_or_value_fit_or_AUC_claim": true,
+  "fixtures": {
+    "DEV_excluded": true,
+    "takeover_excluded": true,
+    "censored_excluded": true,
+    "not_closed_excluded": true,
+    "scene_or_role_tamper_rejected": true,
+    "fixture_data_never_admitted_as_actual": true
+  },
+  "existing_G00_failure_return_preserved_but_quarantine_never_released": true,
+  "no_Teacher_or_DEV_reclassified": true,
+  "Actor_labels_admitted": 0,
+  "model_calls": 0,
+  "optimizer_updates": 0,
+  "physics_ticks": 0
+}

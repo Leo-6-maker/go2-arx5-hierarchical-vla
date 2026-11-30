@@ -1,0 +1,1110 @@
+{
+  "schema": "V96_AG0_EXISTING_TEACHER_PROPRIOCEPTIVE_COMPONENT_ONLY",
+  "source": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/CODE_CPU_05/v96_ag0_teacher_progress.py",
+    "sha256": "e1707d94f435c6b7fd2dedd8d00ed8b10053005dd9d35c88b007e4d0cdc306c2"
+  },
+  "original_shadow_source": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/CODE_CPU_01/v96_ag0_shadow.py",
+    "sha256": "23148cc6d7baa1ceed63c024c783df048bdfc1ba9d87ab19e24ad44238482aa2"
+  },
+  "config": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/CODE_CPU_01/AG0_PRESEALED_CONFIG.json",
+    "sha256": "736af5e2a33004ed4d924d4e61a18b3788d253a2e78372658a586b9bfd56acb8"
+  },
+  "same_phase_prefix_AST_and_thresholds": true,
+  "original_selected20": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v91-task-mastery-first-20261129-01/A3_BLUE_HOLD20/MANIFEST.json",
+    "sha256": "e7afd53d32ccfde2a65de8627cd15c9fc271c7bff86d28b79aa1d43fb64918bc"
+  },
+  "episodes": [
+    {
+      "episode": "EF5_T_MOBILE_01",
+      "family": "F1",
+      "source_scene_SHA256": "73fa636f7dd5fef374513e79ea77bfabd4525dd55173167a3787dd8f0b83a3df",
+      "original_TRAIN": true,
+      "original_result": {
+        "path": "/var/tmp/sla-interface-v1-e0.zR0vKd/v62-science-first-20261127-01/MOBILE-TRAIN-01/cases/EF5_T_MOBILE_01/RESULT.private.json",
+        "sha256": "89206bfc83caa725fe6e3d401c8bffbbda8222d03fedd7e87b094150d2959c4f"
+      },
+      "labels": {
+        "path": "/var/tmp/sla-interface-v1-e0.zR0vKd/v62-science-first-20261127-01/MOBILE-TRAIN-01/cases/EF5_T_MOBILE_01/native-01/LIVE_DATA/QUERIES.private.json",
+        "sha256": "e212ec1f507177ce90269e66553d5ded8dfbb2f1a842a8e30141060b7ccbbbed"
+      },
+      "queries": 70,
+      "gaps_reset": [],
+      "estimated_phases": {
+        "APPROACH_OR_CLOSE_UNRESOLVED": 61,
+        "GRASP_CANDIDATE": 1,
+        "LIFT_CANDIDATE": 8
+      },
+      "evaluation": {
+        "persistent_grasp_confusion": {
+          "TN": 59,
+          "FN": 2,
+          "TP": 9
+        },
+        "sampled_physical_progress": {
+          "NO_GRASP": 59,
+          "GRASP": 4,
+          "LIFT": 7
+        },
+        "physical_vs_estimated_phase": {
+          "NO_GRASP__APPROACH_OR_CLOSE_UNRESOLVED": 59,
+          "GRASP__APPROACH_OR_CLOSE_UNRESOLVED": 2,
+          "GRASP__GRASP_CANDIDATE": 1,
+          "GRASP__LIFT_CANDIDATE": 1,
+          "LIFT__LIFT_CANDIDATE": 7
+        },
+        "original_Teacher_phases_reporting_only": {
+          "PREGRASP": 30,
+          "DESCEND": 26,
+          "CLOSE": 3,
+          "LIFT": 9,
+          "HOLD": 2
+        },
+        "first_true_grasp_tick": 20453,
+        "first_estimated_grasp_tick": 20953,
+        "first_estimated_grasp_delay_s": 1.0,
+        "sampled_HOLD_queries": 0,
+        "sampled_HOLD_is_not_2ms_native_task_score": true,
+        "no_terminal_query_or_RGB_fabricated": true
+      },
+      "native_success_is_Teacher_not_autonomous_student": true
+    },
+    {
+      "episode": "MEV1-TRAIN-F1-NEAR_NEG-00-HOLD-blue",
+      "family": "F1",
+      "source_scene_SHA256": "dc12d0a8e3d013ecfb76f4a962399404551d40189eaec54307271e7492745bc8",
+      "original_TRAIN": true,
+      "original_result": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-multienv-wave-a-20261122-02/cases/MEV1-TRAIN-F1-NEAR_NEG-00-HOLD-blue/RESULT.private.json",
+        "sha256": "c8998edd8f4d1f64db7941e21d2832ce10e91c36c820973b23ed5d12b168758b"
+      },
+      "labels": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-multienv-wave-a-20261122-02/cases/MEV1-TRAIN-F1-NEAR_NEG-00-HOLD-blue/native-01/LIVE_DATA/QUERIES.private.json",
+        "sha256": "a0f7a4b274dca5489bf2bbb80765a9d6daeefa09c47c4f1790e8489c67ccfa84"
+      },
+      "queries": 79,
+      "gaps_reset": [],
+      "estimated_phases": {
+        "APPROACH_OR_CLOSE_UNRESOLVED": 70,
+        "GRASP_CANDIDATE": 2,
+        "LIFT_CANDIDATE": 7
+      },
+      "evaluation": {
+        "persistent_grasp_confusion": {
+          "TN": 68,
+          "FN": 2,
+          "TP": 9
+        },
+        "sampled_physical_progress": {
+          "NO_GRASP": 68,
+          "GRASP": 4,
+          "LIFT": 7
+        },
+        "physical_vs_estimated_phase": {
+          "NO_GRASP__APPROACH_OR_CLOSE_UNRESOLVED": 68,
+          "GRASP__APPROACH_OR_CLOSE_UNRESOLVED": 2,
+          "GRASP__GRASP_CANDIDATE": 2,
+          "LIFT__LIFT_CANDIDATE": 7
+        },
+        "original_Teacher_phases_reporting_only": {
+          "PREGRASP": 40,
+          "DESCEND": 25,
+          "CLOSE": 3,
+          "LIFT": 9,
+          "HOLD": 2
+        },
+        "first_true_grasp_tick": 22703,
+        "first_estimated_grasp_tick": 23203,
+        "first_estimated_grasp_delay_s": 1.0,
+        "sampled_HOLD_queries": 0,
+        "sampled_HOLD_is_not_2ms_native_task_score": true,
+        "no_terminal_query_or_RGB_fabricated": true
+      },
+      "native_success_is_Teacher_not_autonomous_student": true
+    },
+    {
+      "episode": "CHV1-TRAIN-F1-HOLD-blue-02",
+      "family": "F1",
+      "source_scene_SHA256": "ba55a65ce2d5a57917ec4f1d49ee38af15c4e495d10a5b8781d06ce6e787f723",
+      "original_TRAIN": true,
+      "original_result": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F1-HOLD-blue-02/RESULT.private.json",
+        "sha256": "ab2c900a1869caec2bb1e74caeeaa9a27887aaa7f49fcfaa26ad3248e2dfa641"
+      },
+      "labels": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F1-HOLD-blue-02/native-01/LIVE_DATA/QUERIES.private.json",
+        "sha256": "5e6839da0f3dd3a48dabc4a88b4fe9d6503e3cb82c06db0f91c10affda8df61a"
+      },
+      "queries": 71,
+      "gaps_reset": [],
+      "estimated_phases": {
+        "APPROACH_OR_CLOSE_UNRESOLVED": 62,
+        "GRASP_CANDIDATE": 1,
+        "LIFT_CANDIDATE": 8
+      },
+      "evaluation": {
+        "persistent_grasp_confusion": {
+          "TN": 60,
+          "FN": 2,
+          "TP": 9
+        },
+        "sampled_physical_progress": {
+          "NO_GRASP": 60,
+          "GRASP": 3,
+          "LIFT": 8
+        },
+        "physical_vs_estimated_phase": {
+          "NO_GRASP__APPROACH_OR_CLOSE_UNRESOLVED": 60,
+          "GRASP__APPROACH_OR_CLOSE_UNRESOLVED": 2,
+          "GRASP__GRASP_CANDIDATE": 1,
+          "LIFT__LIFT_CANDIDATE": 8
+        },
+        "original_Teacher_phases_reporting_only": {
+          "PREGRASP": 30,
+          "DESCEND": 27,
+          "CLOSE": 3,
+          "LIFT": 9,
+          "HOLD": 2
+        },
+        "first_true_grasp_tick": 20703,
+        "first_estimated_grasp_tick": 21203,
+        "first_estimated_grasp_delay_s": 1.0,
+        "sampled_HOLD_queries": 0,
+        "sampled_HOLD_is_not_2ms_native_task_score": true,
+        "no_terminal_query_or_RGB_fabricated": true
+      },
+      "native_success_is_Teacher_not_autonomous_student": true
+    },
+    {
+      "episode": "MEV1-TRAIN-F1-NEAR_NEG-01-HOLD-blue",
+      "family": "F1",
+      "source_scene_SHA256": "0cb262f32873f66f90869105bbb71b64cd2b44c8de56129a457f31851468fc76",
+      "original_TRAIN": true,
+      "original_result": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-multienv-wave-a-20261122-02/cases/MEV1-TRAIN-F1-NEAR_NEG-01-HOLD-blue/RESULT.private.json",
+        "sha256": "dc21208d578d7da3ad4d797feb81c9df1ee03ae091c1b8f5cd9aedabff66660f"
+      },
+      "labels": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-multienv-wave-a-20261122-02/cases/MEV1-TRAIN-F1-NEAR_NEG-01-HOLD-blue/native-01/LIVE_DATA/QUERIES.private.json",
+        "sha256": "0d6d7eb2a80388cfd7ce61a4ec50885b7b0056dd130c83cce0c2e3251c344cf1"
+      },
+      "queries": 66,
+      "gaps_reset": [],
+      "estimated_phases": {
+        "APPROACH_OR_CLOSE_UNRESOLVED": 57,
+        "GRASP_CANDIDATE": 1,
+        "LIFT_CANDIDATE": 8
+      },
+      "evaluation": {
+        "persistent_grasp_confusion": {
+          "TN": 55,
+          "FN": 2,
+          "TP": 9
+        },
+        "sampled_physical_progress": {
+          "NO_GRASP": 55,
+          "GRASP": 3,
+          "LIFT": 8
+        },
+        "physical_vs_estimated_phase": {
+          "NO_GRASP__APPROACH_OR_CLOSE_UNRESOLVED": 55,
+          "GRASP__APPROACH_OR_CLOSE_UNRESOLVED": 2,
+          "GRASP__GRASP_CANDIDATE": 1,
+          "LIFT__LIFT_CANDIDATE": 8
+        },
+        "original_Teacher_phases_reporting_only": {
+          "PREGRASP": 27,
+          "DESCEND": 25,
+          "CLOSE": 3,
+          "LIFT": 9,
+          "HOLD": 2
+        },
+        "first_true_grasp_tick": 19453,
+        "first_estimated_grasp_tick": 19953,
+        "first_estimated_grasp_delay_s": 1.0,
+        "sampled_HOLD_queries": 0,
+        "sampled_HOLD_is_not_2ms_native_task_score": true,
+        "no_terminal_query_or_RGB_fabricated": true
+      },
+      "native_success_is_Teacher_not_autonomous_student": true
+    },
+    {
+      "episode": "CHV1-TRAIN-F1-HOLD-blue-06",
+      "family": "F1",
+      "source_scene_SHA256": "0f591381579875522d97e4ef0815854f43b9b5431911afcd113021111af6cddd",
+      "original_TRAIN": true,
+      "original_result": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F1-HOLD-blue-06/RESULT.private.json",
+        "sha256": "23804436d190529d7f04ff299c89c5be1f5e0ef9f10b9da0c940c54ad536369e"
+      },
+      "labels": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F1-HOLD-blue-06/native-01/LIVE_DATA/QUERIES.private.json",
+        "sha256": "99c4d1dc094b07783497ab89ac34fe8d80f6c7c5f48fa8485a571b45b67bca3f"
+      },
+      "queries": 69,
+      "gaps_reset": [],
+      "estimated_phases": {
+        "APPROACH_OR_CLOSE_UNRESOLVED": 60,
+        "GRASP_CANDIDATE": 2,
+        "LIFT_CANDIDATE": 7
+      },
+      "evaluation": {
+        "persistent_grasp_confusion": {
+          "TN": 58,
+          "FN": 2,
+          "TP": 9
+        },
+        "sampled_physical_progress": {
+          "NO_GRASP": 58,
+          "GRASP": 4,
+          "LIFT": 7
+        },
+        "physical_vs_estimated_phase": {
+          "NO_GRASP__APPROACH_OR_CLOSE_UNRESOLVED": 58,
+          "GRASP__APPROACH_OR_CLOSE_UNRESOLVED": 2,
+          "GRASP__GRASP_CANDIDATE": 2,
+          "LIFT__LIFT_CANDIDATE": 7
+        },
+        "original_Teacher_phases_reporting_only": {
+          "PREGRASP": 29,
+          "DESCEND": 26,
+          "CLOSE": 3,
+          "LIFT": 9,
+          "HOLD": 2
+        },
+        "first_true_grasp_tick": 20203,
+        "first_estimated_grasp_tick": 20703,
+        "first_estimated_grasp_delay_s": 1.0,
+        "sampled_HOLD_queries": 0,
+        "sampled_HOLD_is_not_2ms_native_task_score": true,
+        "no_terminal_query_or_RGB_fabricated": true
+      },
+      "native_success_is_Teacher_not_autonomous_student": true
+    },
+    {
+      "episode": "CHV1-TRAIN-F1-HOLD-blue-03",
+      "family": "F1",
+      "source_scene_SHA256": "30ddc30db168df862036b38e72dc0ec1af8188a47d26aa4e0757679a0f1e2e13",
+      "original_TRAIN": true,
+      "original_result": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F1-HOLD-blue-03/RESULT.private.json",
+        "sha256": "e241cd5808fe3ef3d851737fff55dc6dc9ad6cf17b5bc3b5a708a44bc9a78252"
+      },
+      "labels": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F1-HOLD-blue-03/native-01/LIVE_DATA/QUERIES.private.json",
+        "sha256": "9e8b2d352505874257b3c7ead25d64070d24a2a339941ef520506998588979b8"
+      },
+      "queries": 73,
+      "gaps_reset": [],
+      "estimated_phases": {
+        "APPROACH_OR_CLOSE_UNRESOLVED": 64,
+        "GRASP_CANDIDATE": 1,
+        "LIFT_CANDIDATE": 8
+      },
+      "evaluation": {
+        "persistent_grasp_confusion": {
+          "TN": 62,
+          "FN": 2,
+          "TP": 9
+        },
+        "sampled_physical_progress": {
+          "NO_GRASP": 62,
+          "GRASP": 3,
+          "LIFT": 8
+        },
+        "physical_vs_estimated_phase": {
+          "NO_GRASP__APPROACH_OR_CLOSE_UNRESOLVED": 62,
+          "GRASP__APPROACH_OR_CLOSE_UNRESOLVED": 2,
+          "GRASP__GRASP_CANDIDATE": 1,
+          "LIFT__LIFT_CANDIDATE": 8
+        },
+        "original_Teacher_phases_reporting_only": {
+          "PREGRASP": 29,
+          "DESCEND": 30,
+          "CLOSE": 3,
+          "LIFT": 9,
+          "HOLD": 2
+        },
+        "first_true_grasp_tick": 21203,
+        "first_estimated_grasp_tick": 21703,
+        "first_estimated_grasp_delay_s": 1.0,
+        "sampled_HOLD_queries": 0,
+        "sampled_HOLD_is_not_2ms_native_task_score": true,
+        "no_terminal_query_or_RGB_fabricated": true
+      },
+      "native_success_is_Teacher_not_autonomous_student": true
+    },
+    {
+      "episode": "EF5_T_MOBILE_12",
+      "family": "F1",
+      "source_scene_SHA256": "c0691ae6628d48f29bc43697ded011a7d37ee890c578e64e54b7043b96d9264b",
+      "original_TRAIN": true,
+      "original_result": {
+        "path": "/var/tmp/sla-interface-v1-e0.zR0vKd/v62-science-first-20261127-01/MOBILE-F1-BLUE-TRAIN-02/cases/EF5_T_MOBILE_12/RESULT.private.json",
+        "sha256": "2936f1f2a1c65994b16cef40d5db5c0f762ebdd1266a84591ee57516d78ce7f5"
+      },
+      "labels": {
+        "path": "/var/tmp/sla-interface-v1-e0.zR0vKd/v62-science-first-20261127-01/MOBILE-F1-BLUE-TRAIN-02/cases/EF5_T_MOBILE_12/native-01/LIVE_DATA/QUERIES.private.json",
+        "sha256": "7da7f21704cd6a2a598575e462294765e2eb894fd8f139542d45bf9474804a2f"
+      },
+      "queries": 77,
+      "gaps_reset": [],
+      "estimated_phases": {
+        "APPROACH_OR_CLOSE_UNRESOLVED": 68,
+        "GRASP_CANDIDATE": 1,
+        "LIFT_CANDIDATE": 8
+      },
+      "evaluation": {
+        "persistent_grasp_confusion": {
+          "TN": 66,
+          "FN": 2,
+          "TP": 9
+        },
+        "sampled_physical_progress": {
+          "NO_GRASP": 66,
+          "GRASP": 3,
+          "LIFT": 8
+        },
+        "physical_vs_estimated_phase": {
+          "NO_GRASP__APPROACH_OR_CLOSE_UNRESOLVED": 66,
+          "GRASP__APPROACH_OR_CLOSE_UNRESOLVED": 2,
+          "GRASP__GRASP_CANDIDATE": 1,
+          "LIFT__LIFT_CANDIDATE": 8
+        },
+        "original_Teacher_phases_reporting_only": {
+          "PREGRASP": 36,
+          "DESCEND": 27,
+          "CLOSE": 3,
+          "LIFT": 9,
+          "HOLD": 2
+        },
+        "first_true_grasp_tick": 22203,
+        "first_estimated_grasp_tick": 22703,
+        "first_estimated_grasp_delay_s": 1.0,
+        "sampled_HOLD_queries": 0,
+        "sampled_HOLD_is_not_2ms_native_task_score": true,
+        "no_terminal_query_or_RGB_fabricated": true
+      },
+      "native_success_is_Teacher_not_autonomous_student": true
+    },
+    {
+      "episode": "EF5_T_MOBILE_11",
+      "family": "F1",
+      "source_scene_SHA256": "d87e98572f4ef13bb6d663207b8d112781b4f3b510b928d3cc6b095fcec8ec30",
+      "original_TRAIN": true,
+      "original_result": {
+        "path": "/var/tmp/sla-interface-v1-e0.zR0vKd/v62-science-first-20261127-01/MOBILE-F1-BLUE-TRAIN-02/cases/EF5_T_MOBILE_11/RESULT.private.json",
+        "sha256": "dfffd6f8e324a651fcf3c49231bdf8b4801be566ca1e794094371d558c0bf1d0"
+      },
+      "labels": {
+        "path": "/var/tmp/sla-interface-v1-e0.zR0vKd/v62-science-first-20261127-01/MOBILE-F1-BLUE-TRAIN-02/cases/EF5_T_MOBILE_11/native-01/LIVE_DATA/QUERIES.private.json",
+        "sha256": "daf9d0140fbde28a7fce81f3626cd386d51ff01e2818e8ec1948039d02c3abc4"
+      },
+      "queries": 69,
+      "gaps_reset": [],
+      "estimated_phases": {
+        "APPROACH_OR_CLOSE_UNRESOLVED": 60,
+        "GRASP_CANDIDATE": 2,
+        "LIFT_CANDIDATE": 7
+      },
+      "evaluation": {
+        "persistent_grasp_confusion": {
+          "TN": 58,
+          "FN": 2,
+          "TP": 9
+        },
+        "sampled_physical_progress": {
+          "NO_GRASP": 58,
+          "GRASP": 4,
+          "LIFT": 7
+        },
+        "physical_vs_estimated_phase": {
+          "NO_GRASP__APPROACH_OR_CLOSE_UNRESOLVED": 58,
+          "GRASP__APPROACH_OR_CLOSE_UNRESOLVED": 2,
+          "GRASP__GRASP_CANDIDATE": 2,
+          "LIFT__LIFT_CANDIDATE": 7
+        },
+        "original_Teacher_phases_reporting_only": {
+          "PREGRASP": 29,
+          "DESCEND": 26,
+          "CLOSE": 3,
+          "LIFT": 9,
+          "HOLD": 2
+        },
+        "first_true_grasp_tick": 20203,
+        "first_estimated_grasp_tick": 20703,
+        "first_estimated_grasp_delay_s": 1.0,
+        "sampled_HOLD_queries": 0,
+        "sampled_HOLD_is_not_2ms_native_task_score": true,
+        "no_terminal_query_or_RGB_fabricated": true
+      },
+      "native_success_is_Teacher_not_autonomous_student": true
+    },
+    {
+      "episode": "CHV1-TRAIN-F1-HOLD-blue-09",
+      "family": "F1",
+      "source_scene_SHA256": "6fcc02551dd6f9fcf891a07cf353c88cf402edfb72bd8f99e9a52569f4a80e3d",
+      "original_TRAIN": true,
+      "original_result": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F1-HOLD-blue-09/RESULT.private.json",
+        "sha256": "609f0012574ed79b3c18a9a17a2c547a8e49114f6fa672b4071416c0107b54e3"
+      },
+      "labels": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F1-HOLD-blue-09/native-01/LIVE_DATA/QUERIES.private.json",
+        "sha256": "085a7dfc4678da3be04913e1753afd28ecf04e9d1f1ded0a9ca4456ed8ba30cf"
+      },
+      "queries": 76,
+      "gaps_reset": [],
+      "estimated_phases": {
+        "APPROACH_OR_CLOSE_UNRESOLVED": 67,
+        "GRASP_CANDIDATE": 1,
+        "LIFT_CANDIDATE": 8
+      },
+      "evaluation": {
+        "persistent_grasp_confusion": {
+          "TN": 65,
+          "FN": 2,
+          "TP": 9
+        },
+        "sampled_physical_progress": {
+          "NO_GRASP": 65,
+          "GRASP": 3,
+          "LIFT": 8
+        },
+        "physical_vs_estimated_phase": {
+          "NO_GRASP__APPROACH_OR_CLOSE_UNRESOLVED": 65,
+          "GRASP__APPROACH_OR_CLOSE_UNRESOLVED": 2,
+          "GRASP__GRASP_CANDIDATE": 1,
+          "LIFT__LIFT_CANDIDATE": 8
+        },
+        "original_Teacher_phases_reporting_only": {
+          "PREGRASP": 33,
+          "DESCEND": 29,
+          "CLOSE": 3,
+          "LIFT": 9,
+          "HOLD": 2
+        },
+        "first_true_grasp_tick": 21953,
+        "first_estimated_grasp_tick": 22453,
+        "first_estimated_grasp_delay_s": 1.0,
+        "sampled_HOLD_queries": 0,
+        "sampled_HOLD_is_not_2ms_native_task_score": true,
+        "no_terminal_query_or_RGB_fabricated": true
+      },
+      "native_success_is_Teacher_not_autonomous_student": true
+    },
+    {
+      "episode": "CHV1-TRAIN-F1-HOLD-blue-05",
+      "family": "F1",
+      "source_scene_SHA256": "76196c90890b1d1884d7486e5f8595592e2574fa5bbfb5c337575a34f3fbb796",
+      "original_TRAIN": true,
+      "original_result": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F1-HOLD-blue-05/RESULT.private.json",
+        "sha256": "a34073696c4209d00a2380df5f3f7d617476d563c759499c86a0df70a80c1de4"
+      },
+      "labels": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F1-HOLD-blue-05/native-01/LIVE_DATA/QUERIES.private.json",
+        "sha256": "30935fbe9d81864db88c8cf2430893d9fd098aa284aab0fcee4ea3b1a1ce5f0a"
+      },
+      "queries": 72,
+      "gaps_reset": [],
+      "estimated_phases": {
+        "APPROACH_OR_CLOSE_UNRESOLVED": 62,
+        "GRASP_CANDIDATE": 2,
+        "LIFT_CANDIDATE": 8
+      },
+      "evaluation": {
+        "persistent_grasp_confusion": {
+          "TN": 60,
+          "FN": 2,
+          "TP": 10
+        },
+        "sampled_physical_progress": {
+          "NO_GRASP": 60,
+          "GRASP": 4,
+          "LIFT": 8
+        },
+        "physical_vs_estimated_phase": {
+          "NO_GRASP__APPROACH_OR_CLOSE_UNRESOLVED": 60,
+          "GRASP__APPROACH_OR_CLOSE_UNRESOLVED": 2,
+          "GRASP__GRASP_CANDIDATE": 2,
+          "LIFT__LIFT_CANDIDATE": 8
+        },
+        "original_Teacher_phases_reporting_only": {
+          "PREGRASP": 25,
+          "DESCEND": 32,
+          "CLOSE": 3,
+          "LIFT": 10,
+          "HOLD": 2
+        },
+        "first_true_grasp_tick": 20703,
+        "first_estimated_grasp_tick": 21203,
+        "first_estimated_grasp_delay_s": 1.0,
+        "sampled_HOLD_queries": 0,
+        "sampled_HOLD_is_not_2ms_native_task_score": true,
+        "no_terminal_query_or_RGB_fabricated": true
+      },
+      "native_success_is_Teacher_not_autonomous_student": true
+    },
+    {
+      "episode": "CHV1-TRAIN-F2-HOLD-blue-15",
+      "family": "F2",
+      "source_scene_SHA256": "f9f9d20562d3a7d947c357c7c3125ebdea3f3a5342e2b6f2459ba90948a9ccd1",
+      "original_TRAIN": true,
+      "original_result": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F2-HOLD-blue-15/RESULT.private.json",
+        "sha256": "844bd1934f78bd9ad48dd48890328e31b1935fcb3f65eaef2c74cc0a2104df96"
+      },
+      "labels": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F2-HOLD-blue-15/native-01/LIVE_DATA/QUERIES.private.json",
+        "sha256": "94c4ca0efcb276f7e91f4f4edd1407fdc9c405fb9b150005a140cddbfe797754"
+      },
+      "queries": 68,
+      "gaps_reset": [],
+      "estimated_phases": {
+        "APPROACH_OR_CLOSE_UNRESOLVED": 59,
+        "GRASP_CANDIDATE": 2,
+        "LIFT_CANDIDATE": 7
+      },
+      "evaluation": {
+        "persistent_grasp_confusion": {
+          "TN": 57,
+          "FN": 2,
+          "TP": 9
+        },
+        "sampled_physical_progress": {
+          "NO_GRASP": 57,
+          "GRASP": 4,
+          "LIFT": 7
+        },
+        "physical_vs_estimated_phase": {
+          "NO_GRASP__APPROACH_OR_CLOSE_UNRESOLVED": 57,
+          "GRASP__APPROACH_OR_CLOSE_UNRESOLVED": 2,
+          "GRASP__GRASP_CANDIDATE": 2,
+          "LIFT__LIFT_CANDIDATE": 7
+        },
+        "original_Teacher_phases_reporting_only": {
+          "PREGRASP": 28,
+          "DESCEND": 26,
+          "CLOSE": 3,
+          "LIFT": 9,
+          "HOLD": 2
+        },
+        "first_true_grasp_tick": 19953,
+        "first_estimated_grasp_tick": 20453,
+        "first_estimated_grasp_delay_s": 1.0,
+        "sampled_HOLD_queries": 0,
+        "sampled_HOLD_is_not_2ms_native_task_score": true,
+        "no_terminal_query_or_RGB_fabricated": true
+      },
+      "native_success_is_Teacher_not_autonomous_student": true
+    },
+    {
+      "episode": "MEV1-TRAIN-F2-NEAR_NEG-01-HOLD-blue",
+      "family": "F2",
+      "source_scene_SHA256": "b2bbb276d0a0b7bbb65c93841e35e5b35168d57ac77f7c89abc545031d52629f",
+      "original_TRAIN": true,
+      "original_result": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-multienv-wave-a-20261122-02/cases/MEV1-TRAIN-F2-NEAR_NEG-01-HOLD-blue/RESULT.private.json",
+        "sha256": "7dabdf0a31d9cb62aca1a86c249634e8960251e0e063ac3238727b082371c2b5"
+      },
+      "labels": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-multienv-wave-a-20261122-02/cases/MEV1-TRAIN-F2-NEAR_NEG-01-HOLD-blue/native-01/LIVE_DATA/QUERIES.private.json",
+        "sha256": "0dc1b2c5dfb053b15a1cc2c88b04088744f7e071ca7c82b7e66d25aa19f19040"
+      },
+      "queries": 71,
+      "gaps_reset": [],
+      "estimated_phases": {
+        "APPROACH_OR_CLOSE_UNRESOLVED": 62,
+        "GRASP_CANDIDATE": 2,
+        "LIFT_CANDIDATE": 7
+      },
+      "evaluation": {
+        "persistent_grasp_confusion": {
+          "TN": 60,
+          "FN": 2,
+          "TP": 9
+        },
+        "sampled_physical_progress": {
+          "NO_GRASP": 60,
+          "GRASP": 4,
+          "LIFT": 7
+        },
+        "physical_vs_estimated_phase": {
+          "NO_GRASP__APPROACH_OR_CLOSE_UNRESOLVED": 60,
+          "GRASP__APPROACH_OR_CLOSE_UNRESOLVED": 2,
+          "GRASP__GRASP_CANDIDATE": 2,
+          "LIFT__LIFT_CANDIDATE": 7
+        },
+        "original_Teacher_phases_reporting_only": {
+          "PREGRASP": 34,
+          "DESCEND": 23,
+          "CLOSE": 3,
+          "LIFT": 9,
+          "HOLD": 2
+        },
+        "first_true_grasp_tick": 20703,
+        "first_estimated_grasp_tick": 21203,
+        "first_estimated_grasp_delay_s": 1.0,
+        "sampled_HOLD_queries": 0,
+        "sampled_HOLD_is_not_2ms_native_task_score": true,
+        "no_terminal_query_or_RGB_fabricated": true
+      },
+      "native_success_is_Teacher_not_autonomous_student": true
+    },
+    {
+      "episode": "MEV1-TRAIN-F2-NEAR_NEG-00-HOLD-blue",
+      "family": "F2",
+      "source_scene_SHA256": "c6d32401caaa36fdac50370da49e14139c6ea779e513aefd19c6ba488b8d0d5c",
+      "original_TRAIN": true,
+      "original_result": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-multienv-wave-a-20261122-02/cases/MEV1-TRAIN-F2-NEAR_NEG-00-HOLD-blue/RESULT.private.json",
+        "sha256": "aaccd60a488e099f289619bea2866d15018d2198ec33ff8370680b2549ec34de"
+      },
+      "labels": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-multienv-wave-a-20261122-02/cases/MEV1-TRAIN-F2-NEAR_NEG-00-HOLD-blue/native-01/LIVE_DATA/QUERIES.private.json",
+        "sha256": "705815eb276f6e61a037fc24dfd6ef4efa05aa6f7b32b7d53fd7ff60a7fb92a3"
+      },
+      "queries": 71,
+      "gaps_reset": [],
+      "estimated_phases": {
+        "APPROACH_OR_CLOSE_UNRESOLVED": 62,
+        "GRASP_CANDIDATE": 1,
+        "LIFT_CANDIDATE": 8
+      },
+      "evaluation": {
+        "persistent_grasp_confusion": {
+          "TN": 60,
+          "FN": 2,
+          "TP": 9
+        },
+        "sampled_physical_progress": {
+          "NO_GRASP": 60,
+          "GRASP": 3,
+          "LIFT": 8
+        },
+        "physical_vs_estimated_phase": {
+          "NO_GRASP__APPROACH_OR_CLOSE_UNRESOLVED": 60,
+          "GRASP__APPROACH_OR_CLOSE_UNRESOLVED": 2,
+          "GRASP__GRASP_CANDIDATE": 1,
+          "LIFT__LIFT_CANDIDATE": 8
+        },
+        "original_Teacher_phases_reporting_only": {
+          "PREGRASP": 34,
+          "DESCEND": 23,
+          "CLOSE": 3,
+          "LIFT": 9,
+          "HOLD": 2
+        },
+        "first_true_grasp_tick": 20703,
+        "first_estimated_grasp_tick": 21203,
+        "first_estimated_grasp_delay_s": 1.0,
+        "sampled_HOLD_queries": 0,
+        "sampled_HOLD_is_not_2ms_native_task_score": true,
+        "no_terminal_query_or_RGB_fabricated": true
+      },
+      "native_success_is_Teacher_not_autonomous_student": true
+    },
+    {
+      "episode": "CHV1-TRAIN-F2-HOLD-blue-16",
+      "family": "F2",
+      "source_scene_SHA256": "c04d76683ce7dbe2cc16d48bc54f4ec72d782cf7974d6772ef81d73a1afc49ef",
+      "original_TRAIN": true,
+      "original_result": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F2-HOLD-blue-16/RESULT.private.json",
+        "sha256": "933708487668ad95a73bd323a33dc4cb8fd261e924abc47fe99f3a5b908d86f2"
+      },
+      "labels": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F2-HOLD-blue-16/native-01/LIVE_DATA/QUERIES.private.json",
+        "sha256": "7291183f0e5487f7be4717f77b69158a27bc41df4a32c7f1d2e029ada794a398"
+      },
+      "queries": 69,
+      "gaps_reset": [],
+      "estimated_phases": {
+        "APPROACH_OR_CLOSE_UNRESOLVED": 60,
+        "GRASP_CANDIDATE": 2,
+        "LIFT_CANDIDATE": 7
+      },
+      "evaluation": {
+        "persistent_grasp_confusion": {
+          "TN": 58,
+          "FN": 2,
+          "TP": 9
+        },
+        "sampled_physical_progress": {
+          "NO_GRASP": 58,
+          "GRASP": 4,
+          "LIFT": 7
+        },
+        "physical_vs_estimated_phase": {
+          "NO_GRASP__APPROACH_OR_CLOSE_UNRESOLVED": 58,
+          "GRASP__APPROACH_OR_CLOSE_UNRESOLVED": 2,
+          "GRASP__GRASP_CANDIDATE": 2,
+          "LIFT__LIFT_CANDIDATE": 7
+        },
+        "original_Teacher_phases_reporting_only": {
+          "PREGRASP": 31,
+          "DESCEND": 24,
+          "CLOSE": 3,
+          "LIFT": 9,
+          "HOLD": 2
+        },
+        "first_true_grasp_tick": 20203,
+        "first_estimated_grasp_tick": 20703,
+        "first_estimated_grasp_delay_s": 1.0,
+        "sampled_HOLD_queries": 0,
+        "sampled_HOLD_is_not_2ms_native_task_score": true,
+        "no_terminal_query_or_RGB_fabricated": true
+      },
+      "native_success_is_Teacher_not_autonomous_student": true
+    },
+    {
+      "episode": "CHV1-TRAIN-F2-HOLD-blue-12",
+      "family": "F2",
+      "source_scene_SHA256": "17f389d37287e00f962752a99ea947a58a05ace0d4903408757fae91bfb07902",
+      "original_TRAIN": true,
+      "original_result": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F2-HOLD-blue-12/RESULT.private.json",
+        "sha256": "012a19c6c7faacd38903091e67e973ff463247b042d108630e94b60bc9299cb5"
+      },
+      "labels": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F2-HOLD-blue-12/native-01/LIVE_DATA/QUERIES.private.json",
+        "sha256": "d07f1b6f26b37d4a66fd9c89ee48fefa13009423ed45492e7eb286d99fce4b3d"
+      },
+      "queries": 71,
+      "gaps_reset": [],
+      "estimated_phases": {
+        "APPROACH_OR_CLOSE_UNRESOLVED": 62,
+        "GRASP_CANDIDATE": 1,
+        "LIFT_CANDIDATE": 8
+      },
+      "evaluation": {
+        "persistent_grasp_confusion": {
+          "TN": 60,
+          "FN": 2,
+          "TP": 9
+        },
+        "sampled_physical_progress": {
+          "NO_GRASP": 60,
+          "GRASP": 3,
+          "LIFT": 8
+        },
+        "physical_vs_estimated_phase": {
+          "NO_GRASP__APPROACH_OR_CLOSE_UNRESOLVED": 60,
+          "GRASP__APPROACH_OR_CLOSE_UNRESOLVED": 2,
+          "GRASP__GRASP_CANDIDATE": 1,
+          "LIFT__LIFT_CANDIDATE": 8
+        },
+        "original_Teacher_phases_reporting_only": {
+          "PREGRASP": 33,
+          "DESCEND": 24,
+          "CLOSE": 3,
+          "LIFT": 9,
+          "HOLD": 2
+        },
+        "first_true_grasp_tick": 20703,
+        "first_estimated_grasp_tick": 21203,
+        "first_estimated_grasp_delay_s": 1.0,
+        "sampled_HOLD_queries": 0,
+        "sampled_HOLD_is_not_2ms_native_task_score": true,
+        "no_terminal_query_or_RGB_fabricated": true
+      },
+      "native_success_is_Teacher_not_autonomous_student": true
+    },
+    {
+      "episode": "CHV1-TRAIN-F2-HOLD-blue-14",
+      "family": "F2",
+      "source_scene_SHA256": "d309780cc9ff4a256db09a2b206e7efe634fba7e7ed467250460e0ac63346eb2",
+      "original_TRAIN": true,
+      "original_result": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F2-HOLD-blue-14/RESULT.private.json",
+        "sha256": "3d3982d3d08913898f713e952ce4ed3f3e7440ad32a3a52eff5c24ac2e522a0d"
+      },
+      "labels": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F2-HOLD-blue-14/native-01/LIVE_DATA/QUERIES.private.json",
+        "sha256": "6eef8a5ca68c7871b8a6f835632fc04fd73eb3d920d31a8a7fff02ffded8a917"
+      },
+      "queries": 73,
+      "gaps_reset": [],
+      "estimated_phases": {
+        "APPROACH_OR_CLOSE_UNRESOLVED": 64,
+        "GRASP_CANDIDATE": 2,
+        "LIFT_CANDIDATE": 7
+      },
+      "evaluation": {
+        "persistent_grasp_confusion": {
+          "TN": 62,
+          "FN": 2,
+          "TP": 9
+        },
+        "sampled_physical_progress": {
+          "NO_GRASP": 62,
+          "GRASP": 4,
+          "LIFT": 7
+        },
+        "physical_vs_estimated_phase": {
+          "NO_GRASP__APPROACH_OR_CLOSE_UNRESOLVED": 62,
+          "GRASP__APPROACH_OR_CLOSE_UNRESOLVED": 2,
+          "GRASP__GRASP_CANDIDATE": 2,
+          "LIFT__LIFT_CANDIDATE": 7
+        },
+        "original_Teacher_phases_reporting_only": {
+          "PREGRASP": 38,
+          "DESCEND": 21,
+          "CLOSE": 3,
+          "LIFT": 9,
+          "HOLD": 2
+        },
+        "first_true_grasp_tick": 21203,
+        "first_estimated_grasp_tick": 21703,
+        "first_estimated_grasp_delay_s": 1.0,
+        "sampled_HOLD_queries": 0,
+        "sampled_HOLD_is_not_2ms_native_task_score": true,
+        "no_terminal_query_or_RGB_fabricated": true
+      },
+      "native_success_is_Teacher_not_autonomous_student": true
+    },
+    {
+      "episode": "CHV1-TRAIN-F2-HOLD-blue-08",
+      "family": "F2",
+      "source_scene_SHA256": "32937f815591dd6f846f247a162279366ee37dab623bee18fbb48cdb2d91c482",
+      "original_TRAIN": true,
+      "original_result": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F2-HOLD-blue-08/RESULT.private.json",
+        "sha256": "aa16daac367b4f58c8648c6d64715282909b08f6a0e3f2f5659a14b17e6ad66b"
+      },
+      "labels": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F2-HOLD-blue-08/native-01/LIVE_DATA/QUERIES.private.json",
+        "sha256": "3054b6e8b8321466a0ad46fbc0d477120043a1659f8153caece710e0918ff529"
+      },
+      "queries": 69,
+      "gaps_reset": [],
+      "estimated_phases": {
+        "APPROACH_OR_CLOSE_UNRESOLVED": 61,
+        "GRASP_CANDIDATE": 1,
+        "LIFT_CANDIDATE": 7
+      },
+      "evaluation": {
+        "persistent_grasp_confusion": {
+          "TN": 59,
+          "FN": 2,
+          "TP": 8
+        },
+        "sampled_physical_progress": {
+          "NO_GRASP": 59,
+          "GRASP": 3,
+          "LIFT": 7
+        },
+        "physical_vs_estimated_phase": {
+          "NO_GRASP__APPROACH_OR_CLOSE_UNRESOLVED": 59,
+          "GRASP__APPROACH_OR_CLOSE_UNRESOLVED": 2,
+          "GRASP__GRASP_CANDIDATE": 1,
+          "LIFT__LIFT_CANDIDATE": 7
+        },
+        "original_Teacher_phases_reporting_only": {
+          "PREGRASP": 33,
+          "DESCEND": 23,
+          "CLOSE": 3,
+          "LIFT": 8,
+          "HOLD": 2
+        },
+        "first_true_grasp_tick": 20453,
+        "first_estimated_grasp_tick": 20953,
+        "first_estimated_grasp_delay_s": 1.0,
+        "sampled_HOLD_queries": 0,
+        "sampled_HOLD_is_not_2ms_native_task_score": true,
+        "no_terminal_query_or_RGB_fabricated": true
+      },
+      "native_success_is_Teacher_not_autonomous_student": true
+    },
+    {
+      "episode": "CHV1-TRAIN-F2-HOLD-blue-07",
+      "family": "F2",
+      "source_scene_SHA256": "e97ec0d209c77cc63217311a4bbbc5987e358a9196b87720a33c0e00bdefdf89",
+      "original_TRAIN": true,
+      "original_result": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F2-HOLD-blue-07/RESULT.private.json",
+        "sha256": "6b769071b588861031557743881180095f25d7a2bba36c17f5082b3b18d282e8"
+      },
+      "labels": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F2-HOLD-blue-07/native-01/LIVE_DATA/QUERIES.private.json",
+        "sha256": "7ce531d6b04137fcd6a954cdc13917b5391328ebe7020eb47bf872cfd81eef63"
+      },
+      "queries": 61,
+      "gaps_reset": [],
+      "estimated_phases": {
+        "APPROACH_OR_CLOSE_UNRESOLVED": 52,
+        "GRASP_CANDIDATE": 2,
+        "LIFT_CANDIDATE": 7
+      },
+      "evaluation": {
+        "persistent_grasp_confusion": {
+          "TN": 50,
+          "FN": 2,
+          "TP": 9
+        },
+        "sampled_physical_progress": {
+          "NO_GRASP": 50,
+          "GRASP": 4,
+          "LIFT": 7
+        },
+        "physical_vs_estimated_phase": {
+          "NO_GRASP__APPROACH_OR_CLOSE_UNRESOLVED": 50,
+          "GRASP__APPROACH_OR_CLOSE_UNRESOLVED": 2,
+          "GRASP__GRASP_CANDIDATE": 2,
+          "LIFT__LIFT_CANDIDATE": 7
+        },
+        "original_Teacher_phases_reporting_only": {
+          "PREGRASP": 23,
+          "DESCEND": 24,
+          "CLOSE": 3,
+          "LIFT": 9,
+          "HOLD": 2
+        },
+        "first_true_grasp_tick": 18203,
+        "first_estimated_grasp_tick": 18703,
+        "first_estimated_grasp_delay_s": 1.0,
+        "sampled_HOLD_queries": 0,
+        "sampled_HOLD_is_not_2ms_native_task_score": true,
+        "no_terminal_query_or_RGB_fabricated": true
+      },
+      "native_success_is_Teacher_not_autonomous_student": true
+    },
+    {
+      "episode": "CHV1-TRAIN-F2-HOLD-blue-00",
+      "family": "F2",
+      "source_scene_SHA256": "ccd1854c196ff477692f0dc585324293ca512d88d6e81974fdbbb213f7a0e85c",
+      "original_TRAIN": true,
+      "original_result": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F2-HOLD-blue-00/RESULT.private.json",
+        "sha256": "79491ddc5937da265852c3807b242f3b4850742e4874328e10ae1c7630db4f4b"
+      },
+      "labels": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F2-HOLD-blue-00/native-01/LIVE_DATA/QUERIES.private.json",
+        "sha256": "803fc905f7a466be355413761e11783ad2a42bf0c4b533d3d319c83b6ee531cf"
+      },
+      "queries": 72,
+      "gaps_reset": [],
+      "estimated_phases": {
+        "APPROACH_OR_CLOSE_UNRESOLVED": 63,
+        "GRASP_CANDIDATE": 1,
+        "LIFT_CANDIDATE": 8
+      },
+      "evaluation": {
+        "persistent_grasp_confusion": {
+          "TN": 61,
+          "FN": 2,
+          "TP": 9
+        },
+        "sampled_physical_progress": {
+          "NO_GRASP": 61,
+          "GRASP": 3,
+          "LIFT": 8
+        },
+        "physical_vs_estimated_phase": {
+          "NO_GRASP__APPROACH_OR_CLOSE_UNRESOLVED": 61,
+          "GRASP__APPROACH_OR_CLOSE_UNRESOLVED": 2,
+          "GRASP__GRASP_CANDIDATE": 1,
+          "LIFT__LIFT_CANDIDATE": 8
+        },
+        "original_Teacher_phases_reporting_only": {
+          "PREGRASP": 33,
+          "DESCEND": 25,
+          "CLOSE": 3,
+          "LIFT": 9,
+          "HOLD": 2
+        },
+        "first_true_grasp_tick": 20953,
+        "first_estimated_grasp_tick": 21453,
+        "first_estimated_grasp_delay_s": 1.0,
+        "sampled_HOLD_queries": 0,
+        "sampled_HOLD_is_not_2ms_native_task_score": true,
+        "no_terminal_query_or_RGB_fabricated": true
+      },
+      "native_success_is_Teacher_not_autonomous_student": true
+    },
+    {
+      "episode": "CHV1-TRAIN-F2-HOLD-blue-02",
+      "family": "F2",
+      "source_scene_SHA256": "9bf333de0c825720de884e965781f525bb431bf24ee222341a9af3c58e84ca07",
+      "original_TRAIN": true,
+      "original_result": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F2-HOLD-blue-02/RESULT.private.json",
+        "sha256": "0ceda2d4cf57de1f306e47397ebfe0a75fdf488fe4a23696931b6d763dacbffb"
+      },
+      "labels": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F2-HOLD-blue-02/native-01/LIVE_DATA/QUERIES.private.json",
+        "sha256": "6c46836ec90ef9c133fffb3cbf14d4f8c8ca30e07ab870a4e3af9f334ac6896b"
+      },
+      "queries": 72,
+      "gaps_reset": [],
+      "estimated_phases": {
+        "APPROACH_OR_CLOSE_UNRESOLVED": 63,
+        "GRASP_CANDIDATE": 2,
+        "LIFT_CANDIDATE": 7
+      },
+      "evaluation": {
+        "persistent_grasp_confusion": {
+          "TN": 61,
+          "FN": 2,
+          "TP": 9
+        },
+        "sampled_physical_progress": {
+          "NO_GRASP": 61,
+          "GRASP": 4,
+          "LIFT": 7
+        },
+        "physical_vs_estimated_phase": {
+          "NO_GRASP__APPROACH_OR_CLOSE_UNRESOLVED": 61,
+          "GRASP__APPROACH_OR_CLOSE_UNRESOLVED": 2,
+          "GRASP__GRASP_CANDIDATE": 2,
+          "LIFT__LIFT_CANDIDATE": 7
+        },
+        "original_Teacher_phases_reporting_only": {
+          "PREGRASP": 33,
+          "DESCEND": 25,
+          "CLOSE": 3,
+          "LIFT": 9,
+          "HOLD": 2
+        },
+        "first_true_grasp_tick": 20953,
+        "first_estimated_grasp_tick": 21453,
+        "first_estimated_grasp_delay_s": 1.0,
+        "sampled_HOLD_queries": 0,
+        "sampled_HOLD_is_not_2ms_native_task_score": true,
+        "no_terminal_query_or_RGB_fabricated": true
+      },
+      "native_success_is_Teacher_not_autonomous_student": true
+    }
+  ],
+  "total_queries": 1419,
+  "total_persistent_grasp_confusion": {
+    "TN": 1199,
+    "FN": 40,
+    "TP": 180
+  },
+  "total_estimated_phases": {
+    "APPROACH_OR_CLOSE_UNRESOLVED": 1239,
+    "GRASP_CANDIDATE": 30,
+    "LIFT_CANDIDATE": 150
+  },
+  "sampled_HOLD_queries": 0,
+  "complete_causal_progress": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/AG0_TEACHER_PROGRESS_01/CAUSAL_PROGRESS.jsonl",
+    "sha256": "d10a1a5d0f9db4f6fe124a15e22ca8dcba8177c89d93b6eaf6aaec6629ac85e9"
+  },
+  "no_RGB_or_H40_model_proposal_available_to_this_component": true,
+  "no_missing_RGB_or_H40_filled_with_fake_input": true,
+  "no_risk_false_positive_or_policy_success_claim_from_Teacher_data": true,
+  "not_independent_critic_heldout_or_A_FAST": true,
+  "no_threshold_fitting": true,
+  "full98_and8245_reader_not_reexecuted": true,
+  "RGB_decodes": 0,
+  "model_calls": 0,
+  "optimizer_updates": 0,
+  "physics_ticks": 0,
+  "command_writes": 0
+}
