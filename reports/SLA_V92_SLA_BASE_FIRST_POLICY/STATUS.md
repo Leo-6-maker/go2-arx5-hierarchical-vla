@@ -1,5 +1,11 @@
 # V9.2 SLA-base first — actual execution
 
+## BALANCE正式作业已启动：741716.hopper-m-02 · 2026-11-30
+
+原PBS入口已接收并返回R，实际分配hopper-29/1*12，单H200/12CPU/225GB/1小时；使用官方base fresh参数/新AdamEMA、唯一0.25全局辅助梯度配重。完整0/100/250，不自动续训。授权与合同SHA、项目资格、原owner、真实账户scratch可用约262.44GiB及60GiB/在途存储门已复核。登录过期在qsub前被拒后按既有授权刷新，无额外任务产生。原源代码/数据保留hpctmp，新状态存于已核验scratch，经原owner单别名发现，不建第二调度器。
+
+[真实接收回执](F5_BALANCE_FORMAL_PBS_ACCEPTED_ACTUAL.json)记录接收时0次更新；PBS运行不代表端点或科学成功。Core并行准备100/250固定/额外24各一组，最多96次新前向，复用原匹配Control/R4。Governor与控制器只推进合法准备，不新增未经分配的原生样本。此前待授权段落均为历史时点。
+
 ## F5-BALANCE250已获明确分配，进入现场派发复核 · 2026-11-30
 
 用户已明确批准将备用Control250重分配为单变量BALANCE250，并配套最多96次离线评价；完整0cff9db0合同不变。[真实授权回执](F5_BALANCE_FORMAL_ALLOCATION_ACTUAL.json)绑定原机读合同SHA，官方base fresh参数/新AdamEMA、梯度比例上限0.25、原数据与评价、单owner及安全门保持。正在复核实际资源、存储、PBS及项目资格；本授权回执本身不代表已提交或已训练。此前等待授权的段落为历史状态。
