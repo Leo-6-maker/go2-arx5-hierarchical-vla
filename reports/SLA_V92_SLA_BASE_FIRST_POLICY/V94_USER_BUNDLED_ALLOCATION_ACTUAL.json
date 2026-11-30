@@ -1,0 +1,82 @@
+{
+  "status": "USER_APPROVED_V94_BUNDLES_I_II_EXPERIENCE_AND_VALUE_WITH_FIXED_REGISTRY_CONDITIONS",
+  "actual_grant": true,
+  "approved_plan_SHA": "a816f0a36885347155cc8283438271321ba737e9",
+  "execution_PR": 531,
+  "single_owner": true,
+  "authority_source": "USER_ACTIVE_GOAL_EXPLICIT_APPROVAL",
+  "time_sgt": "2026-11-30T16:10:52.274692+08:00",
+  "bundle_I": {
+    "F7_A_formal": 250,
+    "F7_A_offline": 180,
+    "F7_B_conditional_formal": 250,
+    "F7_B_conditional_offline": 180,
+    "source_role": "ORIGINAL_A_FAST_UNUSED500",
+    "B_requires_actual_state_gap": true
+  },
+  "bundle_II": {
+    "additional_formal": 750,
+    "additional_fixed_offline": 3720,
+    "D8_formal": 250,
+    "D8_components": 420,
+    "RECAP_Head_arms": 2,
+    "RECAP_Head_steps_per_arm": 250,
+    "RECAP_Head_shared_components": 3300
+  },
+  "active_caps": {
+    "base_formal": 6750,
+    "conditional_formal": 2000,
+    "fixed_offline": 5520,
+    "B_M0": 2000,
+    "B_C0": 2000,
+    "B_M1_conditional": 2000,
+    "hopper_A_h": 20,
+    "hopper_B_h": 44,
+    "hopper_reserve_h": 16,
+    "hopper_total_h": 80,
+    "total_GPUh": 320,
+    "deadline_sgt": "2026-12-05T12:41:52+08:00"
+  },
+  "experience": {
+    "max_rounds": 2,
+    "starts_per_round": 12,
+    "starts_total": 24,
+    "per_episode_ticks": 35703,
+    "per_round_ticks": 428436,
+    "total_ticks": 856872,
+    "per_episode_queries": 120,
+    "base_requests": 2880,
+    "components": 8700,
+    "Core_GPUh": 12,
+    "optimizer_during_collection": 0,
+    "requires_qualified_upper_and_real_safety": true,
+    "no_general_new_Recovery_permission": true,
+    "optional_correction_requires_exact_preregistered_role_and_Teacher_safety": true
+  },
+  "value": {
+    "optimizer_applies": 1000,
+    "forward_calls": 12000,
+    "Core_GPUh": 2,
+    "requires_data_adequacy_and_heldout_gate": true
+  },
+  "forbidden": [
+    "REC_FULL",
+    "new_SAC_or_RLPD_training",
+    "WBC_MPC_L1_PD_or_driver_change",
+    "new_speed_contract",
+    "unregistered_physical_or_collection_scope"
+  ],
+  "counters_not_reset": {
+    "formal": 1500,
+    "engineering": 40,
+    "historical_engineering": 26,
+    "fixed_offline_attempts": 1407,
+    "fixed_offline_complete": 1406,
+    "GQ_starts": 6,
+    "GQ_ticks": 33518
+  },
+  "engineering_aggregate_cap": null,
+  "GPU_sharing": true,
+  "all_original_safety_and_deadline_preserved": true,
+  "no_repeat_per_job_approval_within_approved_roles": true
+}

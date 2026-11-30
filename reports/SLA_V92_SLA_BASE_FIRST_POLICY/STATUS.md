@@ -1,5 +1,11 @@
 # V9.2 SLA-base first — actual execution
 
+## 当前V9.4条件包已获用户明确批准：F7先行、RECAP为长期主线 · 2026-11-30
+
+固定a816f0a3的GOAL/PLAN/REGISTRY/RUNBOOK/CODEX_START已完整读取；用户明确批准I（F7-A及条件B各250/180）、II（新增750/3720）、独立经验和价值角色，按Registry准入自主推进，不逐job重问。新基础正式cap6750、固定offline5520；原条件2000、B4K、GPU小时/截止和安全均不变，旧账formal1500、engineering40/历史26、offline1407/1406不重置。完整SLA RECAP、新SAC/RLPD和其他新物理范围不在批准内。
+
+[真实打包授权](V94_USER_BUNDLED_ALLOCATION_ACTUAL.json) · [F7-A用途授权](F7_A_USER_ALLOCATION_ACTUAL.json) · [现场对账/切换](V94_PLAN_TRANSITION_ACTUAL.json)。Hopper暂无现役job、Core GPU无计算占用，原Governor1/6203已结项、不重启。F7-A将用原owner/admission/Journal先4次真实H200工程/冷恢复，再fresh零头/新Adam250；B仅有实际状态缺口才接力，D8/REC0 CPU并行。经验只在上层/原生保护合格后采集，价值只在真实样本支持门后训练。停止新底层研究，Vanda暂停。
+
 ## F7训练部署准备完成，科学分配仍待确认 · 2026-11-30
 
 Hopper已回读F7输入/代码SHA，未创建F7 PBS或新更新；原admission/Journal入口要求明确250正式/180组件角色，4次真实GPU资格和完整冷恢复在正式之前。原全部250batch逐步绑定、fresh零头与同GPU原F6初始化身份、float32参数/梯度和同loss/LR均有实际检查。确定性零头原G40两面板24/24，但CLOSE误差6.254/2.847mm；282训练行decoder数学梯度均非零、未支持点梯度0，CLOSE边界饱和22.77%，不等同学会操作。新科学调用/更新/物理均0，资源许可不伪造。当前F7-A角色请求已提交用户，F7-B与RL不自动派发。

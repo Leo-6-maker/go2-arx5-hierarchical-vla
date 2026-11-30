@@ -19,7 +19,12 @@ def submit(root,commit):
         a=root/'F7_A_USER_ALLOCATION_ACTUAL.json';grant=json.loads(a.read_bytes())
         assert grant['actual_grant'] and grant['scope']=='SLA_V93_F7_A_BOUNDED_DECODER_HEAD250'
         assert grant['formal_head_updates_max']==250 and grant['new_offline_component_calls_max']==180
-        assert grant['F7_B_not_approved'] and grant['plan_SHA']==PLAN
+        assert grant['F7_B_not_automatic'] and grant['plan_SHA']==PLAN
+        v94_path=root/'V94_USER_BUNDLED_ALLOCATION_ACTUAL.json'
+        v94=json.loads(v94_path.read_bytes())
+        assert sha(v94_path)==grant['V94_allocation_SHA256'] and v94['actual_grant']
+        assert v94['approved_plan_SHA']=='a816f0a36885347155cc8283438271321ba737e9'
+        assert v94['active_caps']['base_formal']==6750 and v94['active_caps']['fixed_offline']==5520
         assert not subprocess.check_output([str(PBS/'qselect'),'-q','@hopper-m-02','-u','e1192548'],text=True).split()
         logical=root/'F7-A-QUAL4-FORMAL250-01';assert not logical.exists()and not logical.is_symlink()
         cache=root/'F6_CACHE_01';data=json.loads((cache/'ACTUAL.json').read_bytes())
@@ -44,10 +49,11 @@ def submit(root,commit):
         parent=Path('/scratch/e1192548/Projects/GR00T-WBC/runs/WM02/sla-f7-head-20261130-01')
         parent.mkdir(mode=0o700,exist_ok=True);assert parent.stat().st_uid==os.getuid()and parent.stat().st_dev==Path('/scratch/e1192548').stat().st_dev
         out=parent/logical.name;assert not out.exists();out.mkdir(mode=0o700);logical.symlink_to(out,target_is_directory=True)
-        code=root/'CODE_F7_HEAD_01';old=root/'F6-A-QUAL4-FORMAL250-01'
+        code=root/'CODE_F7_HEAD_02';old=root/'F6-A-QUAL4-FORMAL250-01'
         visits=old/'VISITS.jsonl';initial=json.loads((old/'INITIAL.json').read_bytes())
         assert sha(code/'f7_bounded_decoder.py')==cpu['decoder_source_SHA256']
         binding=dict(scope=grant['scope'],plan_SHA=PLAN,code_commit=commit,formal_updates_max=250,engineering_updates_max=4,
+            governing_plan_SHA=v94['approved_plan_SHA'],V94_allocation_SHA256=sha(v94_path),
             only_phi_trainable=True,F7_B_authorized=False,allocation_SHA256=sha(a),cache_SHA256=data['cache_SHA256'],rows_SHA256=data['row_manifest_SHA256'],
             previous_actual64_path=str(previous),previous_actual64_SHA256=sha(previous),
             F6_actual_VISITS_path=str(visits),F6_actual_VISITS_SHA256=sha(visits),
@@ -62,7 +68,7 @@ def submit(root,commit):
             formal_role_reallocation=dict(from_role='A_FAST_UNUSED500',F7_steps=250,remaining=250),
             original_offline_attempts_before=1407,F7_max_new_components=180))
         inputs=[code/'f7_bounded_decoder.py',code/'f7_head_train.py',code/'f6_gripper_head.py',cache/'CACHE.npz',cache/'ROWS.json',
-            cache/'ACTUAL.json',previous,sidecar/'CPU_READBACK.json',visits,a,out/'BINDING.json']
+            cache/'ACTUAL.json',previous,sidecar/'CPU_READBACK.json',visits,a,v94_path,out/'BINDING.json']
         with(out/'INPUTS.sha256').open('x')as f:
             for p in inputs:f.write(sha(p)+'  '+str(p)+'\n')
         oldpath=shlex.split(next(x for x in TEMPLATE.read_text().splitlines()if x.startswith('export PYTHONPATH=')).split('=',1)[1])[0]
@@ -75,6 +81,7 @@ def submit(root,commit):
             'exec '+shlex.join([str(RUNTIME/'interpreter/bin/python3.12'),'-Bu',str(code/'f7_head_train.py'),str(cache),str(out),'qualify']),'']))
         subprocess.run(['bash','-n',str(script)],check=True)
         intent=dict(plan=PLAN,phase='F7_A_HEAD_QUALIFY_THEN_FORMAL',run_id=out.name,code_commit=commit,formal_updates_max=250,
+            governing_plan_SHA=v94['approved_plan_SHA'],V94_allocation_SHA256=sha(v94_path),
             engineering_updates=4,budget_seconds=1800,start=0,end=250,prior_upper_gpu_s=combined,
             binding_sha256=sha(out/'BINDING.json'),program_sha256=sha(script),inputs_sha256=sha(out/'INPUTS.sha256'))
         admission.H200=SELECT
