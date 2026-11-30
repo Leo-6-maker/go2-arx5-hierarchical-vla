@@ -1,0 +1,144 @@
+{
+  "status": "V96_DATA16_FINITE_ROLE_TERMINAL",
+  "reason": "ANY_PHYSICAL_STOP_OR_TECHNICAL_OR_UNKNOWN_ALL_REMAINDER_PAUSED",
+  "started_cards": [
+    "V95X_F7B_DATA_01",
+    "V95X_F7B_DATA_02",
+    "V95X_F7B_DATA_11"
+  ],
+  "results": [
+    {
+      "id": "V95X_F7B_DATA_01",
+      "phase": "PILOT_F1",
+      "critic_role": "TRAIN",
+      "scene_name": "CHV1-TRAIN-F1-G03",
+      "scene_SHA256": "30ddc30db168df862036b38e72dc0ec1af8188a47d26aa4e0757679a0f1e2e13",
+      "result": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/ENTRY_02/V95X_F7B_DATA_01/RESULT.private.json",
+        "sha256": "4578fc12887f598a4aae35721c188a753d6c61db682c79a1480f0cef2d477c92"
+      },
+      "spec": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/ENTRY_02/V95X_F7B_DATA_01/EXECUTION_SPEC.json",
+        "sha256": "7903438dcdd976a718689deebd0295bd5c83f215d7d26409fe7a5673c67525de"
+      },
+      "code": 0,
+      "native_ticks": 30703,
+      "model_requests": 100,
+      "unsafe": false,
+      "technical_failure": false,
+      "shutdown_clean": true,
+      "physics_stops": [],
+      "mobile_safety_stop": null,
+      "clean_safe_terminal": true,
+      "actual_ACK_trace_integrity": true,
+      "task_atoms": 1000,
+      "task_success": true,
+      "terminal_reason": "TASK_SUCCESS",
+      "known_safe_task_terminal": true,
+      "value_episode_class_eligible": true,
+      "actual_original_A_FAST_A_GATE_not_promoted": true,
+      "behavior": "F7_B250_TRAIN_ONLY_DIAGNOSTIC"
+    },
+    {
+      "id": "V95X_F7B_DATA_02",
+      "phase": "PILOT_F1",
+      "critic_role": "TRAIN",
+      "scene_name": "CHV1-TRAIN-F1-G02",
+      "scene_SHA256": "ba55a65ce2d5a57917ec4f1d49ee38af15c4e495d10a5b8781d06ce6e787f723",
+      "result": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/ENTRY_02/V95X_F7B_DATA_02/RESULT.private.json",
+        "sha256": "5a2640c0aa3d9f8dd281806e6d64e2713227a4fa5d30ca06ca0a1da3a393a6b8"
+      },
+      "spec": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/ENTRY_02/V95X_F7B_DATA_02/EXECUTION_SPEC.json",
+        "sha256": "643429a7a7a9218046c62a211a7be3a53bac1b9c1ff625e42ddd0d55443fbd4b"
+      },
+      "code": 0,
+      "native_ticks": 28203,
+      "model_requests": 90,
+      "unsafe": false,
+      "technical_failure": false,
+      "shutdown_clean": true,
+      "physics_stops": [],
+      "mobile_safety_stop": null,
+      "clean_safe_terminal": true,
+      "actual_ACK_trace_integrity": true,
+      "task_atoms": 900,
+      "task_success": true,
+      "terminal_reason": "TASK_SUCCESS",
+      "known_safe_task_terminal": true,
+      "value_episode_class_eligible": true,
+      "actual_original_A_FAST_A_GATE_not_promoted": true,
+      "behavior": "F7_B250_TRAIN_ONLY_DIAGNOSTIC"
+    },
+    {
+      "id": "V95X_F7B_DATA_11",
+      "phase": "PILOT_F2_NEW_SCENE",
+      "critic_role": "TRAIN",
+      "scene_name": "CHV1-TRAIN-F2-G02",
+      "scene_SHA256": "9bf333de0c825720de884e965781f525bb431bf24ee222341a9af3c58e84ca07",
+      "result": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/ENTRY_02/V95X_F7B_DATA_11/RESULT.private.json",
+        "sha256": "e3edfc35f751122d99982698ec9de960c2932fc3bed0d89e2fb3398a0ed612b2"
+      },
+      "spec": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/ENTRY_02/V95X_F7B_DATA_11/EXECUTION_SPEC.json",
+        "sha256": "93fdccdb86bb2501109f4b1f8847410c50ca57a7d277898edc92c7d823b3c8b0"
+      },
+      "code": 2,
+      "native_ticks": 20759,
+      "model_requests": 61,
+      "unsafe": true,
+      "technical_failure": false,
+      "shutdown_clean": true,
+      "physics_stops": [
+        {
+          "kind": "stop",
+          "reason": "ILLEGAL_CONTACT",
+          "steps": 20759
+        }
+      ],
+      "mobile_safety_stop": null,
+      "clean_safe_terminal": false,
+      "actual_ACK_trace_integrity": true,
+      "task_atoms": 602,
+      "task_success": false,
+      "terminal_reason": null,
+      "known_safe_task_terminal": false,
+      "value_episode_class_eligible": false,
+      "actual_original_A_FAST_A_GATE_not_promoted": true,
+      "behavior": "F7_B250_TRAIN_ONLY_DIAGNOSTIC"
+    }
+  ],
+  "known_native_ticks": 79665,
+  "unknown_native_results": 0,
+  "component_counts": {
+    "START": 753,
+    "COMPLETE": 753
+  },
+  "model_process_seconds": 1317.2567310333252,
+  "noise_GPU_seconds": 0.8119329484179616,
+  "previous_V96_technical_GPU_seconds": 15.446051982231438,
+  "noise_GPU_already_in_previous_V96_charge_do_not_add_twice": true,
+  "phase_process_seconds": {
+    "PILOT_F1": 995.8728530406952,
+    "PILOT_F2_NEW_SCENE": 336.82781767845154
+  },
+  "worker_exit": 0,
+  "quarantine_not_dispatched": true,
+  "value_class_counts": {
+    "TRAIN": {
+      "SUCCESS": 2,
+      "FAILURE": 0
+    },
+    "HELDOUT": {
+      "SUCCESS": 0,
+      "FAILURE": 0
+    }
+  },
+  "no_auto_training_or_release": true,
+  "source": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/CODE_RUNTIME_02/v96_run.py",
+    "sha256": "d0a26f29a261552440e98ad6a8ad79c02b48f42f8dfd8dd4e8e8e60693f399c0"
+  }
+}

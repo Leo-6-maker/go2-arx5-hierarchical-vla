@@ -1,5 +1,27 @@
 # V9.2 SLA-base first — actual execution
 
+## V9.6首三卡已结算：2个F1成功，F2-G02触发原非法接触STOP，余13卡暂停 · 2026-11-30
+
+DATA01/02成功保持原记录；DATA11 F2-G02在20759tick、61查询触发x5_link6–蓝块非法接触（穿透0.126237mm、法向7.319389N）。本波3启动79665tick、251组合/753组件全部已知；0普通安全任务失败、0技术原生失败、0未知。STOP后0积分，最后6tick无完整原子监督，未伪造终端post RGB。单元inactive/MainPID0/空cgroup，全部5租约CLOSED，记录PID均不存在。余13卡无NATIVE_REQUEST/native-01，G00三槽隔离；不重启World、不自动进入S1/S2。
+
+新251观测/特征已逐数组验证，248完整消费P10经原compile_link复演非jaw全等价，247表示候选，1个严格逆编码浮点边界保持拒绝，Actor准入0。混合value自然TRAIN5成功3失败、heldout0；F7自身TRAIN3成功2失败（信用门前上界）、heldout0，value/REC_HEAD更新0。新旧经验合计8启动190265tick、580组合/1350组件、3374.122797s GPU保守实耗；formal2500/fixed2364START2362COMPLETE不增加。
+
+新F2最后实际消费宽度最低39.119mm，未实际抓持；raw后缀2mm闭合未消费。末约1s TCP下沉11.909mm，静态base贡献−13.825mm、arm＋1.916mm；末段accepted reference也下降9.564mm，不归为唯一WBC原因，selected policy ID仍未知。AG0原封存规则对新碰撞继续漏报、11次abort候选均在两成功卡，保持纯shadow；F9完整动作CPU/逆标签/局部敏感性及736024参数候选合同已完成，无新训练或物理授权。
+
+当前真实阻塞是原物理范围暂停与价值/策略数据不足，不是工程预算；长期目标未完成。CPU合法工作已结算，不追加失败谱系SFT或绕过原条件。Core最终RAM可用39.39GiB、HDD可用411.72GiB；有独立IsaacLab计算，未干预；本波记录计算PID已退出。Hopper已实际核对无本用户live PBS，未新提交。
+
+[本波完整结算](V96_GUARDED_PILOT_SETTLEMENT_20261130.md) · [STOP与全部租约](V96_ENTRY02_TERMINAL_VERIFIED_ACTUAL.json) · [新归因](V96_NEW_G02_CONTACT_ATTRIBUTION_ACTUAL.json) · [真实经验](V96_RECAP_REAL_ARCHIVE_ACTUAL.json) · [本轮AG0](V96_AG0_NEW3_ACTUAL.json)。以下为按时间保留的历史快照。
+
+## V9.6首两F1真实自然TRAIN成功；F2-G02后台接续，AG0/F9 CPU实绩已提交 · 2026-11-30 22:52 SGT
+
+同一有限后台单元 `wm02-V96-F7B-DATA16-02.service` 已实际运行，不是仅准备计划。DATA01 F1-G03在30703tick/100查询成功：抬升22.609mm、保持1.076s、任务方向底座移动91.153mm；DATA02 F1-G02在28203tick/90查询成功：24.736mm/1.140s/93.649mm。两卡正确抓持、clean shutdown、原ACK/trace完整，无unsafe或缺测native interval。这是冻结Control250+F7-B250的自然TRAIN诊断，不是零目标域SLA-PT或独立A_FAST/A_GATE。首两安全非零资格满足后，按登记自动进入F2-G02 pilot；余卡仍逐阶段受原保护/完整性/类别容量门约束。
+
+AG0旧5自然回合329查询只读shadow完成：2次已知非法接触都未提前ABORT，7次abort候选出现在成功回合；不能接管安全控制。原规则配置保持封存，不按新结果调阈值。F9同观测缓存360窗的全动作标签按真实interval-start消费复演通过；候选运动残差20mm/5°全部覆盖、候选夹爪10mm有329支持点不可表示，保持未准入。零输出原样保留raw base（含非法base），不门后裁剪；完整动作头未训练。原型行列约定错误与错误nominal-intent对照保留，均0新网络/优化/物理。
+
+正式2500/7000与固定2364START/2362COMPLETE of5700未增加。两张已关闭新卡58906tick/190组合查询独立记录，现役卡不得当最终分母。价值/REC_HEAD尚未满足真实类别与信用准入，未派发；G00三槽不放行。原技术冷入口0World结算及15.446s GPU消耗照计，不重复noise。后续阶段/STOP终态以新回执为准，不覆盖下面历史。
+
+[完整新进度](V96_PROGRESS_AG0_F9_ACTUAL_20261130.md) · [现场快照](V96_PROGRESS_01_ACTUAL.json) · [AG0阴性](V96_AG0_OLD5_ACTUAL.json) · [F9全动作CPU](V96_F9_CPU03_ACTUAL.json)
+
 ## V9.6首个后台入口技术失败已独立归零；实际子进程环境16/16修复资格通过 · 2026-11-30
 
 ENTRY_01模型真实冷启动成功，13.529GB实测峰内存，但原生子进程在导入时缺少复用V94依赖目录而退出，未创建任何World/native-01/控制子进程。旧监督记录的1个无结果入口尝试保留；独立查原owner.log、0NN/0物理、已退出PID/空GPU、三租约CLOSED后，归为已知技术入口失败，不是自然策略失败，也未消费16卡科学样本。GPU驻留14.634s＋原noise0.812s共15.446s照计，不重置阶段或总GPU时长。

@@ -34,6 +34,12 @@ On the old5 episodes/329 queries:
 
 This tiny, known-mechanism retrospective cohort is not independent validation. Rules are not tuned against the new results. AG0 remains shadow only; it neither replaces native protection nor clears G00 or qualifies AG1. CPU fixtures check causal history, native rather than walltime staleness, repeated suffix detection and uncertain color visibility. See `V96_AG0_OLD5_ACTUAL.json` and the presealed config. Extra model/optimizer/physics count:0/0/0.
 
+The fixed last available query of each old episode is shown below, using only its original body/wrist RGB256. Outcome captions are evaluation-only; these are not fabricated terminal post-images. In the two unsafe examples, the blue target is outside the central wrist region used by the current heuristic. This helps explain the miss, but does not establish a replacement risk detector.
+
+![Five old episodes, last real body and wrist observations](V96_AG0_LAST_QUERY_OLD5.png)
+
+Image custody: `V96_AG0_LAST_QUERY_OLD5_ACTUAL.json`. No new camera rendering or model inference.
+
 ## F9-M: real same-state full-action support, without a training or native grant
 
 The CPU candidate keeps the frozen2336-dimensional feature/base cache. It composes rotation as `R_base @ Exp(local_residual)` using the repository's **row-based** EEF10 rotation convention, translates in the base waypoint's local frame, and adds a smooth bounded jaw residual. Candidate residual amplitudes are20mm/5deg/10mm; these are feasibility parameters, not new physical safety thresholds or an execution contract. There is no target projection, gate bypass or post-gate clipping. Zero residual returns the raw base bits, including an illegal base that the unchanged downstream gate must still reject.
@@ -50,6 +56,12 @@ All360 same-observation windows now reproduce the original supported commands: m
 Position/rotation candidate-bound violations:0. Jaw violations:216+113=329 points. Unsupported points are excluded explicitly, never clipped into labels. This is finite residual representability only, not full original compiler/native qualification, task improvement, or permission to choose a new jaw bound based on evaluation outcomes.
 
 The actual base pose is absent from the old F6 actor packets, although existing Teacher audit records contain it. A future deployment feature requires a proper nonprivileged reader; object truth from that record must not be copied into Actor input. There are **0 new Teacher corrections at student-visited states**. Existing Teacher success is not natural student success and cannot be relabeled as an autonomous return. Future matched frozen/zero-residual/full-action-BC/jaw-only roles are prepared conceptually; none has a new formal or native allocation. See `V96_F9_CPU03_ACTUAL.json` and both preserved earlier CPU receipts. Extra model/optimizer/physics count:0/0/0.
+
+Further CPU diagnostics preserve the same candidate bounds. On the original282 TRAIN windows, the P10 position residual has median0.442mm, p95 1.813mm and maximum4.540mm; SO3 maximum0.598deg. The corresponding jaw residual reaches17.048mm, and suffix jaw residual reaches36.143mm. These are Teacher-state approximation errors, not student-visited correction coverage or evidence that fitting these small residuals will prevent closed-loop collision. See `V96_F9_RESIDUAL_STATISTICS_01.json`; original other78 rows are reported separately and not used to change bounds.
+
+The mathematical CPU action map has all7 nonzero local directions at zero residual in both identity and tilted frames. Finite-difference Jacobian rank7, maximum absolute errors1.053e-11 and3.620e-11. This catches a dead action-map direction, but is not real neural/autodiff/optimizer qualification. A future JAX implementation still needs its own finite gradient and restore checks. See `V96_F9_ZERO_JACOBIAN_CPU_ACTUAL.json`.
+
+`V96_F9_CPU_DESIGN_CONTRACT.json` fixes a proposed2336→256→256→280 external head (736,024 parameters), row-based SE(3), zero final output and same-data full-action/jaw-only comparisons. It is preparation only: no network apply, formal allocation, new physical role or extra control factor has been introduced.
 
 ## Next legal work
 

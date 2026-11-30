@@ -1,0 +1,139 @@
+{
+  "schema": "V96_REAL_RECAP_READER_CPU_ACTUAL_V1",
+  "source": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/CODE_CPU_04/v96_recap_archive.py",
+    "sha256": "68703251f26787dc28d3d6e580835f91d2571bead48e2a8678328f2791e88251"
+  },
+  "stage": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/ENTRY_02/STAGE_CLOSE_ACTUAL.json",
+    "sha256": "fb7bbf4cc4d4127a5e7384f77e6d7e8758e633c96d55f2c1f17dc9cf844467b0"
+  },
+  "new_episodes": [
+    {
+      "id": "V95X_F7B_DATA_01",
+      "closed": true,
+      "natural": true,
+      "Teacher_takeover": false,
+      "split": "TRAIN",
+      "behavior": "F7_B250_DIAGNOSTIC",
+      "critic_role": "TRAIN",
+      "scene_SHA256": "30ddc30db168df862036b38e72dc0ec1af8188a47d26aa4e0757679a0f1e2e13",
+      "outcome": "SUCCESS",
+      "unsafe": false,
+      "terminal_and_consumption_verified": true,
+      "complete_real_transitions": 99,
+      "real_value_observations": 100,
+      "result": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/ENTRY_02/V95X_F7B_DATA_01/RESULT.private.json",
+        "sha256": "4578fc12887f598a4aae35721c188a753d6c61db682c79a1480f0cef2d477c92"
+      },
+      "spec": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/ENTRY_02/V95X_F7B_DATA_01/EXECUTION_SPEC.json",
+        "sha256": "7903438dcdd976a718689deebd0295bd5c83f215d7d26409fe7a5673c67525de"
+      },
+      "no_A_FAST_A_GATE_promotion": true
+    },
+    {
+      "id": "V95X_F7B_DATA_02",
+      "closed": true,
+      "natural": true,
+      "Teacher_takeover": false,
+      "split": "TRAIN",
+      "behavior": "F7_B250_DIAGNOSTIC",
+      "critic_role": "TRAIN",
+      "scene_SHA256": "ba55a65ce2d5a57917ec4f1d49ee38af15c4e495d10a5b8781d06ce6e787f723",
+      "outcome": "SUCCESS",
+      "unsafe": false,
+      "terminal_and_consumption_verified": true,
+      "complete_real_transitions": 89,
+      "real_value_observations": 90,
+      "result": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/ENTRY_02/V95X_F7B_DATA_02/RESULT.private.json",
+        "sha256": "5a2640c0aa3d9f8dd281806e6d64e2713227a4fa5d30ca06ca0a1da3a393a6b8"
+      },
+      "spec": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/ENTRY_02/V95X_F7B_DATA_02/EXECUTION_SPEC.json",
+        "sha256": "643429a7a7a9218046c62a211a7be3a53bac1b9c1ff625e42ddd0d55443fbd4b"
+      },
+      "no_A_FAST_A_GATE_promotion": true
+    },
+    {
+      "id": "V95X_F7B_DATA_11",
+      "closed": true,
+      "natural": true,
+      "Teacher_takeover": false,
+      "split": "TRAIN",
+      "behavior": "F7_B250_DIAGNOSTIC",
+      "critic_role": "TRAIN",
+      "scene_SHA256": "9bf333de0c825720de884e965781f525bb431bf24ee222341a9af3c58e84ca07",
+      "outcome": "FAILURE",
+      "unsafe": true,
+      "terminal_and_consumption_verified": true,
+      "complete_real_transitions": 60,
+      "real_value_observations": 61,
+      "result": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/ENTRY_02/V95X_F7B_DATA_11/RESULT.private.json",
+        "sha256": "e3edfc35f751122d99982698ec9de960c2932fc3bed0d89e2fb3398a0ed612b2"
+      },
+      "spec": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/ENTRY_02/V95X_F7B_DATA_11/EXECUTION_SPEC.json",
+        "sha256": "93fdccdb86bb2501109f4b1f8847410c50ca57a7d277898edc92c7d823b3c8b0"
+      },
+      "no_A_FAST_A_GATE_promotion": true
+    }
+  ],
+  "new_value_observations": 251,
+  "new_complete_real_P10_transitions": 248,
+  "new_feature_archives_verified": 251,
+  "component_counts": {
+    "START": 753,
+    "COMPLETE": 753
+  },
+  "old5_not_replayed_again": true,
+  "mixed_known_terminal_counts": {
+    "TRAIN": {
+      "SUCCESS": 5,
+      "FAILURE": 3
+    },
+    "HELDOUT": {}
+  },
+  "own_F7B_known_terminal_counts_before_action_admission": {
+    "TRAIN": {
+      "SUCCESS": 3,
+      "FAILURE": 2
+    },
+    "HELDOUT": {}
+  },
+  "mixed_value_class_counts_ready": false,
+  "own_class_upper_bound_ready": false,
+  "full_compile_link_credit_screen_ready": false,
+  "actual_Actor_labels_admitted": 0,
+  "learned_value_ready": false,
+  "value_updates": 0,
+  "REC_HEAD_updates": 0,
+  "combined_experience_starts": 8,
+  "combined_experience_ticks": 190265,
+  "combined_experience_components": 1350,
+  "combined_experience_GPU_seconds": 3374.1227971492335,
+  "noise_already_counted_once": true,
+  "quarantine_not_released": true,
+  "value_observations": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/RECAP_REAL_ARCHIVE_01/VALUE_OBSERVATIONS.jsonl",
+    "sha256": "446b2bcea9d21e4e318c060dc3e89d219c1018ca559c3f197fd88271d8a6b816"
+  },
+  "transitions": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/RECAP_REAL_ARCHIVE_01/TRANSITIONS.jsonl",
+    "sha256": "909f76837e2ef499efa7b52fbbafd8df09173aa4f197b880d5acc9f63d9afb60"
+  },
+  "episodes": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/RECAP_REAL_ARCHIVE_01/EPISODES.json",
+    "sha256": "6f9a7e6fe306e323f2d6ec3ade83f91885660e8369d538f0bc784960ad33ff27"
+  },
+  "tails": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/RECAP_REAL_ARCHIVE_01/TAILS.json",
+    "sha256": "d8b6f1ddb7ee3d36b333ffaa53bd74c5b2cad1b1b8491bd02fe1b9b3e01f8fe4"
+  },
+  "model_calls": 0,
+  "optimizer_updates": 0,
+  "physics_ticks": 0
+}

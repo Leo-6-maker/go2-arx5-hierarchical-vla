@@ -1,0 +1,67 @@
+{
+  "schema": "V96_F9_M_CPU_DESIGN_ONLY_NOT_ALLOCATION",
+  "plan_SHA": "1b8072ae8484c16a6801aa449219ae0056f784f8",
+  "formal_updates_authorized": 0,
+  "native_cards_authorized": 0,
+  "extra_neural_calls_authorized": 0,
+  "frozen_backbone_candidate": "EXISTING_CONTROL250_EXACT_F6_CACHE_IDENTITY",
+  "initialization": "FRESH_EXTERNAL_HEAD_ZERO_OUTPUT_NO_FAILED_OPTIMIZER",
+  "input": {
+    "existing_cached_features": 2336,
+    "parts": {
+      "frozen_visual_language_prefix": 2048,
+      "already_generated_normalized_H40_active_channels": 280,
+      "observed_state7": 7,
+      "previous_actually_consumed_jaw_command": 1
+    },
+    "Teacher_phase_or_object_truth": false,
+    "future_actual_action_or_terminal_score": false,
+    "actual_base_pose_in_old_actor_packet": false,
+    "future_base_feature": "SEPARATE_CAUSAL_NONPRIVILEGED_READER_QUALIFICATION_REQUIRED"
+  },
+  "head_candidate": {
+    "widths": [2336, 256, 256, 280],
+    "hidden_activation": "GELU",
+    "output_shape": [40, 7],
+    "output_fields": ["LOCAL_TRANSLATION3", "LOCAL_SO3_ROTVEC3", "PHYSICAL_JAW_WIDTH1"],
+    "parameter_count": 736024,
+    "final_weight_and_bias_initialization": "EXACT_ZERO",
+    "no_real_network_apply_or_optimizer_has_been_run": true
+  },
+  "action_map": {
+    "position": "p_base + R_base @ radial_tanh(z_xyz, 0.020m)",
+    "rotation": "R_base @ Exp(radial_tanh(z_rotation, 5deg))",
+    "jaw": "raw_nominal_width + 0.010m*tanh(z_jaw)",
+    "rotation_storage": "FIRST_TWO_ROWS_OF_SO3_AS_ORIGINAL_EEF10",
+    "candidate_residual_bounds_are_not_physical_limits": true,
+    "zero_output": "PRESERVE_RAW_BASE_BITS_INCLUDING_ILLEGAL_BASE",
+    "full_original_gate_must_reject_illegal_output": true,
+    "post_gate_clip_or_task_target_projection": false,
+    "changes_to_H40_P10_50ms_2ms_L1_G40_WBC_MPC_PD_or_STOP": false,
+    "future_JAX_gradient_and_real_restore_qualification": "REQUIRED_NOT_REPLACED_BY_NUMPY_FINITE_DIFFERENCE"
+  },
+  "data": {
+    "original_cached_rows": 360,
+    "original_head_TRAIN_rows": 282,
+    "original_other_rows": 78,
+    "same_observation_full_action_source": "ORIGINAL_R4_INTERVAL_START_COMMAND_LABELS_WITH_ORIGINAL_REFERENCE_TRANSPORT",
+    "true_wire_ACK_and_actual_installed_reference_replay": "360_OF_360_CPU_VERIFIED",
+    "inverse_labels": "F9_CPU03_CANDIDATE_LABELS",
+    "original_mask_retained_separately": true,
+    "out_of_candidate_bound_labels": "EXPLICIT_UNSUPPORTED_NOT_CLIPPED_OR_RETIMED",
+    "Teacher_success_reclassified_as_natural_return": false,
+    "actual_new_student_visited_Teacher_corrections": 0,
+    "time_alignment_to_another_Teacher_episode_is_not_correction": true
+  },
+  "future_matched_roles_not_allocated": [
+    "FROZEN_CONTROL",
+    "ZERO_RESIDUAL",
+    "FULL_ACTION_BC",
+    "JAW_ONLY_BC_SAME_DATA_AND_280_OUTPUT_ARCHITECTURE_WITH_MOTION_RESIDUAL_DISABLED"
+  ],
+  "future_single_factor": "OUTPUT_ACTION_SUPPORT_FULL_VS_JAW_WITH_SAME_DATA_FEATURES_MASK_NOISE_SCHEDULE_AND_CAPS",
+  "future_loss_or_timing_or_new_base_feature_changes": "SEPARATE_FACTORS_NOT_BUNDLED",
+  "F9_P": "CPU_CANDIDATE_ONLY_F8S_MATCHED_PARENT_AND_DATA_IF_INDEPENDENT_GEOMETRY_AND_TIMING_EVIDENCE; NOT_REC_HEAD_BUDGET",
+  "A_FAST_or_A_GATE_promotion": false,
+  "RECAP_or_RL_authority_expanded": false
+}
