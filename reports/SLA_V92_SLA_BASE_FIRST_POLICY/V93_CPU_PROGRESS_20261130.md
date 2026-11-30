@@ -49,3 +49,12 @@ Teacher实际物理动作与任务object/grasp事实分别保存；Actor观测�
 F7-A可进入具体资源分配与真实H200工程资格准备：[250正式＋180组件请求](F7_A_FORMAL250_OFFLINE180_REQUEST.json)，从A_FAST剩500定向250，保持原总额/GPU小时/截止；100/250固定156头评价与8次端到端共24组件。资格与全状态恢复通过后才fresh零头/Adam正式。F7-B、新TRAIN/Recovery、RL交互及原生任务均不自动启动。
 
 先取得上层可用策略，再按原安全和角色范围检验自主HOLD→PLACE→PEG；必要固定接口依赖集中报告，不主动重新展开下层研究。所有旧阴性与技术偏差保留。
+
+
+## 补充：正式入口已准备，等待真实角色分配
+
+F7训练worker与原PBS admission源码已准备并传到Hopper，只有既有小缓存、3KB真实previous侧文件及代码；完整SLA权重/Control Adam没有再搬运。Hopper重新读取SHA通过，尚无F7分配回执、无PBS提交、无GPU更新。入口硬性要求真实F7-A250/180授权、实际资源/原预算、旧全部250batch匹配及同GPU原初始化身份，再条件执行4工程/冷恢复→fresh正式250。原失败/工程头不得作父。
+
+确定性零头decoder在原固定/额外各24窗都通过完整G40，但CLOSE MAE为6.254/2.847mm，不能把可执行性当成任务能力。真实282训练行的decoder数学梯度均非零，未支持点梯度严格0；CLOSE支持点clip边界比例22.77%，梯度有限。这里只有数学变量的自动微分，没有新头/冻结SLA科学前向或optimizer apply。真实训练后仍需原严格保持/意图门与实际原生评价。
+
+[F7 Hopper读取](F7_HOPPER_INPUT_CODE_READBACK_ACTUAL.json) · [实际decoder梯度/饱和](F7_REAL_DECODER_GRADIENT_AND_SATURATION_ACTUAL.json) · [确定性基线](F7_ZERO_DECODER_BASELINE_CPU_ACTUAL.json)。

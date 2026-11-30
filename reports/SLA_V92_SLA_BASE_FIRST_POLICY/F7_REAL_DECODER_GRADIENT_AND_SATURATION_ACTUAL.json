@@ -1,0 +1,39 @@
+{
+  "status": "F7_REAL_CACHED_DECODER_MATH_GRADIENT_AND_SATURATION_AUDIT_ZERO_NETWORK_UPDATES",
+  "per_group_train": {
+    "APPROACH_DESCEND": {
+      "rows": 87,
+      "rows_with_nonzero_logit_gradient": 87,
+      "supported_clip_boundary_fraction": 0.03074712643678161,
+      "supported_gradient_abs_max": 0.0007309143547900021
+    },
+    "CLOSE": {
+      "rows": 37,
+      "rows_with_nonzero_logit_gradient": 37,
+      "supported_clip_boundary_fraction": 0.2277027027027027,
+      "supported_gradient_abs_max": 0.0008313183207064867
+    },
+    "LIFT": {
+      "rows": 136,
+      "rows_with_nonzero_logit_gradient": 136,
+      "supported_clip_boundary_fraction": 0.0032196969696969696,
+      "supported_gradient_abs_max": 0.00011111111234640703
+    },
+    "HOLD": {
+      "rows": 22,
+      "rows_with_nonzero_logit_gradient": 22,
+      "supported_clip_boundary_fraction": 0.0,
+      "supported_gradient_abs_max": 9.73850067254034e-09
+    }
+  },
+  "unsupported_logit_gradients_exactly_zero": true,
+  "all_decoder_gradients_finite": true,
+  "independent_math_loss_float": 0.09879174828529358,
+  "no_head_network_or_SLA_call": true,
+  "no_teacher_forcing": true,
+  "source_decoder_SHA256": "c4e342e4406902c4956a34e48f91043bb88c1729dff495c81e55ac37de6c8002",
+  "prior_empty_JSON_after_numpy_int_serialization_failure_retained": true,
+  "new_model_component_calls": 0,
+  "new_optimizer_updates": 0,
+  "new_physics_ticks": 0
+}
