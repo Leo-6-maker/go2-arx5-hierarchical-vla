@@ -1,5 +1,13 @@
 # V9.2 SLA-base first — actual execution
 
+## 既有98条经验来源复核完成；后继19槽新用途仅申请、尚未批准 · 2026-11-30
+
+既有98条/8245窗索引内：93教师示范＋5教师接管，不能转为新自然自主价值回合；本次只读取已封存spec/result，不重做窗准入或RGB解码。当前3自然TRAIN成功/2失败/无heldout不变，value/RECAP仍0。旧PR摘要将R4两个成功称同场景有误：原件为F1-G02和F1-G03，场景SHA/不同reset均匹配原预锁名册；成功分母和原始回执未改。
+
+[新范围申请](V95_NATURAL_DATA19_SCOPE_CHANGE_REQUEST_20261130.md)已锁定原SE未启十槽＋旧R4首轮未启九槽的新F7-B用途/固定顺序，共13TRAIN/6整场景heldout。它明确请求：原资格失败不改，原STOP始终结束该World，仅在已知接触STOP已完整独立结算后允许下一新回合；另明确重绑定旧九槽。总24启动/原GPU时长/原各安全条件不增加。新19卡为PROPOSED/NOT_GRANTED/NOT_READY，0模型/0更新/0物理/0新租约，不由预算余额或工程授权自动执行。原两卡停止条件继续生效。
+
+[来源审查](V95_EXISTING98_NATURAL_EXPERIENCE_ACTUAL.json) · [场景更正](V95_R4_SCENE_IDENTITY_ERRATUM_ACTUAL.json) · [待确认固定登记](V95_NATURAL_DATA19_SCOPE_PROPOSED_REGISTRY.json)。以下两卡真实结果和全部历史快照保留。
+
 ## V9.5两张原生资格已结算：首个F7-B TRAIN HOLD成功＋F2真实STOP；余10未启动 · 2026-11-30
 
 冻结Control250＋F7-B250：F1自主正确蓝块抓持、沿方向移动108.898mm、抬升25.141mm、保持1.144s，26703tick/84请求；F2在抓持前x5_link6碰蓝块于18094tick触发原STOP，之后0积分，50请求。合计44797tick/134组合/402组件，服务、全部子进程和4租约CLOSED。首张安全消费通过，次张失败；原两卡条件未满足，剩余10不启动、不重试。TRAIN已见场景，不是官方PT零目标域训练迁移；旧F7/D8/F8阴性和A_FAST/A_GATE保持。
