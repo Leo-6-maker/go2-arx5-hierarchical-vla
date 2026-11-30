@@ -1,5 +1,13 @@
 # V9.2 SLA-base first — actual execution
 
+## Goal实际状态：Blocked — 等待科学范围变更确认 · 2026-11-30 21:40 SGT
+
+同一阻塞连续三个Goal回合复核，现已由Goal服务实际标记blocked，未标记完成。当前Core原单元inactive/MainPID0、四租约CLOSED、无模型/原生计算；Hopper qselect无本用户现役PBS。PR530仍为648da95d，PR531已发布6aab0baf来源审核和待确认登记，没有新科学用途确认或后台任务可等待。
+
+原SE两卡条件因F2物理STOP未通过；现有3成功/2失败/无heldout不足value，既有98条无可替代自然回合；F7/D8/F8已结项、A_FAST/A_GATE/Head/B仍受原门约束。获批且不依赖这些门的CPU归档、接触归因、P10/后缀、实际消费兼容和数据来源工作已完成，不重复执行。新19槽仍NOT_GRANTED/NOT_READY，既有确认问题保留，不重复询问工程预算或派发已关闭/未知作业。
+
+[逐工作包阻塞审计](V95_GOAL_BLOCKED_AUDIT_ACTUAL.json) · [待确认科学范围](V95_NATURAL_DATA19_SCOPE_CHANGE_REQUEST_20261130.md)。所有实际消耗、成功与安全失败保留；本次新前向/更新/物理均0。以下原实绩和历史快照保留。
+
 ## 既有98条经验来源复核完成；后继19槽新用途仅申请、尚未批准 · 2026-11-30
 
 既有98条/8245窗索引内：93教师示范＋5教师接管，不能转为新自然自主价值回合；本次只读取已封存spec/result，不重做窗准入或RGB解码。当前3自然TRAIN成功/2失败/无heldout不变，value/RECAP仍0。旧PR摘要将R4两个成功称同场景有误：原件为F1-G02和F1-G03，场景SHA/不同reset均匹配原预锁名册；成功分母和原始回执未改。
