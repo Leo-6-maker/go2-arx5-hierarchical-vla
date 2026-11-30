@@ -1,5 +1,9 @@
 # V9.2 SLA-base first — actual execution
 
+## 首张Governor卡已获明确分配，完整冷入口准备通过 · 2026-11-30
+
+用户批准061e178d登记单卡。新增参考生成body在未注册的冷overlay经过完整bootstrap/501快照/20波形及整段execute_episode CPU边界夹具复演；严格native validator仍拒绝缺科学分配。CPU复演发现旧N1的终点净位移判据不适用于回到开放端点的反向波形，现按登记“实际运动”要求保留>=0.5mm阈值检查全段每指最大位移，故障前真实速度仍须>=1mm/s。consume真实返回测量状态，消费边界从observe及真实ledger验证。未修改driver/观察器/物理保护。将新授权绑定新runtime/独占租约后仅启动登记1卡/6204tick；当前此快照新增积分0。
+
 ## Governor实际API归档回放完成，独立无接触单卡待分配 · 2026-11-30
 
 N1真实20命令区间500个2ms内部参考复算全部误差0；原20mm/s合法目标由Governor编译仍逐位保持。实际API reader501个有效快照通过、15个异常/部分/故障/过期夹具拒绝。预定20次极端目标query的完整H40/首缝/原工作域CPU通过，未新增物理、网络或优化更新。具体[独立单卡请求](GQ/GQ_G40_GOVERNOR_FIRST_NATIVE_REQUEST.json)为1启动/6204tick、原G40/driver/observer/WBC，零训练/模型，需新明确物理分配及完整入口CPU/独占租约；N1授权不含Governor。TTL真正整机STOP仍单独未合格，不把HOLD当STOP。见[说明](GQ/GQ_G40_GOVERNOR_READY_AND_SCOPE_20261130.md)。以下F6/N1已结项不重开。
