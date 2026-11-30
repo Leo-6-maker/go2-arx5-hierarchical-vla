@@ -1,0 +1,154 @@
+{
+  "status": "V94_REC0_REAL_TEACHER_HOLD_TERMINALS_AND_TAIL_COSTS_JOINED_VALUE_BLOCKED_DATA",
+  "plan_SHA": "a816f0a36885347155cc8283438271321ba737e9",
+  "original_RL0_replay_SHA256": "c323356cf8de4a5ca44896a3d6adbbaa34f8129be39335f58d6028395caa8c24",
+  "reward_contract": {
+    "Tmax": 120,
+    "decision_seconds": 0.5,
+    "gamma": 1,
+    "terminal_failure_cost": 240,
+    "normalizer": 360,
+    "exact_actual_consumed_time": true,
+    "administrative_or_unknown_cutoff_censored": true
+  },
+  "fixtures": {
+    "actual_dt_cost": true,
+    "true_failure_penalty_240": true,
+    "unknown_censored_not_terminal": true,
+    "normalized_value_and_reward_units_match": true,
+    "terminal_bootstrap_zero": true,
+    "no_gap_or_intervention_credit": true,
+    "out_of_range_target_rejected_not_clipped": true
+  },
+  "episodes": [
+    {
+      "episode": "CHV1-TRAIN-F2-HOLD-blue-14",
+      "task": "HOLD-blue",
+      "outcome": "SUCCESS",
+      "Teacher_assisted": true,
+      "transition_count": 72,
+      "first_observation_step": 5703,
+      "last_observation_step": 23703,
+      "terminal_step": 23953,
+      "consumed_tail_atoms": 10,
+      "consumed_tail_ticks": 250,
+      "terminal_has_captured_RGB": false,
+      "source_scene_SHA256": "d309780cc9ff4a256db09a2b206e7efe634fba7e7ed467250460e0ac63346eb2",
+      "source_reference_episode": "72H-F2-T3-A003",
+      "terminal_result_SHA256": "3d3982d3d08913898f713e952ce4ed3f3e7440ad32a3a52eff5c24ac2e522a0d",
+      "cancel_after_proven_success_not_fake_FAILURE": true
+    },
+    {
+      "episode": "EF5_T_MOBILE_10",
+      "task": "HOLD-red",
+      "outcome": "SUCCESS",
+      "Teacher_assisted": true,
+      "transition_count": 68,
+      "first_observation_step": 5703,
+      "last_observation_step": 22703,
+      "terminal_step": 22953,
+      "consumed_tail_atoms": 10,
+      "consumed_tail_ticks": 250,
+      "terminal_has_captured_RGB": false,
+      "source_scene_SHA256": "67b34eec932772a31b7188e7e7952f28cc66f3a728410c8dadce4f4a2019d4ba",
+      "source_reference_episode": "72H-F1-T1-A003",
+      "terminal_result_SHA256": "f9510ed234a5848e9e1300c07f75d521625c0d43c43830f70c142eb9e435853b",
+      "cancel_after_proven_success_not_fake_FAILURE": true
+    }
+  ],
+  "other_task_exclusions": [
+    {
+      "episode": "MEV1-TRAIN-F1-NEAR_POS-00-PLACE-blue-left",
+      "task": "PLACE-blue-left",
+      "reason": "OTHER_TASK_NOT_REGISTERED_NATURAL_HOLD_REWARD",
+      "original_detail_success": true,
+      "original_score_success": true,
+      "terminal_reason": "TASK_SUCCESS",
+      "result_SHA256": "36e831b664d759c21f02c39a82de03c9eecb0195ff02cde55a922f05c051d82d"
+    },
+    {
+      "episode": "CHV1-TRAIN-F2-PLACE-blue-right-02",
+      "task": "PLACE-blue-right",
+      "reason": "OTHER_TASK_NOT_REGISTERED_NATURAL_HOLD_REWARD",
+      "original_detail_success": true,
+      "original_score_success": true,
+      "terminal_reason": "TASK_SUCCESS",
+      "result_SHA256": "cc98103d647c1b5273b9a1f05fc0a143cd685d2fe084b880b4bbca52aa474d85"
+    },
+    {
+      "episode": "CHV1-TRAIN-F2-PLACE-red-left-02",
+      "task": "PLACE-red-left",
+      "reason": "OTHER_TASK_NOT_REGISTERED_NATURAL_HOLD_REWARD",
+      "original_detail_success": true,
+      "original_score_success": true,
+      "terminal_reason": "TASK_SUCCESS",
+      "result_SHA256": "cf96a0731eb67657bde623a9b111ad2891a49e24450e53066e380f77330a927f"
+    },
+    {
+      "episode": "V7_D1_EARLY_TRAIN_19",
+      "task": "PLACE-red-right",
+      "reason": "OTHER_TASK_NOT_REGISTERED_NATURAL_HOLD_REWARD",
+      "original_detail_success": false,
+      "original_score_success": true,
+      "terminal_reason": null,
+      "result_SHA256": "f7884d82843070ef80204e2466de595a72932ab6f652e1935963f54015f5c435"
+    },
+    {
+      "episode": "CHV1-TRAIN-F1-PLACE-red-right-06",
+      "task": "PLACE-red-right",
+      "reason": "OTHER_TASK_NOT_REGISTERED_NATURAL_HOLD_REWARD",
+      "original_detail_success": true,
+      "original_score_success": true,
+      "terminal_reason": "TASK_SUCCESS",
+      "result_SHA256": "ffb62563742e690a4f7f0ba64a347656a3095b6081c86b5352b5a895cb5eaa9b"
+    },
+    {
+      "episode": "V64_RECOVERY_TRAIN_04",
+      "task": "PLACE-red-right",
+      "reason": "OTHER_TASK_NOT_REGISTERED_NATURAL_HOLD_REWARD",
+      "original_detail_success": false,
+      "original_score_success": true,
+      "terminal_reason": null,
+      "result_SHA256": "a2689df39d5e60769c56ae25c214aec1eb1275c8f8db3d72cf5f2dc606e0bb36"
+    },
+    {
+      "episode": "EF5_T_REACH_04",
+      "task": "REACH-ORIENT-blue",
+      "reason": "OTHER_TASK_NOT_REGISTERED_NATURAL_HOLD_REWARD",
+      "original_detail_success": false,
+      "original_score_success": true,
+      "terminal_reason": "REACH_ORIENTATION_SUCCESS",
+      "result_SHA256": "5a38f1dc3b1b4d0a342aa1a74c8d0c6b9dbc6ed77527029f7df52bc463ea5ef0"
+    },
+    {
+      "episode": "EF5_T_REACH_05",
+      "task": "REACH-ORIENT-red",
+      "reason": "OTHER_TASK_NOT_REGISTERED_NATURAL_HOLD_REWARD",
+      "original_detail_success": false,
+      "original_score_success": true,
+      "terminal_reason": "REACH_ORIENTATION_SUCCESS",
+      "result_SHA256": "ad57246c48cb2d0488440941722a20e635a49fe874048cd35f79ca4d4d05f081"
+    }
+  ],
+  "Teacher_HOLD_episodes": 2,
+  "return_rows": 140,
+  "return_labels_SHA256": "d4d8a7ce80dc7377146829edffb36bc5032a4f70955b08409b7ff216185071db",
+  "autonomous_success_episodes": 0,
+  "autonomous_failure_episodes": 0,
+  "value_adequacy": {
+    "required_train_success": 6,
+    "required_train_failure": 6,
+    "required_holdout_success": 2,
+    "required_holdout_failure": 2,
+    "actual_all_autonomous_classes": 0,
+    "pass_gate": false,
+    "Teacher_not_counted_as_autonomous": true
+  },
+  "value_training_ready": false,
+  "RECAP_Head_ready": false,
+  "live_collection_requires_qualified_upper_and_real_native_safety": true,
+  "new_model_calls": 0,
+  "new_optimizer_updates": 0,
+  "new_physics_ticks": 0,
+  "source_SHA256": "91929d8b4eb80dc39b86ed3400e7629be38ce3f8c144ca66d3553917b62491db"
+}
