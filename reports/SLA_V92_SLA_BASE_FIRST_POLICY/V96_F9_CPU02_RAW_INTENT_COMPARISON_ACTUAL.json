@@ -1,0 +1,84 @@
+{
+  "schema": "V96_F9_CPU_FULL_ACTION_CANDIDATE_ONLY",
+  "source": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/CODE_CPU_02/v96_f9_full_action_cpu.py",
+    "sha256": "bcb345a92d40e8c46cb2599fffb2c9f201a053e4081bf88bbc6881f58a647d64"
+  },
+  "fixtures": {
+    "zero_bit_identity": true,
+    "illegal_base_not_silently_repaired": true,
+    "local_SO3_composition_and_inverse": true,
+    "bounded_residual_norm": true,
+    "unsupported_NaN_labels_not_read": true,
+    "no_post_gate_clip_or_target_projection": true
+  },
+  "rows": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/F9_CPU_02/ROWS.json",
+    "sha256": "c5a6f6f7ef9795c3e6f4c7653d5a9172545c0e627c69d9ac62adcb3a6b8bd573"
+  },
+  "candidate_labels": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/F9_CPU_02/CANDIDATE_LABELS.npz",
+    "sha256": "8a81de4c8cceb22ef0c95b67c807491d939a2e07ed2ecadd2df46fcb7ddb5ca6"
+  },
+  "cached_frozen_features_and_base": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/F6/CACHE_02/ACTUAL.json",
+    "sha256": "1ae65aa3a6a9f8c3343214a4fd7f4b67ad7af858351ffad3f5af59c9f43984cc"
+  },
+  "candidate_residual_amplitudes": {
+    "position_m": 0.02,
+    "rotation_rad": 0.08726646259971647,
+    "jaw_m": 0.01
+  },
+  "candidate_amplitudes_not_physical_gate_or_execution_authority": true,
+  "original_teacher_mapping_verified_rows": 20,
+  "original_teacher_mapping_worst_m_rad_m": [
+    0.01194759854650549,
+    0.023025437794498945,
+    4.3717767947426545e-09
+  ],
+  "groups": {
+    "ORIGINAL_TRAIN282": {
+      "rows": 282,
+      "episodes": 16,
+      "original_supported_points": 10550,
+      "residual_representable_points": 10334,
+      "all_P10_representable_rows": 279,
+      "bound_violation_points": {
+        "POSITION": 0,
+        "ROTATION": 0,
+        "JAW": 216
+      }
+    },
+    "ORIGINAL_OTHER78": {
+      "rows": 78,
+      "episodes": 17,
+      "original_supported_points": 2680,
+      "residual_representable_points": 2567,
+      "all_P10_representable_rows": 75,
+      "bound_violation_points": {
+        "POSITION": 0,
+        "ROTATION": 0,
+        "JAW": 113
+      }
+    }
+  },
+  "same_state_full_action_labels_available": true,
+  "new_student_visited_Teacher_corrections": 0,
+  "cached_2336_features_reusable_without_new_forward": true,
+  "actual_base_pose_in_F6_actor_packets": false,
+  "actual_base_pose_deployment_seam_requires_separate_nonprivileged_reader": true,
+  "rotation_composition": "R_out=R_base@Exp(local_bounded_rotvec)",
+  "matched_future_roles": [
+    "FROZEN_CONTROL",
+    "ZERO_RESIDUAL",
+    "FULL_ACTION_BC",
+    "JAW_ONLY_SAME_DATA"
+  ],
+  "matched_future_roles_not_formally_allocated": true,
+  "unchanged_original_full_H40_P10_L1_G40_and_physical_protection_still_required": true,
+  "F9_formal_authority": false,
+  "F9_native_authority": false,
+  "model_calls": 0,
+  "optimizer_updates": 0,
+  "physics_ticks": 0
+}

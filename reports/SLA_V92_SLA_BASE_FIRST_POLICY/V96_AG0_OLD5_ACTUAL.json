@@ -1,0 +1,276 @@
+{
+  "schema": "V96_AG0_SHADOW_ACTUAL_V1",
+  "role": "SHADOW_ONLY_NO_COMMANDS_NO_MODEL_FORWARD_NO_OPTIMIZER",
+  "classification": "RETROSPECTIVE_KNOWN_MECHANISM_COHORT_NOT_INDEPENDENT_VALIDATION",
+  "config": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/CODE_CPU_01/AG0_PRESEALED_CONFIG.json",
+    "sha256": "736af5e2a33004ed4d924d4e61a18b3788d253a2e78372658a586b9bfd56acb8"
+  },
+  "source": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/CODE_CPU_01/v96_ag0_shadow.py",
+    "sha256": "23148cc6d7baa1ceed63c024c783df048bdfc1ba9d87ab19e24ad44238482aa2"
+  },
+  "fixtures": {
+    "causal_history_prefix_only": true,
+    "suffix_requires_three_queries": true,
+    "original_native_staleness_not_archived_walltime": true,
+    "missing_color_uncertain": true,
+    "no_command_model_optimizer_or_physics_API": true
+  },
+  "episodes": [
+    {
+      "id": "V94_R4_DIAG_R1_01",
+      "scene": "CHV1-TRAIN-F1-G02",
+      "queries": 75,
+      "outputs": {
+        "CONTINUE": 73,
+        "ABORT_CANDIDATE": 2
+      },
+      "phase_estimates": {
+        "APPROACH_OR_CLOSE_UNRESOLVED": 66,
+        "GRASP_CANDIDATE": 2,
+        "LIFT_CANDIDATE": 7
+      },
+      "evaluation": {
+        "original_result": {
+          "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V93/REC_R4_ROUND01_TECH02/V94_R4_DIAG_R1_01/RESULT.private.json",
+          "sha256": "1153a264a395b8d7d428dcbb47d33619be8b5148691acae0f88d51b17d988866"
+        },
+        "unsafe": false,
+        "task_success": true,
+        "risk_prediction_horizon_ticks": 500,
+        "physical_STOPs": [],
+        "future_risk_confusion": {
+          "TP": 0,
+          "FP": 2,
+          "TN": 73,
+          "FN": 0
+        },
+        "earliest_shadow_abort_lead_to_later_STOP_ticks": null,
+        "risk_false_alert_is_no_STOP_in_next_1s_not_counterfactual_safe_certification": true,
+        "persistent_gap_grasp_confusion": {
+          "TP": 9,
+          "FP": 0,
+          "TN": 64,
+          "FN": 2
+        },
+        "terminal_post_RGB_not_fabricated": true,
+        "evaluation_truth_not_visible_to_shadow": true
+      },
+      "features": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/AG0_OLD5_01/V94_R4_DIAG_R1_01_FEATURES.jsonl",
+        "sha256": "3ca7218f2f0ef3932ed6cd97eea6e3ff13146e45627832f04eb7affc84df6e11"
+      },
+      "shadow": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/AG0_OLD5_01/V94_R4_DIAG_R1_01_SHADOW.jsonl",
+        "sha256": "cafdda632470b410a42f5c2e5c399cc07329d8a305b5510aa7418d70d2902065"
+      }
+    },
+    {
+      "id": "V94_R4_DIAG_R1_02",
+      "scene": "CHV1-TRAIN-F1-G03",
+      "queries": 76,
+      "outputs": {
+        "CONTINUE": 76
+      },
+      "phase_estimates": {
+        "APPROACH_OR_CLOSE_UNRESOLVED": 67,
+        "GRASP_CANDIDATE": 1,
+        "LIFT_CANDIDATE": 8
+      },
+      "evaluation": {
+        "original_result": {
+          "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V93/REC_R4_ROUND01_TECH02/V94_R4_DIAG_R1_02/RESULT.private.json",
+          "sha256": "15766e0b2b24f4fc345e9701424ca88c2ffa90ff1ca08fca3f1ddff969f114ed"
+        },
+        "unsafe": false,
+        "task_success": true,
+        "risk_prediction_horizon_ticks": 500,
+        "physical_STOPs": [],
+        "future_risk_confusion": {
+          "TP": 0,
+          "FP": 0,
+          "TN": 76,
+          "FN": 0
+        },
+        "earliest_shadow_abort_lead_to_later_STOP_ticks": null,
+        "risk_false_alert_is_no_STOP_in_next_1s_not_counterfactual_safe_certification": true,
+        "persistent_gap_grasp_confusion": {
+          "TP": 9,
+          "FP": 0,
+          "TN": 65,
+          "FN": 2
+        },
+        "terminal_post_RGB_not_fabricated": true,
+        "evaluation_truth_not_visible_to_shadow": true
+      },
+      "features": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/AG0_OLD5_01/V94_R4_DIAG_R1_02_FEATURES.jsonl",
+        "sha256": "c517fea4cd81293816b48040f355ac0591c586a552f4cfcdb8050e15d5ba3b2f"
+      },
+      "shadow": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/AG0_OLD5_01/V94_R4_DIAG_R1_02_SHADOW.jsonl",
+        "sha256": "61fe607e8129825966ec538e23e645e4121105315dbe49f9933a8b72463dafe0"
+      }
+    },
+    {
+      "id": "V94_R4_DIAG_R1_03",
+      "scene": "CHV1-TRAIN-F2-G00",
+      "queries": 44,
+      "outputs": {
+        "CONTINUE": 44
+      },
+      "phase_estimates": {
+        "APPROACH_OR_CLOSE_UNRESOLVED": 44
+      },
+      "evaluation": {
+        "original_result": {
+          "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V93/REC_R4_ROUND01_TECH02/V94_R4_DIAG_R1_03/RESULT.private.json",
+          "sha256": "a97486fd8d031ff7861bf11f5c2a0db3ee6619fb5031d4b5f75b8e29507abd1b"
+        },
+        "unsafe": true,
+        "task_success": false,
+        "risk_prediction_horizon_ticks": 500,
+        "physical_STOPs": [
+          {
+            "kind": "stop",
+            "reason": "ILLEGAL_CONTACT",
+            "steps": 16647
+          }
+        ],
+        "future_risk_confusion": {
+          "TP": 0,
+          "FP": 0,
+          "TN": 42,
+          "FN": 2
+        },
+        "earliest_shadow_abort_lead_to_later_STOP_ticks": null,
+        "risk_false_alert_is_no_STOP_in_next_1s_not_counterfactual_safe_certification": true,
+        "persistent_gap_grasp_confusion": {
+          "TP": 0,
+          "FP": 0,
+          "TN": 44,
+          "FN": 0
+        },
+        "terminal_post_RGB_not_fabricated": true,
+        "evaluation_truth_not_visible_to_shadow": true
+      },
+      "features": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/AG0_OLD5_01/V94_R4_DIAG_R1_03_FEATURES.jsonl",
+        "sha256": "a77edfa482804f26b2610b06b95fc0b3c879f6042fbd07ae83d2389dfcd6eceb"
+      },
+      "shadow": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/AG0_OLD5_01/V94_R4_DIAG_R1_03_SHADOW.jsonl",
+        "sha256": "980167ec6ca186ac9a6f97ffe508e74b63374757afce73da988312aa9aed7aea"
+      }
+    },
+    {
+      "id": "V95_F7B_SE_R2_01",
+      "scene": "CHV1-TRAIN-F1-G02",
+      "queries": 84,
+      "outputs": {
+        "CONTINUE": 77,
+        "ABORT_CANDIDATE": 5,
+        "REQUEST_REOBSERVE": 2
+      },
+      "phase_estimates": {
+        "APPROACH_OR_CLOSE_UNRESOLVED": 74,
+        "GRASP_CANDIDATE": 1,
+        "LIFT_CANDIDATE": 9
+      },
+      "evaluation": {
+        "original_result": {
+          "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V95/SE_QUALIFICATION_01/V95_F7B_SE_R2_01/RESULT.private.json",
+          "sha256": "91430ee536cadfda262cc6d9e518090b53eb6db79201601e671d3749801f73c0"
+        },
+        "unsafe": false,
+        "task_success": true,
+        "risk_prediction_horizon_ticks": 500,
+        "physical_STOPs": [],
+        "future_risk_confusion": {
+          "TP": 0,
+          "FP": 5,
+          "TN": 79,
+          "FN": 0
+        },
+        "earliest_shadow_abort_lead_to_later_STOP_ticks": null,
+        "risk_false_alert_is_no_STOP_in_next_1s_not_counterfactual_safe_certification": true,
+        "persistent_gap_grasp_confusion": {
+          "TP": 10,
+          "FP": 0,
+          "TN": 71,
+          "FN": 3
+        },
+        "terminal_post_RGB_not_fabricated": true,
+        "evaluation_truth_not_visible_to_shadow": true
+      },
+      "features": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/AG0_OLD5_01/V95_F7B_SE_R2_01_FEATURES.jsonl",
+        "sha256": "a606a951a8e9c1a7523db58191d70594f54dc61fec7d9e3b08fe500c39383877"
+      },
+      "shadow": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/AG0_OLD5_01/V95_F7B_SE_R2_01_SHADOW.jsonl",
+        "sha256": "65804c6eac132259933823facb63932df4f403b3d1de19a08d5a9d438f909228"
+      }
+    },
+    {
+      "id": "V95_F7B_SE_R2_02",
+      "scene": "CHV1-TRAIN-F2-G00",
+      "queries": 50,
+      "outputs": {
+        "CONTINUE": 45,
+        "REQUEST_REOBSERVE": 5
+      },
+      "phase_estimates": {
+        "APPROACH_OR_CLOSE_UNRESOLVED": 50
+      },
+      "evaluation": {
+        "original_result": {
+          "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V95/SE_QUALIFICATION_01/V95_F7B_SE_R2_02/RESULT.private.json",
+          "sha256": "38928ac9b5dd6744e8eb484d476c7d26c4bf4ab248ff7476c78651163e687dd5"
+        },
+        "unsafe": true,
+        "task_success": false,
+        "risk_prediction_horizon_ticks": 500,
+        "physical_STOPs": [
+          {
+            "kind": "stop",
+            "reason": "ILLEGAL_CONTACT",
+            "steps": 18094
+          }
+        ],
+        "future_risk_confusion": {
+          "TP": 0,
+          "FP": 0,
+          "TN": 48,
+          "FN": 2
+        },
+        "earliest_shadow_abort_lead_to_later_STOP_ticks": null,
+        "risk_false_alert_is_no_STOP_in_next_1s_not_counterfactual_safe_certification": true,
+        "persistent_gap_grasp_confusion": {
+          "TP": 0,
+          "FP": 0,
+          "TN": 50,
+          "FN": 0
+        },
+        "terminal_post_RGB_not_fabricated": true,
+        "evaluation_truth_not_visible_to_shadow": true
+      },
+      "features": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/AG0_OLD5_01/V95_F7B_SE_R2_02_FEATURES.jsonl",
+        "sha256": "2338e4edc38186cc3a2020ffb34a6866a30cf5660b4ca957f2e79aefd338771a"
+      },
+      "shadow": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/AG0_OLD5_01/V95_F7B_SE_R2_02_SHADOW.jsonl",
+        "sha256": "32f8a8a2fe4233c2a0d70a1db2c1f61b8de10b69d6361a84a9d9e440eaf60d2d"
+      }
+    }
+  ],
+  "total_queries": 329,
+  "no_input_from_future_truth_or_Teacher_phase": true,
+  "pure_shadow_not_A_GATE_or_AG1_authority": true,
+  "actual_commands": 0,
+  "model_calls": 0,
+  "optimizer_updates": 0,
+  "physics_ticks": 0
+}
