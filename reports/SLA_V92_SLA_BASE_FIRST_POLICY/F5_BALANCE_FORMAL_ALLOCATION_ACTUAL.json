@@ -1,0 +1,31 @@
+{
+  "status": "USER_APPROVED_F5_BALANCE_FORMAL250_OFFLINE96_REALLOCATION",
+  "user_approval": "批准将原F5补训Control预留的250步正式训练额度，重新分配给F5-BALANCE250单变量课程，并配套最多96次离线评价。保持0cff9db0中的完整实验合同，采用官方SLA-base重新初始化，动态辅助梯度比例上限0.25，不增加其他训练因素，不继承失败或工程权重。完成实际资源、存储、owner和PBS资格复核后立即派发。保持工程不限次数及GPU共享授权，原正式总预算、GPU时长和安全条件不变。并行推进合法的Governor及控制器原生资格准备。BALANCE完成后严格执行100/250配对评价，不自动续训，不以离线合法代替任务成功。",
+  "approval_source": "Latest explicit user message in this Codex chat; not inferred from engineering/GPU sharing permission",
+  "thread_id": "01a207b3-9ad2-7690-ac45-28afb26e52b8",
+  "time_sgt": "2026-11-30T12:23:20.058965+08:00",
+  "contract_commit": "0cff9db0e339db835dc8d522aac57722076371be",
+  "candidate_registry_SHA256": "b4563867bae60620bb5b4e9dab969ba906706d5e45370e0f3dca44c6f6193615",
+  "formal_updates_max": 250,
+  "offline_calls_max": 96,
+  "physics_ticks": 0,
+  "original_fallback_Control250_reallocated_to_balance": true,
+  "fresh_official_base_new_Adam_EMA": true,
+  "parent_repo": "haofuly/SLA_base",
+  "parent_revision": "5bbdf3012ab643554aa2eb83ddeae9ace3dce476",
+  "failed_or_engineering_weights_forbidden": true,
+  "target_ratio": 0.25,
+  "no_other_training_factor": true,
+  "checkpoints": [
+    0,
+    100,
+    250
+  ],
+  "no_automatic_continuation": true,
+  "original_formal_GPU_time_storage_and_safety_caps_unchanged": true,
+  "engineering_updates_cap": null,
+  "GPU_sharing_allowed": true,
+  "single_existing_owner_and_PBS_Journal": true,
+  "native_requires_separate_actual_qualification_and_scope": true,
+  "actual_job_submission_by_this_receipt": false
+}
