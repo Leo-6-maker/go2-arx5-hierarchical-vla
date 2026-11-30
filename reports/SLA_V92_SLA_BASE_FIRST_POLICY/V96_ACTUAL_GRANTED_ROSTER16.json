@@ -1,0 +1,659 @@
+{
+  "schema": "V96_ACTUALLY_GRANTED_GUARDED_NATURAL_ROSTER",
+  "actual_grant": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/USER_ALLOCATION_ACTUAL.json",
+    "sha256": "f20a009fd42aa6c5e8974ce979bee76c833cb66d6b28853d921542c0b37f65ab"
+  },
+  "plan_registry": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/PLAN/REGISTRY.json",
+    "sha256": "ba9c03614faa14a9f257c8a19eccc52bd40d51c8bcc2897fad988e9f1069d0d7"
+  },
+  "source_original_proposal": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V95/PROPOSED_NATURAL_DATA19_02/REGISTRY_PROPOSED.json",
+    "sha256": "9c02b6a01395f83dc1e4825e51ef087891f2270d8c1256fbe1869a3bffd5ef8e"
+  },
+  "source_original_Git_blob": "e42c08ceee659c61a10fe70ffb4d87daa77522e9",
+  "source_proposal_not_permission": true,
+  "behavior": {
+    "name": "F7_B250_DIAGNOSTIC",
+    "head_binding": {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V93/F7_B/HEAD_STATES_01/BINDING.json",
+      "sha256": "bb1d3cea5c2b19cac42860eae452735a21cf472dd3d555fe3539d27a7cb79b48"
+    },
+    "head_complete": {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V93/F7_B/HEAD_STATES_01/STEP0250/COMPLETE.json",
+      "sha256": "ca80ebecbec86dea894590adbbaaa0bf10c4c21c09089d397871eb590dc829c9"
+    },
+    "Control_complete": {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/F4_CONTROL_STEP0250_STAGING/SOURCE_COMPLETE.json",
+      "sha256": "1dee5c67ae7733517464279ba3e0e86cfd281fa49663b0bf0ae5a4cdeda46f48"
+    },
+    "Control_inference": {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/F4_CONTROL_STEP0250_STAGING/INFERENCE.json",
+      "sha256": "696dde9a3a17c60b05718f8a0ea78dbd8a163b3d7893318c4487efbd0356c9fc"
+    },
+    "decoder_SHA256": "c4e342e4406902c4956a34e48f91043bb88c1729dff495c81e55ac37de6c8002",
+    "old_scientific_gates": "NEGATIVE_NOT_RELABELED",
+    "optimizer_during_collection": 0
+  },
+  "caps": {
+    "starts": 16,
+    "ticks": 571248,
+    "requests": 1920,
+    "components": 5760,
+    "GPU_seconds": 18000
+  },
+  "cards": [
+    {
+      "id": "V95X_F7B_DATA_01",
+      "order": 1,
+      "stage": "S1_SE_REMAINDER10",
+      "unused_original_slot": "V95_F7B_SE_R2_03",
+      "source_slot_status": "UNSTARTED_SE_R2",
+      "source_scene": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-geometries-20261121-01/population/CHV1-TRAIN-F1-G03/SCENE.private.mjb",
+        "sha256": "30ddc30db168df862036b38e72dc0ec1af8188a47d26aa4e0757679a0f1e2e13"
+      },
+      "source_teacher_spec": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F1-HOLD-blue-03/EXECUTION_SPEC.json",
+        "sha256": "8dffbca4de1946f04766f8200f0a411e163dc1c983eb433fcdb50446cb6c8f4e"
+      },
+      "reset": 1721046573,
+      "family": "F1",
+      "critic_role": "TRAIN",
+      "task": "HOLD-blue",
+      "mode": "M_FREE",
+      "natural": true,
+      "Teacher_takeover": false,
+      "behavior": "FROZEN_CONTROL250_PLUS_F7_B250",
+      "policy_seed": 531952000,
+      "maximum_queries": 120,
+      "max_ticks": 35703,
+      "original_unconsumed_R4_seed_changed_explicitly_to_avoid_consumed_key_overlap": false,
+      "previous_V95_negative_or_failed_qualification_not_promoted": true,
+      "execution_authorized": true,
+      "phase": "PILOT_F1",
+      "scene_name": "CHV1-TRAIN-F1-G03"
+    },
+    {
+      "id": "V95X_F7B_DATA_02",
+      "order": 2,
+      "stage": "S1_SE_REMAINDER10",
+      "unused_original_slot": "V95_F7B_SE_R2_04",
+      "source_slot_status": "UNSTARTED_SE_R2",
+      "source_scene": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-geometries-20261121-01/population/CHV1-TRAIN-F1-G02/SCENE.private.mjb",
+        "sha256": "ba55a65ce2d5a57917ec4f1d49ee38af15c4e495d10a5b8781d06ce6e787f723"
+      },
+      "source_teacher_spec": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F1-HOLD-blue-02/EXECUTION_SPEC.json",
+        "sha256": "ad58d96137bd737406fc0246c16205e1ed8bd99153391346276cd72c319c995b"
+      },
+      "reset": 1135139899,
+      "family": "F1",
+      "critic_role": "TRAIN",
+      "task": "HOLD-blue",
+      "mode": "M_FREE",
+      "natural": true,
+      "Teacher_takeover": false,
+      "behavior": "FROZEN_CONTROL250_PLUS_F7_B250",
+      "policy_seed": 531953000,
+      "maximum_queries": 120,
+      "max_ticks": 35703,
+      "original_unconsumed_R4_seed_changed_explicitly_to_avoid_consumed_key_overlap": false,
+      "previous_V95_negative_or_failed_qualification_not_promoted": true,
+      "execution_authorized": true,
+      "phase": "PILOT_F1",
+      "scene_name": "CHV1-TRAIN-F1-G02"
+    },
+    {
+      "id": "V95X_F7B_DATA_11",
+      "order": 11,
+      "stage": "S2_R1_REBIND9",
+      "unused_original_slot": "V94_R4_DIAG_R1_04",
+      "source_slot_status": "CLOSED_UNSTARTED_R4_R1_REQUIRES_NEW_REBIND",
+      "source_scene": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-geometries-20261121-01/population/CHV1-TRAIN-F2-G02/SCENE.private.mjb",
+        "sha256": "9bf333de0c825720de884e965781f525bb431bf24ee222341a9af3c58e84ca07"
+      },
+      "source_teacher_spec": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F2-HOLD-blue-02/EXECUTION_SPEC.json",
+        "sha256": "e4e6a8d10eb1595e4822238c07c18f6a9cde7180390208734c50b26ec4a84f30"
+      },
+      "reset": 943530236,
+      "family": "F2",
+      "critic_role": "TRAIN",
+      "task": "HOLD-blue",
+      "mode": "M_FREE",
+      "natural": true,
+      "Teacher_takeover": false,
+      "behavior": "FROZEN_CONTROL250_PLUS_F7_B250",
+      "policy_seed": 531970000,
+      "maximum_queries": 120,
+      "max_ticks": 35703,
+      "original_unconsumed_R4_seed_changed_explicitly_to_avoid_consumed_key_overlap": true,
+      "previous_V95_negative_or_failed_qualification_not_promoted": true,
+      "execution_authorized": true,
+      "phase": "PILOT_F2_NEW_SCENE",
+      "scene_name": "CHV1-TRAIN-F2-G02"
+    },
+    {
+      "id": "V95X_F7B_DATA_04",
+      "order": 4,
+      "stage": "S1_SE_REMAINDER10",
+      "unused_original_slot": "V95_F7B_SE_R2_06",
+      "source_slot_status": "UNSTARTED_SE_R2",
+      "source_scene": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-geometries-20261121-01/population/CHV1-TRAIN-F1-G03/SCENE.private.mjb",
+        "sha256": "30ddc30db168df862036b38e72dc0ec1af8188a47d26aa4e0757679a0f1e2e13"
+      },
+      "source_teacher_spec": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F1-HOLD-blue-03/EXECUTION_SPEC.json",
+        "sha256": "8dffbca4de1946f04766f8200f0a411e163dc1c983eb433fcdb50446cb6c8f4e"
+      },
+      "reset": 1721046573,
+      "family": "F1",
+      "critic_role": "TRAIN",
+      "task": "HOLD-blue",
+      "mode": "M_FREE",
+      "natural": true,
+      "Teacher_takeover": false,
+      "behavior": "FROZEN_CONTROL250_PLUS_F7_B250",
+      "policy_seed": 531955000,
+      "maximum_queries": 120,
+      "max_ticks": 35703,
+      "original_unconsumed_R4_seed_changed_explicitly_to_avoid_consumed_key_overlap": false,
+      "previous_V95_negative_or_failed_qualification_not_promoted": true,
+      "execution_authorized": true,
+      "phase": "S1_REMAINDER",
+      "scene_name": "CHV1-TRAIN-F1-G03"
+    },
+    {
+      "id": "V95X_F7B_DATA_05",
+      "order": 5,
+      "stage": "S1_SE_REMAINDER10",
+      "unused_original_slot": "V95_F7B_SE_R2_07",
+      "source_slot_status": "UNSTARTED_SE_R2",
+      "source_scene": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-geometries-20261121-01/population/CHV1-TRAIN-F2-G07/SCENE.private.mjb",
+        "sha256": "e97ec0d209c77cc63217311a4bbbc5987e358a9196b87720a33c0e00bdefdf89"
+      },
+      "source_teacher_spec": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F2-HOLD-blue-07/EXECUTION_SPEC.json",
+        "sha256": "bd77ff723cb99627a4a1732326bf2df3f66358429fbc8fbd248b6feb813cb653"
+      },
+      "reset": 1250262048,
+      "family": "F2",
+      "critic_role": "HELDOUT",
+      "task": "HOLD-blue",
+      "mode": "M_FREE",
+      "natural": true,
+      "Teacher_takeover": false,
+      "behavior": "FROZEN_CONTROL250_PLUS_F7_B250",
+      "policy_seed": 531956000,
+      "maximum_queries": 120,
+      "max_ticks": 35703,
+      "original_unconsumed_R4_seed_changed_explicitly_to_avoid_consumed_key_overlap": false,
+      "previous_V95_negative_or_failed_qualification_not_promoted": true,
+      "execution_authorized": true,
+      "phase": "S1_REMAINDER",
+      "scene_name": "CHV1-TRAIN-F2-G07"
+    },
+    {
+      "id": "V95X_F7B_DATA_06",
+      "order": 6,
+      "stage": "S1_SE_REMAINDER10",
+      "unused_original_slot": "V95_F7B_SE_R2_08",
+      "source_slot_status": "UNSTARTED_SE_R2",
+      "source_scene": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-geometries-20261121-01/population/CHV1-TRAIN-F1-G05/SCENE.private.mjb",
+        "sha256": "76196c90890b1d1884d7486e5f8595592e2574fa5bbfb5c337575a34f3fbb796"
+      },
+      "source_teacher_spec": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F1-HOLD-blue-05/EXECUTION_SPEC.json",
+        "sha256": "37c553515ace7daa776ad9f48aab872de4d54b16ecf2d32536ef15c6515e0105"
+      },
+      "reset": 2428241427,
+      "family": "F1",
+      "critic_role": "HELDOUT",
+      "task": "HOLD-blue",
+      "mode": "M_FREE",
+      "natural": true,
+      "Teacher_takeover": false,
+      "behavior": "FROZEN_CONTROL250_PLUS_F7_B250",
+      "policy_seed": 531957000,
+      "maximum_queries": 120,
+      "max_ticks": 35703,
+      "original_unconsumed_R4_seed_changed_explicitly_to_avoid_consumed_key_overlap": false,
+      "previous_V95_negative_or_failed_qualification_not_promoted": true,
+      "execution_authorized": true,
+      "phase": "S1_REMAINDER",
+      "scene_name": "CHV1-TRAIN-F1-G05"
+    },
+    {
+      "id": "V95X_F7B_DATA_07",
+      "order": 7,
+      "stage": "S1_SE_REMAINDER10",
+      "unused_original_slot": "V95_F7B_SE_R2_09",
+      "source_slot_status": "UNSTARTED_SE_R2",
+      "source_scene": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-geometries-20261121-01/population/CHV1-TRAIN-F2-G07/SCENE.private.mjb",
+        "sha256": "e97ec0d209c77cc63217311a4bbbc5987e358a9196b87720a33c0e00bdefdf89"
+      },
+      "source_teacher_spec": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F2-HOLD-blue-07/EXECUTION_SPEC.json",
+        "sha256": "bd77ff723cb99627a4a1732326bf2df3f66358429fbc8fbd248b6feb813cb653"
+      },
+      "reset": 1250262048,
+      "family": "F2",
+      "critic_role": "HELDOUT",
+      "task": "HOLD-blue",
+      "mode": "M_FREE",
+      "natural": true,
+      "Teacher_takeover": false,
+      "behavior": "FROZEN_CONTROL250_PLUS_F7_B250",
+      "policy_seed": 531958000,
+      "maximum_queries": 120,
+      "max_ticks": 35703,
+      "original_unconsumed_R4_seed_changed_explicitly_to_avoid_consumed_key_overlap": false,
+      "previous_V95_negative_or_failed_qualification_not_promoted": true,
+      "execution_authorized": true,
+      "phase": "S1_REMAINDER",
+      "scene_name": "CHV1-TRAIN-F2-G07"
+    },
+    {
+      "id": "V95X_F7B_DATA_08",
+      "order": 8,
+      "stage": "S1_SE_REMAINDER10",
+      "unused_original_slot": "V95_F7B_SE_R2_10",
+      "source_slot_status": "UNSTARTED_SE_R2",
+      "source_scene": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-geometries-20261121-01/population/CHV1-TRAIN-F1-G05/SCENE.private.mjb",
+        "sha256": "76196c90890b1d1884d7486e5f8595592e2574fa5bbfb5c337575a34f3fbb796"
+      },
+      "source_teacher_spec": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F1-HOLD-blue-05/EXECUTION_SPEC.json",
+        "sha256": "37c553515ace7daa776ad9f48aab872de4d54b16ecf2d32536ef15c6515e0105"
+      },
+      "reset": 2428241427,
+      "family": "F1",
+      "critic_role": "HELDOUT",
+      "task": "HOLD-blue",
+      "mode": "M_FREE",
+      "natural": true,
+      "Teacher_takeover": false,
+      "behavior": "FROZEN_CONTROL250_PLUS_F7_B250",
+      "policy_seed": 531959000,
+      "maximum_queries": 120,
+      "max_ticks": 35703,
+      "original_unconsumed_R4_seed_changed_explicitly_to_avoid_consumed_key_overlap": false,
+      "previous_V95_negative_or_failed_qualification_not_promoted": true,
+      "execution_authorized": true,
+      "phase": "S1_REMAINDER",
+      "scene_name": "CHV1-TRAIN-F1-G05"
+    },
+    {
+      "id": "V95X_F7B_DATA_09",
+      "order": 9,
+      "stage": "S1_SE_REMAINDER10",
+      "unused_original_slot": "V95_F7B_SE_R2_11",
+      "source_slot_status": "UNSTARTED_SE_R2",
+      "source_scene": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-geometries-20261121-01/population/CHV1-TRAIN-F2-G07/SCENE.private.mjb",
+        "sha256": "e97ec0d209c77cc63217311a4bbbc5987e358a9196b87720a33c0e00bdefdf89"
+      },
+      "source_teacher_spec": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F2-HOLD-blue-07/EXECUTION_SPEC.json",
+        "sha256": "bd77ff723cb99627a4a1732326bf2df3f66358429fbc8fbd248b6feb813cb653"
+      },
+      "reset": 1250262048,
+      "family": "F2",
+      "critic_role": "HELDOUT",
+      "task": "HOLD-blue",
+      "mode": "M_FREE",
+      "natural": true,
+      "Teacher_takeover": false,
+      "behavior": "FROZEN_CONTROL250_PLUS_F7_B250",
+      "policy_seed": 531960000,
+      "maximum_queries": 120,
+      "max_ticks": 35703,
+      "original_unconsumed_R4_seed_changed_explicitly_to_avoid_consumed_key_overlap": false,
+      "previous_V95_negative_or_failed_qualification_not_promoted": true,
+      "execution_authorized": true,
+      "phase": "S1_REMAINDER",
+      "scene_name": "CHV1-TRAIN-F2-G07"
+    },
+    {
+      "id": "V95X_F7B_DATA_10",
+      "order": 10,
+      "stage": "S1_SE_REMAINDER10",
+      "unused_original_slot": "V95_F7B_SE_R2_12",
+      "source_slot_status": "UNSTARTED_SE_R2",
+      "source_scene": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-geometries-20261121-01/population/CHV1-TRAIN-F1-G05/SCENE.private.mjb",
+        "sha256": "76196c90890b1d1884d7486e5f8595592e2574fa5bbfb5c337575a34f3fbb796"
+      },
+      "source_teacher_spec": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F1-HOLD-blue-05/EXECUTION_SPEC.json",
+        "sha256": "37c553515ace7daa776ad9f48aab872de4d54b16ecf2d32536ef15c6515e0105"
+      },
+      "reset": 2428241427,
+      "family": "F1",
+      "critic_role": "HELDOUT",
+      "task": "HOLD-blue",
+      "mode": "M_FREE",
+      "natural": true,
+      "Teacher_takeover": false,
+      "behavior": "FROZEN_CONTROL250_PLUS_F7_B250",
+      "policy_seed": 531961000,
+      "maximum_queries": 120,
+      "max_ticks": 35703,
+      "original_unconsumed_R4_seed_changed_explicitly_to_avoid_consumed_key_overlap": false,
+      "previous_V95_negative_or_failed_qualification_not_promoted": true,
+      "execution_authorized": true,
+      "phase": "S1_REMAINDER",
+      "scene_name": "CHV1-TRAIN-F1-G05"
+    },
+    {
+      "id": "V95X_F7B_DATA_12",
+      "order": 12,
+      "stage": "S2_R1_REBIND9",
+      "unused_original_slot": "V94_R4_DIAG_R1_05",
+      "source_slot_status": "CLOSED_UNSTARTED_R4_R1_REQUIRES_NEW_REBIND",
+      "source_scene": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-geometries-20261121-01/population/CHV1-TRAIN-F1-G02/SCENE.private.mjb",
+        "sha256": "ba55a65ce2d5a57917ec4f1d49ee38af15c4e495d10a5b8781d06ce6e787f723"
+      },
+      "source_teacher_spec": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F1-HOLD-blue-02/EXECUTION_SPEC.json",
+        "sha256": "ad58d96137bd737406fc0246c16205e1ed8bd99153391346276cd72c319c995b"
+      },
+      "reset": 1135139899,
+      "family": "F1",
+      "critic_role": "TRAIN",
+      "task": "HOLD-blue",
+      "mode": "M_FREE",
+      "natural": true,
+      "Teacher_takeover": false,
+      "behavior": "FROZEN_CONTROL250_PLUS_F7_B250",
+      "policy_seed": 531971000,
+      "maximum_queries": 120,
+      "max_ticks": 35703,
+      "original_unconsumed_R4_seed_changed_explicitly_to_avoid_consumed_key_overlap": true,
+      "previous_V95_negative_or_failed_qualification_not_promoted": true,
+      "execution_authorized": true,
+      "phase": "S2_TRAIN",
+      "scene_name": "CHV1-TRAIN-F1-G02"
+    },
+    {
+      "id": "V95X_F7B_DATA_13",
+      "order": 13,
+      "stage": "S2_R1_REBIND9",
+      "unused_original_slot": "V94_R4_DIAG_R1_06",
+      "source_slot_status": "CLOSED_UNSTARTED_R4_R1_REQUIRES_NEW_REBIND",
+      "source_scene": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-geometries-20261121-01/population/CHV1-TRAIN-F1-G03/SCENE.private.mjb",
+        "sha256": "30ddc30db168df862036b38e72dc0ec1af8188a47d26aa4e0757679a0f1e2e13"
+      },
+      "source_teacher_spec": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F1-HOLD-blue-03/EXECUTION_SPEC.json",
+        "sha256": "8dffbca4de1946f04766f8200f0a411e163dc1c983eb433fcdb50446cb6c8f4e"
+      },
+      "reset": 1721046573,
+      "family": "F1",
+      "critic_role": "TRAIN",
+      "task": "HOLD-blue",
+      "mode": "M_FREE",
+      "natural": true,
+      "Teacher_takeover": false,
+      "behavior": "FROZEN_CONTROL250_PLUS_F7_B250",
+      "policy_seed": 531972000,
+      "maximum_queries": 120,
+      "max_ticks": 35703,
+      "original_unconsumed_R4_seed_changed_explicitly_to_avoid_consumed_key_overlap": true,
+      "previous_V95_negative_or_failed_qualification_not_promoted": true,
+      "execution_authorized": true,
+      "phase": "S2_TRAIN",
+      "scene_name": "CHV1-TRAIN-F1-G03"
+    },
+    {
+      "id": "V95X_F7B_DATA_15",
+      "order": 15,
+      "stage": "S2_R1_REBIND9",
+      "unused_original_slot": "V94_R4_DIAG_R1_08",
+      "source_slot_status": "CLOSED_UNSTARTED_R4_R1_REQUIRES_NEW_REBIND",
+      "source_scene": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-geometries-20261121-01/population/CHV1-TRAIN-F2-G02/SCENE.private.mjb",
+        "sha256": "9bf333de0c825720de884e965781f525bb431bf24ee222341a9af3c58e84ca07"
+      },
+      "source_teacher_spec": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F2-HOLD-blue-02/EXECUTION_SPEC.json",
+        "sha256": "e4e6a8d10eb1595e4822238c07c18f6a9cde7180390208734c50b26ec4a84f30"
+      },
+      "reset": 943530236,
+      "family": "F2",
+      "critic_role": "TRAIN",
+      "task": "HOLD-blue",
+      "mode": "M_FREE",
+      "natural": true,
+      "Teacher_takeover": false,
+      "behavior": "FROZEN_CONTROL250_PLUS_F7_B250",
+      "policy_seed": 531974000,
+      "maximum_queries": 120,
+      "max_ticks": 35703,
+      "original_unconsumed_R4_seed_changed_explicitly_to_avoid_consumed_key_overlap": true,
+      "previous_V95_negative_or_failed_qualification_not_promoted": true,
+      "execution_authorized": true,
+      "phase": "S2_TRAIN",
+      "scene_name": "CHV1-TRAIN-F2-G02"
+    },
+    {
+      "id": "V95X_F7B_DATA_16",
+      "order": 16,
+      "stage": "S2_R1_REBIND9",
+      "unused_original_slot": "V94_R4_DIAG_R1_09",
+      "source_slot_status": "CLOSED_UNSTARTED_R4_R1_REQUIRES_NEW_REBIND",
+      "source_scene": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-geometries-20261121-01/population/CHV1-TRAIN-F1-G02/SCENE.private.mjb",
+        "sha256": "ba55a65ce2d5a57917ec4f1d49ee38af15c4e495d10a5b8781d06ce6e787f723"
+      },
+      "source_teacher_spec": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F1-HOLD-blue-02/EXECUTION_SPEC.json",
+        "sha256": "ad58d96137bd737406fc0246c16205e1ed8bd99153391346276cd72c319c995b"
+      },
+      "reset": 1135139899,
+      "family": "F1",
+      "critic_role": "TRAIN",
+      "task": "HOLD-blue",
+      "mode": "M_FREE",
+      "natural": true,
+      "Teacher_takeover": false,
+      "behavior": "FROZEN_CONTROL250_PLUS_F7_B250",
+      "policy_seed": 531975000,
+      "maximum_queries": 120,
+      "max_ticks": 35703,
+      "original_unconsumed_R4_seed_changed_explicitly_to_avoid_consumed_key_overlap": true,
+      "previous_V95_negative_or_failed_qualification_not_promoted": true,
+      "execution_authorized": true,
+      "phase": "S2_TRAIN",
+      "scene_name": "CHV1-TRAIN-F1-G02"
+    },
+    {
+      "id": "V95X_F7B_DATA_17",
+      "order": 17,
+      "stage": "S2_R1_REBIND9",
+      "unused_original_slot": "V94_R4_DIAG_R1_10",
+      "source_slot_status": "CLOSED_UNSTARTED_R4_R1_REQUIRES_NEW_REBIND",
+      "source_scene": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-geometries-20261121-01/population/CHV1-TRAIN-F1-G03/SCENE.private.mjb",
+        "sha256": "30ddc30db168df862036b38e72dc0ec1af8188a47d26aa4e0757679a0f1e2e13"
+      },
+      "source_teacher_spec": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F1-HOLD-blue-03/EXECUTION_SPEC.json",
+        "sha256": "8dffbca4de1946f04766f8200f0a411e163dc1c983eb433fcdb50446cb6c8f4e"
+      },
+      "reset": 1721046573,
+      "family": "F1",
+      "critic_role": "TRAIN",
+      "task": "HOLD-blue",
+      "mode": "M_FREE",
+      "natural": true,
+      "Teacher_takeover": false,
+      "behavior": "FROZEN_CONTROL250_PLUS_F7_B250",
+      "policy_seed": 531976000,
+      "maximum_queries": 120,
+      "max_ticks": 35703,
+      "original_unconsumed_R4_seed_changed_explicitly_to_avoid_consumed_key_overlap": true,
+      "previous_V95_negative_or_failed_qualification_not_promoted": true,
+      "execution_authorized": true,
+      "phase": "S2_TRAIN",
+      "scene_name": "CHV1-TRAIN-F1-G03"
+    },
+    {
+      "id": "V95X_F7B_DATA_19",
+      "order": 19,
+      "stage": "S2_R1_REBIND9",
+      "unused_original_slot": "V94_R4_DIAG_R1_12",
+      "source_slot_status": "CLOSED_UNSTARTED_R4_R1_REQUIRES_NEW_REBIND",
+      "source_scene": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-geometries-20261121-01/population/CHV1-TRAIN-F2-G02/SCENE.private.mjb",
+        "sha256": "9bf333de0c825720de884e965781f525bb431bf24ee222341a9af3c58e84ca07"
+      },
+      "source_teacher_spec": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F2-HOLD-blue-02/EXECUTION_SPEC.json",
+        "sha256": "e4e6a8d10eb1595e4822238c07c18f6a9cde7180390208734c50b26ec4a84f30"
+      },
+      "reset": 943530236,
+      "family": "F2",
+      "critic_role": "TRAIN",
+      "task": "HOLD-blue",
+      "mode": "M_FREE",
+      "natural": true,
+      "Teacher_takeover": false,
+      "behavior": "FROZEN_CONTROL250_PLUS_F7_B250",
+      "policy_seed": 531978000,
+      "maximum_queries": 120,
+      "max_ticks": 35703,
+      "original_unconsumed_R4_seed_changed_explicitly_to_avoid_consumed_key_overlap": true,
+      "previous_V95_negative_or_failed_qualification_not_promoted": true,
+      "execution_authorized": true,
+      "phase": "S2_TRAIN",
+      "scene_name": "CHV1-TRAIN-F2-G02"
+    }
+  ],
+  "phases": [
+    {
+      "id": "PILOT_F1",
+      "order": [
+        1,
+        2
+      ],
+      "max_GPU_seconds": 2700,
+      "condition": "new role granted, independent risk/admission review and live resources; one at a time; both safe clean nonzero before F2",
+      "card_ids": [
+        "V95X_F7B_DATA_01",
+        "V95X_F7B_DATA_02"
+      ],
+      "max_starts": 2,
+      "max_ticks": 71406,
+      "max_requests": 240,
+      "max_components": 720,
+      "roles": {
+        "TRAIN": 2,
+        "HELDOUT": 0
+      }
+    },
+    {
+      "id": "PILOT_F2_NEW_SCENE",
+      "order": [
+        11
+      ],
+      "max_GPU_seconds": 2700,
+      "condition": "both F1 safe and independent G02 whole-arm/observation/Teacher feasibility review; new scene not G00, one at a time; safe clean nonzero before rest",
+      "card_ids": [
+        "V95X_F7B_DATA_11"
+      ],
+      "max_starts": 1,
+      "max_ticks": 35703,
+      "max_requests": 120,
+      "max_components": 360,
+      "roles": {
+        "TRAIN": 1,
+        "HELDOUT": 0
+      }
+    },
+    {
+      "id": "S1_REMAINDER",
+      "order": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "max_GPU_seconds": 5400,
+      "condition": "PILOT_F2 safe; sequential; fixed TRAIN/HELDOUT; stop if heldout class support mathematically impossible",
+      "card_ids": [
+        "V95X_F7B_DATA_04",
+        "V95X_F7B_DATA_05",
+        "V95X_F7B_DATA_06",
+        "V95X_F7B_DATA_07",
+        "V95X_F7B_DATA_08",
+        "V95X_F7B_DATA_09",
+        "V95X_F7B_DATA_10"
+      ],
+      "max_starts": 7,
+      "max_ticks": 249921,
+      "max_requests": 840,
+      "max_components": 2520,
+      "roles": {
+        "TRAIN": 1,
+        "HELDOUT": 6
+      }
+    },
+    {
+      "id": "S2_TRAIN",
+      "order": [
+        12,
+        13,
+        15,
+        16,
+        17,
+        19
+      ],
+      "max_GPU_seconds": 7200,
+      "condition": "S1 clean and >=2+2 eligible heldout, if value or compatible policy train support still inadequate and remaining fixed TRAIN capacity can meet; S2 and reserve share same 7200 sec ceiling, no duplicate",
+      "card_ids": [
+        "V95X_F7B_DATA_12",
+        "V95X_F7B_DATA_13",
+        "V95X_F7B_DATA_15",
+        "V95X_F7B_DATA_16",
+        "V95X_F7B_DATA_17",
+        "V95X_F7B_DATA_19"
+      ],
+      "max_starts": 6,
+      "max_ticks": 214218,
+      "max_requests": 720,
+      "max_components": 2160,
+      "roles": {
+        "TRAIN": 6,
+        "HELDOUT": 0
+      }
+    }
+  ],
+  "quarantine_suffixes": [
+    3,
+    14,
+    18
+  ],
+  "quarantine_scene": "CHV1-TRAIN-F2-G00",
+  "any_physical_STOP_pauses_remainder": true,
+  "no_known_pair_exception": true,
+  "all_original_lower_control_and_physics_frozen": true,
+  "source": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/CODE_RUNTIME_01/v96_prepare.py",
+    "sha256": "c84a9a7d9d0986f00a7834566516623db4044b9ccf0e9688ae153a7203c40746"
+  }
+}

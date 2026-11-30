@@ -1,0 +1,95 @@
+{
+  "schema": "SLA_V96_ACTUAL_USER_SCIENTIFIC_ALLOCATION",
+  "actual_grant": true,
+  "plan_SHA": "1b8072ae8484c16a6801aa449219ae0056f784f8",
+  "original_V94_V95_grants_continue": true,
+  "execution_PR": 531,
+  "owner": "EXISTING_PR531_SINGLE_OWNER",
+  "actual_user_instruction": "批准修订后的16个条件性自然经验采集回合，按照固定名册、种子、场景、角色及阶段顺序执行。原R4未启动7槽及原SE剩余9槽重新绑定至冻结F7-B的TRAIN诊断经验；F2-G00三槽隔离。任何真实非法接触、硬STOP或未知暂停余批。AG0影子、F9上层全动作及RECAP准备；原value/Head按真实准入继续。全部预算、GPU时长及截止不增加。",
+  "callable_card_suffixes": [
+    1,
+    2,
+    11,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12,
+    13,
+    15,
+    16,
+    17,
+    19
+  ],
+  "quarantine_suffixes": [
+    3,
+    14,
+    18
+  ],
+  "quarantine_scene": "CHV1-TRAIN-F2-G00",
+  "phases": [
+    "PILOT_F1",
+    "PILOT_F2_NEW_SCENE",
+    "S1_REMAINDER",
+    "S2_TRAIN"
+  ],
+  "callable_caps": {
+    "starts": 16,
+    "ticks": 571248,
+    "requests": 1920,
+    "components": 5760,
+    "GPU_seconds": 18000
+  },
+  "original_global_experience_caps": {
+    "starts": 24,
+    "ticks": 856872,
+    "requests": 2880,
+    "components": 8700,
+    "GPU_seconds": 43200
+  },
+  "actual_prior_experience": {
+    "starts": 5,
+    "ticks": 110600,
+    "requests": 329,
+    "components": 597,
+    "GPU_seconds": 2041.420014133677
+  },
+  "forbidden_contact_hard_STOP_unknown_pauses_all_remainder": true,
+  "no_known_contact_continuation_exception": true,
+  "stopped_World_never_restarted": true,
+  "ordinary_clean_safe_task_failure_allowed": true,
+  "original_lower_controller_physics_and_safety_frozen": true,
+  "F9_CPU_only": true,
+  "AG0_shadow_only": true,
+  "AG1_actual_control": false,
+  "F9_formal": false,
+  "REC_FULL": false,
+  "new_SAC_RLPD": false,
+  "new_teacher_correction": false,
+  "new_formal_allocation": 0,
+  "new_fixed_eval_allocation": 0,
+  "formal_cap": 7000,
+  "fixed_cap": 5700,
+  "engineering_count_cap": null,
+  "GPU_sharing": true,
+  "value_existing_grant": {
+    "applies": 1000,
+    "forwards": 12000,
+    "GPU_seconds": 7200
+  },
+  "RECAP_existing_grant": {
+    "formal": 500,
+    "components": 3300
+  },
+  "all_original_data_value_policy_release_gates_unchanged": true,
+  "total_GPU_hours": 320,
+  "Hopper_hours": 80,
+  "deadline_epoch": 1796445712,
+  "deadline_sgt": "2026-12-05T12:41:52+08:00",
+  "repeated_per_task_confirmation_not_required_within_this_actual_scope": true,
+  "old_DATA19_request_not_granted": true,
+  "prior_negative_results_and_all_consumption_preserved": true
+}

@@ -1,5 +1,15 @@
 # V9.2 SLA-base first — actual execution
 
+## V9.6已获用户明确批准并恢复active：16卡CPU/噪声/冻结入口通过，尚未启动原生 · 2026-11-30
+
+固定1b8072ae五文件已完整读取且远端Git blob一致；actual user grant已封存Core，原19申请未批准规则不沿用。新顺序01,02→11→04,05–10→条件12,13,15,16,17,19；03/14/18 G00隔离，原R4七槽和原SE九槽明确重绑定。任何新非法接触/硬STOP/未知停余批，无已知接触自动继续例外；所有原控制、物理保护、预算及截止不变。Goal服务实际active，旧blocked回执保留历史。
+
+16原实际native解释器CPU入口、1920真实CUDA噪声/旧三sentinel/无实耗329重合、实际worker imports/原site纯CPU fixture通过。预测AST与archive-only V95完全一致；去除纯归档两句后与旧实际F7-B预测数学一致。五个固定场景均有真实Teacher同native/controller字节成功，静态采样最小link6–蓝块净空1.584–7.821mm；这是可行性和入口证据，不证明新策略未来安全，不解除G00隔离。新冷版本只保存已算features/raw/noise，无新网络或优化因素。
+
+本快照新模型前向/物理均0，仅新噪声GPU时间独立入账；formal2500/7000、fixed2364/2362 of5700、原5启动110600tick保持。准备用原有限后台runner逐卡执行第一F1，之后按阶段门自动推进；AG0与F9 CPU并行。不是已经取得16卡结果，也不把原F7/D8/F8科学失败改为通过。
+
+[实际用户用途授权](V96_USER_ALLOCATION_ACTUAL.json) · [固定16名册](V96_ACTUAL_GRANTED_ROSTER16.json) · [原生CPU16](V96_NATIVE_CPU16_ACTUAL.json) · [Teacher/风险复核](V96_RISK_REVIEW_ACTUAL.json)。以下历史回执保留。
+
 ## Goal实际状态：Blocked — 等待科学范围变更确认 · 2026-11-30 21:40 SGT
 
 同一阻塞连续三个Goal回合复核，现已由Goal服务实际标记blocked，未标记完成。当前Core原单元inactive/MainPID0、四租约CLOSED、无模型/原生计算；Hopper qselect无本用户现役PBS。PR530仍为648da95d，PR531已发布6aab0baf来源审核和待确认登记，没有新科学用途确认或后台任务可等待。
