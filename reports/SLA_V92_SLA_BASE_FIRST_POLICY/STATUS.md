@@ -1,5 +1,15 @@
 # V9.2 SLA-base first — actual execution
 
+## V9.5实绩：F8-S250/180阴性关闭；R4192真实转移；SE12原生CPU入口通过 · 2026-11-30
+
+742458.hopper-m-02 F/Exit0，4工程/冷恢复后fresh250，实际16000访问和全部250batch匹配B，22成员SHA回Core。F8-S250全部20 CLOSE方向正确、LIFT大幅改善；固定/额外/head留出CLOSE4.208/2.737/3.695mm，额外raw25%与保持门未过，两端点不准入原生、不续训。156头＋8冷请求24组件全部180/180闭合，原资源profile网络前拒绝保留。
+
+R4首轮2成功/1真实接触STOP/9未启动，65803tick/195组件；192真实非重叠P10转移封存，STOP最后19未确认tick/缺失RGB不造transition。value仅2成功1失败无heldout，value/RECAP0；实际Control动作兼容目标0。已批原R2重绑定SE12名册锁定，原实际native解释器12/12 CPU通过；真实CUDA/完整worker/资源租约与前两张原生资格仍待，F7物理0。
+
+formal2500/7000、engineering56/历史26、fixed2364/2362 of5700；REC_HEAD500/B4000保留，旧未知1/D8预检1不抹，GQ6/33518不变。全部底层冻结。
+
+[完整结果与READY后继](V95_F8_S_RESULT_AND_SE_READY_WORK_20261130.md)。长期Goal继续，不把本轮结项当研究完成。下文历史时点保留。
+
 ## V9.5已批准切换：R4首轮2成功/1真实接触STOP/9未启动；F8-S单因素CPU通过 · 2026-11-30
 
 固定648da95d五文件已读且Git blob匹配，formal cap7000/fixed5700；其他原额度、截止及全部底层冻结不变。R4真实195/195请求，3启动/65803tick，前两自然移动抓持成功，第三x5_link6接触蓝块触发STOP、之后0积分；全部租约关闭，九卡不重试。原R2未启动、F7探索未派发。value两成功一安全失败/无heldout不足，不训练。

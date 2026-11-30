@@ -1,0 +1,52 @@
+{
+  "status": "V95_ACTION_CREDIT_SCREEN_CPU_FIXTURES_AND_REAL_SUPPORT_MISSING",
+  "fixtures": {
+    "SE3_exact_match_pass": true,
+    "position_101micron_reject": true,
+    "rotation_101millidegree_reject": true,
+    "timing_ACK_other_channel_inverse_mismatches_reject": true,
+    "empty_policy_support_blocks": true,
+    "no_real_Control_predictions_or_compatible_training_labels_claimed": true
+  },
+  "current_policy_support": {
+    "policy_support_ready": false,
+    "episode_counts": {
+      "TRAIN": {
+        "SUCCESS": 0,
+        "FAILURE": 0
+      },
+      "HELDOUT": {
+        "SUCCESS": 0,
+        "FAILURE": 0
+      }
+    },
+    "CLOSE_transitions": {
+      "0": 0,
+      "1": 0
+    },
+    "CLOSE_distinct_episodes": {
+      "0": 0,
+      "1": 0
+    },
+    "actual_compatible_episode_gate": false,
+    "CLOSE_both_advantage_class_gate": false,
+    "R4_motion_not_substituted": true,
+    "shared_BC_AC_action_dataset_required": true
+  },
+  "real_R4_complete_transitions": 192,
+  "real_R4_terminals": {
+    "success": 2,
+    "failure": 1,
+    "heldout": 0
+  },
+  "real_frozen_Control_same_observation_compiled_action_pairs": 0,
+  "current_compatible_Actor_labels": 0,
+  "value_data_adequacy": false,
+  "REC_HEAD_ready": false,
+  "model_calls": 0,
+  "optimizer_updates": 0,
+  "physics_ticks": 0,
+  "screen_source_SHA256": "db95ca22309e39c5506827b52355267eae0086e4254a73075c64e3fb9be3fb72",
+  "raw_nominal_or_achieved_TCP_never_substitute_consumed_command": true,
+  "actual_new_Control_calls_deferred_until_data_warrants": true
+}
