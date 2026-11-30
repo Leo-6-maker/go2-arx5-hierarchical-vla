@@ -28,19 +28,35 @@ def features(prefix, normalized_base_H40, normalized_measured_state7, control_ch
     return jax.lax.stop_gradient(x)
 
 
-def predict(parameters, frozen_features, frozen_physical_H40):
+def residual(parameters, frozen_features):
     import jax
     import jax.numpy as jnp
-    assert frozen_physical_H40.shape[-2:] == (40, 10)
     x = jax.lax.stop_gradient(frozen_features)
-    base = jax.lax.stop_gradient(frozen_physical_H40)
     hidden = jax.nn.gelu(x @ parameters['w1'] + parameters['b1'])
     hidden = jax.nn.gelu(hidden @ parameters['w2'] + parameters['b2'])
     # <=40mm is the complete original working stroke, not a new safety gate.
     # The resulting absolute width may still be invalid: do not silently clamp
     # it. The unchanged downstream full-H40/first-seam gate must reject it.
-    residual_fraction = jnp.tanh(hidden @ parameters['w3'] + parameters['b3'])
-    return base.at[..., 9].add(residual_fraction)
+    return jnp.tanh(hidden @ parameters['w3'] + parameters['b3'])
+
+
+def predict(parameters, frozen_features, frozen_physical_H40):
+    """Differentiable loss view; never use its dtype-cast pose as a command."""
+    import jax
+    assert frozen_physical_H40.shape[-2:] == (40, 10)
+    base = jax.lax.stop_gradient(frozen_physical_H40)
+    return base.at[..., 9].add(residual(parameters, frozen_features))
+
+
+def compose_for_deployment(parameters, frozen_features, frozen_physical_H40):
+    """Preserve the real float64 codec output outside JAX's float32 loss view."""
+    import numpy as np
+    base = np.asarray(frozen_physical_H40)
+    assert base.shape[-2:] == (40, 10) and np.isfinite(base).all()
+    out = base.copy()
+    out[..., 9] += np.asarray(residual(parameters, frozen_features))
+    assert np.array_equal(out[..., :9], base[..., :9])
+    return out
 
 
 def loss(parameters, x, base, teacher_command_width_m, valid):

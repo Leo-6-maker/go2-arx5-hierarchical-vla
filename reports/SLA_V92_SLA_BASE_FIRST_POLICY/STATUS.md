@@ -1,5 +1,15 @@
 # V9.2 SLA-base first — actual execution
 
+## F6-A与GQ-N1已获独立授权，360窗真实特征缓存完成 · 2026-11-30
+
+用户明确批准F6-A900组件前向与原A_FAST预留定向250正式、GQ-N1单卡6204tick。F6-B不自动启动。两项真实授权回执已绑定39b1b03d合同；工程不限次数、GPU共享和原预算/安全门保持。
+
+360窗CPU封包与原48 Actor观测在canonical F0输入处逐位一致；复用先前已核验RGB224与输入库，不重新扫描8245窗。已在Core真实完成**672 START/COMPLETE**＝312 ordinary基准动作＋360独立prefix，复用48份同输入/噪声/哈希的Control动作；不存在未知新调用。小型cache5.48MB已全部SHA转到Hopper，未传旧Control Adam/模型权重。当前offline1226尝试/1225确认（旧缺完成1保留）；formal1250、engineering36/历史26、physics0新增。
+
+首轮缓存路径检查在任何模型START前技术退出，旧CACHE_01失败保留；已核对正确受保护Control250封存身份后另起已关闭前向0的后继CACHE_02，成功完成。头部部署合成另外修正为host端复制原float64 EEF再只加jaw残差，避免JAX训练视图float32重写XYZ/rotation；零/非零头float64逐位检查及特征/prefix函数AST一致验证通过，科学参数/输入/目标未改。
+
+新GQ读API完整单卡入口CPU通过（原成功clock/full25tick freshness源码完全一致，新driver/observer正确绑定），尚无新增积分。Hopper将先在真实cache上完成4次工程更新与完整冷恢复，再全新零头/Adam正式250；不从资格头继承。实际JobID与新API卡结果随后追加，不将准备当作运行。
+
 ## F6与G40真实读取资格进入CPU准备；新增科学范围尚未分配 · 2026-11-30
 
 按用户附上的BALANCE审计，停止继续搜索全局梯度权重。BALANCE的6/8阴性、554/553离线分母、正式1250与工程36/历史26保持。新F6采用冻结Control250运动组件＋零输出夹爪头，不继承其Adam/EMA；这一新架构组件例外仍待实际分配。
