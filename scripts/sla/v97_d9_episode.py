@@ -70,6 +70,11 @@ def episode(original,adapter):
                 if teacher is None:
                     teacher=teacher_module.EarlyTeacher(initial,sample,spec['mobile_condition'],spec['multitask_geometry'],
                         spec['task_instruction_id'],prepared['previous_reference']['width_m'])
+                if state.last_consumer=='STUDENT'and teacher.last_committed_step is not None:
+                    # Cold successor candidate only; no write to the sealed runtime.
+                    from v97_teacher_external_prefix import synchronize
+                    sync=synchronize(teacher,meta,previous_consumed)
+                    write(folder/'V97_EXTERNAL_CONSUMPTION_SYNC.private.json',sync)
                 trial=copy.deepcopy(teacher)
                 trial,tprogram,tevidence,tmargin=teacher_module.checked_plan(trial,sample,reference,prepared['previous_reference'],adapter.base_pose_hold)
                 gap=wrist_gap(adapter.actual_state.model,risk_data,sample,adapter.task.color)

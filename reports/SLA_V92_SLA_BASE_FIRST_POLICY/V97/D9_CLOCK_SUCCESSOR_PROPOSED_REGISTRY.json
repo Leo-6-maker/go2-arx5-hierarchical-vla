@@ -1,0 +1,59 @@
+{
+  "schema": "SLA_V97_D9_CLOCK_TECHNICAL_SUCCESSOR_PROPOSED_V1",
+  "client_date_sgt": "2026-12-01",
+  "status": "NOT_GRANTED",
+  "actual_grant": false,
+  "parent_plan_SHA": "f4d3d07643cc294998020aa0e42701ccb366f671",
+  "preserve_first_failed_card": true,
+  "original_failure_receipt_SHA256": "a9b3ad538a4f67732a6302f8064310439baa0b984725e084664f49a0820e753e",
+  "new_card": {
+    "id": "V97_D9_F1_CLOCK_SUCCESSOR_01",
+    "source_unused_slot": "V95X_F7B_DATA_05",
+    "prior_slot_role": "CRITIC_HELDOUT_RESERVED_NOT_STARTED",
+    "prior_slot_scene": "CHV1-TRAIN-F2-G07",
+    "new_scene": "CHV1-TRAIN-F1-G03",
+    "policy_seed": 531984000,
+    "max_ticks": 35703,
+    "max_student_queries": 40,
+    "max_experience_components": 120,
+    "new_World_only": true,
+    "head_split": "TRAIN",
+    "execution_authorized": false
+  },
+  "new_caps": {
+    "V97_native_starts": 8,
+    "D9_native_starts": 4,
+    "V97_ticks": 285624,
+    "V97_experience_combos": 640,
+    "V97_experience_components": 1920,
+    "critic_heldout_slots_reserved": 5
+  },
+  "unchanged_caps": {
+    "original_total_experience_starts": 24,
+    "original_ticks": 856872,
+    "original_combos": 2880,
+    "original_components": 8700,
+    "V97_experience_GPU_seconds": 16000,
+    "D9_GPU_seconds": 6000,
+    "fixed_F9_components": 900,
+    "formal_J": 250,
+    "formal_M": 250,
+    "global_GPU_hours": 320,
+    "Hopper_GPU_hours": 80,
+    "deadline_sgt": "2026-12-05T12:41:52+08:00"
+  },
+  "preserved_remaining_critic_ids": [
+    "V95X_F7B_DATA_06",
+    "V95X_F7B_DATA_07",
+    "V95X_F7B_DATA_08",
+    "V95X_F7B_DATA_09",
+    "V95X_F7B_DATA_10"
+  ],
+  "first_failed_correction_audit_only_not_fit": true,
+  "original_two_F2_resume_only_after_new_F1_qualification_and_data_gate": true,
+  "any_STOP_technical_unknown_pauses_remainder": true,
+  "no_automatic_second_successor": true,
+  "all_frozen_controls_and_physical_protection": true,
+  "engineering_not_permission_gate": true,
+  "scope_change_requires_new_scientific_allocation": true
+}
