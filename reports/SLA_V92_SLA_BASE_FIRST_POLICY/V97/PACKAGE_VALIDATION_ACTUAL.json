@@ -1,0 +1,88 @@
+{
+  "schema": "SLA_V97_CPU_PUBLIC_PACKAGE_VALIDATION_V1",
+  "client_date_sgt": "2026-12-01",
+  "checks": {
+    "sealed_CPU_source_SHA256_matches": true,
+    "R0_full_confusion_denominator": {
+      "TP": 2,
+      "FP": 151,
+      "TN": 343,
+      "FN": 1,
+      "UNKNOWN": 83,
+      "total": 580
+    },
+    "exact_candidate_not_supervised_label": true,
+    "slot_roles_caps_and_parameter_count": true,
+    "Python_AST_pass_count": 5,
+    "synthetic_boundary_fixtures": {
+      "STUDENT_THEN_TEACHER_same_state_label": true,
+      "Teacher_continuation_separate": true,
+      "sticky_teacher_near_object": true,
+      "STOP_terminal": true,
+      "unapproved_scope_and_old_World_rejected": true,
+      "synthetic_only_not_native_qualification": true,
+      "control_writes": 0,
+      "physics_ticks": 0,
+      "model_calls": 0
+    }
+  },
+  "files": [
+    {
+      "path": "docs/protocols/SLA_V97_RISK_DAGGER_FULL_ACTION_PLAN_20261201.md",
+      "SHA256": "d98ff24afdd976cd3145c9b8e4de01bdd5c3fa11168ca4b41d9b1f03b8da7af9"
+    },
+    {
+      "path": "docs/protocols/SLA_V97_RISK_DAGGER_FULL_ACTION_REGISTRY_20261201.json",
+      "SHA256": "51ed90d40404320856e2a5ebd20122d875d334e9ad28022fec66b1eef072b546"
+    },
+    {
+      "path": "docs/protocols/SLA_V97_RISK_DAGGER_FULL_ACTION_RUNBOOK_20261201.md",
+      "SHA256": "56840315753f14c1f435bc1ec9beca9fb2f4f516ad93dd62880cb8753057ae24"
+    },
+    {
+      "path": "reports/SLA_V92_SLA_BASE_FIRST_POLICY/V97/CPU_PREPARATION_ACTUAL_20261201.md",
+      "SHA256": "ac92cef3a8b83ba77055add4746a19026c3f5230d6051b31dc2152d47f52e565"
+    },
+    {
+      "path": "reports/SLA_V92_SLA_BASE_FIRST_POLICY/V97/D9_CPU_ACTUAL.json",
+      "SHA256": "933c60710f0fbc5a98ba7d5d4653477d67a17897c555ea8d75f1d38728f2e4fc"
+    },
+    {
+      "path": "reports/SLA_V92_SLA_BASE_FIRST_POLICY/V97/F9_SYNTHETIC_MATH_CPU_ACTUAL.json",
+      "SHA256": "c2332cf363d7e17e39eda30dacb273fb0c7e3a6e6f88091841c164b83e82c443"
+    },
+    {
+      "path": "reports/SLA_V92_SLA_BASE_FIRST_POLICY/V97/R0_CPU_ACTUAL.json",
+      "SHA256": "782600ba2447bfeab9226dfcb357197a94c6a4c8e52ae950bcb4ec7f433972a3"
+    },
+    {
+      "path": "scripts/sla/v97_d9_boundary.py",
+      "SHA256": "d0d96c0e083cd4e26129626aaa40b7aa32263ade2fc126bc18e736b8f562a121"
+    },
+    {
+      "path": "scripts/sla/v97_d9_cpu.py",
+      "SHA256": "08dd974306d1813b6d809bbbae398e9e637a92e87b292a65ea1465a5d42a21c0"
+    },
+    {
+      "path": "scripts/sla/v97_pose_math.py",
+      "SHA256": "d8473eae878cd7fab54dd11f53ad07283ba9a6b763dec20b9eed83f629dd1dc5"
+    },
+    {
+      "path": "scripts/sla/v97_r0_shadow_cpu.py",
+      "SHA256": "fd415585ad4f330a214c44ac6b6e4bc299b06ff00ebc9dae933f2f076323995b"
+    },
+    {
+      "path": "scripts/sla/v97_scope_prepare.py",
+      "SHA256": "853dffa552f4be98c3820d9a1156ddff589cc87f81c6ae3ad52aefd8b2b6e788"
+    },
+    {
+      "path": "scripts/sla/v97_site_cpu.sh",
+      "SHA256": "7ec8565d99cfdbe6987b2d37da0bcaf749ace33d27d3b5432ff1c6ca7870db26"
+    }
+  ],
+  "scientific_allocation": false,
+  "new_native_starts": 0,
+  "new_model_calls": 0,
+  "new_optimizer_updates": 0,
+  "new_PBS": 0
+}
