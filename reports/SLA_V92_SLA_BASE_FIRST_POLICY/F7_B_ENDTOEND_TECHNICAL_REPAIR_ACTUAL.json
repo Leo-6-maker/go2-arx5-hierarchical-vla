@@ -1,0 +1,38 @@
+{
+  "status": "F7_B_FIRST_END_TO_END_READONLY_HOST_FEATURE_TECHNICAL_FAILURE_CLOSED_BEFORE_HEAD_CALL",
+  "old_service": "wm02-V93-F7-B-ENDTOEND-01",
+  "component_START": 2,
+  "component_COMPLETE": 2,
+  "unknown_components": 0,
+  "head_predictions": 0,
+  "failure": "Host np.asarray view of JAX feature is read-only; assignment of actual previous command failed",
+  "no_saved_base_or_prefix_output_for_reuse": true,
+  "ledger_SHA256": "02876acf7abed3e03306983f58b487c61a3731920d7eb540623385839ad98015",
+  "repair": "Explicit host copy, unchanged feature bytes outside reserved slot",
+  "CPU_real_feature_copy_check": true,
+  "remaining_fixed_requests": {
+    "cold_process1": [
+      "DIAG06",
+      "DIAG12",
+      "DIAG18"
+    ],
+    "cold_process2": [
+      "DIAG00",
+      "DIAG06",
+      "DIAG12",
+      "DIAG18"
+    ]
+  },
+  "original_attempted_requests": 1,
+  "remaining_requests": 7,
+  "total_request_attempts_max8": true,
+  "component_budget": {
+    "head_eval156": 156,
+    "technical_base_prefix2": 2,
+    "remaining7x3": 21,
+    "total179": 179,
+    "cap180": 180
+  },
+  "no_full_batch_replay": true,
+  "no_new_training_or_physics": true
+}
