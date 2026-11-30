@@ -1,0 +1,275 @@
+{
+  "schema": "V98_NIGHT_RESULT_ACTUAL_V1",
+  "date_sgt": "2026-12-01",
+  "PR": 531,
+  "campaign_status": "FAILURE_BRANCH_SETTLED_WITH_ACTUAL_CPU_SCIENCE",
+  "autonomous_mobile_manipulation_goal_achieved": false,
+  "allocation": {
+    "file": "USER_NIGHT_ALLOCATION_ACTUAL.json",
+    "sha256": "eda9a90b3c86355a4a2f99b3823a0a8220b37e2455e5a63352520e05d5dedd4e"
+  },
+  "execution_commit": "d73206f93a62773d8509df690951c07e4643ae54",
+  "night_start_epoch": 1796065859,
+  "maximum_end_epoch": 1796094659,
+  "original_project_deadline_epoch": 1796445712,
+  "native_cards": [
+    {
+      "id": "V97_D9_F1_CLOCK_SUCCESSOR_01",
+      "result": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V98/D9_ENTRY_01/V97_D9_F1_CLOCK_SUCCESSOR_01/RESULT.private.json",
+        "sha256": "563b81fccc2212b8ba31df3b82e2499df4ba47e52557490f8389816f7ccdcad3"
+      },
+      "spec": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V98/D9_ENTRY_01/V97_D9_F1_CLOCK_SUCCESSOR_01/EXECUTION_SPEC.json",
+        "sha256": "f3c3fab2a71fb8f81c96018890fab23a6a27ac167f8f152214f19f01528cbffb"
+      },
+      "code": 1,
+      "native_ticks": 6453,
+      "model_requests": 2,
+      "safe_terminal": false,
+      "actual_ACK_trace_integrity": true,
+      "task_atoms": 30,
+      "auxiliary_task_success": false,
+      "not_autonomous_success": true,
+      "bidirectional_handoff": false,
+      "selected_genuine": 0,
+      "selected_continuation": 0,
+      "data_gate": false,
+      "source_head_split": "TRAIN",
+      "status": "TECHNICAL_FAILURE_CLEAN_TERMINAL",
+      "roles": [
+        "STUDENT",
+        "TEACHER",
+        "STUDENT"
+      ],
+      "raw_genuine_corrections": 1,
+      "admitted_corrections": 0,
+      "selected_genuine_zero_in_stage_due_to_missing_final_data_file": true
+    },
+    {
+      "id": "V97_D9_F2_FIT_01",
+      "status": "NOT_STARTED_F1_GATE_FAILED",
+      "native_ticks": 0,
+      "model_requests": 0
+    },
+    {
+      "id": "V97_D9_F2_HEAD_HELD_01",
+      "status": "NOT_STARTED_F1_GATE_FAILED",
+      "native_ticks": 0,
+      "model_requests": 0
+    },
+    {
+      "id": "V97_F9_NAT_F1_01",
+      "status": "NOT_STARTED_F1_GATE_FAILED",
+      "native_ticks": 0,
+      "model_requests": 0
+    },
+    {
+      "id": "V97_F9_NAT_F2_G02_01",
+      "status": "NOT_STARTED_F1_GATE_FAILED",
+      "native_ticks": 0,
+      "model_requests": 0
+    },
+    {
+      "id": "V97_F9_NAT_F2_NEW_01",
+      "status": "NOT_STARTED_F1_GATE_FAILED",
+      "native_ticks": 0,
+      "model_requests": 0
+    },
+    {
+      "id": "V97_F9_NAT_F1_02",
+      "status": "NOT_STARTED_F1_GATE_FAILED",
+      "native_ticks": 0,
+      "model_requests": 0
+    }
+  ],
+  "unknown_native_results": 0,
+  "D9_failure": "Native lazy import of unavailable SciPy before second Teacher takeover",
+  "not_evidence_of_WBC_or_policy_inability": true,
+  "F9_J250": {
+    "status": "NOT_STARTED_DATA_NOT_ADMITTED",
+    "engineering_updates": 0,
+    "formal_START": 0,
+    "formal_COMPLETE": 0,
+    "checkpoints": []
+  },
+  "F9_M250": {
+    "status": "NOT_STARTED_DATA_NOT_ADMITTED",
+    "engineering_updates": 0,
+    "formal_START": 0,
+    "formal_COMPLETE": 0,
+    "checkpoints": []
+  },
+  "F9_fixed_offline_components_used": 0,
+  "F9_natural_starts": 0,
+  "new_Hopper_PBS_jobs": [],
+  "future_CPU_candidate": {
+    "evidence": {
+      "file": "D9_FUTURE_NATIVE_CPU_R2_ACTUAL.json",
+      "sha256": "18477b99bd7327fd3e9c3bcb8b90abff49b4936905f468051583a6df64dd9035"
+    },
+    "status": "NOT_ADMITTED_NO_REPLACEMENT_SAMPLE",
+    "actual_native_import_repaired_with_existing_numpy_geometry": true,
+    "original_full_H40_pass": false,
+    "rejection": "CONTINUOUS_TEACHER_RETAINS_15MM_H40_SPAN",
+    "observed": {
+      "actual_span_m": 0.015619006275588921,
+      "threshold_m": 0.015000000001,
+      "initial_velocity_m_s": [
+        0.008331537246704102,
+        0.0027908943593502045,
+        -0.0014913082122802734
+      ],
+      "original_Teacher_translation_speed_limit_m_s": 0.0075,
+      "no_reference_installed": true,
+      "no_guard_override": true
+    },
+    "exact_previously_consumed_Teacher_replay_error": 0.0
+  },
+  "WM_E": {
+    "primary_evidence": {
+      "file": "WM_E_TASK_PREDICTION_ACTUAL.json",
+      "sha256": "26fefa2a992a590b057fc7e7ad2e0ab14eea1396813549de1744e0e805ea0236"
+    },
+    "episodes": 20,
+    "Teacher_episodes": 14,
+    "Student_episodes": 6,
+    "scene_groups": 14,
+    "shared_anchors_per_horizon": 1383,
+    "horizons_ms": [
+      50,
+      150,
+      500
+    ],
+    "matched_fits": 84,
+    "mechanism_gate_pass": true,
+    "primary_relative_improvement": 0.10022086770774818,
+    "family_relative_degradation": {
+      "F1": -0.12071270899492026,
+      "F2": -0.08213692237945991
+    },
+    "not_independent_release_or_task_success_or_causal_control_feature_effect": true,
+    "post_result_block_diagnostic": {
+      "file": "WM_E_FEATURE_BLOCKS_ACTUAL.json",
+      "sha256": "916d403c4ae705332c512e3729acbc803118455f6d839358cec9327dd2e42af7"
+    },
+    "post_result_block_fits": 252,
+    "prior_completed_base_Ridge_fits_reused": 42,
+    "new_task_and_block_fits": 336,
+    "neural_optimizer_updates": 0,
+    "physics_ticks": 0,
+    "GPU_seconds": 0,
+    "recorded_peak_predictor_RSS_kB": 462820,
+    "predictor_and_block_CPU_wall_seconds": 12.872600983828306,
+    "CPU_affinity": [
+      18,
+      19
+    ],
+    "maximum_authorized_cores": 4,
+    "maximum_authorized_memory_bytes": 17179869184,
+    "maximum_authorized_wall_seconds": 7200
+  },
+  "executor_policy_diagnostic": {
+    "evidence": {
+      "file": "RUNTIME_POLICY_COMPATIBILITY_ACTUAL.json",
+      "sha256": "23a56a1a08dfbce09f4b8bc0e4093c3e1fdff2a29494284df57904c68d58584d"
+    },
+    "episodes": 11,
+    "CPU_wall_seconds": 296.3589281896129,
+    "compatibility": {
+      "arm_position_lookahead_0.15s": {
+        "n": 71949,
+        "compatible_n": 71929,
+        "fraction": 0.9997220253234931,
+        "maximum_per_episode_p95": 3.692963258281609e-08
+      },
+      "arm_feedforward_velocity_factor_0.4": {
+        "n": 71949,
+        "compatible_n": 71929,
+        "fraction": 0.9997220253234931,
+        "maximum_per_episode_p95": 1.0363694268083472e-08
+      },
+      "base_pose_lookahead_0.3s_IMU_VERTICAL_OFFSET": {
+        "n": 71948,
+        "compatible_n": 71906,
+        "fraction": 0.9994162450658809,
+        "maximum_per_episode_p95": 3.2947413719156116e-09
+      }
+    },
+    "selected_policy_ID": "NOT_EXPORTED"
+  },
+  "usage": {
+    "new_native_starts": 1,
+    "new_native_ticks": 6453,
+    "new_student_combos": 2,
+    "new_component_START": 6,
+    "new_component_COMPLETE": 6,
+    "new_GPU_seconds": 97.12775461934507,
+    "new_resident_model_GPU_seconds": 96.86471366882324,
+    "new_noise_GPU_seconds": 0.26304095052182674,
+    "cumulative_D9_GPU_seconds": 202.70231154374778,
+    "D9_GPU_cap_seconds": 6000,
+    "cumulative_experience_GPU_seconds": 3576.8251086929813,
+    "experience_GPU_cap_seconds": 16000,
+    "V97_native_starts_used": 2,
+    "V97_start_cap": 8,
+    "V97_ticks_used": 12906,
+    "V97_tick_cap": 285624,
+    "V97_combos_used": 4,
+    "V97_combo_cap": 640,
+    "V97_components_used": 12,
+    "V97_component_cap": 1920,
+    "full_experience_starts_used": 10,
+    "full_experience_start_cap": 24,
+    "full_experience_ticks_used": 203171,
+    "full_experience_tick_cap": 856872,
+    "full_experience_combos_used": 584,
+    "full_experience_combo_cap": 2880,
+    "full_experience_components_used": 1362,
+    "full_experience_component_cap": 8700,
+    "formal_updates_unchanged": 2500,
+    "formal_base_cap": 7500,
+    "conditional_unallocated_reserve": 1500,
+    "fixed_offline_START_unchanged": 2364,
+    "fixed_offline_COMPLETE_unchanged": 2362,
+    "fixed_offline_cap": 6600,
+    "REC_HEAD_B_M0_B_C0_untouched": true,
+    "global_GPU_cap_hours": 320,
+    "Hopper_GPU_cap_hours": 80
+  },
+  "all_original_lower_controls_and_physical_guards_frozen": true,
+  "old_STOP_World_never_resumed": true,
+  "original_single_owner_Journal_WorldLock_dispatcher_reused": true,
+  "final_site_state": {
+    "file": "FINAL_SITE_STATE_ACTUAL.json",
+    "sha256": "538ee3671628e9a5c1241860cc23475682f0bc524b05cb45543fd5058b77d20f"
+  },
+  "Hopper_readonly_observation": {
+    "epoch": 1796067147,
+    "user": "e1192548",
+    "qselect_returned_job_IDs": [],
+    "no_new_submission": true
+  },
+  "F10_formal": "NOT_ALLOCATED_F9_NOT_COMPLETED",
+  "WM_control_deployment": false,
+  "next_priority": "Teacher upper handoff feasibility within original H40 bound; a new native successor needs a separate science allocation",
+  "missing_dependency": "actual F1 S->T->S->T plus >=8 genuine corrections; no free replacement after physical/model effects",
+  "evidence": [
+    {
+      "file": "EXECUTOR_CONTRACT_ACTUAL.json",
+      "sha256": "9ed226b258b77700dd061105b246c77286de230dbace17acb5a7b051ecb93f2b"
+    },
+    {
+      "file": "CORRECTION_COVERAGE_NIGHT_ACTUAL.json",
+      "sha256": "335ccf62a500676c9cba336b48202696ee9d4e392986bf52a701d298781354af"
+    },
+    {
+      "file": "D9_CLOCK_SUCCESSOR_SETTLEMENT_ACTUAL.json",
+      "sha256": "7c2b66a7db3c4e49ee70238cfa6440de6d26efd0ff6538e5974b6e37b95276e8"
+    },
+    {
+      "file": "F10_STATE_PORT_AUDIT_NOT_ALLOCATED.json",
+      "sha256": "54583ae76c079b9291e3c319be62afe5216b3e06e0cd0684739b7c1eb8b82780"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schema": "V97_D9_TEACHER_EXTERNAL_CLOCK_CPU_REPLAY_ACTUAL",
+  "client_date_sgt": "2026-12-01",
+  "replayed_executed_Teacher_program_max_abs_error": 0.0,
+  "replay_tolerance": 1e-10,
+  "original_rejection_reproduced": "CONTINUOUS_TEACHER_REQUIRES_EXACT_CONSUMED_P10_CLOCK",
+  "candidate_original_full_H40_pass": false,
+  "candidate_rejection": "CONTINUOUS_TEACHER_RETAINS_15MM_H40_SPAN",
+  "state_synchronization": {
+    "external_source": "ACTUAL_STUDENT_P10_ACK_KNOTS_NOT_UNCONSUMED_TEACHER",
+    "native_start_step": 6203,
+    "native_end_step": 6453,
+    "estimated_velocity_m_s": [
+      0.008331537246704102,
+      0.0027908943593502045,
+      -0.0014913082122802734
+    ],
+    "estimated_acceleration_m_s2": [
+      0.014603137969970703,
+      0.029192306101322174,
+      -0.013422966003417969
+    ],
+    "estimated_angular_velocity_rad_s": [
+      -0.0003116509481710536,
+      -0.005790104752316727,
+      -0.000133760722998423
+    ],
+    "estimated_angular_acceleration_rad_s2": [
+      -0.0071650305621041525,
+      -0.04753696565939074,
+      -0.006806715595835244
+    ],
+    "Teacher_phase_and_grip_clock_preserved": true,
+    "Teacher_commit_not_called": true,
+    "true_internal_filter_during_Student_not_observed": true,
+    "filter_state_is_new_explicit_endpoint_estimate": true,
+    "no_velocity_clamp_or_physical_guard_change": true,
+    "not_native_qualification": true
+  },
+  "original_margin": null,
+  "native_requalification": false,
+  "new_model_calls": 0,
+  "physics_ticks": 0,
+  "optimizer_updates": 0,
+  "first_D9_scientific_failure_not_rewritten": true,
+  "remaining_D9_and_F9_stay_paused": true,
+  "actual_native_interpreter_used": "/var/cache/users/liuyu-nfs/Projects/go2-arx5/PI0290/runtime/venv/bin/python",
+  "new_successor_science_not_allocated": true,
+  "source_SHA256": "b5e4eff08afba40ff12df0e262aed0a1e485c3cbbe1fb2b338dbbe7a9a427d8f",
+  "synchronizer_SHA256": "390b8a380e0c7a79aa2252e6989cd6a7ac63aa19120656e9fa65647e068498f4"
+}

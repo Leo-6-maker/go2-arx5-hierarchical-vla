@@ -1,0 +1,42 @@
+{
+  "schema": "V98_NIGHT_WME_FIXED_B2_B3_PRESPEC",
+  "epoch": 1796066587.1236134,
+  "source": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V98/CODE_WME_01/v98_wme_task_predict.py",
+    "sha256": "a1f9feebd38dbeba018ffd8516bbd2208682f4d78ad2cbc48152c3f37684d7d8"
+  },
+  "protected_scenes": [
+    "0b493698c6d5dd4ce4b585f8f35bc3a8077b24a45a36c9556cb7523401dcf908",
+    "0f591381579875522d97e4ef0815854f43b9b5431911afcd113021111af6cddd",
+    "17f389d37287e00f962752a99ea947a58a05ace0d4903408757fae91bfb07902",
+    "30ddc30db168df862036b38e72dc0ec1af8188a47d26aa4e0757679a0f1e2e13",
+    "32937f815591dd6f846f247a162279366ee37dab623bee18fbb48cdb2d91c482",
+    "76196c90890b1d1884d7486e5f8595592e2574fa5bbfb5c337575a34f3fbb796",
+    "e97ec0d209c77cc63217311a4bbbc5987e358a9196b87720a33c0e00bdefdf89"
+  ],
+  "used_scene_count": 14,
+  "all_original_TRAIN_only": true,
+  "horizons_ms": [
+    50,
+    150,
+    500
+  ],
+  "split": "LEAVE_ONE_WHOLE_SCENE_OUT_ALL_EPISODES_GROUPED",
+  "ridge_lambda": 1.0,
+  "hyperparameter_search_trials": 0,
+  "standardization_fit_train_only": true,
+  "shared_mask_all_four_models": true,
+  "B0": "PERSISTENCE_OF_PHYSICAL_STATE_RESIDUAL_COMPUTED_AGAINST_KNOWN_FUTURE_CANDIDATE",
+  "B1": "IDEAL_COMPILED_REFERENCE_TRACKING_BASE_PERSISTENCE_AND_PREVIOUS_JAW_REFERENCE",
+  "B2": "CURRENT_TCP_POSITION_ROTATION_MEASURED_JAW_PREEXECUTION_CANDIDATE_DELTA_POSE_AND_PREVIOUS_JAW_REFERENCE",
+  "B3": "B2_PLUS_CURRENT_BASE_HEIGHT_PITCH_ROLL_VELOCITY_AND_PAST50MS_POSE_JAW_REFERENCE_AND_CURRENT_TRACKING_RESIDUAL_PREVIOUS_JAW",
+  "targets": "DELTA_TCP6_DELTA_BASE3_DELTA_MEASURED_JAW1_FUTURE_TCP_TRACKING_RESIDUAL6",
+  "primary": "500ms_TCP_position_RMSE_m",
+  "mechanism_gate": {
+    "relative_improvement_at_least": 0.1,
+    "family_degradation_at_most": 0.1
+  },
+  "evaluation_is_development_scene_CV_not_independent_release": true,
+  "overlapping_windows_not_independent_trials": true,
+  "no_neural_or_physical_or_GPU_effects": true
+}

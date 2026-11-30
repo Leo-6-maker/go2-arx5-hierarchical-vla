@@ -1,0 +1,1193 @@
+{
+  "schema": "V98_ARCHIVED_POLICY_AND_ACTUATOR_COMPATIBILITY_ACTUAL",
+  "source": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V98/CODE_POLICY_CPU_01/v98_runtime_policy_compatibility.py",
+    "sha256": "bbd680b1c02b8b592d6289083438dbdc97e4f6f7b506c85824d1a00fbba64951"
+  },
+  "episodes": [
+    {
+      "id": "V94_R4_DIAG_R1_01",
+      "kind": "NATURAL",
+      "family": "F1",
+      "result": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V93/REC_R4_ROUND01_TECH02/V94_R4_DIAG_R1_01/RESULT.private.json",
+        "sha256": "1153a264a395b8d7d428dcbb47d33619be8b5148691acae0f88d51b17d988866"
+      },
+      "policy_message_controller_types": [
+        1
+      ],
+      "compatibility": {
+        "arm_position_lookahead_0.01s": {
+          "n": 7500,
+          "median": 0.002592264792331645,
+          "p95": 0.007050087565154614,
+          "maximum": 0.023867328677465712,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "arm_position_lookahead_0.15s": {
+          "n": 7500,
+          "median": 2.2871141016558914e-08,
+          "p95": 3.523997227931104e-08,
+          "maximum": 0.0007283296831852149,
+          "compatible_at_1e_5_fraction": 0.9997333333333334
+        },
+        "arm_position_lookahead_0.3s": {
+          "n": 7500,
+          "median": 0.014648576658514507,
+          "p95": 0.02065324318014431,
+          "maximum": 0.021113928324810682,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "arm_feedforward_velocity_factor_0.4": {
+          "n": 7500,
+          "median": 6.2399393279608046e-09,
+          "p95": 9.199996320102985e-09,
+          "maximum": 0.027269857843919835,
+          "compatible_at_1e_5_fraction": 0.9997333333333334
+        },
+        "arm_feedforward_velocity_factor_1.0": {
+          "n": 7500,
+          "median": 0.11328012673047325,
+          "p95": 0.12200572823015189,
+          "maximum": 0.20247033107815096,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "base_pose_lookahead_0.01s_IMU_VERTICAL_OFFSET": {
+          "n": 7500,
+          "median": 0.007095305070864347,
+          "p95": 0.008519599540899916,
+          "maximum": 0.015097882194904254,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "base_pose_lookahead_0.01s_TRUNK_ROTATED_OFFSET": {
+          "n": 7500,
+          "median": 0.02758584071831536,
+          "p95": 0.03065055393570183,
+          "maximum": 0.04248476175936353,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "base_pose_lookahead_0.15s_IMU_VERTICAL_OFFSET": {
+          "n": 7500,
+          "median": 0.0003060941974732016,
+          "p95": 0.0034442598533028813,
+          "maximum": 0.007684184565157945,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "base_pose_lookahead_0.15s_TRUNK_ROTATED_OFFSET": {
+          "n": 7500,
+          "median": 0.034988790250399734,
+          "p95": 0.03706159844614406,
+          "maximum": 0.04151381436907841,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "base_pose_lookahead_0.3s_IMU_VERTICAL_OFFSET": {
+          "n": 7500,
+          "median": 1.601234867804373e-09,
+          "p95": 2.6904920079825408e-09,
+          "maximum": 0.00021077879227821797,
+          "compatible_at_1e_5_fraction": 0.9996
+        },
+        "base_pose_lookahead_0.3s_TRUNK_ROTATED_OFFSET": {
+          "n": 7500,
+          "median": 0.04007988471779374,
+          "p95": 0.04223503988914562,
+          "maximum": 0.042520792253544,
+          "compatible_at_1e_5_fraction": 0.0
+        }
+      },
+      "measured_MPC_mount_vs_trunk_rigid_offset_error_m": {
+        "n": 751,
+        "median": 8.657777989857188e-09,
+        "p95": 2.602226192933845e-08,
+        "maximum": 0.0001767062403791972,
+        "compatible_at_1e_5_fraction": 0.9893475366178429
+      },
+      "actual_trunk_height_range_m": [
+        0.3119593343871317,
+        0.3403689001205191
+      ],
+      "actual_IMU_height_range_m": [
+        0.3549402670471298,
+        0.3827132563959448
+      ]
+    },
+    {
+      "id": "V94_R4_DIAG_R1_02",
+      "kind": "NATURAL",
+      "family": "F1",
+      "result": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V93/REC_R4_ROUND01_TECH02/V94_R4_DIAG_R1_02/RESULT.private.json",
+        "sha256": "15766e0b2b24f4fc345e9701424ca88c2ffa90ff1ca08fca3f1ddff969f114ed"
+      },
+      "policy_message_controller_types": [
+        1
+      ],
+      "compatibility": {
+        "arm_position_lookahead_0.01s": {
+          "n": 7596,
+          "median": 0.0032652470181203453,
+          "p95": 0.012271223292691941,
+          "maximum": 0.036790184108972224,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "arm_position_lookahead_0.15s": {
+          "n": 7596,
+          "median": 2.1842138762561596e-08,
+          "p95": 3.455396363805824e-08,
+          "maximum": 4.245435756313649e-08,
+          "compatible_at_1e_5_fraction": 1.0
+        },
+        "arm_position_lookahead_0.3s": {
+          "n": 7596,
+          "median": 0.021032109690428687,
+          "p95": 0.02797483663105668,
+          "maximum": 0.030043067027447825,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "arm_feedforward_velocity_factor_0.4": {
+          "n": 7596,
+          "median": 6.162435100379139e-09,
+          "p95": 9.206305642699627e-09,
+          "maximum": 1.630350624850125e-08,
+          "compatible_at_1e_5_fraction": 1.0
+        },
+        "arm_feedforward_velocity_factor_1.0": {
+          "n": 7596,
+          "median": 0.11729982837837899,
+          "p95": 0.1397847133393246,
+          "maximum": 0.19795056482882745,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "base_pose_lookahead_0.01s_IMU_VERTICAL_OFFSET": {
+          "n": 7596,
+          "median": 0.008020200130492008,
+          "p95": 0.012358521342349875,
+          "maximum": 0.0243775021477348,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "base_pose_lookahead_0.01s_TRUNK_ROTATED_OFFSET": {
+          "n": 7596,
+          "median": 0.025122882830342617,
+          "p95": 0.030792244622226635,
+          "maximum": 0.038394730024944264,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "base_pose_lookahead_0.15s_IMU_VERTICAL_OFFSET": {
+          "n": 7596,
+          "median": 0.0003077736045073152,
+          "p95": 0.005113887020237466,
+          "maximum": 0.011188990934868815,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "base_pose_lookahead_0.15s_TRUNK_ROTATED_OFFSET": {
+          "n": 7596,
+          "median": 0.035028024852255785,
+          "p95": 0.0370421821534352,
+          "maximum": 0.03972529545310764,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "base_pose_lookahead_0.3s_IMU_VERTICAL_OFFSET": {
+          "n": 7596,
+          "median": 1.3659770698560284e-09,
+          "p95": 2.353140069319962e-09,
+          "maximum": 0.00011796486022992249,
+          "compatible_at_1e_5_fraction": 0.9997367035281727
+        },
+        "base_pose_lookahead_0.3s_TRUNK_ROTATED_OFFSET": {
+          "n": 7596,
+          "median": 0.04218557110449832,
+          "p95": 0.04264766500098782,
+          "maximum": 0.04367230838651431,
+          "compatible_at_1e_5_fraction": 0.0
+        }
+      },
+      "measured_MPC_mount_vs_trunk_rigid_offset_error_m": {
+        "n": 761,
+        "median": 9.389792123509973e-09,
+        "p95": 2.7221398301488266e-08,
+        "maximum": 0.00034125903947261046,
+        "compatible_at_1e_5_fraction": 0.9908015768725361
+      },
+      "actual_trunk_height_range_m": [
+        0.31999658813016923,
+        0.34152498904217166
+      ],
+      "actual_IMU_height_range_m": [
+        0.3629312763932329,
+        0.3835744789992448
+      ]
+    },
+    {
+      "id": "V94_R4_DIAG_R1_03",
+      "kind": "NATURAL",
+      "family": "F2",
+      "result": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V93/REC_R4_ROUND01_TECH02/V94_R4_DIAG_R1_03/RESULT.private.json",
+        "sha256": "a97486fd8d031ff7861bf11f5c2a0db3ee6619fb5031d4b5f75b8e29507abd1b"
+      },
+      "policy_message_controller_types": [
+        1
+      ],
+      "compatibility": {
+        "arm_position_lookahead_0.01s": {
+          "n": 4375,
+          "median": 0.0034810309667975877,
+          "p95": 0.014914151489545125,
+          "maximum": 0.026198526938441203,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "arm_position_lookahead_0.15s": {
+          "n": 4375,
+          "median": 2.4188602509849845e-08,
+          "p95": 3.5935723453566323e-08,
+          "maximum": 0.0007091380934727427,
+          "compatible_at_1e_5_fraction": 0.9997714285714285
+        },
+        "arm_position_lookahead_0.3s": {
+          "n": 4375,
+          "median": 0.022220525152266947,
+          "p95": 0.028650903204986422,
+          "maximum": 0.029578426581038514,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "arm_feedforward_velocity_factor_0.4": {
+          "n": 4375,
+          "median": 6.203283933536312e-09,
+          "p95": 9.34612425066517e-09,
+          "maximum": 0.016268118362592798,
+          "compatible_at_1e_5_fraction": 0.9997714285714285
+        },
+        "arm_feedforward_velocity_factor_1.0": {
+          "n": 4375,
+          "median": 0.1309791718454226,
+          "p95": 0.14552219301787092,
+          "maximum": 0.2065887921949892,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "base_pose_lookahead_0.01s_IMU_VERTICAL_OFFSET": {
+          "n": 4375,
+          "median": 0.008336552276498542,
+          "p95": 0.011018304597300266,
+          "maximum": 0.021191059887604374,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "base_pose_lookahead_0.01s_TRUNK_ROTATED_OFFSET": {
+          "n": 4375,
+          "median": 0.027914580887750295,
+          "p95": 0.03334538886998612,
+          "maximum": 0.03852117828649168,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "base_pose_lookahead_0.15s_IMU_VERTICAL_OFFSET": {
+          "n": 4375,
+          "median": 0.0004403953823223606,
+          "p95": 0.005106516928488856,
+          "maximum": 0.011192351411856873,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "base_pose_lookahead_0.15s_TRUNK_ROTATED_OFFSET": {
+          "n": 4375,
+          "median": 0.036222601360258316,
+          "p95": 0.03869950801306077,
+          "maximum": 0.04130597222178214,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "base_pose_lookahead_0.3s_IMU_VERTICAL_OFFSET": {
+          "n": 4375,
+          "median": 1.4106944676113707e-09,
+          "p95": 2.448416108039329e-09,
+          "maximum": 0.00016425693711991505,
+          "compatible_at_1e_5_fraction": 0.9995428571428572
+        },
+        "base_pose_lookahead_0.3s_TRUNK_ROTATED_OFFSET": {
+          "n": 4375,
+          "median": 0.04289780677017191,
+          "p95": 0.0438421584914466,
+          "maximum": 0.04409904313272945,
+          "compatible_at_1e_5_fraction": 0.0
+        }
+      },
+      "measured_MPC_mount_vs_trunk_rigid_offset_error_m": {
+        "n": 438,
+        "median": 1.0415925947184073e-08,
+        "p95": 5.2315855452148164e-06,
+        "maximum": 0.00024298637474097246,
+        "compatible_at_1e_5_fraction": 0.954337899543379
+      },
+      "actual_trunk_height_range_m": [
+        0.3139988323465181,
+        0.3417952107927232
+      ],
+      "actual_IMU_height_range_m": [
+        0.35574089653756674,
+        0.38344326587772076
+      ]
+    },
+    {
+      "id": "V95_F7B_SE_R2_01",
+      "kind": "NATURAL",
+      "family": "F1",
+      "result": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V95/SE_QUALIFICATION_01/V95_F7B_SE_R2_01/RESULT.private.json",
+        "sha256": "91430ee536cadfda262cc6d9e518090b53eb6db79201601e671d3749801f73c0"
+      },
+      "policy_message_controller_types": [
+        1
+      ],
+      "compatibility": {
+        "arm_position_lookahead_0.01s": {
+          "n": 8402,
+          "median": 0.0029872442525940425,
+          "p95": 0.007084945314143824,
+          "maximum": 0.024617615859203395,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "arm_position_lookahead_0.15s": {
+          "n": 8402,
+          "median": 2.2044063139195435e-08,
+          "p95": 3.430101438848807e-08,
+          "maximum": 4.1439295623820723e-08,
+          "compatible_at_1e_5_fraction": 1.0
+        },
+        "arm_position_lookahead_0.3s": {
+          "n": 8402,
+          "median": 0.017578815206619323,
+          "p95": 0.02890540005165759,
+          "maximum": 0.029408557489263513,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "arm_feedforward_velocity_factor_0.4": {
+          "n": 8402,
+          "median": 6.16358509124201e-09,
+          "p95": 9.217116800501331e-09,
+          "maximum": 1.6026156901450454e-08,
+          "compatible_at_1e_5_fraction": 1.0
+        },
+        "arm_feedforward_velocity_factor_1.0": {
+          "n": 8402,
+          "median": 0.11966766518480937,
+          "p95": 0.13760831261029693,
+          "maximum": 0.20482871512851572,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "base_pose_lookahead_0.01s_IMU_VERTICAL_OFFSET": {
+          "n": 8402,
+          "median": 0.007634734624489244,
+          "p95": 0.010940196913701485,
+          "maximum": 0.01592619551843988,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "base_pose_lookahead_0.01s_TRUNK_ROTATED_OFFSET": {
+          "n": 8402,
+          "median": 0.02422780415600186,
+          "p95": 0.030882074355979963,
+          "maximum": 0.04247569615670529,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "base_pose_lookahead_0.15s_IMU_VERTICAL_OFFSET": {
+          "n": 8402,
+          "median": 0.00024080433894952194,
+          "p95": 0.0034652439071697566,
+          "maximum": 0.007809364697288472,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "base_pose_lookahead_0.15s_TRUNK_ROTATED_OFFSET": {
+          "n": 8402,
+          "median": 0.03457079013503672,
+          "p95": 0.03738019362622767,
+          "maximum": 0.04149902367268158,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "base_pose_lookahead_0.3s_IMU_VERTICAL_OFFSET": {
+          "n": 8402,
+          "median": 1.2704614113430055e-09,
+          "p95": 2.7556409877373792e-09,
+          "maximum": 5.85528436434345e-05,
+          "compatible_at_1e_5_fraction": 0.9998809807188764
+        },
+        "base_pose_lookahead_0.3s_TRUNK_ROTATED_OFFSET": {
+          "n": 8402,
+          "median": 0.04159717493182796,
+          "p95": 0.04212287297359308,
+          "maximum": 0.04242434184014959,
+          "compatible_at_1e_5_fraction": 0.0
+        }
+      },
+      "measured_MPC_mount_vs_trunk_rigid_offset_error_m": {
+        "n": 841,
+        "median": 9.206342824307189e-09,
+        "p95": 2.465955665204787e-08,
+        "maximum": 0.0010818644529189334,
+        "compatible_at_1e_5_fraction": 0.9928656361474435
+      },
+      "actual_trunk_height_range_m": [
+        0.311979602557718,
+        0.3405758085416839
+      ],
+      "actual_IMU_height_range_m": [
+        0.35495802843249935,
+        0.38300498488137347
+      ]
+    },
+    {
+      "id": "V95_F7B_SE_R2_02",
+      "kind": "NATURAL",
+      "family": "F2",
+      "result": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V95/SE_QUALIFICATION_01/V95_F7B_SE_R2_02/RESULT.private.json",
+        "sha256": "38928ac9b5dd6744e8eb484d476c7d26c4bf4ab248ff7476c78651163e687dd5"
+      },
+      "policy_message_controller_types": [
+        1
+      ],
+      "compatibility": {
+        "arm_position_lookahead_0.01s": {
+          "n": 4955,
+          "median": 0.0034921714821618747,
+          "p95": 0.01694785087604124,
+          "maximum": 0.030275665608762846,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "arm_position_lookahead_0.15s": {
+          "n": 4955,
+          "median": 2.366570640604716e-08,
+          "p95": 3.566915082375517e-08,
+          "maximum": 0.0008075176156651447,
+          "compatible_at_1e_5_fraction": 0.9997981836528759
+        },
+        "arm_position_lookahead_0.3s": {
+          "n": 4955,
+          "median": 0.02373679083679523,
+          "p95": 0.029767268789722502,
+          "maximum": 0.030601100345516285,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "arm_feedforward_velocity_factor_0.4": {
+          "n": 4955,
+          "median": 6.137411522579924e-09,
+          "p95": 9.309641704412329e-09,
+          "maximum": 0.016709210488572324,
+          "compatible_at_1e_5_fraction": 0.9997981836528759
+        },
+        "arm_feedforward_velocity_factor_1.0": {
+          "n": 4955,
+          "median": 0.1369146764097123,
+          "p95": 0.14593996011693208,
+          "maximum": 0.208111787118267,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "base_pose_lookahead_0.01s_IMU_VERTICAL_OFFSET": {
+          "n": 4955,
+          "median": 0.00825329099320769,
+          "p95": 0.012294957287942459,
+          "maximum": 0.020675674248318707,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "base_pose_lookahead_0.01s_TRUNK_ROTATED_OFFSET": {
+          "n": 4955,
+          "median": 0.02645363588482028,
+          "p95": 0.03355308067361781,
+          "maximum": 0.040878593482773666,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "base_pose_lookahead_0.15s_IMU_VERTICAL_OFFSET": {
+          "n": 4955,
+          "median": 0.0004265590812157908,
+          "p95": 0.005611715672015775,
+          "maximum": 0.00887426937367081,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "base_pose_lookahead_0.15s_TRUNK_ROTATED_OFFSET": {
+          "n": 4955,
+          "median": 0.035928366585995006,
+          "p95": 0.03937839623669826,
+          "maximum": 0.042292248970496694,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "base_pose_lookahead_0.3s_IMU_VERTICAL_OFFSET": {
+          "n": 4955,
+          "median": 1.5172475292619341e-09,
+          "p95": 3.1000535097308606e-09,
+          "maximum": 0.00015954558833784738,
+          "compatible_at_1e_5_fraction": 0.9997981836528759
+        },
+        "base_pose_lookahead_0.3s_TRUNK_ROTATED_OFFSET": {
+          "n": 4955,
+          "median": 0.04284895842921189,
+          "p95": 0.04372243385771953,
+          "maximum": 0.04431250926331729,
+          "compatible_at_1e_5_fraction": 0.0
+        }
+      },
+      "measured_MPC_mount_vs_trunk_rigid_offset_error_m": {
+        "n": 496,
+        "median": 8.746474619293642e-09,
+        "p95": 2.3963360761972707e-08,
+        "maximum": 0.0006421145337086069,
+        "compatible_at_1e_5_fraction": 0.9959677419354839
+      },
+      "actual_trunk_height_range_m": [
+        0.3147449973753411,
+        0.34297744591606794
+      ],
+      "actual_IMU_height_range_m": [
+        0.35674473345553587,
+        0.3848136626474794
+      ]
+    },
+    {
+      "id": "V95X_F7B_DATA_01",
+      "kind": "NATURAL",
+      "family": "F1",
+      "result": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/ENTRY_02/V95X_F7B_DATA_01/RESULT.private.json",
+        "sha256": "4578fc12887f598a4aae35721c188a753d6c61db682c79a1480f0cef2d477c92"
+      },
+      "policy_message_controller_types": [
+        1
+      ],
+      "compatibility": {
+        "arm_position_lookahead_0.01s": {
+          "n": 10000,
+          "median": 0.002419828979044485,
+          "p95": 0.006087742197907625,
+          "maximum": 0.025165646371522604,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "arm_position_lookahead_0.15s": {
+          "n": 10000,
+          "median": 2.1877135149230567e-08,
+          "p95": 3.43334837154063e-08,
+          "maximum": 4.162285194636105e-08,
+          "compatible_at_1e_5_fraction": 1.0
+        },
+        "arm_position_lookahead_0.3s": {
+          "n": 10000,
+          "median": 0.015290323448824961,
+          "p95": 0.02363311507613988,
+          "maximum": 0.024550323013553345,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "arm_feedforward_velocity_factor_0.4": {
+          "n": 10000,
+          "median": 6.191889113986361e-09,
+          "p95": 9.131950194758675e-09,
+          "maximum": 2.062603122746713e-08,
+          "compatible_at_1e_5_fraction": 1.0
+        },
+        "arm_feedforward_velocity_factor_1.0": {
+          "n": 10000,
+          "median": 0.11604471836693195,
+          "p95": 0.1284517366259651,
+          "maximum": 0.20248326607556014,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "base_pose_lookahead_0.01s_IMU_VERTICAL_OFFSET": {
+          "n": 10000,
+          "median": 0.007145357205962932,
+          "p95": 0.009349922144162689,
+          "maximum": 0.015397639417773838,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "base_pose_lookahead_0.01s_TRUNK_ROTATED_OFFSET": {
+          "n": 10000,
+          "median": 0.025226932559070117,
+          "p95": 0.030204656183840092,
+          "maximum": 0.03807700839939924,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "base_pose_lookahead_0.15s_IMU_VERTICAL_OFFSET": {
+          "n": 10000,
+          "median": 0.0002130402665767916,
+          "p95": 0.0026233977802556973,
+          "maximum": 0.008206220009042963,
+          "compatible_at_1e_5_fraction": 0.0001
+        },
+        "base_pose_lookahead_0.15s_TRUNK_ROTATED_OFFSET": {
+          "n": 10000,
+          "median": 0.033653110160711125,
+          "p95": 0.036735727097129994,
+          "maximum": 0.039762108415083645,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "base_pose_lookahead_0.3s_IMU_VERTICAL_OFFSET": {
+          "n": 10000,
+          "median": 1.6262007534422131e-09,
+          "p95": 3.2947413719156116e-09,
+          "maximum": 4.180843037720518e-09,
+          "compatible_at_1e_5_fraction": 1.0
+        },
+        "base_pose_lookahead_0.3s_TRUNK_ROTATED_OFFSET": {
+          "n": 10000,
+          "median": 0.03976701977340817,
+          "p95": 0.04194947815821218,
+          "maximum": 0.04206291333193085,
+          "compatible_at_1e_5_fraction": 0.0
+        }
+      },
+      "measured_MPC_mount_vs_trunk_rigid_offset_error_m": {
+        "n": 1001,
+        "median": 8.824897918214014e-09,
+        "p95": 2.5001394425634033e-08,
+        "maximum": 0.00040633922926978976,
+        "compatible_at_1e_5_fraction": 0.989010989010989
+      },
+      "actual_trunk_height_range_m": [
+        0.32152754759753677,
+        0.3395204658501612
+      ],
+      "actual_IMU_height_range_m": [
+        0.3645301367473422,
+        0.3822575883834745
+      ]
+    },
+    {
+      "id": "V95X_F7B_DATA_02",
+      "kind": "NATURAL",
+      "family": "F1",
+      "result": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/ENTRY_02/V95X_F7B_DATA_02/RESULT.private.json",
+        "sha256": "5a2640c0aa3d9f8dd281806e6d64e2713227a4fa5d30ca06ca0a1da3a393a6b8"
+      },
+      "policy_message_controller_types": [
+        1
+      ],
+      "compatibility": {
+        "arm_position_lookahead_0.01s": {
+          "n": 9014,
+          "median": 0.0026987073018450384,
+          "p95": 0.006429813871058029,
+          "maximum": 0.02628446355538803,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "arm_position_lookahead_0.15s": {
+          "n": 9014,
+          "median": 2.1609692292524755e-08,
+          "p95": 3.444405590263178e-08,
+          "maximum": 0.000593115062952913,
+          "compatible_at_1e_5_fraction": 0.9998890614599512
+        },
+        "arm_position_lookahead_0.3s": {
+          "n": 9014,
+          "median": 0.01846537839409057,
+          "p95": 0.027667362610135835,
+          "maximum": 0.028088068920346095,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "arm_feedforward_velocity_factor_0.4": {
+          "n": 9014,
+          "median": 6.2336225744873646e-09,
+          "p95": 9.217337811162792e-09,
+          "maximum": 0.01920244935592671,
+          "compatible_at_1e_5_fraction": 0.9998890614599512
+        },
+        "arm_feedforward_velocity_factor_1.0": {
+          "n": 9014,
+          "median": 0.1244284599311527,
+          "p95": 0.14153559174576272,
+          "maximum": 0.20699845341702314,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "base_pose_lookahead_0.01s_IMU_VERTICAL_OFFSET": {
+          "n": 9014,
+          "median": 0.007466665991137155,
+          "p95": 0.009518992099523366,
+          "maximum": 0.014975655501903669,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "base_pose_lookahead_0.01s_TRUNK_ROTATED_OFFSET": {
+          "n": 9014,
+          "median": 0.02622669263325744,
+          "p95": 0.031178072943712068,
+          "maximum": 0.03729705106812768,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "base_pose_lookahead_0.15s_IMU_VERTICAL_OFFSET": {
+          "n": 9014,
+          "median": 0.00025575640939191067,
+          "p95": 0.003170505505110476,
+          "maximum": 0.007761588823920032,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "base_pose_lookahead_0.15s_TRUNK_ROTATED_OFFSET": {
+          "n": 9014,
+          "median": 0.03402616757758119,
+          "p95": 0.0368086540416514,
+          "maximum": 0.03913575982080856,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "base_pose_lookahead_0.3s_IMU_VERTICAL_OFFSET": {
+          "n": 9014,
+          "median": 1.5447109564635742e-09,
+          "p95": 2.4321740999497516e-09,
+          "maximum": 0.00013003583674454344,
+          "compatible_at_1e_5_fraction": 0.9988906145995119
+        },
+        "base_pose_lookahead_0.3s_TRUNK_ROTATED_OFFSET": {
+          "n": 9014,
+          "median": 0.039810956371285344,
+          "p95": 0.04160709946956463,
+          "maximum": 0.04192801365269839,
+          "compatible_at_1e_5_fraction": 0.0
+        }
+      },
+      "measured_MPC_mount_vs_trunk_rigid_offset_error_m": {
+        "n": 901,
+        "median": 9.324004306146282e-09,
+        "p95": 2.4484725194725667e-08,
+        "maximum": 0.000947542469144967,
+        "compatible_at_1e_5_fraction": 0.9955604883462819
+      },
+      "actual_trunk_height_range_m": [
+        0.3194539745890855,
+        0.3390726919188269
+      ],
+      "actual_IMU_height_range_m": [
+        0.36292470728905357,
+        0.38190268121774196
+      ]
+    },
+    {
+      "id": "V95X_F7B_DATA_11",
+      "kind": "NATURAL",
+      "family": "F2",
+      "result": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/ENTRY_02/V95X_F7B_DATA_11/RESULT.private.json",
+        "sha256": "e3edfc35f751122d99982698ec9de960c2932fc3bed0d89e2fb3398a0ed612b2"
+      },
+      "policy_message_controller_types": [
+        1
+      ],
+      "compatibility": {
+        "arm_position_lookahead_0.01s": {
+          "n": 6020,
+          "median": 0.0032175151620167813,
+          "p95": 0.013928745240208356,
+          "maximum": 0.0353369883174533,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "arm_position_lookahead_0.15s": {
+          "n": 6020,
+          "median": 2.2626394157311217e-08,
+          "p95": 3.521376848968808e-08,
+          "maximum": 0.0014559895617397556,
+          "compatible_at_1e_5_fraction": 0.9995016611295681
+        },
+        "arm_position_lookahead_0.3s": {
+          "n": 6020,
+          "median": 0.02231451798681646,
+          "p95": 0.030927291655692236,
+          "maximum": 0.03163703859615737,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "arm_feedforward_velocity_factor_0.4": {
+          "n": 6020,
+          "median": 6.1308808571949655e-09,
+          "p95": 9.195128080595997e-09,
+          "maximum": 0.023863003527304305,
+          "compatible_at_1e_5_fraction": 0.9995016611295681
+        },
+        "arm_feedforward_velocity_factor_1.0": {
+          "n": 6020,
+          "median": 0.13150055880792844,
+          "p95": 0.14285400145817387,
+          "maximum": 0.20790885527383332,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "base_pose_lookahead_0.01s_IMU_VERTICAL_OFFSET": {
+          "n": 6020,
+          "median": 0.00966413414327456,
+          "p95": 0.0122721656881808,
+          "maximum": 0.019506289056669686,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "base_pose_lookahead_0.01s_TRUNK_ROTATED_OFFSET": {
+          "n": 6020,
+          "median": 0.026832371284677452,
+          "p95": 0.03348280312157802,
+          "maximum": 0.03982517855926017,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "base_pose_lookahead_0.15s_IMU_VERTICAL_OFFSET": {
+          "n": 6020,
+          "median": 0.00028433296238584494,
+          "p95": 0.004862713659214907,
+          "maximum": 0.008880165581853264,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "base_pose_lookahead_0.15s_TRUNK_ROTATED_OFFSET": {
+          "n": 6020,
+          "median": 0.035710677667458314,
+          "p95": 0.03887003084498077,
+          "maximum": 0.04194157710332995,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "base_pose_lookahead_0.3s_IMU_VERTICAL_OFFSET": {
+          "n": 6020,
+          "median": 1.4875773373980216e-09,
+          "p95": 2.5213962100530155e-09,
+          "maximum": 0.00046097154487568647,
+          "compatible_at_1e_5_fraction": 0.9995016611295681
+        },
+        "base_pose_lookahead_0.3s_TRUNK_ROTATED_OFFSET": {
+          "n": 6020,
+          "median": 0.042791669968111276,
+          "p95": 0.04349126062573556,
+          "maximum": 0.04456757620485237,
+          "compatible_at_1e_5_fraction": 0.0
+        }
+      },
+      "measured_MPC_mount_vs_trunk_rigid_offset_error_m": {
+        "n": 603,
+        "median": 9.487049406316753e-09,
+        "p95": 2.4679213400044152e-08,
+        "maximum": 0.001060782676041687,
+        "compatible_at_1e_5_fraction": 0.9834162520729685
+      },
+      "actual_trunk_height_range_m": [
+        0.3189175648469987,
+        0.3416696508918381
+      ],
+      "actual_IMU_height_range_m": [
+        0.36146068671778286,
+        0.38344670445178247
+      ]
+    },
+    {
+      "id": "EF5_T_MOBILE_01",
+      "kind": "TEACHER",
+      "family": "F1",
+      "result": {
+        "path": "/var/tmp/sla-interface-v1-e0.zR0vKd/v62-science-first-20261127-01/MOBILE-TRAIN-01/cases/EF5_T_MOBILE_01/RESULT.private.json",
+        "sha256": "89206bfc83caa725fe6e3d401c8bffbbda8222d03fedd7e87b094150d2959c4f"
+      },
+      "policy_message_controller_types": [
+        1
+      ],
+      "compatibility": {
+        "arm_position_lookahead_0.01s": {
+          "n": 6995,
+          "median": 0.0035793747145428747,
+          "p95": 0.006480760596521789,
+          "maximum": 0.02527238797769346,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "arm_position_lookahead_0.15s": {
+          "n": 6995,
+          "median": 2.2279393821797738e-08,
+          "p95": 3.5003070749147684e-08,
+          "maximum": 0.0013381531308496951,
+          "compatible_at_1e_5_fraction": 0.998999285203717
+        },
+        "arm_position_lookahead_0.3s": {
+          "n": 6995,
+          "median": 0.013865651114618877,
+          "p95": 0.026910359561859564,
+          "maximum": 0.028322231789806966,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "arm_feedforward_velocity_factor_0.4": {
+          "n": 6995,
+          "median": 6.234470001299526e-09,
+          "p95": 9.26756887968217e-09,
+          "maximum": 0.02854539696279368,
+          "compatible_at_1e_5_fraction": 0.998999285203717
+        },
+        "arm_feedforward_velocity_factor_1.0": {
+          "n": 6995,
+          "median": 0.11619511151999769,
+          "p95": 0.13554394642556686,
+          "maximum": 0.20712362505019008,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "base_pose_lookahead_0.01s_IMU_VERTICAL_OFFSET": {
+          "n": 6994,
+          "median": 0.007338564561541309,
+          "p95": 0.009868491294339471,
+          "maximum": 0.014963231478927998,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "base_pose_lookahead_0.01s_TRUNK_ROTATED_OFFSET": {
+          "n": 6994,
+          "median": 0.02690218237883497,
+          "p95": 0.031195597285960743,
+          "maximum": 0.04026405988189206,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "base_pose_lookahead_0.15s_IMU_VERTICAL_OFFSET": {
+          "n": 6994,
+          "median": 0.00020667868025076302,
+          "p95": 0.0039176093216472556,
+          "maximum": 0.007622458229606804,
+          "compatible_at_1e_5_fraction": 0.00014297969688304262
+        },
+        "base_pose_lookahead_0.15s_TRUNK_ROTATED_OFFSET": {
+          "n": 6994,
+          "median": 0.03453313331652885,
+          "p95": 0.03694160986209724,
+          "maximum": 0.04004632947551004,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "base_pose_lookahead_0.3s_IMU_VERTICAL_OFFSET": {
+          "n": 6994,
+          "median": 1.5133813103110748e-09,
+          "p95": 2.38187867812124e-09,
+          "maximum": 0.0003656857541970133,
+          "compatible_at_1e_5_fraction": 0.9985702030311696
+        },
+        "base_pose_lookahead_0.3s_TRUNK_ROTATED_OFFSET": {
+          "n": 6994,
+          "median": 0.04023144108437427,
+          "p95": 0.04167697630890238,
+          "maximum": 0.04190785420127697,
+          "compatible_at_1e_5_fraction": 0.0
+        }
+      },
+      "measured_MPC_mount_vs_trunk_rigid_offset_error_m": {
+        "n": 701,
+        "median": 9.215430505867634e-09,
+        "p95": 2.3708185497730905e-08,
+        "maximum": 3.438080108200568e-05,
+        "compatible_at_1e_5_fraction": 0.992867332382311
+      },
+      "actual_trunk_height_range_m": [
+        0.31363246487370133,
+        0.33911973310023397
+      ],
+      "actual_IMU_height_range_m": [
+        0.35703597400513754,
+        0.3819036381112132
+      ]
+    },
+    {
+      "id": "CHV1-TRAIN-F2-HOLD-blue-15",
+      "kind": "TEACHER",
+      "family": "F2",
+      "result": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F2-HOLD-blue-15/RESULT.private.json",
+        "sha256": "844bd1934f78bd9ad48dd48890328e31b1935fcb3f65eaef2c74cc0a2104df96"
+      },
+      "policy_message_controller_types": [
+        1
+      ],
+      "compatibility": {
+        "arm_position_lookahead_0.01s": {
+          "n": 6791,
+          "median": 0.0038459349841227157,
+          "p95": 0.014208176984209269,
+          "maximum": 0.030921018216964313,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "arm_position_lookahead_0.15s": {
+          "n": 6791,
+          "median": 2.1891944429055275e-08,
+          "p95": 3.454823460986848e-08,
+          "maximum": 0.0011396810677263252,
+          "compatible_at_1e_5_fraction": 0.9992637314092181
+        },
+        "arm_position_lookahead_0.3s": {
+          "n": 6791,
+          "median": 0.024824358924365353,
+          "p95": 0.02988820425256877,
+          "maximum": 0.03105345372177801,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "arm_feedforward_velocity_factor_0.4": {
+          "n": 6791,
+          "median": 6.113786752371595e-09,
+          "p95": 9.321574603316295e-09,
+          "maximum": 0.02591922281315357,
+          "compatible_at_1e_5_fraction": 0.9992637314092181
+        },
+        "arm_feedforward_velocity_factor_1.0": {
+          "n": 6791,
+          "median": 0.13125279549015423,
+          "p95": 0.14405696236141324,
+          "maximum": 0.20208344679520693,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "base_pose_lookahead_0.01s_IMU_VERTICAL_OFFSET": {
+          "n": 6791,
+          "median": 0.00988948964061319,
+          "p95": 0.012734622593296881,
+          "maximum": 0.02782564095616045,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "base_pose_lookahead_0.01s_TRUNK_ROTATED_OFFSET": {
+          "n": 6791,
+          "median": 0.024430660599943848,
+          "p95": 0.03244862136437092,
+          "maximum": 0.039100953236019996,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "base_pose_lookahead_0.15s_IMU_VERTICAL_OFFSET": {
+          "n": 6791,
+          "median": 0.0003696095169124221,
+          "p95": 0.005223413737467747,
+          "maximum": 0.012483304451415513,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "base_pose_lookahead_0.15s_TRUNK_ROTATED_OFFSET": {
+          "n": 6791,
+          "median": 0.03504164071545542,
+          "p95": 0.037930797290312415,
+          "maximum": 0.04059571793702998,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "base_pose_lookahead_0.3s_IMU_VERTICAL_OFFSET": {
+          "n": 6791,
+          "median": 1.518202194988829e-09,
+          "p95": 2.389632906008957e-09,
+          "maximum": 0.0003646778135927971,
+          "compatible_at_1e_5_fraction": 0.9985274628184362
+        },
+        "base_pose_lookahead_0.3s_TRUNK_ROTATED_OFFSET": {
+          "n": 6791,
+          "median": 0.04257102685274691,
+          "p95": 0.0438129352483693,
+          "maximum": 0.04462350691860982,
+          "compatible_at_1e_5_fraction": 0.0
+        }
+      },
+      "measured_MPC_mount_vs_trunk_rigid_offset_error_m": {
+        "n": 681,
+        "median": 9.308663999295003e-09,
+        "p95": 2.5844913978475123e-08,
+        "maximum": 0.0015491940654566044,
+        "compatible_at_1e_5_fraction": 0.9853157121879589
+      },
+      "actual_trunk_height_range_m": [
+        0.3173410224626929,
+        0.3420423639968236
+      ],
+      "actual_IMU_height_range_m": [
+        0.3602489984409312,
+        0.3835171225708864
+      ]
+    },
+    {
+      "id": "V97_D9_F1_CLOCK_SUCCESSOR_01",
+      "kind": "D9_ASSISTED",
+      "family": "F1",
+      "result": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V98/D9_ENTRY_01/V97_D9_F1_CLOCK_SUCCESSOR_01/RESULT.private.json",
+        "sha256": "563b81fccc2212b8ba31df3b82e2499df4ba47e52557490f8389816f7ccdcad3"
+      },
+      "policy_message_controller_types": [
+        1
+      ],
+      "compatibility": {
+        "arm_position_lookahead_0.01s": {
+          "n": 301,
+          "median": 0.005801008107088626,
+          "p95": 0.020985682832515607,
+          "maximum": 0.025575415448497354,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "arm_position_lookahead_0.15s": {
+          "n": 301,
+          "median": 2.4084487948826136e-08,
+          "p95": 3.692963258281609e-08,
+          "maximum": 4.115449957919961e-08,
+          "compatible_at_1e_5_fraction": 1.0
+        },
+        "arm_position_lookahead_0.3s": {
+          "n": 301,
+          "median": 0.01246673691533537,
+          "p95": 0.013692817149239176,
+          "maximum": 0.016364414513862374,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "arm_feedforward_velocity_factor_0.4": {
+          "n": 301,
+          "median": 6.591778934429767e-09,
+          "p95": 1.0363694268083472e-08,
+          "maximum": 1.656888674018151e-08,
+          "compatible_at_1e_5_fraction": 1.0
+        },
+        "arm_feedforward_velocity_factor_1.0": {
+          "n": 301,
+          "median": 0.09272518871968825,
+          "p95": 0.11220467584812671,
+          "maximum": 0.20696883540570732,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "base_pose_lookahead_0.01s_IMU_VERTICAL_OFFSET": {
+          "n": 301,
+          "median": 0.00667426335156296,
+          "p95": 0.013212929464435218,
+          "maximum": 0.015137191596314277,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "base_pose_lookahead_0.01s_TRUNK_ROTATED_OFFSET": {
+          "n": 301,
+          "median": 0.030682599768467215,
+          "p95": 0.03638089796331218,
+          "maximum": 0.03828723967969919,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "base_pose_lookahead_0.15s_IMU_VERTICAL_OFFSET": {
+          "n": 301,
+          "median": 0.002496291430786077,
+          "p95": 0.006347298125024025,
+          "maximum": 0.007760991460794196,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "base_pose_lookahead_0.15s_TRUNK_ROTATED_OFFSET": {
+          "n": 301,
+          "median": 0.03715350183500209,
+          "p95": 0.03934770925100177,
+          "maximum": 0.0398552436991794,
+          "compatible_at_1e_5_fraction": 0.0
+        },
+        "base_pose_lookahead_0.3s_IMU_VERTICAL_OFFSET": {
+          "n": 301,
+          "median": 1.422106237337738e-09,
+          "p95": 2.9191246688947213e-09,
+          "maximum": 4.210227242465478e-09,
+          "compatible_at_1e_5_fraction": 1.0
+        },
+        "base_pose_lookahead_0.3s_TRUNK_ROTATED_OFFSET": {
+          "n": 301,
+          "median": 0.04169541813679122,
+          "p95": 0.04183824895554644,
+          "maximum": 0.041942598828905726,
+          "compatible_at_1e_5_fraction": 0.0
+        }
+      },
+      "measured_MPC_mount_vs_trunk_rigid_offset_error_m": {
+        "n": 31,
+        "median": 9.272497849554753e-09,
+        "p95": 1.5214298559252706e-05,
+        "maximum": 0.0001584959190936446,
+        "compatible_at_1e_5_fraction": 0.9354838709677419
+      },
+      "actual_trunk_height_range_m": [
+        0.32375636473446273,
+        0.338780787710638
+      ],
+      "actual_IMU_height_range_m": [
+        0.3664461448521591,
+        0.3819036604183573
+      ]
+    }
+  ],
+  "archived_prior_received_policies_max32": true,
+  "no_future_policy_messages_used": true,
+  "controller_selected_policy_ID": "NOT_EXPORTED",
+  "minimum_over_observed_candidates_not_proof_of_actual_selected_identity": true,
+  "tolerance": 1e-05,
+  "lookahead_hypotheses_s": [
+    0.01,
+    0.15,
+    0.3
+  ],
+  "base_command_timestamp_is_preceding_arm_join_hypothesis_not_ACK": true,
+  "no_identified_causal_response_delay_or_counterfactual_controller_improvement": true,
+  "rigid_coordinate_transform_not_new_articulated_static_FK_audit": true,
+  "no_WBC_or_observer_build_or_deployment": true,
+  "new_physics_ticks": 0,
+  "new_neural_calls": 0,
+  "optimizer_updates": 0,
+  "CPU_wall_seconds": 296.3589281896129
+}

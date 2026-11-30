@@ -316,5 +316,55 @@
   "new_model_calls": 0,
   "physics_ticks": 0,
   "optimizer_updates": 0,
-  "source_SHA256": "d0f105d25f4e2743db694d62e52572773fc08f9c88ed6052c1ad2b4f4bb4d29c"
+  "source_SHA256": "d0f105d25f4e2743db694d62e52572773fc08f9c88ed6052c1ad2b4f4bb4d29c",
+  "night_runtime_policy_compatibility": {
+    "evidence": {
+      "file": "RUNTIME_POLICY_COMPATIBILITY_ACTUAL.json",
+      "sha256": "23a56a1a08dfbce09f4b8bc0e4093c3e1fdff2a29494284df57904c68d58584d"
+    },
+    "episodes": 11,
+    "aggregate": {
+      "arm_position_lookahead_0.15s": {
+        "n": 71949,
+        "compatible_n": 71929,
+        "fraction": 0.9997220253234931,
+        "maximum_per_episode_p95": 3.692963258281609e-08
+      },
+      "arm_feedforward_velocity_factor_0.4": {
+        "n": 71949,
+        "compatible_n": 71929,
+        "fraction": 0.9997220253234931,
+        "maximum_per_episode_p95": 1.0363694268083472e-08
+      },
+      "base_pose_lookahead_0.3s_IMU_VERTICAL_OFFSET": {
+        "n": 71948,
+        "compatible_n": 71906,
+        "fraction": 0.9994162450658809,
+        "maximum_per_episode_p95": 3.2947413719156116e-09
+      }
+    },
+    "controller_selected_policy_ID_still_missing": true,
+    "minimum_over_observed_prior_candidates_not_actual_selection_proof": true
+  },
+  "coordinate_semantics": {
+    "nominal_trunk_to_IMU_m": [
+      -0.02557,
+      0,
+      0.04232
+    ],
+    "nominal_IMU_to_MPC_mount_m": [
+      0.07557,
+      0,
+      0.05768
+    ],
+    "nominal_trunk_to_mount_sum_m": [
+      0.05,
+      0,
+      0.1
+    ],
+    "parameter_basis": "HASH_MATCHED_SOURCE_AND_ARCHIVED_COMMAND_COMPATIBILITY",
+    "empirical_rigid_transform_disagreement_max_m": 0.0015491940654566044,
+    "simultaneous_sensor_or_FK_identity_not_proven": true,
+    "height_42_32mm_not_proven_control_or_FK_error": true
+  }
 }

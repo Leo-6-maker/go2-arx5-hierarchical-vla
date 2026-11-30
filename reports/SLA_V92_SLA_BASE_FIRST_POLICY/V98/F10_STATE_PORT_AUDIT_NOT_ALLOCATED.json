@@ -1,0 +1,71 @@
+{
+  "schema": "V98_F10_CAUSAL_FEATURE_PORT_AUDIT_NOT_TRAINING_GRANT",
+  "status": "CONDITIONAL_NOT_ALLOCATED_F9_NOT_COMPLETED",
+  "source_predictive_evidence": {
+    "path": "WM_E_TASK_PREDICTION_ACTUAL.json",
+    "sha256": "26fefa2a992a590b057fc7e7ad2e0ab14eea1396813549de1744e0e805ea0236"
+  },
+  "source_posthoc_block_diagnostic": {
+    "path": "WM_E_FEATURE_BLOCKS_ACTUAL.json",
+    "sha256": "916d403c4ae705332c512e3729acbc803118455f6d839358cec9327dd2e42af7"
+  },
+  "features": [
+    {
+      "name": "base_mount_height_pitch_roll",
+      "count": 3,
+      "source": "same paused native measured_MPC_mount",
+      "current_timestamp_available": true,
+      "new_to_F9_2336": true,
+      "hardware_measurement_port_qualified": false
+    },
+    {
+      "name": "base_vx_vy_wz",
+      "count": 3,
+      "source": "archived current qvel plus rigid IMU/yaw transform",
+      "current_timestamp_available": true,
+      "new_to_F9_2336": true,
+      "hardware_measurement_port_qualified": false
+    },
+    {
+      "name": "TCP_tracking_position_rotation_residual",
+      "count": 6,
+      "source": "actual_TCP versus same-time accepted_receiver_reference",
+      "current_timestamp_available": true,
+      "controller_selected_reference_known": false,
+      "new_to_F9_2336": true
+    },
+    {
+      "name": "previous_jaw_reference",
+      "count": 1,
+      "source": "actual previous consumed command ACK",
+      "already_in_F7B_and_F9_x_last_slot": true,
+      "new_information": false
+    },
+    {
+      "name": "measured_jaw_width",
+      "count": 1,
+      "source": "current measured EEF state seventh physical channel",
+      "already_in_base_state_and_head_features": true,
+      "new_information": false
+    }
+  ],
+  "future_matched_design": {
+    "identical_architecture_and_parameter_count": true,
+    "same_parent_data_roles_rng_masks_optimizer_action_output": true,
+    "control": "zero features in the same new slots",
+    "treatment": "causal measured features in the same slots",
+    "fresh_zero_output_condition_branch": true,
+    "select_one_factor_only_after_F9_real_failure_results": true,
+    "no_REC_HEAD_or_B_budget_reallocation": true
+  },
+  "forbidden_inputs": [
+    "future_ACK",
+    "future_state",
+    "Teacher_phase",
+    "object_truth",
+    "contact_future"
+  ],
+  "formal_updates": 0,
+  "new_physics": 0,
+  "WM_control_deployment": false
+}

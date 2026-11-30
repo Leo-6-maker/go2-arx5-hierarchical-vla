@@ -1,0 +1,84 @@
+{
+  "schema": "V98_FINAL_SITE_STATE_ACTUAL",
+  "epoch": 1796067500.2589064,
+  "unit": "MainPID=0\nControlGroup=\nActiveState=inactive\n",
+  "recorded_pids": [
+    {
+      "role": "D9_ENTRY_01",
+      "pid": 2967355,
+      "alive": false
+    },
+    {
+      "role": "worker",
+      "pid": 2967380,
+      "alive": false
+    },
+    {
+      "role": "V97_D9_F1_CLOCK_SUCCESSOR_01",
+      "pid": 2967490,
+      "alive": false
+    }
+  ],
+  "leases": [
+    {
+      "relative_path": "control/LEASE.json",
+      "status": "CLOSED"
+    },
+    {
+      "relative_path": "V97_D9_F1_CLOCK_SUCCESSOR_01/control/LEASE.json",
+      "status": "CLOSED"
+    },
+    {
+      "relative_path": "worker/control/LEASE.json",
+      "status": "CLOSED"
+    }
+  ],
+  "native_shutdown_clean": true,
+  "all_recorded_owned_process_exit_codes": [
+    {
+      "name": "planner",
+      "pid": 2967536,
+      "exit_code": 0,
+      "signals": [
+        "SIGINT"
+      ],
+      "display_child_lookup_error": null
+    },
+    {
+      "name": "controller",
+      "pid": 2967531,
+      "exit_code": 0,
+      "signals": [
+        "SIGINT"
+      ],
+      "display_child_lookup_error": null
+    },
+    {
+      "name": "solver",
+      "pid": 2967515,
+      "exit_code": 0,
+      "signals": [
+        "SIGINT"
+      ],
+      "display_child_lookup_error": null
+    },
+    {
+      "name": "sim",
+      "pid": 2967504,
+      "exit_code": 0,
+      "signals": [
+        "SIGINT"
+      ],
+      "display_child_lookup_error": null
+    }
+  ],
+  "no_new_World_or_model_restart": true,
+  "GPU_inventory": [
+    "0, GPU-fef928e1-b12e-2f20-4b2e-a868e6e0faad, 29056 MiB, 49 %",
+    "1, GPU-845348f1-1511-dc19-0877-cc97658e3edd, 12858 MiB, 45 %"
+  ],
+  "MemAvailable_bytes": 46720266240,
+  "HDD_available_bytes": 441645776896,
+  "existing_other_users_jobs_not_changed": true,
+  "original_frozen_controls": true
+}
