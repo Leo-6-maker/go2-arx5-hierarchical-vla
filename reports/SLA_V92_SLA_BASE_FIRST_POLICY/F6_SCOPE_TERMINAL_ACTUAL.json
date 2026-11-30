@@ -1,0 +1,120 @@
+{
+  "status": "F6_A_SCOPE_CLOSED_NEGATIVE_AFTER_TRAINING156_AND8_END_TO_END_CHECKS",
+  "component_ledgers": {
+    "CACHE_02": {
+      "START": 672,
+      "COMPLETE": 672
+    },
+    "HEAD_EVAL_01": {
+      "START": 1,
+      "COMPLETE": 1
+    },
+    "HEAD_EVAL_02": {
+      "START": 156,
+      "COMPLETE": 156
+    },
+    "END_TO_END_01": {
+      "START": 12,
+      "COMPLETE": 12
+    },
+    "END_TO_END_02": {
+      "START": 12,
+      "COMPLETE": 12
+    }
+  },
+  "F6_new_component_START": 853,
+  "F6_new_component_COMPLETE": 853,
+  "remaining_of900": 47,
+  "technical_head_recompute_counted": 1,
+  "global_offline_attempts": 1407,
+  "global_offline_confirmed": 1406,
+  "old_missing1_preserved": true,
+  "formal_new_cumulative": 1500,
+  "engineering_new_cumulative": 40,
+  "engineering_historical_separate": 26,
+  "architecture_nonjaw_isolation_verified_cached156_plus_live8": true,
+  "live_cold_comparison": [
+    {
+      "id": "DIAG00",
+      "cold_base_xyz_peak_delta_mm": 0.023006657874448878,
+      "cold_base_SO3_peak_delta_deg": 0.001415595760694878,
+      "cold_output_jaw_peak_delta_mm": 0.004901500911786982,
+      "prefix_feature_cold_max_abs_delta": 0.001674652099609375,
+      "state_feature_cold_exact": true,
+      "live_base_vs_cached": [
+        {
+          "cache_xyz_peak_delta_mm": 0.08207239328784452,
+          "cache_rotation_peak_delta_deg": 0.003357718434229702
+        },
+        {
+          "cache_xyz_peak_delta_mm": 0.08934654985729394,
+          "cache_rotation_peak_delta_deg": 0.00277648906777197
+        }
+      ],
+      "nonjaw_matches_own_same_request_base_bitwise": true
+    },
+    {
+      "id": "DIAG06",
+      "cold_base_xyz_peak_delta_mm": 0.04054013793018024,
+      "cold_base_SO3_peak_delta_deg": 0.002397586532458365,
+      "cold_output_jaw_peak_delta_mm": 0.2738472844585904,
+      "prefix_feature_cold_max_abs_delta": 0.0013456344604492188,
+      "state_feature_cold_exact": true,
+      "live_base_vs_cached": [
+        {
+          "cache_xyz_peak_delta_mm": 0.0380308404823126,
+          "cache_rotation_peak_delta_deg": 0.0016808627619078766
+        },
+        {
+          "cache_xyz_peak_delta_mm": 0.03832341686034093,
+          "cache_rotation_peak_delta_deg": 0.002928570865744613
+        }
+      ],
+      "nonjaw_matches_own_same_request_base_bitwise": true
+    },
+    {
+      "id": "DIAG12",
+      "cold_base_xyz_peak_delta_mm": 0.04154455841976491,
+      "cold_base_SO3_peak_delta_deg": 0.001822722682603929,
+      "cold_output_jaw_peak_delta_mm": 0.0028270792996124006,
+      "prefix_feature_cold_max_abs_delta": 0.001766204833984375,
+      "state_feature_cold_exact": true,
+      "live_base_vs_cached": [
+        {
+          "cache_xyz_peak_delta_mm": 0.05528527532211907,
+          "cache_rotation_peak_delta_deg": 0.0031497846961733777
+        },
+        {
+          "cache_xyz_peak_delta_mm": 0.03546002501959345,
+          "cache_rotation_peak_delta_deg": 0.0029023313114385487
+        }
+      ],
+      "nonjaw_matches_own_same_request_base_bitwise": true
+    },
+    {
+      "id": "DIAG18",
+      "cold_base_xyz_peak_delta_mm": 0.023630326938442713,
+      "cold_base_SO3_peak_delta_deg": 0.004471255983587451,
+      "cold_output_jaw_peak_delta_mm": 0.004368656399149186,
+      "prefix_feature_cold_max_abs_delta": 0.001674652099609375,
+      "state_feature_cold_exact": true,
+      "live_base_vs_cached": [
+        {
+          "cache_xyz_peak_delta_mm": 0.07783927039803383,
+          "cache_rotation_peak_delta_deg": 0.002305042760065371
+        },
+        {
+          "cache_xyz_peak_delta_mm": 0.09170771286331644,
+          "cache_rotation_peak_delta_deg": 0.003492883582553406
+        }
+      ],
+      "nonjaw_matches_own_same_request_base_bitwise": true
+    }
+  ],
+  "cold_SLA_outputs_not_bitwise_equal_to_archive_or_each_other": true,
+  "no_native_promotion_or_task_success_claim": true,
+  "F6_B_not_started": true,
+  "no_automatic_continuation": true,
+  "service_state": "MainPID=0\nResult=success\nActiveState=inactive\n",
+  "compute_processes_after": ""
+}

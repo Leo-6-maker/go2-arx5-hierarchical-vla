@@ -1,0 +1,36 @@
+{
+  "status": "F6_A_EXECUTION_DEVIATIONS_DISCLOSED_NO_RETROACTIVE_REWRITE",
+  "time_sgt": "2026-11-30T14:41:52.402642+08:00",
+  "sampled_course": {
+    "registered": "With replacement within phase/family",
+    "actual": "Eight without replacement per phase/family within each batch; repeat across steps",
+    "source": "scripts/sla/f6_head_train.py: rng.choice(x,8,replace=False)",
+    "visits_reused_original": true,
+    "all_actual282rows_16000visits_phase4000_each": true,
+    "no_claim_exact_preregistered_sampler": true,
+    "no_auto_repeat_or_new250": true
+  },
+  "evaluation": {
+    "nominal_head_predictions": 156,
+    "additional_technical_head_prediction": 1,
+    "total_F6_components": 853,
+    "total_cap": 900,
+    "reason": "Expected out-of-stroke output raised in old scoring entry before output save; repeated one deterministic head prediction charged",
+    "nominal156_subcount_extra_disclosed": true,
+    "all_original_failure_evidence_retained": true
+  },
+  "PBS": {
+    "original_held_job": "741994.hopper-m-02",
+    "not_resubmitted": true,
+    "helper_resource_expectation_rebound_to_registered4CPU16GB": true,
+    "original_INTENT_plan_field_inherited_prior3af4": true,
+    "actual_F6_allocation_and_binding_exact": true,
+    "future_submitter_PLAN_fixed_without_rewriting_existing_INTENT": true
+  },
+  "GQ": {
+    "bootstrap_and_missing_cases_parent_failures_native_starts0": true,
+    "exact_runtime_source_closure": "9e7d448e7c98f52d1242e29eef281dcfcb6a96cdaa1950dce524c52a4d5fb14f",
+    "metadata_source_sha4be_is_preparation_foundation_not_whole_runtime_git_identity": true
+  },
+  "model_weights_and_old_results_unchanged": true
+}

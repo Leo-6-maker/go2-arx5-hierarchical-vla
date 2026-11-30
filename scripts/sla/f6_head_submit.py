@@ -5,9 +5,12 @@ from pathlib import Path
 from hopper_pbs import PBS, project_grant, native
 from scripts.pi0292.durable import OwnerLock
 from scripts.sla.hopper_parent_custody import write_once
-from v6_dual_source_submit import admit
-from v92_fast_submit import RUNTIME,TEMPLATE,PLAN
+import v6_dual_source_submit as admission
+from v92_fast_submit import RUNTIME,TEMPLATE
 from v91_runtime_audit import sha
+
+PLAN='39b1b03d612d3d1411c63e0c833afd97f5785a74'
+SELECT='1:ngpus=1:gpu_model=H200:ncpus=4:mem=16GB'
 
 
 def submit(root,commit):
@@ -62,7 +65,8 @@ def submit(root,commit):
         subprocess.run(['bash','-n',str(script)],check=True)
         intent=dict(plan=PLAN,phase='F6_A_HEAD_QUALIFY_THEN_FORMAL',run_id=out.name,code_commit=commit,formal_updates_max=250,engineering_updates=4,
             budget_seconds=1800,start=0,end=250,prior_upper_gpu_s=combined,binding_sha256=sha(out/'BINDING.json'),program_sha256=sha(script),inputs_sha256=sha(out/'INPUTS.sha256'))
-        job=admit(out,intent,script,'slaf6ahead250',1800,site);state=native(job)
+        admission.H200=SELECT
+        job=admission.admit(out,intent,script,'slaf6ahead250',1800,site);state=native(job)
         write_once(out/'ACCEPTED_ACTUAL.json',dict(status='F6_A_CONDITIONAL_QUAL4_AND_FRESH_FORMAL250_PBS_ACCEPTED_NOT_QUALIFIED_YET',job=job,state=state['job_state'],formal_updates_max=250,engineering_updates_max=4,code_commit=commit,binding_SHA256=sha(out/'BINDING.json')))
         print(json.dumps(dict(job=job,state=state['job_state'],formal_max=250,engineering_max=4)),flush=True)
 

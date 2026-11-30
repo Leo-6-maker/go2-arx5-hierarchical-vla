@@ -1,5 +1,9 @@
 # GQ actual progress; G40 unchanged and G60 not deployed
 
+## N1 actual read API and invalid-packet STOP qualified · 2026-11-30
+
+One allocated card, 6203 real integrations, 12408 API pre/post records joined to same-thread actual step clock. Internal reference23mm is independently distinct from measured22.916/23.022mm. At bad43mm packet boundary, previous sequence147 and q/v/ctrl/time remain unchanged; zero after-fault integrations/writes/installs. Processes exited and leases CLOSED. Two cold service entry failures had0native starts and remain preserved. Cumulative old4/21112 plus N1 =5starts/27315ticks. See F6_N1_INDEPENDENT_READBACK_ACTUAL.json and ../F6_A250_AND_GQ_N1_RESULT_20261130.md. Only isolated G40 read API and invalid-packet STOP: no TTL, Governor, contact, wholebody capacity or WBC selected-reference claim. Historical sections follow.
+
 ## Read-only internal reference API proposal CPU-qualified, not deployed
 
 Append-only same-owning-thread export proposals preserve eachR2driver control body exactly and expose both internal slew targets, actual consumed command/expiry/sequence/step and fault/initialization flags. Each passes2700read-only snapshot checks over startup,25synthetic normal stub calls and a latched bad-packet boundary; q/v/ctrl/time/internal refs/counters/signals unchanged by reads. Cold MjData only, actualintegrations0. These newELFs are private proposals and have not replaced qualifiedR2or originaldefaultG40. ExistingR2nativeSTOP qualification does not automatically transfer, and WBCdirectselectedpolicy observability remains missing. This enables future causal-reference telemetry preparation without silently substituting measured joints or inferred state. No new native role, model call or update.
