@@ -1,5 +1,9 @@
 # V9.2 SLA-base first — actual execution
 
+## Governor实际API归档回放完成，独立无接触单卡待分配 · 2026-11-30
+
+N1真实20命令区间500个2ms内部参考复算全部误差0；原20mm/s合法目标由Governor编译仍逐位保持。实际API reader501个有效快照通过、15个异常/部分/故障/过期夹具拒绝。预定20次极端目标query的完整H40/首缝/原工作域CPU通过，未新增物理、网络或优化更新。具体[独立单卡请求](GQ/GQ_G40_GOVERNOR_FIRST_NATIVE_REQUEST.json)为1启动/6204tick、原G40/driver/observer/WBC，零训练/模型，需新明确物理分配及完整入口CPU/独占租约；N1授权不含Governor。TTL真正整机STOP仍单独未合格，不把HOLD当STOP。见[说明](GQ/GQ_G40_GOVERNOR_READY_AND_SCOPE_20261130.md)。以下F6/N1已结项不重开。
+
 ## F6-A250结项阴性；GQ-N1读取与坏包STOP通过 · 2026-11-30
 
 **真实PBS741994.hopper-m-02 F/Exit0；工程4＋新头正式250已完成，Core完整恢复及100/250固定156评价、8次端到端完成。** 冻结Control组件/SLA参数/Adam未训练；同次输入输出EEF0…8逐位保持。250固定CLOSE MAE5.975→3.985mm（−33.30%），额外2.682→4.338mm（+61.74%），留出4.085→3.879mm；LIFT/HOLD夹爪误差退化，工作域全H40拒绝20/24、16/24、23/30。不晋级、不续训、不自动F6-B，不声称可用自主策略。
