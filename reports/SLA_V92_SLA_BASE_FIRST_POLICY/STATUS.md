@@ -1,5 +1,21 @@
 # V9.2 SLA-base first — actual execution
 
+## 当前最终实绩：BALANCE250＋96次配对完成，250通过6/8但不晋级 · 2026-11-30
+
+**741716.hopper-m-02 F/Exit0，250次真实更新，完整0/100/250；Core96 START/COMPLETE、0未知新调用、全部raw输出SHA及配对packet/noise一致，服务success/Exit0/MainPID0。** 正式作业未续训，两站算力已释放。唯一因素仍是用户批准的全局辅助梯度比例0.25，从官方SLA-base fresh参数/新AdamEMA开始，原数据/身份/评分/WBC/L1/PD与安全门保持。
+
+250固定CLOSE MAE **5.975→2.733mm（−54.25%）**，额外却 **2.682→3.416mm（+27.35%）**。两个面板非jaw均24/24，HOLD参考均6/6，恢复了原F5_250的非jaw6/8与HOLD0/3退化；raw全参考合法17/24、12/24与Control相同。固定关键DIAG06/11明显改善，所有CLOSE方向正确，但DIAG09过闭合误差9.176mm及额外四窗退化保留。
+
+原8项必要门中250通过6项，仍失败于额外CLOSE改善和LIFT非劣：4窗垂直参考相对Control少0.1125–0.2130mm（原容差0.1mm），其中EXTRA13 jaw相对宽0.3566mm（容差0.05mm）。这是短前缀参考差异，不是已经执行的20mm实际抬升失败；不放宽原门。100通过2/8。**不进入原生，不自动续训，未声称任务成功或独立泛化。**
+
+训练全局裁剪0/250、梯度峰0.2724、末25FM均值0.008072（Control约0.007980、原F5约0.036018）；梯度与训练尺度改善不替代行为评价。实际3.4675秒/步，PBS26分34秒。
+
+只读G60使250固定/额外raw合法20/24、15/24；假设内部参考等于上一消费命令的Governor G40可生成24/24、24/24合法参考，但最大改动8.059/5.063mm，真实内部状态与时序/接触未验证，不改写原G40结果。192次CPU生成没有新增模型或物理。快照接口14类CPU拒绝完成，未部署新读取ELF或Governor。
+
+当前累计：正式新1250（五条独立250），工程新36/历史26，离线**554尝试/553确认**，旧1次缺完成保留。本轮新增原生/积分/TRAIN/Recovery均0。无本用户live PBS，Core无计算进程，未清理历史资产。Hopper scratch实际可用248.11GB，Core可用内存56.39GB/HDD448.00GB。首版可用自主移动抓取、A_FAST和独立A_GATE仍未完成。
+
+[完整结项报告与缺口](F5_BALANCE250_AND_PAIRED96_RESULT_20261130.md) · [训练真实终态](F5_BALANCE_FORMAL_TERMINAL_ACTUAL.json) · [96次配对终态](F5_BALANCE_PAIRED96_TERMINAL_ACTUAL.json) · [250原判定](F5_BALANCE_STEP0250_DECISION_ACTUAL.json)。以下均为保留的历史时点，不覆盖此结项、不叠加计数。
+
 ## BALANCE250实际封存并释放H200，96次配对评价待完成 · 2026-11-30
 
 741716.hopper-m-02已F/Exit0，250次START/COMPLETE连续完整、0未知更新。完整0/100/250与32个冻结成员身份核验通过；全部250步FM/aux数据、bank/RNG/噪声/dropout/标签证据与原F5一致，课程label与本次唯一改变的coefficient不作数据身份比较。[实际终态](F5_BALANCE_FORMAL_TERMINAL_ACTUAL.json)。
