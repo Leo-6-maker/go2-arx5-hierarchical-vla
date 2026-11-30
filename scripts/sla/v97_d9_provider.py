@@ -8,7 +8,7 @@ before="assert grant['actual_grant']and grant['plan_SHA']=='1b8072ae8484c16a6801
 after="assert grant['actual_grant']and grant['approved_plan_SHA']=='f4d3d07643cc294998020aa0e42701ccb366f671' and grant['V97_actual_scientific_grant']"
 assert source.count(before)==1;source=source.replace(before,after)
 before="assert role['caps']==grant['callable_caps']and role['caps']['requests']<=1920 and role['caps']['components']<=5760"
-after="assert role['caps']==dict(requests=120,components=360,GPU_seconds=6000) and grant['D9_combo_queries']==120 and grant['D9_components']==360"
+after="assert role['caps']==dict(requests=120,components=360,GPU_seconds=6000) and ((grant['D9_combo_queries']==120 and grant['D9_components']==360) or (grant.get('clock_successor_explicitly_approved') and grant['D9_combo_queries']==160 and grant['D9_components']==480))"
 assert source.count(before)==1;source=source.replace(before,after)
 import textwrap
 namespace=dict(prior.__dict__);exec(compile(textwrap.dedent(source),'<V97-provider-initializer-scope-only>','exec'),namespace)

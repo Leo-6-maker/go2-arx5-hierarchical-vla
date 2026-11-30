@@ -1,0 +1,90 @@
+{
+  "schema": "SLA_V98_REAL_CORRECTION_STATE_COVERAGE_ACTUAL",
+  "client_date_sgt": "2026-12-01",
+  "source_SHA256": "df5b8abcc9bea4ad7def5389bc1d64eaf26c383dbf09dbfa4d3cd66c2afd619e",
+  "actual_D9_World_starts": 1,
+  "actual_genuine_P10": 1,
+  "actual_genuine_rows": [
+    {
+      "card": "V97_D9_F1_FIT_01",
+      "query": 1,
+      "native_tick": 5953,
+      "family": "F1",
+      "head_split": "TRAIN",
+      "exact_actual_prestate": true,
+      "confirmed_atoms": 10,
+      "wrist_Oracle_gap_m": 0.12015261421964685,
+      "descriptive_bin": "OUTSIDE80MM",
+      "actual_TCP_minus_accepted_reference_mm": [
+        -9.802795767523964,
+        -1.396144414459427,
+        -26.876101142505824
+      ],
+      "actual_previous_jaw_reference_m": 0.04199999999999999,
+      "teacher_continuation": false,
+      "autonomous_episode": false,
+      "original_failed_card_not_F9_fit_data": true
+    }
+  ],
+  "genuine_counts_by_Oracle_distance": {
+    "AT_OR_INSIDE40MM_TAKEOVER": 0,
+    "40_TO80MM": 0,
+    "OUTSIDE80MM": 1
+  },
+  "actual_F2_correction_labels": 0,
+  "actual_correction_heldout_labels": 0,
+  "failed_episode_last1s": [
+    {
+      "id": "V94_R4_DIAG_R1_03",
+      "queries_in_actual_last1s": 2,
+      "current_Oracle_clearance_min_max_m": [
+        0.017614878613101133,
+        0.020160310974899884
+      ],
+      "counts_by_same_descriptive_bins": {
+        "AT_OR_INSIDE40MM_TAKEOVER": 2,
+        "40_TO80MM": 0,
+        "OUTSIDE80MM": 0
+      },
+      "real_Teacher_correction_labels_in_these_failed_episodes": 0
+    },
+    {
+      "id": "V95X_F7B_DATA_11",
+      "queries_in_actual_last1s": 2,
+      "current_Oracle_clearance_min_max_m": [
+        0.0046897165260852275,
+        0.00481860246717071
+      ],
+      "counts_by_same_descriptive_bins": {
+        "AT_OR_INSIDE40MM_TAKEOVER": 2,
+        "40_TO80MM": 0,
+        "OUTSIDE80MM": 0
+      },
+      "real_Teacher_correction_labels_in_these_failed_episodes": 0
+    },
+    {
+      "id": "V95_F7B_SE_R2_02",
+      "queries_in_actual_last1s": 2,
+      "current_Oracle_clearance_min_max_m": [
+        0.00553646336788393,
+        0.00780212680146692
+      ],
+      "counts_by_same_descriptive_bins": {
+        "AT_OR_INSIDE40MM_TAKEOVER": 2,
+        "40_TO80MM": 0,
+        "OUTSIDE80MM": 0
+      },
+      "real_Teacher_correction_labels_in_these_failed_episodes": 0
+    }
+  ],
+  "existing_risk_queries_SHA256": "03c776ac42cc9dc3c333505e085755ac26915f068dcf672dc7655619b44db44b",
+  "no_new_risk_parameter_selection": true,
+  "original40mm_is_assisted_role_selection_not_native_physical_guard": true,
+  "no_claim_of_coverage_of_F2_dangerous_approach_predecessors": true,
+  "exact_state_correction_must_be_executed_not_time_aligned_Teacher": true,
+  "source_episode_technical_failure_and_F9_data_gate_FAIL_preserved": true,
+  "new_model_calls": 0,
+  "optimizer_updates": 0,
+  "physics_ticks": 0,
+  "static_FK_calls": 0
+}

@@ -1,0 +1,320 @@
+{
+  "schema": "SLA_V98_EXECUTOR_CONTRACT_ACTUAL_V1",
+  "client_date_sgt": "2026-12-01",
+  "epoch": 1796065513.2432253,
+  "evidence_scope": "CLOSED_LATEST_NATIVE_EPISODE_PLUS_CURRENT_FROZEN_FILE_HASHES_NOT_NEW_LIVE_RUN",
+  "historical_case": {
+    "id": "V97_D9_F1_FIT_01",
+    "spec_SHA256": "a091faa38b7e725aa82dffb27701038b3cedfcffcbce89f82e46929bcd05f905",
+    "result_SHA256": "5b89458465fa7004dada2a103af1ac712d130b75cdd427ff755f7ba754043f0b",
+    "process_commands_SHA256": "32fec0ea6ad21211dd7b36930e8060953b159f9dc7d6b6726aecd403abdef86a"
+  },
+  "supplied_source_snapshot": {
+    "name": "SOURCE_SNAPSHOT_ACTUAL.json",
+    "sha256": "fc3fcc98d2cf3ecd5ce7eeb79971cb6185e2a6496e40a8bef26d920aa83a483a"
+  },
+  "source_comparison": {
+    "total": 307,
+    "same": 307,
+    "missing": 0,
+    "different": 0,
+    "required_core_matches": [
+      {
+        "path": "src/ctrl/go2_x5_ocs2/src/WbcBridgeCore.cpp",
+        "expected_SHA256": "bc21fd6d32754d3713479205a035e5377e5557c061d009770a28c7b5cf2b1f0e",
+        "actual_SHA256": "bc21fd6d32754d3713479205a035e5377e5557c061d009770a28c7b5cf2b1f0e",
+        "exists": true,
+        "same": true
+      },
+      {
+        "path": "src/ctrl/ocs2_ros2/mpc/ocs2_mpc/src/MRT_BASE.cpp",
+        "expected_SHA256": "fddfcd76f9a7b55d21c2b30f07ea625aff4d111ea7c3136e087f5558bc22fe27",
+        "actual_SHA256": "fddfcd76f9a7b55d21c2b30f07ea625aff4d111ea7c3136e087f5558bc22fe27",
+        "exists": true,
+        "same": true
+      },
+      {
+        "path": "src/ctrl/go2_x5_ocs2/config/task_floating.info",
+        "expected_SHA256": "0b69bd58db364a01e87331b0e4e777a9684fda18a4f67fa60aee55174f72dcca",
+        "actual_SHA256": "0b69bd58db364a01e87331b0e4e777a9684fda18a4f67fa60aee55174f72dcca",
+        "exists": true,
+        "same": true
+      },
+      {
+        "path": "src/ctrl/go2_x5_description/urdf/arx5_ac1_floating.urdf",
+        "expected_SHA256": "403ce252c525437d66aa361a8a65b90bfe2b69dad0fcb1f7a17109582c7261bc",
+        "actual_SHA256": "403ce252c525437d66aa361a8a65b90bfe2b69dad0fcb1f7a17109582c7261bc",
+        "exists": true,
+        "same": true
+      },
+      {
+        "path": "src/ctrl/rl_sar/src/rl_sar_zoo/go2_x5_description/mjcf/go2_x5.xml",
+        "expected_SHA256": "b306e99adfb4f5e8af73649df2818ac14472395dadd1ac0b1db1c8473bbe8501",
+        "actual_SHA256": "b306e99adfb4f5e8af73649df2818ac14472395dadd1ac0b1db1c8473bbe8501",
+        "exists": true,
+        "same": true
+      },
+      {
+        "path": "src/ctrl/rl_sar/policy/go2_x5/base.yaml",
+        "expected_SHA256": "b42c80faa2bb9e910cba0de65e0de9952d9c27643a9184a2475972bc1b642381",
+        "actual_SHA256": "b42c80faa2bb9e910cba0de65e0de9952d9c27643a9184a2475972bc1b642381",
+        "exists": true,
+        "same": true
+      },
+      {
+        "path": "src/ctrl/rl_sar/policy/go2_x5/N1_s29_175632/config.yaml",
+        "expected_SHA256": "d39fbb039751f24f7fbae04e4402f803595fc009456e18a10bb7bce992b19855",
+        "actual_SHA256": "d39fbb039751f24f7fbae04e4402f803595fc009456e18a10bb7bce992b19855",
+        "exists": true,
+        "same": true
+      },
+      {
+        "path": "src/ctrl/rl_sar/policy/go2_x5/N1_s29_175632/policy.pt",
+        "expected_SHA256": "b07c2d494a47cdae2a97fd9b2471d8f6f243049741e949414a5d099fa5148e3a",
+        "actual_SHA256": "b07c2d494a47cdae2a97fd9b2471d8f6f243049741e949414a5d099fa5148e3a",
+        "exists": true,
+        "same": true
+      }
+    ],
+    "differences": []
+  },
+  "frozen_executables_and_libraries": [
+    {
+      "role": "native_binary",
+      "name": "rl_sim_mujoco",
+      "SHA256": "39e5136603f51c092b2f3e595245468dbb0c12dbca79818b0df08da8dd4af7dd",
+      "current_matches_frozen": true,
+      "archived_loaded_identity_witnesses": [
+        {
+          "capture": 0,
+          "process": "sim"
+        },
+        {
+          "capture": 1,
+          "process": "sim"
+        }
+      ],
+      "archive_maps_scope_limited_not_absence_of_load_when_missing": false
+    },
+    {
+      "role": "controller_binary",
+      "name": "go2_x5_ocs2_node",
+      "SHA256": "9e8ce46837d09bc39ae04d4b49f1ce4dd8c8c2d31bea39eac56c5806d108c1f3",
+      "current_matches_frozen": true,
+      "archived_loaded_identity_witnesses": [
+        {
+          "capture": 0,
+          "process": "controller"
+        },
+        {
+          "capture": 1,
+          "process": "controller"
+        }
+      ],
+      "archive_maps_scope_limited_not_absence_of_load_when_missing": false
+    },
+    {
+      "role": "solver_binary",
+      "name": "mobile_manipulator_mpc_node",
+      "SHA256": "4a5f5aa6e0b9d4bde62f4d1da73135ef97e5268945a0cecf114d9190d3e04fd0",
+      "current_matches_frozen": true,
+      "archived_loaded_identity_witnesses": [
+        {
+          "capture": 0,
+          "process": "solver"
+        },
+        {
+          "capture": 1,
+          "process": "solver"
+        }
+      ],
+      "archive_maps_scope_limited_not_absence_of_load_when_missing": false
+    },
+    {
+      "role": "outer_library",
+      "name": "task_actuation.so",
+      "SHA256": "1d40b6c8c1060df9010f20cf6fe03bad62ac6ec9e0867e993a95a871108f375e",
+      "current_matches_frozen": true,
+      "archived_loaded_identity_witnesses": [],
+      "archive_maps_scope_limited_not_absence_of_load_when_missing": true
+    },
+    {
+      "role": "observer_library",
+      "name": "observer.so",
+      "SHA256": "48b082c21dd61d91dc1ec5a2b18b91646c76a604b1287f77209b92cd67d693a5",
+      "current_matches_frozen": true,
+      "archived_loaded_identity_witnesses": [],
+      "archive_maps_scope_limited_not_absence_of_load_when_missing": true
+    },
+    {
+      "role": "mobile_safety_library",
+      "name": "mobile_safety_v1.so",
+      "SHA256": "38635077b1322d08ba798a4197ebc01357e83225205400671ff651d0eb35abf2",
+      "current_matches_frozen": true,
+      "archived_loaded_identity_witnesses": [],
+      "archive_maps_scope_limited_not_absence_of_load_when_missing": true
+    },
+    {
+      "role": "trace_library",
+      "name": "libwm02_init_trace.so",
+      "SHA256": "d4734afc5cb82faa9755b1c94222a1ccbace50d43eb6fafb2001779dd46a2f83",
+      "current_matches_frozen": true,
+      "archived_loaded_identity_witnesses": [
+        {
+          "capture": 0,
+          "process": "sim"
+        },
+        {
+          "capture": 1,
+          "process": "sim"
+        }
+      ],
+      "archive_maps_scope_limited_not_absence_of_load_when_missing": false
+    },
+    {
+      "role": "terminal_step_library",
+      "name": "terminal_step.so",
+      "SHA256": "43de4483b6be58d9e983fb0029a19b7932a87a9cf174e577065527609431ca83",
+      "current_matches_frozen": true,
+      "archived_loaded_identity_witnesses": [],
+      "archive_maps_scope_limited_not_absence_of_load_when_missing": true
+    }
+  ],
+  "source_to_binary_build_equivalence": "CORE_SOURCE_MATCHES_CUSTODY_BINARY_NOT_REBUILT_REPRODUCIBILITY_PROOF",
+  "frozen_controller_custody": {
+    "SHA256": "f9a35b715b53a4f5fd5c53b44c42a82c6daed2fcd7e0fe707386f155a0a2e447",
+    "byte_identity": true,
+    "original_source_commit": "d52c4e435bff6ab26868eae9bbce2e6133b1126f"
+  },
+  "actual_launch": {
+    "controllerProfile_inferred_from_taskFile": "native",
+    "taskFile_SHA256": "0b69bd58db364a01e87331b0e4e777a9684fda18a4f67fa60aee55174f72dcca",
+    "URDF_SHA256": "403ce252c525437d66aa361a8a65b90bfe2b69dad0fcb1f7a17109582c7261bc",
+    "mpc_solver": "DDP_SLQ_BINARY",
+    "manipulatorModelType": 3,
+    "use_sim_time_solver_controller_planner": true,
+    "controller_node_source_not_same_as_default_binary": true,
+    "planner": "PINNED_NATIVE_RECEIVER_PLUS_SERIALIZED_TERMINAL_LIFECYCLE",
+    "planner_source_SHA256": "81fe720667beec048eea40c69556596a6318f6f4a5f8ba34f6d0564a8b002481",
+    "native_receiver_source_SHA256": "d381a1de67f63d5b00ca28130144610374ef1d497054a8815a5c12ee06a544e2",
+    "source_frame": "EXPLICIT_WORLD",
+    "wire_points": 41,
+    "wire_dt_s": 0.05,
+    "automatic_bind_to_current_measured_start_disabled": true,
+    "immediate_publish_on_accept": true,
+    "full_H40_semantics": "MODEL_H40_NOT_RAW_WBC_INPUT; ORIGINAL_L1_TRANSPORT_AND_41POINT_RECEIVER_WIRE",
+    "new_model_forward_sim_clock_pauses": true,
+    "all_steady_clock_watchdogs_freeze": "NOT_PROVEN_DO_NOT_INFER_FROM_ROS_SIM_CLOCK"
+  },
+  "native_layers": {
+    "preload_order": [
+      "terminal_step.so",
+      "libwm02_init_trace.so",
+      "mobile_safety_v1.so",
+      "task_actuation.so",
+      "observer.so"
+    ],
+    "build_source_identity": {
+      "outer": {
+        "result_SHA256": "abfa8caea86d1ad3bff2906d1a2354eba261c366d4a9f46afe14c242f305de1f",
+        "source_SHA256": "0d64f75138775db6ce5d3223f3bd43b677b7906563241ac734be656793881762",
+        "library_SHA256": "1d40b6c8c1060df9010f20cf6fe03bad62ac6ec9e0867e993a95a871108f375e"
+      },
+      "observer": {
+        "result_SHA256": "6733baa0872d3e4076d4dd7c681863480d5058af1d5a3460d3ba7d43455a66f5",
+        "source_SHA256": "7e305c296ba2706ae0d546048d6f4c46a6a65ac374d43afd537eebf029daf272",
+        "library_SHA256": "48b082c21dd61d91dc1ec5a2b18b91646c76a604b1287f77209b92cd67d693a5"
+      }
+    },
+    "gripper": {
+      "independent_of_WBC_18axes": true,
+      "actuator_indices": [
+        18,
+        19
+      ],
+      "reference_working_width_m": [
+        0.002,
+        0.042
+      ],
+      "mechanical_coordinate_range_m": [
+        0,
+        0.044
+      ],
+      "G40_reference_and_internal_slew_m_s": 0.04,
+      "measured_joint_speed_STOP_m_s": 0.25,
+      "PD_kp": 400,
+      "PD_kd": 3,
+      "torque_limit_N": 8,
+      "packet_max_age_s": 0.025,
+      "packet_TTL_s": 0.4,
+      "sequence_required": true,
+      "same_sequence_expiry": "INTERNAL_TARGET_HOLD_NOT_PHYSICAL_INTEGRATION_STOP",
+      "driver_command_coordinate": "PER_SLIDE_REFERENCE_NOT_AUTOMATIC_TOTAL_FINGER_GAP"
+    }
+  },
+  "actual_scene": {
+    "SHA256": "30ddc30db168df862036b38e72dc0ec1af8188a47d26aa4e0757679a0f1e2e13",
+    "nq": 41,
+    "nv": 38,
+    "nu": 20,
+    "dt": 0.002,
+    "wrist_geom_id": 73,
+    "wrist_geom_type": 3,
+    "wrist_geom_size": [
+      0.03,
+      0.045,
+      0.0
+    ],
+    "two_gripper_joint_names": [
+      "task_left_slide",
+      "task_right_slide"
+    ],
+    "two_gripper_actuator_indices": [
+      18,
+      19
+    ],
+    "frozen_scene_includes_task_geometry_not_stock_scene": true
+  },
+  "clock_and_boundaries": {
+    "execution_profile": "SIM_PAUSED_NATIVE",
+    "captured_real_pause_queries": 4,
+    "accepted_boundaries": 31,
+    "max_abs_receiver_knot_vs_native_s": 9.78772618509538e-13,
+    "actual_2ms_integrations": 6453,
+    "original_trace_ACK_checks_pass": true
+  },
+  "evidence_not_conflated": {
+    "raw_model": "RECORDED_RAW_AND_NORMALIZED",
+    "accepted_reference": "RECEIVER_KNOT_AND_SOLVER_TARGET_WITNESS",
+    "controller_selected_policy_ID": "NOT_EXPORTED",
+    "driver_arm_PD": "ACTUAL_CONTROL_LOG_AND_PHYSICS",
+    "actual_TCP": "ARCHIVED_PHYSICAL_OBSERVATION",
+    "selected_ref_not_relabelled_from_solver": true
+  },
+  "corrections": {
+    "height_42_32mm": "REFERENCE_SEMANTICS_TO_AUDIT_NOT_PROVEN_FK_ERROR",
+    "height_gain0": "HISTORICAL_SYSID_DOMAIN_ONLY_NOT_ALL_STATE_ZERO_RESPONSE",
+    "capsule120mm": "FARTHEST_AXIAL_LOCATION_INCLUDING_RADIUS_END_CAP_NOT_CENTERLINE_LENGTH",
+    "descent_percent": "NO_CAUSAL_RATIO_FROM_DIFFERENT_TIME_WINDOWS_OR_STATIC_FK",
+    "MrtObserver": "NO_CONTROL_LAW_EDIT_STILL_NEEDS_TIMING_AND_OUTPUT_EQUIVALENCE_NATIVE_QUALIFICATION",
+    "repeated_updatePolicy": "SECOND_CALL_MAY_SWITCH_IF_BUFFER_CHANGED_CONCURRENTLY_NOT_ALWAYS_FALSE",
+    "prefix_jaw": "SUFFIX_CLOSURE_MAY_REMAIN_UNCONSUMED_IF_REPLANNED_NOT_LOGICALLY_ALWAYS_FOR_ALL_OUTPUTS"
+  },
+  "observer_candidate_deployed": false,
+  "MrtObserver_native_output_and_timing_equivalence": false,
+  "currently_closed_units": {
+    "wm02-V96-F7B-DATA16-02.service": {
+      "MainPID": "0",
+      "ActiveState": "inactive"
+    },
+    "wm02-V97-D9-02.service": {
+      "MainPID": "0",
+      "ActiveState": "inactive"
+    }
+  },
+  "no_new_native_or_control_build": true,
+  "new_model_calls": 0,
+  "physics_ticks": 0,
+  "optimizer_updates": 0,
+  "source_SHA256": "d0f105d25f4e2743db694d62e52572773fc08f9c88ed6052c1ad2b4f4bb4d29c"
+}

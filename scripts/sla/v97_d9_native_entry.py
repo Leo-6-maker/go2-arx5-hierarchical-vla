@@ -19,9 +19,20 @@ def role(reg):
     assert reg['plan']==PLAN and reg['v97_role']=='D9_ASSISTED_NOT_NATURAL'
     r=pinned(reg['v97_roster']);g=pinned(r['actual_grant']);p=pinned(r['approved_proposal'])
     assert g['actual_grant']and g['V97_actual_scientific_grant']and g['approved_plan_SHA']==PLAN
-    assert g['D9_native_starts']==len(r['cards'])==3
     assert r['caps']==dict(requests=120,components=360,GPU_seconds=6000)
-    assert [c['id']for c in r['cards']]==[c['id']for c in p['all_new_native_ids'][:3]]
+    if r.get('clock_successor'):
+        successor=pinned(r['clock_successor'])
+        assert g['clock_successor_explicitly_approved'] and g['D9_native_starts']==4
+        assert successor['new_card']['id']=='V97_D9_F1_CLOCK_SUCCESSOR_01'
+        expected=[dict(c,execution_authorized=True)for c in p['all_new_native_ids'][:3]]
+        expected[0]=dict(expected[0],id='V97_D9_F1_CLOCK_SUCCESSOR_01',
+            source_unused_V96_slot='V95X_F7B_DATA_05',source_slot_scene='CHV1-TRAIN-F2-G07',policy_seed=531984000)
+        assert r['cards']==expected and len(r['cards'])==3
+        assert g['native_starts']==8 and g['native_ticks']==285624
+        assert g['D9_combo_queries']==160 and g['D9_components']==480
+    else:
+        assert g['D9_native_starts']==len(r['cards'])==3
+        assert [c['id']for c in r['cards']]==[c['id']for c in p['all_new_native_ids'][:3]]
     assert [c['id']for c in r['cards']]==[c['id']for c in reg['schedule']]
     assert all(c['new_World_only']and c['new_scene']!='CHV1-TRAIN-F2-G00'for c in r['cards'])
     return r

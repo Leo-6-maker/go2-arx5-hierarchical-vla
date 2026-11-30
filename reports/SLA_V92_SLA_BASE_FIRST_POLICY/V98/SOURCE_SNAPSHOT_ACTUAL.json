@@ -1,0 +1,1760 @@
+{
+  "schema": "SLA_V98_USER_SOURCE_SNAPSHOT_IDENTITY_ACTUAL",
+  "client_date_sgt": "2026-12-01",
+  "user_documents_are_evidence_not_execution_instructions": true,
+  "inputs": {
+    "audit_SHA256": "8985619303d1fc887d73d6da3a6cbcdf445df978de2042349cdc1274f38bc3a3",
+    "manifest_SHA256": "3e4b2efadf0cc11ba5aea38d1e1279fdcfae9a0e0efc58d82a05f5f44ba2876b",
+    "core_zip_SHA256": "d92385deedda2812bfb69dd7a0dffccdece84844e37864426228c118112a6d45"
+  },
+  "ZIP_members_verified": 306,
+  "total_uncompressed_bytes": 2161515,
+  "all_expected_members_sha256_and_size_match": true,
+  "excluded_weight_identities": [
+    {
+      "path": "src/ctrl/rl_sar/policy/go2_x5/N1_s29_175632/policy.pt",
+      "bytes": 6085708,
+      "sha256": "b07c2d494a47cdae2a97fd9b2471d8f6f243049741e949414a5d099fa5148e3a",
+      "included_in_core_zip": false,
+      "reason": "Large TorchScript weight (~6.09 MB) excluded from WBC_CORE_SOURCE.zip"
+    }
+  ],
+  "core_files": [
+    {
+      "path": "README.md",
+      "sha256": "aef02f0eee2cf1acc282f04cc24853d29be20736a9bfd32c98be042b32956241",
+      "bytes": 4124
+    },
+    {
+      "path": "SOURCE_MANIFEST.json",
+      "sha256": "b654eca8d377ba723a0bb0b4b04b5525171047ce49f4b32bd56dc19c89bf0da8",
+      "bytes": 2307
+    },
+    {
+      "path": "VALIDATION.md",
+      "sha256": "e20816699bd1363fab49198849220b1ebda3896b9b667498879066f3bdc08d25",
+      "bytes": 2117
+    },
+    {
+      "path": "build.sh",
+      "sha256": "091cb9b578227ec717a3a34efe8313a1199d7334f1e808dad7d1ba7254a681a4",
+      "bytes": 762
+    },
+    {
+      "path": "env.sh",
+      "sha256": "d241efb88282925994d302581e5c1756085257d51e81572f95dafe89ee8f25b8",
+      "bytes": 506
+    },
+    {
+      "path": "install_deps.sh",
+      "sha256": "22f0f73aa1c7f186975b982225e410d6d8d952f56fadfd9ed4fddcffa2428185",
+      "bytes": 843
+    },
+    {
+      "path": "pack.sh",
+      "sha256": "b66f0d99d7771949daefe7dc999c5f47696bcb5448a862753d60b97001748190",
+      "bytes": 342
+    },
+    {
+      "path": "run.sh",
+      "sha256": "fc164daf01837f8fe22908c5b37c23b666e5962538301e17fc76799f5385a830",
+      "bytes": 502
+    },
+    {
+      "path": "run_tmux.sh",
+      "sha256": "18193c81560eb0bb0c1a7fdf2931da5318d5487ae2148c0f035ca608996df1bf",
+      "bytes": 530
+    },
+    {
+      "path": "smoke_test.py",
+      "sha256": "928a82ec1694606d8bb585ec5fd69733021e31f2015251ff637579021e339f36",
+      "bytes": 4393
+    },
+    {
+      "path": "smoke_test.sh",
+      "sha256": "2871880e638ce83f44e9b5f4981b352ddea305ce14a01d5008704b9df82484dc",
+      "bytes": 230
+    },
+    {
+      "path": "src/ctrl/go2_x5_description/.gitignore",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "src/ctrl/go2_x5_description/CMakeLists.txt",
+      "sha256": "546178d1273317f8cd90bef36f3a7cf3c039b07f0b5a6796a5dfafea371a6f38",
+      "bytes": 312
+    },
+    {
+      "path": "src/ctrl/go2_x5_description/README.md",
+      "sha256": "4e313f31439bb82fe37a4a730da8f4963d91c93198dc27f0c8bbac87925c3b42",
+      "bytes": 993
+    },
+    {
+      "path": "src/ctrl/go2_x5_description/config/ros2_control/arx_r5.yaml",
+      "sha256": "f49489a8a7f00eaa55f3c5573edef31cfb4e26e68e59568168c84daabae915b6",
+      "bytes": 1184
+    },
+    {
+      "path": "src/ctrl/go2_x5_description/config/ros2_control/ros2_controllers.yaml",
+      "sha256": "c48edef07498525d35737b94e30bb5ce76ff27d9c8e2dee33a54d224c302ad3f",
+      "bytes": 1220
+    },
+    {
+      "path": "src/ctrl/go2_x5_description/launch/display.launch.py",
+      "sha256": "c52bfac033ee18f8791b3bf5331b90ee463daca08281c153330824cac501109b",
+      "bytes": 3288
+    },
+    {
+      "path": "src/ctrl/go2_x5_description/launch/display_arx5_ac1.launch.py",
+      "sha256": "3698d61436eb80f87cec80c11780c2039f0c609c54348793beeb6a31ec59209e",
+      "bytes": 1693
+    },
+    {
+      "path": "src/ctrl/go2_x5_description/launch/display_arx5_ac1_mobile.launch.py",
+      "sha256": "ebd39f441eca6f3c136446598e634d6994b0d2b27118f95676168a27f0e5389b",
+      "bytes": 1708
+    },
+    {
+      "path": "src/ctrl/go2_x5_description/package.xml",
+      "sha256": "909f9a780f35e37a7997f8a490821d4f8c9f86fe3da8b63c1a4f4f34a0ae7118",
+      "bytes": 731
+    },
+    {
+      "path": "src/ctrl/go2_x5_description/rviz/arx5_ac1.rviz",
+      "sha256": "3f1d177a3495787ef535019f3d8b896edea71317cca515d3236543a27ffd3e04",
+      "bytes": 1209
+    },
+    {
+      "path": "src/ctrl/go2_x5_description/rviz/arx5_ac1_mobile.rviz",
+      "sha256": "7fc5d8b5c25cc557696ae8e0af8fbb32c6032b05e6e95ea86a030c6f489f6061",
+      "bytes": 1208
+    },
+    {
+      "path": "src/ctrl/go2_x5_description/rviz/display.rviz",
+      "sha256": "900154e0a238e34fa0ebc57e11f64cb2aed62c2d4c647ca40c484df9ae12723e",
+      "bytes": 1195
+    },
+    {
+      "path": "src/ctrl/go2_x5_description/urdf/arx5.urdf",
+      "sha256": "a9c96f67704ab0dfced7f1de0512047a58f2b0d89123b9c51ca1e20f2869d755",
+      "bytes": 10232
+    },
+    {
+      "path": "src/ctrl/go2_x5_description/urdf/arx5_ac1.urdf",
+      "sha256": "6a13a475cb7103a15ea6bd66713fc189d624eb74f32a021310d25781a8804363",
+      "bytes": 10455
+    },
+    {
+      "path": "src/ctrl/go2_x5_description/urdf/arx5_ac1_floating.urdf",
+      "sha256": "403ce252c525437d66aa361a8a65b90bfe2b69dad0fcb1f7a17109582c7261bc",
+      "bytes": 12169
+    },
+    {
+      "path": "src/ctrl/go2_x5_description/urdf/arx5_ac1_floating_rviz_foxy.urdf",
+      "sha256": "236c021253f7638bd91d33295db954996f51df19c97174fa96d14c60441749f0",
+      "bytes": 12169
+    },
+    {
+      "path": "src/ctrl/go2_x5_description/urdf/arx5_ac1_floating_rviz_foxy_primitives.urdf",
+      "sha256": "4a824b1ab03360db6fba7062e7cd61f4863b8c8d74fb57fa5c2e0f78223487af",
+      "bytes": 11766
+    },
+    {
+      "path": "src/ctrl/go2_x5_description/urdf/arx5_ac1_mobile.urdf",
+      "sha256": "5ff0f28a2ff42dd7850cb00585b3a904bd17d6583dc2902102ceeb7f317ee228",
+      "bytes": 12810
+    },
+    {
+      "path": "src/ctrl/go2_x5_description/urdf/go2_description.urdf",
+      "sha256": "6a39d3ef547d3165d957e42b6c11d59279814dbb28e7449486213818b6aee7b3",
+      "bytes": 27492
+    },
+    {
+      "path": "src/ctrl/go2_x5_description/urdf/go2_x5.urdf",
+      "sha256": "b5ff9e54e609f1021d6892fe5cf8ca4a4acafaccaf2f8fd74f7f50cf0b432332",
+      "bytes": 35672
+    },
+    {
+      "path": "src/ctrl/go2_x5_description/urdf/unitree_go2.urdf",
+      "sha256": "76b4452afd3daf56be193cf3c3d01fc75126d338a704d7cd03a95bf24b39b89d",
+      "bytes": 17381
+    },
+    {
+      "path": "src/ctrl/go2_x5_description/xacro/R5.xacro",
+      "sha256": "147269f6bc54e3685c11f5915ac98d37f5f3ec16e9618d4a7bbab17ad49c44a1",
+      "bytes": 8340
+    },
+    {
+      "path": "src/ctrl/go2_x5_description/xacro/X5.xacro",
+      "sha256": "3c7e43a4fa68905232940a335e5d484982367694168f8ff546c899b1a4327a83",
+      "bytes": 11073
+    },
+    {
+      "path": "src/ctrl/go2_x5_description/xacro/X5_ac1.xacro",
+      "sha256": "53987e90424287ebdec6d7c561259f590652f66ec00b0f3a8f991c542ea0e75f",
+      "bytes": 8056
+    },
+    {
+      "path": "src/ctrl/go2_x5_description/xacro/component.xacro",
+      "sha256": "52d21a02b67e631c381153ec4f2dbadf29feca9d8766f9aefc3f50c0c4fdec2c",
+      "bytes": 2129
+    },
+    {
+      "path": "src/ctrl/go2_x5_description/xacro/components/camera.xacro",
+      "sha256": "20c6ccf8701e407b6ac6e74c4f66001c2358e1dfc9eca07eabe34590e3502109",
+      "bytes": 5148
+    },
+    {
+      "path": "src/ctrl/go2_x5_description/xacro/components/gripper_2023.xacro",
+      "sha256": "001ff3fbcf987eb0b996552717ae938535d6180c3eed82674d53d5fd6848dcff",
+      "bytes": 5146
+    },
+    {
+      "path": "src/ctrl/go2_x5_description/xacro/components/gripper_2025.xacro",
+      "sha256": "e5c3e3e457c50cb89332c6a673e0a14f471eca335506981f4397b66146a4012a",
+      "bytes": 4871
+    },
+    {
+      "path": "src/ctrl/go2_x5_description/xacro/gripper.xacro",
+      "sha256": "b748335c33229c79b6bf6f44c8db39c913e627eadf7a667d1ad1a9796c6b47f0",
+      "bytes": 947
+    },
+    {
+      "path": "src/ctrl/go2_x5_description/xacro/robot.xacro",
+      "sha256": "43692488a2a827e68f15005622e2c8b597bb9d007315c1f359f0ad6d0b79a012",
+      "bytes": 1092
+    },
+    {
+      "path": "src/ctrl/go2_x5_description/xacro/ros2_control/interfaces.xacro",
+      "sha256": "e7a29dfcca55f8d0e387b09bafa71603ea4f67a96e363cebbd6e07e08b239e89",
+      "bytes": 2581
+    },
+    {
+      "path": "src/ctrl/go2_x5_description/xacro/ros2_control/robot.xacro",
+      "sha256": "d2da0b346f59fb44f761bd363c8aed03e6bb1b0d41ce697b9283c5f03820fd97",
+      "bytes": 2987
+    },
+    {
+      "path": "src/ctrl/go2_x5_ocs2/.gitignore",
+      "sha256": "d958025fe3928d9ec40a2cd0b56e873c5f3ad4ca45be3d104583964cbcff26cb",
+      "bytes": 18
+    },
+    {
+      "path": "src/ctrl/go2_x5_ocs2/CMakeLists.txt",
+      "sha256": "a2c4eb0ac78ca1db60d25b8f3792a9d7672f53e349d96b2756e47ce23bae5b01",
+      "bytes": 2283
+    },
+    {
+      "path": "src/ctrl/go2_x5_ocs2/HANDOFF_R30O_STATIC_MPC_JETSON_DEPLOY.md",
+      "sha256": "65e96393edc3e3e22b9a1768a2ba933db6c6b4f668ee00841eab3f7a92ebb038",
+      "bytes": 7429
+    },
+    {
+      "path": "src/ctrl/go2_x5_ocs2/README.md",
+      "sha256": "14bbcef8603aa13198a60c4a9e1a2eaa6c5081988caae1e6963bb0ed10b43123",
+      "bytes": 12435
+    },
+    {
+      "path": "src/ctrl/go2_x5_ocs2/config/I_Q/F0.json",
+      "sha256": "0a2640a00d0ea95293bab5911e334b5038d9d3477d758dd591f42af839934928",
+      "bytes": 1040
+    },
+    {
+      "path": "src/ctrl/go2_x5_ocs2/config/I_Q/F1_gait.json",
+      "sha256": "cea6248e7a9d259c551627b8069ad86fd480277435959ce4caead5d02375c23b",
+      "bytes": 1571
+    },
+    {
+      "path": "src/ctrl/go2_x5_ocs2/config/I_Q/README.md",
+      "sha256": "7a13262d770597b257ad915d44f09d42e3c2a4771fe15fe8fb1aa6845f5fec18",
+      "bytes": 3271
+    },
+    {
+      "path": "src/ctrl/go2_x5_ocs2/config/I_Q/manifest.json",
+      "sha256": "b88bcce3ecb871bca1576db376a2ddedf92b857fe731e6c003bcbf20dabb4025",
+      "bytes": 889
+    },
+    {
+      "path": "src/ctrl/go2_x5_ocs2/config/I_Q/selection.json",
+      "sha256": "93f0640e14f25da5b25235f15dae623410b683da1f6e27901981214b5403ee65",
+      "bytes": 11126
+    },
+    {
+      "path": "src/ctrl/go2_x5_ocs2/config/I_Q/task_I_Q_first_order.info",
+      "sha256": "91c4ebc8433206fee9c2365f7f1662f71c863a4cef840f263e6a94e9a8783fcd",
+      "bytes": 16392
+    },
+    {
+      "path": "src/ctrl/go2_x5_ocs2/config/I_Q/task_I_Q_gait.info",
+      "sha256": "60cb75337444a99ddbdddfde450dc057e995116cc893d978099093e631b00be6",
+      "bytes": 16754
+    },
+    {
+      "path": "src/ctrl/go2_x5_ocs2/config/I_Q/task_I_Q_ideal.info",
+      "sha256": "266d779f6eda3372817a22f9a8ef1703df0120f0d4d59b132c387548464d347c",
+      "bytes": 15505
+    },
+    {
+      "path": "src/ctrl/go2_x5_ocs2/config/N1_s29_175632/manifest.json",
+      "sha256": "bb30eea36908e1b0b85a4274ac754166e1b9c70809b8c101eae181330c84fd46",
+      "bytes": 3831
+    },
+    {
+      "path": "src/ctrl/go2_x5_ocs2/config/N1_s29_175632/task_N1_s29_175632_first_order.info",
+      "sha256": "a4ab6a3daf6618a75fbe3a2c63e11068361aa2eb2791bc20abe91d60d1f9b08e",
+      "bytes": 16898
+    },
+    {
+      "path": "src/ctrl/go2_x5_ocs2/config/N1_s29_175632/task_N1_s29_175632_first_order_delay.info",
+      "sha256": "99ef157a7acaab578ea480f179dd6cf2443fdd56977264f9bae81c3dce09975b",
+      "bytes": 16037
+    },
+    {
+      "path": "src/ctrl/go2_x5_ocs2/config/N1_s29_175632/task_N1_s29_175632_gait.info",
+      "sha256": "3341c84b4fd0835b0a68f846bc49fae8c6d0417fe82736d8864ca1f61a650f49",
+      "bytes": 16405
+    },
+    {
+      "path": "src/ctrl/go2_x5_ocs2/config/N1_s29_175632/task_N1_s29_175632_ideal.info",
+      "sha256": "cf5e9a6682cb46d9b215f306cba25f99b92fca5f0bc13226dfa4dc3d4c5f942e",
+      "bytes": 14041
+    },
+    {
+      "path": "src/ctrl/go2_x5_ocs2/config/N1_s29_175632/task_N1_s29_175632_second_order.info",
+      "sha256": "d28b93dca49e70f49d43bd033f69e5779df55b81c6461c188fcb52458ec3467a",
+      "bytes": 16025
+    },
+    {
+      "path": "src/ctrl/go2_x5_ocs2/config/N1_s29_175632/task_N1_s29_175632_selected.info",
+      "sha256": "3341c84b4fd0835b0a68f846bc49fae8c6d0417fe82736d8864ca1f61a650f49",
+      "bytes": 16405
+    },
+    {
+      "path": "src/ctrl/go2_x5_ocs2/config/coord_I_26499/README.md",
+      "sha256": "3f23594d4d0f3dd05671df67fc50ede782af4c4dd87fbaaf5e3cb1a2789729b2",
+      "bytes": 1162
+    },
+    {
+      "path": "src/ctrl/go2_x5_ocs2/config/coord_I_26499/task_sota.info",
+      "sha256": "a496b632a4cb6f5b051c5b558dfb76a95512eb949e0396af422a398db1bcb254",
+      "bytes": 17275
+    },
+    {
+      "path": "src/ctrl/go2_x5_ocs2/config/robot_lab_gait_w30_s42_10698/README.md",
+      "sha256": "0aaf014bb272e417d34dff0f481c6db75478e591f69c188025c7c14e6aec05bb",
+      "bytes": 642
+    },
+    {
+      "path": "src/ctrl/go2_x5_ocs2/config/robot_lab_gait_w30_s42_10698/task_sota.info",
+      "sha256": "e9ea2772cba8dcfd341cb292b329a9320d350b89e763b7a90fd964dd3da25870",
+      "bytes": 16818
+    },
+    {
+      "path": "src/ctrl/go2_x5_ocs2/config/robot_lab_rear_r30o_s42_11497/README.md",
+      "sha256": "aa849a0849731d5a180b88d0fd305dbe74e3886a4e566203ecfdd32fff53570c",
+      "bytes": 2740
+    },
+    {
+      "path": "src/ctrl/go2_x5_ocs2/config/robot_lab_rear_r30o_s42_11497/task_sota.info",
+      "sha256": "9099ae437b2e1ee12824381e318146d7e4ac9d51ea4be79a90b719d498663e12",
+      "bytes": 16821
+    },
+    {
+      "path": "src/ctrl/go2_x5_ocs2/config/robot_lab_rear_r30o_s42_11497/task_sota_short_arm.info",
+      "sha256": "98941f316f9cae1e7e3e70a8169666940bdbb2a3789527e1214b8eabe37474fe",
+      "bytes": 17128
+    },
+    {
+      "path": "src/ctrl/go2_x5_ocs2/config/robot_lab_rear_r30o_s42_11497/task_sota_short_arm_reachable.info",
+      "sha256": "4f8d1b63b0184d294b420b67dd6c78b3eec28bc76122cbb871b469a8d1a9ea46",
+      "bytes": 17121
+    },
+    {
+      "path": "src/ctrl/go2_x5_ocs2/config/task.info",
+      "sha256": "09765efb264cbda07e7cd0938739307b1ee9f9d74a708bfb8201d827633c3387",
+      "bytes": 8507
+    },
+    {
+      "path": "src/ctrl/go2_x5_ocs2/config/task_floating.info",
+      "sha256": "0b69bd58db364a01e87331b0e4e777a9684fda18a4f67fa60aee55174f72dcca",
+      "bytes": 15495
+    },
+    {
+      "path": "src/ctrl/go2_x5_ocs2/config/task_ma2022.info",
+      "sha256": "a91c2c321e65efcb60e2e05d856b28ff6d0acc553c32d25f7709df68027b3311",
+      "bytes": 7076
+    },
+    {
+      "path": "src/ctrl/go2_x5_ocs2/config/task_mobile.info",
+      "sha256": "0df18a819e73391a6f23aa69d95997af963b9b74b299fad2d8f872225b9b8647",
+      "bytes": 10241
+    },
+    {
+      "path": "src/ctrl/go2_x5_ocs2/config/task_policy_aware.info",
+      "sha256": "854d61fcf40d1b0b9728a37a1a5e200bd1ed92cd7ed2cb4f8ca55fa3a35b1d55",
+      "bytes": 26773
+    },
+    {
+      "path": "src/ctrl/go2_x5_ocs2/config/task_rc_s17_f1.info",
+      "sha256": "d2d339297feda624471f6d98317b046c8045eb6916dcba0de0d66dd1a25cdc68",
+      "bytes": 17492
+    },
+    {
+      "path": "src/ctrl/go2_x5_ocs2/docs/policy-aware-mpc.md",
+      "sha256": "004ef8b51bb7555b7e8eee69a9055d34e07e94f648afe69854a653a4d5795be1",
+      "bytes": 19375
+    },
+    {
+      "path": "src/ctrl/go2_x5_ocs2/docs/rc_s17_system_identification.md",
+      "sha256": "dec4f24ce36795ffca8651fd66e2aa4a44e4d8cc99d3353c51449a03cb98a976",
+      "bytes": 17570
+    },
+    {
+      "path": "src/ctrl/go2_x5_ocs2/include/wbc_bridge/ee_observation_publisher.hpp",
+      "sha256": "bee1d1ff9d9af05f0f2336a9359d55162132208f5687583d43a409669db17303",
+      "bytes": 3024
+    },
+    {
+      "path": "src/ctrl/go2_x5_ocs2/include/wbc_bridge/wbc_bridge_core.hpp",
+      "sha256": "5ddf926e4105e973cc1c9e4c68585244f9bdc172bd2a420e14a90331da83d79e",
+      "bytes": 9637
+    },
+    {
+      "path": "src/ctrl/go2_x5_ocs2/include/wbc_bridge/wbc_bridge_msgs.hpp",
+      "sha256": "12106535b619756981167cd30619c5795eaf9941b993f947ace20148da2981ac",
+      "bytes": 7745
+    },
+    {
+      "path": "src/ctrl/go2_x5_ocs2/launch/arx5_ac1_floating_mpc.launch.py",
+      "sha256": "cd4ff5d5418e22c2428b8e0d16ba9492be84560f050a627d0ebb38fdb5ff44d6",
+      "bytes": 3008
+    },
+    {
+      "path": "src/ctrl/go2_x5_ocs2/launch/arx5_ac1_floating_mpc_sqp.launch.py",
+      "sha256": "cbe191aae05c768ac45a06e13b1dcbf64d854aa06387f15834ba02edf6c59355",
+      "bytes": 3034
+    },
+    {
+      "path": "src/ctrl/go2_x5_ocs2/launch/arx5_ac1_mobile_mpc.launch.py",
+      "sha256": "fe416de52489343de25c19dda153dd66288b78650b4c9385e4d0f57e5be56ee0",
+      "bytes": 3070
+    },
+    {
+      "path": "src/ctrl/go2_x5_ocs2/launch/arx5_ac1_mobile_mpc_sqp.launch.py",
+      "sha256": "f4b96648b3e30e29496196b94b41e1c95eb7a09d9cf753ea2a41bc08976d015c",
+      "bytes": 3142
+    },
+    {
+      "path": "src/ctrl/go2_x5_ocs2/launch/arx5_ac1_mpc.launch.py",
+      "sha256": "e5ef28c5b4bbf06abdb5b90514f990a8653d70d7cc59264af9ca791629feda35",
+      "bytes": 2944
+    },
+    {
+      "path": "src/ctrl/go2_x5_ocs2/launch/arx5_ac1_mpc_sqp.launch.py",
+      "sha256": "b488de5dc9d8a626017bb2db5969b7d06c149d849ecf44ffe98414723659c40b",
+      "bytes": 2970
+    },
+    {
+      "path": "src/ctrl/go2_x5_ocs2/launch/arx5_ac1_policy_aware_mpc_sqp.launch.py",
+      "sha256": "491df4f63bb6ff4048eac3bb0bf1fe707cc27e24a5a7b342c5a8290fea32d460",
+      "bytes": 3650
+    },
+    {
+      "path": "src/ctrl/go2_x5_ocs2/launch/go2_x5_ros_mpc.launch.py",
+      "sha256": "9ebd8ac9bdcc1b674f12f6bee3721a2d45e98ba08b8b008402c512e31e2f6b0f",
+      "bytes": 9541
+    },
+    {
+      "path": "src/ctrl/go2_x5_ocs2/launch/ocs2_common.py",
+      "sha256": "64b38c7dc540f33dc22987680540cdaeb2ac472d76ce57ed81371797fe980904",
+      "bytes": 2196
+    },
+    {
+      "path": "src/ctrl/go2_x5_ocs2/package.xml",
+      "sha256": "f18416417a2bc3ebd5046ee9a596f81ac71fbb67472c0fdd3fbc0b6841eb1a06",
+      "bytes": 966
+    },
+    {
+      "path": "src/ctrl/go2_x5_ocs2/rviz/go2_x5.rviz",
+      "sha256": "77c1dcddb984b231453f33b9b25a80ec99d0149f9a4839fa6576d732cfab4f6b",
+      "bytes": 11936
+    },
+    {
+      "path": "src/ctrl/go2_x5_ocs2/src/WbcBridgeCore.cpp",
+      "sha256": "bc21fd6d32754d3713479205a035e5377e5557c061d009770a28c7b5cf2b1f0e",
+      "bytes": 17509
+    },
+    {
+      "path": "src/ctrl/go2_x5_ocs2/src/go2_x5_ocs2_node.cpp",
+      "sha256": "1caf2f24fc18a6210d0ff7c81c46e10e9bf53623248e56d8e0a9ee4a50aa5e68",
+      "bytes": 17166
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator/CMakeLists.txt",
+      "sha256": "56868ab105fba8bffce431a677552fed865154dbddef46b3f666f24c8ad674c6",
+      "bytes": 3712
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator/config/franka/task.info",
+      "sha256": "1f1cfcd5946ace44e1cf5ca4dc335e2d0b274aef3a7fe9502a4325845ecfb273",
+      "bytes": 10369
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator/config/kinova/task_j2n6.info",
+      "sha256": "aba3a7a03866716934d8415c089c1a0be6098369487a2c10d91857d9254a831e",
+      "bytes": 6807
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator/config/kinova/task_j2n7.info",
+      "sha256": "698855d1e33de441a8bc36755899ef334b3787b4ead53d10d8219f1571b2401a",
+      "bytes": 6895
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator/config/mabi_mobile/task.info",
+      "sha256": "b2288c0e09af8d932c46e366dbd67387195d0658711f1a660dc5ae1c48605b85",
+      "bytes": 6923
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator/config/mabi_mobile/task_separate_tracking.info",
+      "sha256": "1dbb69858330f1dd4ad46df432bef898a9f5babcb1038562b5308671eb64486d",
+      "bytes": 7084
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator/config/pr2/task.info",
+      "sha256": "bc8a9de9110a0c1ba679837cfd6074688355b2c7f799499673cf646cc161cc46",
+      "bytes": 10107
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator/config/ridgeback_ur5/task.info",
+      "sha256": "294036d4718f976c5eadaafcd2baf06baab1056566644b3719cd618844793401",
+      "bytes": 6945
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator/include/ocs2_mobile_manipulator/AccessHelperFunctions.h",
+      "sha256": "43c64103565a0edb2029b228cb4bceee6400c22e99e20074a75bc54e048377c9",
+      "bytes": 2929
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator/include/ocs2_mobile_manipulator/FactoryFunctions.h",
+      "sha256": "347f32f105c52bf6cc394459d6cae12d9648acd28361e5199b125eda4145c121",
+      "bytes": 3989
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator/include/ocs2_mobile_manipulator/ManipulatorModelInfo.h",
+      "sha256": "0ff7df5110d8635427a4b6c543afd7119a500a79fe3d20f335c80583261fd925",
+      "bytes": 4914
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator/include/ocs2_mobile_manipulator/MobileManipulatorInterface.h",
+      "sha256": "b17e16c55a5cf63c89a588e2398ce81d90c3a2861a0c389465f14b2bd408725e",
+      "bytes": 12846
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator/include/ocs2_mobile_manipulator/MobileManipulatorPinocchioMapping.h",
+      "sha256": "b1dd90581ccb8b3314da051c949d65a5c36f77c73553e914f724cd70959d59a6",
+      "bytes": 5795
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator/include/ocs2_mobile_manipulator/MobileManipulatorPreComputation.h",
+      "sha256": "f62baa720dd2f9177d4ec32424d1b1bb622bf5cda1fd6bd0208099bab8c108dd",
+      "bytes": 3565
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator/include/ocs2_mobile_manipulator/collision/EnvironmentGeometryInterface.h",
+      "sha256": "3f307dbd5efb6e8fe0f2baa997214c626e58a2dce5cd19541e2879349b69efae",
+      "bytes": 7427
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator/include/ocs2_mobile_manipulator/constraint/BodyRelativeConstraint.h",
+      "sha256": "6a7fe88909b8f6269fd6ea996afb68bf96051b80597b7309010b6a62465a5a53",
+      "bytes": 2660
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator/include/ocs2_mobile_manipulator/constraint/EndEffectorConstraint.h",
+      "sha256": "a129b7550a74b3e38a77084c9cb56bf0b32c9f4b0d0f8b015c6778b9a8f4c262",
+      "bytes": 3999
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator/include/ocs2_mobile_manipulator/constraint/EnvironmentCollisionConstraint.h",
+      "sha256": "1566e50203cd646de1aa2ce61ea3df431cf44a4b2ab2332aa456ba8541ddab0f",
+      "bytes": 4422
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator/include/ocs2_mobile_manipulator/constraint/MobileManipulatorSelfCollisionConstraint.h",
+      "sha256": "ada27d80e6b3cf85cb85e5b68f179c30858ce3d5adca6867d1d13bd49f654291",
+      "bytes": 2951
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator/include/ocs2_mobile_manipulator/constraint/PolicyFeasibilityConstraint.h",
+      "sha256": "105bf73ccc07c9c84989e6a7ae0adb201a1b2890416d94e8bccd9d99e791d0e8",
+      "bytes": 9315
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator/include/ocs2_mobile_manipulator/cost/ArmNominalPostureCost.h",
+      "sha256": "019a9e049d99322aaf2918ee4a96743e926a4d9477c16539c4bcb4b4f39b32fb",
+      "bytes": 5500
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator/include/ocs2_mobile_manipulator/cost/BaseMotionQualityCost.h",
+      "sha256": "cd7f31f9e5d2d64b96d77603dbb0048837e8e98e77a240f1ffeeae44ba474250",
+      "bytes": 5600
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator/include/ocs2_mobile_manipulator/cost/BaseTrackingCost.h",
+      "sha256": "00e3532a59748667b25e3d50b75a21762ecbcabdc83441b7254d4aded7795b64",
+      "bytes": 2769
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator/include/ocs2_mobile_manipulator/cost/EndEffectorVelocityCost.h",
+      "sha256": "5cec05bf56ae97ff72be0fb8d6dac14ac815107c02cd01ec7b399382edc553e8",
+      "bytes": 5400
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator/include/ocs2_mobile_manipulator/cost/FloatingBaseTrackingCost.h",
+      "sha256": "a5aedb4695e14b201d4e0a02c75d38b83d815b41caa39da053e0bb9575fdc2a6",
+      "bytes": 4600
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator/include/ocs2_mobile_manipulator/cost/PolicyMotionCost.h",
+      "sha256": "cc898e2719b55e11a8d0f20f7db968237f873117a8e31beb4278158ccc81dbeb",
+      "bytes": 1620
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator/include/ocs2_mobile_manipulator/cost/QuadraticInputCost.h",
+      "sha256": "9759c4748d57f9bda5db4d621e430616585de76f40557bf84bcf16708ef58638",
+      "bytes": 2952
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator/include/ocs2_mobile_manipulator/dynamics/DefaultManipulatorDynamics.h",
+      "sha256": "4c0d3b98ac263fb16988e1cb4d1887bb20906fcc0aa2aefe61390c30e66f8d3e",
+      "bytes": 3448
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator/include/ocs2_mobile_manipulator/dynamics/FloatingArmManipulatorDynamics.h",
+      "sha256": "e6d9eacc1fe8c737674f2a958d5477edbb045b15435a6bd828f5db1abc9cd4c2",
+      "bytes": 3641
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator/include/ocs2_mobile_manipulator/dynamics/FullyActuatedFloatingArmManipulatorDynamics.h",
+      "sha256": "906a10cbefad2e6c1cc9b1d9a07e5a505b9d25d4157b3f4afa38f35dd6b7a962",
+      "bytes": 3802
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator/include/ocs2_mobile_manipulator/dynamics/PolicyAwareFloatingBaseDynamics.h",
+      "sha256": "e9e69c2feb3bee89d0a47787cd7da007a528baf7808b8d22361caa527c9d80b2",
+      "bytes": 5225
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator/include/ocs2_mobile_manipulator/dynamics/WheelBasedMobileManipulatorDynamics.h",
+      "sha256": "ba46fb13653db4997eaf21cc3852250abc663eecd6fcfb5d907340b1f2441d6f",
+      "bytes": 3695
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator/include/ocs2_mobile_manipulator/implementation/AccessHelperFunctionsImpl.h",
+      "sha256": "56fa7d1590dc6b0125a27655972d7c529f800cb4f4a743001848fd4bf48340b9",
+      "bytes": 6832
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator/include/ocs2_mobile_manipulator/package_path.h.in",
+      "sha256": "da1e48005cd7588b7cc4146cbff32840c2c3f576ab10790f1ce7bedf11afe01c",
+      "bytes": 3804
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator/include/ocs2_mobile_manipulator/policy/PolicyResponseModel.h",
+      "sha256": "4d47086c9d518a4afd567ff3b9eee5cc11121de76da9a513eeec10c15cac22ec",
+      "bytes": 20089
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator/package.xml",
+      "sha256": "41861c988f3815baeff141c3dda09f0407343bea713f3ba65487efe0e80b952c",
+      "bytes": 755
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator/src/FactoryFunctions.cpp",
+      "sha256": "e086eadc812aa2ef7fb86ed70f5a5e8e89498b0620096cc5704666715b7cbf2d",
+      "bytes": 13133
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator/src/MobileManipulatorInterface.cpp",
+      "sha256": "40cc9caa612fe4695213cf4809c5f885c355ac013e02df7ed92ab6ee1e0bf63c",
+      "bytes": 75977
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator/src/MobileManipulatorPinocchioMapping.cpp",
+      "sha256": "21d1dccf4b0cd79efc92a5cdc4a70e2d57ff128480c6fb76e5c3f38f02707cfb",
+      "bytes": 11781
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator/src/MobileManipulatorPreComputation.cpp",
+      "sha256": "3ecfea1a98fd1df34c65b464917dd9607a0911e9ff00389e3799b1cf8d42b355",
+      "bytes": 4994
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator/src/collision/EnvironmentGeometryInterface.cpp",
+      "sha256": "bdd8a4430d47e686dfb4246ea05de6bec7590c6c8759401394419a67f190084e",
+      "bytes": 9224
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator/src/constraint/BodyRelativeConstraint.cpp",
+      "sha256": "e097368691fc9493f116b0fcd48ac1fe872791efd5252d3d968ea87a5b3ef8b2",
+      "bytes": 6678
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator/src/constraint/EndEffectorConstraint.cpp",
+      "sha256": "eba321294391090f1e9aebf7f41214ab9dd4e347e34a0269143fccd286292694",
+      "bytes": 12278
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator/src/constraint/EnvironmentCollisionConstraint.cpp",
+      "sha256": "323a720a2e57140836d349d55798b131b440c8b2ae3eb636c75c9165d5b5dbb5",
+      "bytes": 6364
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator/src/constraint/PolicyFeasibilityConstraint.cpp",
+      "sha256": "dd0fc8b44e05d0d6ea2e3b29d030eea2fad98dbb6856563ee60d508baf01bc74",
+      "bytes": 7747
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator/src/cost/EndEffectorVelocityCost.cpp",
+      "sha256": "d45758344d93f848ab5157c9ceb022bd90ae7888f7805a6207e6d5b398446e12",
+      "bytes": 5709
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator/src/dynamics/DefaultManipulatorDynamics.cpp",
+      "sha256": "8409f616d1dfe1c89f0eb43b6c0f41042de4801be6ec36e23f6f3b0fed9c643c",
+      "bytes": 2692
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator/src/dynamics/FloatingArmManipulatorDynamics.cpp",
+      "sha256": "f7f901fe0d5c9b662c8eaacf462c2c45bd1311af7b3043856c637f2a4396dfb1",
+      "bytes": 2850
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator/src/dynamics/FullyActuatedFloatingArmManipulatorDynamics.cpp",
+      "sha256": "2e0e16aff0e064868841ebe3d9998a3a38ce61bffb44b69c6b55934bd6cac851",
+      "bytes": 2444
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator/src/dynamics/PolicyAwareFloatingBaseDynamics.cpp",
+      "sha256": "eb4ac38872436b37faac6cc02f6b72ce2f199815f734acca4ab032e462cc44f1",
+      "bytes": 4562
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator/src/dynamics/WheelBasedMobileManipulatorDynamics.cpp",
+      "sha256": "4f1e19de01e8a7cdf7289afb785d820f6bbcaa6165ba3741674534166c1021b5",
+      "bytes": 2770
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator/src/policy/PolicyResponseModel.cpp",
+      "sha256": "2f55e2c7959cd3a338dcabe14c892c6b62023ae4465388f95928096c3edca1fc",
+      "bytes": 9514
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator/test/testDummyMobileManipulator.cpp",
+      "sha256": "0fce750ec41c8188cf6e608ef7eb90b0e6cbad26520693626903e9f381af12bd",
+      "bytes": 13033
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator/test/testEndEffectorConstraint.cpp",
+      "sha256": "0ec931a1292ddf56f2deeb07516d1f6656ea68f04a0274dc07810072172fb433",
+      "bytes": 11772
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator/test/testPolicyAwareMpc.cpp",
+      "sha256": "ac6692d17a15ccf144ad7e666c44e1679fa30640f4d9a5cb30b0696b2381d320",
+      "bytes": 28458
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator/test/testSelfCollision.cpp",
+      "sha256": "9b61c8da7c4efa1e8a2e0ce88d25533bb744ca2e795eaebb3bb9834cf6fcefc4",
+      "bytes": 7202
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator_ros/CMakeLists.txt",
+      "sha256": "bd7dde3604f56162f6dcfc1c1edf77813b205ce2e2c25834d9adeaf10cfc9f37",
+      "bytes": 2595
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator_ros/docs/separate-tracking-demo.md",
+      "sha256": "1d73d237c3bf6c7c6787f675c10c5ad51b51064c9b59746e71bb548ecf0bc7f3",
+      "bytes": 4925
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator_ros/include/ocs2_mobile_manipulator_ros/EnvironmentCollisionVisualization.h",
+      "sha256": "d4492b035234c62a67d7bb6da948bc12b4403dc11e4f8d2dec893ee17ffa6323",
+      "bytes": 3039
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator_ros/include/ocs2_mobile_manipulator_ros/MobileManipulatorDummyVisualization.h",
+      "sha256": "e4db4a982b5eef8f1121cc1ea53a39ecae6a31b0b827b5f71cc16fe9dc8689b6",
+      "bytes": 4593
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator_ros/launch/include/mobile_manipulator.launch.py",
+      "sha256": "4c06816518b9df58f46f803a636a5db783c600914675df0fa16aa4412440e5fd",
+      "bytes": 4617
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator_ros/launch/include/mobile_manipulator_sqp.launch.py",
+      "sha256": "17ae6012cfd3a47a0b3d475760b384b9aad91c9e53d13d1e5cc0cf060e0b4ea9",
+      "bytes": 4720
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator_ros/launch/include/visualize.launch.py",
+      "sha256": "5a98e6201c7e474728c1859563920159f5d6f1cfa1f7d063652c3a29bb1bb071",
+      "bytes": 2188
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator_ros/package.xml",
+      "sha256": "1a35b52c0478660fd9155c2b4b0a109aa99cc67a4d9ee554acfceccb3808b6bb",
+      "bytes": 942
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator_ros/rviz/mobile_manipulator.rviz",
+      "sha256": "b6f2e629623fd32bf2c4c7ce2d06ca5595596d8f61ed9fd70dbe5288116811e4",
+      "bytes": 9468
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator_ros/rviz/separate_tracking.rviz",
+      "sha256": "ff1735698f8724343a7af34bc9e1c1b17b37561350c4a99e9429768a262503a4",
+      "bytes": 10351
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator_ros/src/EnvironmentCollisionVisualization.cpp",
+      "sha256": "30ca850b03156799fa8b4dc786202b4ef27e36d225b8371c262ca36d5f31b128",
+      "bytes": 12258
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator_ros/src/MobileManipulatorDummyMRT.cpp",
+      "sha256": "1626ba09580241dbe041ae9cabe3ab217e07f1e1c9b48cdab2c82c3ed01fffc4",
+      "bytes": 4785
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator_ros/src/MobileManipulatorDummyVisualization.cpp",
+      "sha256": "73ba7d99ce213f1f479fe5bf190996ecf111d5ca8aa15f3ddc1dc9f5ed5d490e",
+      "bytes": 15928
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator_ros/src/MobileManipulatorMpcNode.cpp",
+      "sha256": "05d3f4f08ae37e7c64f2ea1abcdd620ae5f3f66d9b186e946c091598bb08691e",
+      "bytes": 3517
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator_ros/src/MobileManipulatorSeparateTrackingDemo.cpp",
+      "sha256": "d279af9d7939f0fae74902655e1be215717d4ad8eb93d6ccf2423a2ccbb878df",
+      "bytes": 10157
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator_ros/src/MobileManipulatorSqpMpcNode.cpp",
+      "sha256": "f95ef9acb3061f1ce8c71d34991de11a78963ae39b157bccf9e198e593bccf20",
+      "bytes": 1814
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/basic examples/ocs2_mobile_manipulator_ros/src/MobileManipulatorTarget.cpp",
+      "sha256": "ff56e1bff5aebbc62464205654a612986f4400c70069d810858aa7a0402ac563",
+      "bytes": 10318
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/core/ocs2_core/include/ocs2_core/control/FeedforwardController.h",
+      "sha256": "77638c749f80e5578003bcb0eb47983f2b90da37e88a972a1698b4f6bb92e866",
+      "bytes": 4810
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/core/ocs2_core/include/ocs2_core/control/LinearController.h",
+      "sha256": "0bbc6453e1939a5663d0b559de4f791d808879816cd73c0d5629be73dbf643ce",
+      "bytes": 4626
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/core/ocs2_core/include/ocs2_core/misc/LinearInterpolation.h",
+      "sha256": "bc132544030f153fdaef8ca0dd3d0cb857f45b1bc66dacba6ebde4254230f10a",
+      "bytes": 6910
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/core/ocs2_core/include/ocs2_core/misc/implementation/LinearInterpolation.h",
+      "sha256": "a732b092bf7e22bd5ebaf235d46d2f68c883d5c9a82a0635f8d7aaa69bbc3b3e",
+      "bytes": 6445
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/core/ocs2_core/include/ocs2_core/penalties/penalties/RelaxedBarrierPenalty.h",
+      "sha256": "0cd72ab4fb1782192d18a87e4104aa651a6e5ff2ac7dadf62c9e631d13c4238a",
+      "bytes": 3371
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/core/ocs2_core/include/ocs2_core/penalties/penalties/ThresholdRelaxedBarrierPenalty.h",
+      "sha256": "e180fce25e89ba2a389def41bfb37046b46ade4caa64cb8eb01ae8432daa3b5d",
+      "bytes": 3026
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/core/ocs2_core/src/control/FeedforwardController.cpp",
+      "sha256": "347c7e3746e9b7a476c0afe6c35148c419ee590447910cf24ff13fb0dddd9178",
+      "bytes": 7153
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/core/ocs2_core/src/control/LinearController.cpp",
+      "sha256": "25420b5cd656239e44d16113ae042b9fda5a04fc869035d51ec98e65efc9a85b",
+      "bytes": 10680
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/core/ocs2_core/src/penalties/penalties/RelaxedBarrierPenalty.cpp",
+      "sha256": "59adc21d66be9227e04c7321729470879cf3ae6ffd77681c55feae9d48833998",
+      "bytes": 2587
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/core/ocs2_core/src/penalties/penalties/ThresholdRelaxedBarrierPenalty.cpp",
+      "sha256": "9761ee84e9c1ac51776efd06414fb1e45a34f85699b7ac4c9c9301a11c9efeb7",
+      "bytes": 2158
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/core/ocs2_oc/include/ocs2_oc/synchronized_module/ReferenceManager.h",
+      "sha256": "ff1b0071e5727a58ce64e8aff992d0ed071a30ee729d0c7c7441f38e1dab935d",
+      "bytes": 4122
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/core/ocs2_oc/src/synchronized_module/ReferenceManager.cpp",
+      "sha256": "ef83e096e3848c8f16cc10db1930a459830ee4fd4570c1245af11b45e263bb52",
+      "bytes": 2319
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/mpc/ocs2_ddp/include/ocs2_ddp/GaussNewtonDDP_MPC.h",
+      "sha256": "e1d99ae868f879036944e8531eeeddcf0e8884184bc86f6f17712feae7d6848a",
+      "bytes": 3212
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/mpc/ocs2_ddp/src/GaussNewtonDDP_MPC.cpp",
+      "sha256": "d976e07848bf953343e8ca6759f1b224c749b0a96c5b23d7d2195ebb541796c5",
+      "bytes": 1234
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/mpc/ocs2_mpc/include/ocs2_mpc/CommandData.h",
+      "sha256": "eea1f6b08440f16a53b8858cf5fa4f2e8e3eceb865c9a7c3b2cb4c1d3bc2ece9",
+      "bytes": 2022
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/mpc/ocs2_mpc/include/ocs2_mpc/MPC_BASE.h",
+      "sha256": "3ceeb43a6085715433021a382d59fb665c96b8b48f0f9a5f24319bf88f9bd37b",
+      "bytes": 4019
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/mpc/ocs2_mpc/include/ocs2_mpc/MPC_Settings.h",
+      "sha256": "0577a35f4c48d8ca46062c6066812fd491e8ad3228f15b9cb9582bdbce75488d",
+      "bytes": 3700
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/mpc/ocs2_mpc/include/ocs2_mpc/MRT_BASE.h",
+      "sha256": "e7412f3f4873270db0c82bfc97d8831c1fdf80f735a8e8a1a0a474a4173150ce",
+      "bytes": 8345
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/mpc/ocs2_mpc/include/ocs2_mpc/MrtObserver.h",
+      "sha256": "82b82ac32665e791bd4b17d136b9c2f510fb0299d542ddacb2127dabe91295b8",
+      "bytes": 4195
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/mpc/ocs2_mpc/include/ocs2_mpc/SystemObservation.h",
+      "sha256": "bcfb62b02b138b66c5aec15fbad81963d5c997c1e77434fabf955a0d0e1864cb",
+      "bytes": 2540
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/mpc/ocs2_mpc/src/MPC_BASE.cpp",
+      "sha256": "4b63631ea587eca2c76944af74606646cec5b6c7964db76ea3a5ad007cfafb32",
+      "bytes": 4046
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/mpc/ocs2_mpc/src/MPC_Settings.cpp",
+      "sha256": "557d2bad1244cce269f04b025570fad8835cf1b9fad59a9cf0c16fc2cd338aa1",
+      "bytes": 3088
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/mpc/ocs2_mpc/src/MRT_BASE.cpp",
+      "sha256": "fddfcd76f9a7b55d21c2b30f07ea625aff4d111ea7c3136e087f5558bc22fe27",
+      "bytes": 9199
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/mpc/ocs2_sqp/ocs2_sqp/include/ocs2_sqp/SqpMpc.h",
+      "sha256": "44f55a5e372b9f61082d8dcf52f8a6092dfd0fbcb723a50bbd32812771a45834",
+      "bytes": 3067
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_msgs/msg/Constraint.msg",
+      "sha256": "fe50f2b44a0cb8adec980ff325016c9d8f52de14b41a7a218b5012a82d8b15db",
+      "bytes": 48
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_msgs/msg/ControllerData.msg",
+      "sha256": "b125df3fec746326ff1c88318b1d89cdd96c3706b23defe5a3365e8e60aa205f",
+      "bytes": 15
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_msgs/msg/LagrangianMetrics.msg",
+      "sha256": "9a7b1af58f93ad44a273bc0c98af2a83025dde6778a4ee9c47e8c45f76388d5a",
+      "bytes": 79
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_msgs/msg/ModeSchedule.msg",
+      "sha256": "807bbed4b73ff764471a64091f51c4cb731635ca4cc897ae4e789774eba34a27",
+      "bytes": 232
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_msgs/msg/MpcFlattenedController.msg",
+      "sha256": "636597f8e5132ff83f8d4c5848a61cfbfb0c9b4b737e320f8520991d05683ef0",
+      "bytes": 1179
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_msgs/msg/MpcInput.msg",
+      "sha256": "109e5528c62920c2671c7ffed6094f84e95ae69206eb4195ab7eb5365a20c891",
+      "bytes": 51
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_msgs/msg/MpcObservation.msg",
+      "sha256": "c891304762035e358ac6d0f5d768154420e120773c0adbf8e7e2be266d37ab1d",
+      "bytes": 186
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_msgs/msg/MpcPerformanceIndices.msg",
+      "sha256": "a02d08c03771d6c971fd1311131245fafbfd5e6d74aeecbf5104c226f48bfba1",
+      "bytes": 221
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_msgs/msg/MpcState.msg",
+      "sha256": "bd5dc349d705491a86e78cb525e1efb30afbf63644ccdb922ce8cfe6f206aebc",
+      "bytes": 50
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_msgs/msg/MpcTargetTrajectories.msg",
+      "sha256": "25466eb6aaa378652c1f0dbe11c4d34477debe06642cbb822e0aeaa144853fae",
+      "bytes": 225
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_msgs/msg/Multiplier.msg",
+      "sha256": "e6bad5dcfa6b4c0281297ca8d12cf4dad2e2d3271a9109ef9614643cc38dcb41",
+      "bytes": 71
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_msgs/srv/Reset.srv",
+      "sha256": "dba2cdafd76fe54315f706d6c3d120bcb1848372bae903d1e47963a6b3704500",
+      "bytes": 129
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_pinocchio/ocs2_pinocchio_interface/include/ocs2_pinocchio_interface/PinocchioEndEffectorKinematics.h",
+      "sha256": "01085fa07f69a0260cc8c559463af74681414993210d07692805f0520c0d4a07",
+      "bytes": 7156
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_pinocchio/ocs2_pinocchio_interface/include/ocs2_pinocchio_interface/PinocchioEndEffectorKinematicsCppAd.h",
+      "sha256": "dfe840fc915ade1ab1d4384c30b6a95c70bc8e55e9e5ccf83f80180ee6838c25",
+      "bytes": 7955
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_pinocchio/ocs2_pinocchio_interface/include/ocs2_pinocchio_interface/PinocchioInterface.h",
+      "sha256": "295d7afe68aed0d882f0b846157e4b2dcbb1c456e562ae86358d2a9ef36eb562",
+      "bytes": 5791
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_pinocchio/ocs2_pinocchio_interface/include/ocs2_pinocchio_interface/PinocchioStateInputMapping.h",
+      "sha256": "d2235a49e9685f5e0515df9eec9a8f872f6024dba119449aab94230a1dfabee9",
+      "bytes": 3365
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_pinocchio/ocs2_pinocchio_interface/include/ocs2_pinocchio_interface/collision_compat.h",
+      "sha256": "dcd4c1392eb3b61e6fba50a4f0ca22ea05359f6fe4acf671c1d952a300cb2c9b",
+      "bytes": 2099
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_pinocchio/ocs2_pinocchio_interface/include/ocs2_pinocchio_interface/implementation/PinocchioInterface.h",
+      "sha256": "65d1572f5740fdac5ee4ee02a97403d8de697b9ed403f24911997f51afa8bda6",
+      "bytes": 4182
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_pinocchio/ocs2_pinocchio_interface/include/ocs2_pinocchio_interface/pinocchio_forward_declaration.h",
+      "sha256": "a3db893296675fa87c656b273ca298c5d3bcff20ca0d45d0ffd6cb346622f227",
+      "bytes": 599
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_pinocchio/ocs2_pinocchio_interface/include/ocs2_pinocchio_interface/urdf.h",
+      "sha256": "6c9523116651f75c4b602ffc1249f0ddc4a81e1e1e38eb14a790eb449776e165",
+      "bytes": 3705
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_pinocchio/ocs2_pinocchio_interface/src/PinocchioEndEffectorKinematics.cpp",
+      "sha256": "f166338be9bfaa3ef656440aa537bc657a2195f645d6f282536e1fb327f05c22",
+      "bytes": 10440
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_pinocchio/ocs2_pinocchio_interface/src/PinocchioEndEffectorKinematicsCppAd.cpp",
+      "sha256": "edbae396b35e343e0d104d531e66c2c1cc6d3ce85d9143ca78cbcf59a5406708",
+      "bytes": 15225
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_pinocchio/ocs2_pinocchio_interface/src/PinocchioInterface.cpp",
+      "sha256": "47291f7045c5ce67234bb3cb4c117dfb60726b38ace24cbb24455f0e13725bd0",
+      "bytes": 4041
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_pinocchio/ocs2_pinocchio_interface/src/PinocchioInterfaceCppAd.cpp",
+      "sha256": "f41a31edd209f47009e0cbfc1869a173fcb5869ca30f9315ee5a99e8520f4d3a",
+      "bytes": 1912
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_pinocchio/ocs2_pinocchio_interface/src/urdf.cpp",
+      "sha256": "8d4420b732c7c97b8f43e230ec69484a13361eee0f1ada3b81bb77e85ac717da",
+      "bytes": 4901
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_pinocchio/ocs2_self_collision/include/ocs2_self_collision/PinocchioGeometryInterface.h",
+      "sha256": "8a3d3e0a9f7eca8709f31491adb3fde1a69b6506ecb7c2478046a973a8230c52",
+      "bytes": 5807
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_pinocchio/ocs2_self_collision/include/ocs2_self_collision/SelfCollision.h",
+      "sha256": "7290e50e4074b8eef7a465784aef41dbfc14430a1c8939c2e71a1efcbe8a3979",
+      "bytes": 3950
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_pinocchio/ocs2_self_collision/include/ocs2_self_collision/SelfCollisionConstraint.h",
+      "sha256": "d682c299269ffd6554bffe0d6df2c4a04e3eb8b047edda06a638f58c9eb06a71",
+      "bytes": 4216
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_pinocchio/ocs2_self_collision/include/ocs2_self_collision/SelfCollisionConstraintCppAd.h",
+      "sha256": "2f70e8e6cee691db5e5c6af42b1e5e34e82618e0bd9052bb70e376c2ae01d122",
+      "bytes": 6767
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_pinocchio/ocs2_self_collision/include/ocs2_self_collision/SelfCollisionCppAd.h",
+      "sha256": "b9adf0aa5702e85d596da953565831ebbd8a3ab817904395ecbc2b23d572b2ff",
+      "bytes": 6464
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_pinocchio/ocs2_self_collision/src/PinocchioGeometryInterface.cpp",
+      "sha256": "d9f82e68ac6e81e6334693d47bc167460958baadf343b27ab41f40c9c6162f60",
+      "bytes": 8675
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_pinocchio/ocs2_self_collision/src/SelfCollision.cpp",
+      "sha256": "2c77da87173940a260b9aeea140dcdb667649948f2b8ddf10526d4b52b933015",
+      "bytes": 6249
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_pinocchio/ocs2_self_collision/src/SelfCollisionConstraint.cpp",
+      "sha256": "61306475b6a1302d7548dcbb5b987f36f5858b8b824c17f32f30c3043dca3fdc",
+      "bytes": 3671
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_pinocchio/ocs2_self_collision/src/SelfCollisionConstraintCppAd.cpp",
+      "sha256": "cf75e8e814c52548824232f5bcb07a2e1a2221b244347f5594c339c832439454",
+      "bytes": 6311
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_pinocchio/ocs2_self_collision/src/SelfCollisionCppAd.cpp",
+      "sha256": "c58de6842ef826264c0426fe119fb1566e29316d09825df99c31a48491521c63",
+      "bytes": 12125
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_ros_interfaces/include/ocs2_ros_interfaces/command/IMarkerControl.h",
+      "sha256": "8869b3d4072ba4f5c21a9f0f225370f87182169a3bc2264e92545c69bab74855",
+      "bytes": 1675
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_ros_interfaces/include/ocs2_ros_interfaces/command/JoystickMarkerWrapper.h",
+      "sha256": "fa4eb941d667a469e4ea4dc63c74b9a51f03b25fc4da58c7daaa650710d5bffd",
+      "bytes": 6422
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_ros_interfaces/include/ocs2_ros_interfaces/command/MarkerAutoPositionWrapper.h",
+      "sha256": "30b2d72eb2d3bdb314bcf648804d39334b94e4b18448aef697e5fd8a15f66aee",
+      "bytes": 5305
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_ros_interfaces/include/ocs2_ros_interfaces/command/TargetTrajectoriesKeyboardPublisher.h",
+      "sha256": "973be569415bfd429a44b8839d3cb4c72f354575d0aa07691d81448eb4bf49a0",
+      "bytes": 4207
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_ros_interfaces/include/ocs2_ros_interfaces/command/TargetTrajectoriesRosPublisher.h",
+      "sha256": "a104c22ed12165c4f6f4fb680dc216bb661f3f10b7aab946d3254f264ffb5c97",
+      "bytes": 2744
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_ros_interfaces/include/ocs2_ros_interfaces/command/UnifiedTargetTrajectoriesInteractiveMarker.h",
+      "sha256": "d7aa406b41436dbca55b6e1ce88dcfe1ff871d8f32d018d5b36f36085b05c827",
+      "bytes": 8806
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_ros_interfaces/include/ocs2_ros_interfaces/common/RosMsgConversions.h",
+      "sha256": "e73ec8057c9668134980f26979243df75e12d9bf64d99e052b77412825d8a39e",
+      "bytes": 4482
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_ros_interfaces/include/ocs2_ros_interfaces/common/RosMsgHelpers.h",
+      "sha256": "42c12f982706b02c246d1403109b630d83ed55ce5e71fb9a12eeba72e435a96d",
+      "bytes": 2694
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_ros_interfaces/include/ocs2_ros_interfaces/mpc/MPC_ROS_Interface.h",
+      "sha256": "f9e2db282476b4bd60516c9377936cf569dc74ebc2c78bcda4f380a149e0ea53",
+      "bytes": 6824
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_ros_interfaces/include/ocs2_ros_interfaces/mrt/DummyObserver.h",
+      "sha256": "bf8f7cee957ba5e44146eda33a826e3d971adb0348b285727440cdb28ae5c3ad",
+      "bytes": 2598
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_ros_interfaces/include/ocs2_ros_interfaces/mrt/LoopshapingDummyObserver.h",
+      "sha256": "7008ce2ce1d750db9ff937f820503976749f5d6d5722f31a281c51b78c0e4dfd",
+      "bytes": 2742
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_ros_interfaces/include/ocs2_ros_interfaces/mrt/MRT_ROS_Dummy_Loop.h",
+      "sha256": "e8b3d6ad0ab3dc28565d055f64440b10eb2bcf4ae49e99fa2d25129296704e5e",
+      "bytes": 5007
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_ros_interfaces/include/ocs2_ros_interfaces/mrt/MRT_ROS_Interface.h",
+      "sha256": "a7b2021db3f07f61b2807e251dd0438ee401731d535bd367b9f8aecbf2654935",
+      "bytes": 5477
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_ros_interfaces/include/ocs2_ros_interfaces/synchronized_module/RosReferenceManager.h",
+      "sha256": "69d5566b3a6aa2e2571c13c4e87ef1315690c2199fd1e5a4507279a38d2fce83",
+      "bytes": 4840
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_ros_interfaces/include/ocs2_ros_interfaces/synchronized_module/SolverObserverRosCallbacks.h",
+      "sha256": "46ebd1959f3e32d2e7616c793ea93aaf52caffd963d504bc6512dfe44507846f",
+      "bytes": 5093
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_ros_interfaces/include/ocs2_ros_interfaces/visualization/VisualizationColors.h",
+      "sha256": "ed6620dca06675e0944274095f051678f86a8dd73577714bdc0679ce1f796f62",
+      "bytes": 1851
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_ros_interfaces/include/ocs2_ros_interfaces/visualization/VisualizationHelpers.h",
+      "sha256": "6eb084934235c311ca5eebb0bbaa1e221bc37ad1195af669a12b1e75b88e3810",
+      "bytes": 8066
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_ros_interfaces/src/command/JoystickMarkerWrapper.cpp",
+      "sha256": "3fefc6b907cfb06bcb4357d646a4a4df3300a58b2ccaf106fd4f1f16226a2cac",
+      "bytes": 13650
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_ros_interfaces/src/command/MarkerAutoPositionWrapper.cpp",
+      "sha256": "184e6bcf7a5c0dbb384f7fc37caa616189675c0d1c3a7690ce41d03cb3fe71bb",
+      "bytes": 9929
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_ros_interfaces/src/command/TargetTrajectoriesKeyboardPublisher.cpp",
+      "sha256": "41486be1b917cece137bd99cbf0eb7a82e1a1743a021117ab8ad9859155a0045",
+      "bytes": 5043
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_ros_interfaces/src/command/TargetTrajectoriesRosPublisher.cpp",
+      "sha256": "6400229c9fafb66deb4181e222401f6e2aeaed746048c2609d828f1c65d9d39f",
+      "bytes": 2713
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_ros_interfaces/src/command/UnifiedTargetTrajectoriesInteractiveMarker.cpp",
+      "sha256": "667e7efe0fddb8de101e3ff71a5461961ae32b50814aa864e67df6f054a26dc9",
+      "bytes": 26594
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_ros_interfaces/src/common/RosMsgConversions.cpp",
+      "sha256": "2bf2a481c55b5d17bb5a2ae7014eec59995279f7aba8cbe2c174497bd0fa4506",
+      "bytes": 10714
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_ros_interfaces/src/common/RosMsgHelpers.cpp",
+      "sha256": "3e05c22a64b12ac9f6bc0864e13aacf905a1aa14f9c050d6786b31c70332c747",
+      "bytes": 3663
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_ros_interfaces/src/mpc/MPC_ROS_Interface.cpp",
+      "sha256": "a7456fbad92bdaeb0e833033f6838e8585a8108c38e3ad2bac2b138a5bc84f27",
+      "bytes": 14183
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_ros_interfaces/src/mrt/LoopshapingDummyObserver.cpp",
+      "sha256": "17b07f046767b94ee5d880e76349edc01eb6b27ccb9172445f96adbc707fe00c",
+      "bytes": 2930
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_ros_interfaces/src/mrt/MRT_ROS_Dummy_Loop.cpp",
+      "sha256": "260c96d786803f1567838b2936ba1b006da9ee20ba7abdb27a31f7cfc8b5bd33",
+      "bytes": 8434
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_ros_interfaces/src/mrt/MRT_ROS_Interface.cpp",
+      "sha256": "0a5b7df5b2940b07b3583f0bfdd2c7d7ec0688a6b07ca5d930d323eb0aee2acd",
+      "bytes": 10669
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_ros_interfaces/src/multiplot/MultiplotRemap.cpp",
+      "sha256": "45227fd4f88d7b3b89d741a97ae974d7e6d5bb1bd60623f2a4b7bb36cc61f1f2",
+      "bytes": 3590
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_ros_interfaces/src/synchronized_module/RosReferenceManager.cpp",
+      "sha256": "7481245cd6db0b51e7f243b23bf089713f1b63de27c896c75cd33ff44159c437",
+      "bytes": 4507
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_ros_interfaces/src/synchronized_module/SolverObserverRosCallbacks.cpp",
+      "sha256": "0073bbad2e34811b0bddb3e84f6ba368410321c36c97f03940a59a396146551e",
+      "bytes": 10959
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_ros_interfaces/src/visualization/VisualizationColors.cpp",
+      "sha256": "e675d57d402ea325f31daa58732b28947287c79036a553f3012be35b87878884",
+      "bytes": 2464
+    },
+    {
+      "path": "src/ctrl/ocs2_ros2/robotics/ocs2_ros_interfaces/src/visualization/VisualizationHelpers.cpp",
+      "sha256": "d4a0cd22f08daddf8fcfbf4875a20e90255e4e1a9fe6b1e74a81d00e57a6eb96",
+      "bytes": 7329
+    },
+    {
+      "path": "src/ctrl/rl_sar/policy/go2_x5/N1_s29_175632/config.yaml",
+      "sha256": "d39fbb039751f24f7fbae04e4402f803595fc009456e18a10bb7bce992b19855",
+      "bytes": 4153
+    },
+    {
+      "path": "src/ctrl/rl_sar/policy/go2_x5/base.yaml",
+      "sha256": "b42c80faa2bb9e910cba0de65e0de9952d9c27643a9184a2475972bc1b642381",
+      "bytes": 3497
+    },
+    {
+      "path": "src/ctrl/rl_sar/src/rl_sar/CMakeLists.txt",
+      "sha256": "af7ffbaa48202194c9187b22c9f641ed350d54bc46dac2c5f26c55d6eb5da9b2",
+      "bytes": 16137
+    },
+    {
+      "path": "src/ctrl/rl_sar/src/rl_sar/fsm_robot/fsm_all.hpp",
+      "sha256": "a6225dd03ef3f20a27b855f70c460c76b0add455a3e511b31be5044f846b87ef",
+      "bytes": 39
+    },
+    {
+      "path": "src/ctrl/rl_sar/src/rl_sar/fsm_robot/fsm_go2_x5.hpp",
+      "sha256": "07bc071f8bb589b6407ba50f5aa282c21b1657b4faa4503927641fdf770ec39f",
+      "bytes": 29971
+    },
+    {
+      "path": "src/ctrl/rl_sar/src/rl_sar/include/rl_sim_mujoco.hpp",
+      "sha256": "5face1ce53592ff3af608238594d4ff1e6ccad813e7fb968bd69eacbe8eb9c23",
+      "bytes": 6364
+    },
+    {
+      "path": "src/ctrl/rl_sar/src/rl_sar/library/core/fsm/fsm.hpp",
+      "sha256": "e0f1fc7b9c4a5e80e709983c9a62893b689f914ed09312038149376baa49725d",
+      "bytes": 6022
+    },
+    {
+      "path": "src/ctrl/rl_sar/src/rl_sar/library/core/inference_runtime/inference_runtime.cpp",
+      "sha256": "11e19ccdbb8f5a218367a535a7efa9f27ff1d77b48c999802d08a9308c7648dd",
+      "bytes": 10898
+    },
+    {
+      "path": "src/ctrl/rl_sar/src/rl_sar/library/core/inference_runtime/inference_runtime.hpp",
+      "sha256": "ead1b002a2c1fd097aaf7c9a64edf48199a7fd40c217715b29276dfeffd43dbc",
+      "bytes": 5365
+    },
+    {
+      "path": "src/ctrl/rl_sar/src/rl_sar/library/core/logger/logger.hpp",
+      "sha256": "53e0d41f9e8953a9a83331bdd62398a17a7f60bc97661aac3a61b622fcda6c42",
+      "bytes": 3016
+    },
+    {
+      "path": "src/ctrl/rl_sar/src/rl_sar/library/core/loop/loop.hpp",
+      "sha256": "e70f369b402eb600937af357e7db6293d84de1a082297035b116749566fa5a05",
+      "bytes": 4841
+    },
+    {
+      "path": "src/ctrl/rl_sar/src/rl_sar/library/core/motion_loader/motion_loader.cpp",
+      "sha256": "099fa7f8f325d50ac7d67311560be1defd1755d75e6ebfdc31ca2d14fcf6c878",
+      "bytes": 7363
+    },
+    {
+      "path": "src/ctrl/rl_sar/src/rl_sar/library/core/motion_loader/motion_loader.hpp",
+      "sha256": "2942a9e950465eb05baa2e347f907c2af1804412830bb389ab5fc82bb8cfadd2",
+      "bytes": 4743
+    },
+    {
+      "path": "src/ctrl/rl_sar/src/rl_sar/library/core/observation_buffer/observation_buffer.cpp",
+      "sha256": "e9dd2f18f2312dfab079fd35dc5632657079752fad9142efef11091007f8f9a2",
+      "bytes": 5245
+    },
+    {
+      "path": "src/ctrl/rl_sar/src/rl_sar/library/core/observation_buffer/observation_buffer.hpp",
+      "sha256": "c0a4e1ee8f39b90ac7878f23dcdd6d2eae450a9fee9352661b3d8fa5cbe51466",
+      "bytes": 2349
+    },
+    {
+      "path": "src/ctrl/rl_sar/src/rl_sar/library/core/ocs2_bridge/ocs2_bridge.cpp",
+      "sha256": "f0f39493b3cf776981ff0df092e8a8d5b2b679f494b0c528609f30e65af6f7a6",
+      "bytes": 7726
+    },
+    {
+      "path": "src/ctrl/rl_sar/src/rl_sar/library/core/ocs2_bridge/ocs2_bridge.hpp",
+      "sha256": "43ba34fb7dede4846bc26581bb0437baf07b5d552b247a442b92b3f60b7c3d95",
+      "bytes": 4148
+    },
+    {
+      "path": "src/ctrl/rl_sar/src/rl_sar/library/core/ocs2_bridge/wbc_bridge_msgs.hpp",
+      "sha256": "ee3a46b90ffeb836a38aefb3f6e6a6d2af11de3be09d758e6ae25bd070b8c00b",
+      "bytes": 7355
+    },
+    {
+      "path": "src/ctrl/rl_sar/src/rl_sar/library/core/rl_sdk/response_observation.hpp",
+      "sha256": "66226c7f69b7a06b2a5906093806b132f7340d1a884c36e32cc41034e3e7a909",
+      "bytes": 8215
+    },
+    {
+      "path": "src/ctrl/rl_sar/src/rl_sar/library/core/rl_sdk/rl_sdk.cpp",
+      "sha256": "f0109bd5a812fdac3b3b7befa180c6cfac8370cfab93afeb5b83dec576c190e0",
+      "bytes": 56029
+    },
+    {
+      "path": "src/ctrl/rl_sar/src/rl_sar/library/core/rl_sdk/rl_sdk.hpp",
+      "sha256": "b6a73f2b14c151ac612cfa26e97891aab9fe6514ff5e502b47a8e39eaa433f16",
+      "bytes": 12738
+    },
+    {
+      "path": "src/ctrl/rl_sar/src/rl_sar/library/core/vector_math/vector_math.hpp",
+      "sha256": "819c2169ce8c9d7c94b7c4b9d319d41dc2d82367815465b1cf5a5f49f9672c24",
+      "bytes": 19194
+    },
+    {
+      "path": "src/ctrl/rl_sar/src/rl_sar/library/thirdparty/mujoco_simulate/mujoco_utils.hpp",
+      "sha256": "009347e0f323de261b86ecc759d699b889e444cdce0d636d58e2bf60e7e0f476",
+      "bytes": 14119
+    },
+    {
+      "path": "src/ctrl/rl_sar/src/rl_sar/src/rl_sim_mujoco.cpp",
+      "sha256": "e05de9ee87d3030871743445a50b2e69e4565e3a786429b8566f24b012263d29",
+      "bytes": 45373
+    },
+    {
+      "path": "src/ctrl/rl_sar/src/rl_sar_zoo/go2_x5_description/mjcf/go2_x5.xml",
+      "sha256": "b306e99adfb4f5e8af73649df2818ac14472395dadd1ac0b1db1c8473bbe8501",
+      "bytes": 23022
+    },
+    {
+      "path": "src/ctrl/rl_sar/src/rl_sar_zoo/go2_x5_description/mjcf/scene.xml",
+      "sha256": "f85a5138ea76e4f60fead6281dc6b03b91455c738e4a0266875d3854aef7cec1",
+      "bytes": 868
+    },
+    {
+      "path": "src/planning/go2_x5_planning/.gitignore",
+      "sha256": "48254e01b86c1a5d616b36c8099f477a721784cbf1d2994fd6055c97ed34ebff",
+      "bytes": 44
+    },
+    {
+      "path": "src/planning/go2_x5_planning/README.md",
+      "sha256": "92d0128f16a1f5bc6bd1875c1f66336ad5c61dd93a2a2cdb04dbf439be9be376",
+      "bytes": 15090
+    },
+    {
+      "path": "src/planning/go2_x5_planning/go2_x5_planning/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "src/planning/go2_x5_planning/go2_x5_planning/convert_go2_x5_trajectory.py",
+      "sha256": "6659342c70cbe99a5cfa4bf2ac4775a7e1b0a467caf648ec91c3e3bf9efd2ec3",
+      "bytes": 6623
+    },
+    {
+      "path": "src/planning/go2_x5_planning/go2_x5_planning/ee_path_viz_node.py",
+      "sha256": "24417334d2a15ce94fb3e89c032337e88c43916183a688d8af1b8c00ab50a7a7",
+      "bytes": 5886
+    },
+    {
+      "path": "src/planning/go2_x5_planning/go2_x5_planning/ee_trajectory.py",
+      "sha256": "3fd59ca29b257a4fec2a66409d33099d0cc0befe4ef6a5039d80b44d03dadf90",
+      "bytes": 13940
+    },
+    {
+      "path": "src/planning/go2_x5_planning/go2_x5_planning/ee_trajectory_node.py",
+      "sha256": "29a905d66a221c0efa504f0b6ccaef94ebe6290a9fbbb5b767667beb0f5199e5",
+      "bytes": 17330
+    },
+    {
+      "path": "src/planning/go2_x5_planning/go2_x5_planning/reference_manager.py",
+      "sha256": "6bb6d1b0d752f3ece24ad6fb4cb291e414640a721937e63e87dda7712750f412",
+      "bytes": 3459
+    },
+    {
+      "path": "src/planning/go2_x5_planning/go2_x5_planning/trajectory_gui.py",
+      "sha256": "dbd959d2e5ce4e5dd1be7888324aaaca7b8826c5f58f98b099903b41dcc639fb",
+      "bytes": 15775
+    },
+    {
+      "path": "src/planning/go2_x5_planning/go2_x5_planning/trajectory_library.py",
+      "sha256": "b35959b0ec454f74cc0999da872acb59996cef34e479081bc14d70b373bb9bf6",
+      "bytes": 18321
+    },
+    {
+      "path": "src/planning/go2_x5_planning/go2_x5_planning/trajectory_node.py",
+      "sha256": "e421ee810975d84d1e4a4832ec461521a3afd732f1c5246dd4dc32e953b7059b",
+      "bytes": 125
+    },
+    {
+      "path": "src/planning/go2_x5_planning/launch/ee_reference.launch.py",
+      "sha256": "3d8e83f7d8d7693fe4c84fd60771885a22798b9f9e9da912bd2819aacab375f2",
+      "bytes": 1023
+    },
+    {
+      "path": "src/planning/go2_x5_planning/package.xml",
+      "sha256": "d2a0a7b47d2564f18c405faea805f9a104470b180bb3c03aee55e189d91439b8",
+      "bytes": 689
+    },
+    {
+      "path": "src/planning/go2_x5_planning/resource/go2_x5_planning",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "src/planning/go2_x5_planning/run.sh",
+      "sha256": "7d2b1b19915601ce824920a0e524761b431635c3daaa957ab91742100993a53c",
+      "bytes": 886
+    },
+    {
+      "path": "src/planning/go2_x5_planning/setup.cfg",
+      "sha256": "69ce07ff6c232e11788eb5c97487aed205986487e5d630f1c02d8fe1c7d51737",
+      "bytes": 99
+    },
+    {
+      "path": "src/planning/go2_x5_planning/setup.py",
+      "sha256": "44a104f6ff943fbb72326e1de22164c54e8b95554842fa61d25e8c4d824e89c0",
+      "bytes": 781
+    },
+    {
+      "path": "src/planning/go2_x5_planning/test/test_ee_trajectory.py",
+      "sha256": "5ceab519cb2206ba787ddc52d5d98cd78a070ac262ac384948d5ef1b257d0ce1",
+      "bytes": 5763
+    },
+    {
+      "path": "validation/smoke.json",
+      "sha256": "bf4d92094eba2ea89c53065218abcc54717dea3de45955d0fc2d6e6f7b98d1f9",
+      "bytes": 324
+    },
+    {
+      "path": "validation/smoke_headless.json",
+      "sha256": "0050a4fa470212b4d353376fd7714edf81fc466e4dab8367b871712fa7babb63",
+      "bytes": 324
+    },
+    {
+      "path": "validation/system_packages.txt",
+      "sha256": "40d3f26595eb32ac79d9161419eb3489422921bfa78c848db7c6b370e2d9c7ec",
+      "bytes": 248
+    }
+  ],
+  "snapshot_default_parameters": {
+    "mpc": {
+      "manipulatorModelType": 3,
+      "state_dim": 12,
+      "input_dim": 12,
+      "timeHorizon_s": 1.0,
+      "solutionTimeWindow_s": 1.0,
+      "ddp_algorithm": "SLQ",
+      "ddp_maxNumIterations": 1,
+      "ddp_useFeedbackPolicy": false,
+      "endEffector_muPosition": 10.0,
+      "endEffector_muOrientation": 5.0,
+      "armNominalPosture_weight": 0.8,
+      "basePositionLimits_z_m": [
+        0.35,
+        0.45
+      ],
+      "basePositionLimits_pitch_rad": [
+        -0.3,
+        0.3
+      ],
+      "basePositionLimits_roll_rad": [
+        -0.15,
+        0.15
+      ],
+      "selfCollision_activate": true,
+      "selfCollision_pairs_expanded": 13,
+      "selfCollision_minimumDistance_m": 0.01,
+      "selfCollision_activationDistance_m": 0.09,
+      "environmentCollision_activate": false
+    },
+    "bridge_core": {
+      "loopFrequency_hz": 200.0,
+      "mount_offset_m": [
+        0.07557,
+        0.0,
+        0.05768
+      ],
+      "imu_in_trunk_m": [
+        -0.02557,
+        0.0,
+        0.04232
+      ],
+      "base_height_target_m": 0.3,
+      "policyBaseAtTrunk": false,
+      "delay_compensation_s": 0.01,
+      "pose_lookahead_s": 0.3,
+      "arm_pose_lookahead_s": 0.15,
+      "native_arm_velocity_feedforward_scale": 0.4,
+      "base_linear_acceleration_limit_mps2": 10.0,
+      "base_yaw_acceleration_limit_radps2": 4.0,
+      "base_feedback_alpha": 0.0,
+      "arm_q_clamp_rad": [
+        -3.2,
+        3.7
+      ]
+    },
+    "rl_sar_and_mujoco": {
+      "mujoco_timestep_s": 0.002,
+      "control_dt_s": 0.005,
+      "rl_decimation": 4,
+      "rl_dt_s": 0.02,
+      "num_of_dofs": 18,
+      "num_leg_dofs": 12,
+      "num_arm_dofs": 6,
+      "arm_fixed_kp": [
+        40,
+        70,
+        70,
+        25,
+        25,
+        25
+      ],
+      "arm_fixed_kd": [
+        3,
+        15,
+        15,
+        2,
+        2,
+        2
+      ],
+      "arm_torque_limits_Nm": [
+        27,
+        27,
+        27,
+        7,
+        7,
+        7
+      ],
+      "leg_rl_kp": 35,
+      "leg_rl_kd": 1,
+      "rl_obs_dim_single": 88,
+      "rl_obs_history_frames": 30,
+      "rl_omit_height": true,
+      "rl_gait_frequency_hz": 2.75,
+      "rl_standing_cmd_norm_threshold": 0.1
+    },
+    "kinematics_and_collision": {
+      "tcp_in_link6_m": [
+        0.1424,
+        0.0,
+        0.0001057
+      ],
+      "link6_urdf_x_range_mm": [
+        6.0,
+        70.0
+      ],
+      "link6_mujoco_x_range_mm": [
+        -30.0,
+        120.0
+      ],
+      "gripper_urdf_single_finger_range_m": [
+        0.0,
+        0.044
+      ],
+      "gripper_present_in_mujoco_xml": false
+    }
+  },
+  "snapshot_default_entry": {
+    "simulator_command": "./run.sh sim -> build/mujoco/bin/rl_sim_mujoco go2_x5 scene",
+    "wbc_launch_command": "./run.sh wbc -> ros2 launch go2_x5_ocs2 go2_x5_ros_mpc.launch.py rviz:=true ee_reference_mode:=marker",
+    "default_controller_profile": "native (config/task_floating.info)",
+    "default_mpc_solver": "ddp (mobile_manipulator_mpc_node, SLQ)",
+    "default_urdf": "src/ctrl/go2_x5_description/urdf/arx5_ac1_floating.urdf",
+    "default_mjcf": "src/ctrl/rl_sar/src/rl_sar_zoo/go2_x5_description/mjcf/scene.xml -> go2_x5.xml",
+    "default_rl_policy": "src/ctrl/rl_sar/policy/go2_x5/N1_s29_175632/{config.yaml,policy.pt}",
+    "compile_flags": {
+      "USE_MUJOCO": "ON",
+      "USE_MUJOCO_ROS2": "ON",
+      "USE_OCS2_BRIDGE": "OFF",
+      "USE_JOYLINK": "OFF"
+    },
+    "smoke_validation": {
+      "passed": true,
+      "counts": {
+        "odom": 2623,
+        "arm": 2603,
+        "ee": 2944,
+        "policy": 764,
+        "arm_command": 1101,
+        "base_command": 1100
+      },
+      "final_base_z": 0.28900396823883057,
+      "mode": "WBC",
+      "scope": "Bounded WBC hold smoke with MuJoCo and the bundled RL policy; no trajectory-performance claim"
+    }
+  },
+  "historical_sysid": {
+    "source_path": "src/ctrl/go2_x5_ocs2/config/N1_s29_175632/task_N1_s29_175632_selected.info",
+    "source_SHA256": "3341c84b4fd0835b0a68f846bc49fae8c6d0417fe82736d8864ca1f61a650f49",
+    "channels": {
+      "vx": {
+        "gain": 0.9036744196787078,
+        "timeConstant": 0.201829635440709,
+        "bias": 0.020366920893960964,
+        "delay": 0.06,
+        "naturalFrequency": 4.954673766399224
+      },
+      "vy": {
+        "gain": 0.7741805018435445,
+        "timeConstant": 0.18769872900046772,
+        "bias": -0.007731007715052427,
+        "delay": 0.1,
+        "naturalFrequency": 5.3276865822437625
+      },
+      "wz": {
+        "gain": 0.7257869904168507,
+        "timeConstant": 0.13974110086056676,
+        "bias": -0.0072033727735656096,
+        "delay": 0.0,
+        "naturalFrequency": 7.156090755273189
+      },
+      "height": {
+        "gain": 0.0,
+        "timeConstant": 0.15,
+        "bias": 0.3804148855344939,
+        "delay": 0.0,
+        "naturalFrequency": 6.666666666666667
+      },
+      "pitch": {
+        "gain": 0.8188409487907025,
+        "timeConstant": 0.1657009508396895,
+        "bias": -0.0009644321303438452,
+        "delay": 0.06,
+        "naturalFrequency": 6.03496838691933
+      },
+      "roll": {
+        "gain": 0.964199326483699,
+        "timeConstant": 0.26846000605783965,
+        "bias": 0.0272604678837393,
+        "delay": 0.0,
+        "naturalFrequency": 3.7249496291248323
+      }
+    },
+    "nominal_model_not_current_native_controller_config": true,
+    "height_gain_zero_not_universal_physical_zero_response": true,
+    "bodyFrameVelocity": false,
+    "height_coordinate": "MOUNT_PLANE_WORLD_Z",
+    "fitted_initial_domain": "HISTORICAL_N1_SYSID_NOT_VALIDATED_CURRENT_TASK_EPISODES"
+  },
+  "no_source_extraction_or_compilation": true,
+  "no_new_static_FK": true,
+  "new_model_calls": 0,
+  "physics_ticks": 0,
+  "optimizer_updates": 0,
+  "no_controller_change_or_readonly_observer_deployment": true
+}
