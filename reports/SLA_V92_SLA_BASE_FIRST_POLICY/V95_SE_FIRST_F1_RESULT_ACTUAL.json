@@ -1,0 +1,334 @@
+{
+  "schema": "MOBILE_L1_ACTUAL_NATIVE_RESULT_V1",
+  "condition": {
+    "family": "F1",
+    "level": "L1",
+    "mode": "M_FREE",
+    "method": "DENSE_REFERENCE_G7_V6",
+    "axis": "+x",
+    "reset": 1135139899,
+    "layout": "CHV1-TRAIN-F1-G02",
+    "scene_lineage": "MFREE_C20-F1-TRAIN-T0",
+    "collection_episode": "V95_F7B_SE_R2_01",
+    "seed": 1135139899,
+    "source_reference_episode": "72H-F1-T1-A003"
+  },
+  "completed": true,
+  "technical_failure": false,
+  "unsafe": false,
+  "failure": null,
+  "mobile_safety_stop": null,
+  "physics_stops": [],
+  "actual_native_integrations": 26703,
+  "detail": {
+    "schema": "SLA_V6_MULTITASK_STUDENT_ACTUAL",
+    "arm": "MAIN-phase03800",
+    "task_instruction": "HOLD-blue",
+    "task_success": true,
+    "score": {
+      "schema": "SLA_V6_MULTITASK_NATIVE_SCORE",
+      "instruction": "HOLD-blue",
+      "task_success": true,
+      "native_step": 26703,
+      "base_directional_motion_m": 0.10889755035113236,
+      "lift_m": 0.025141244520602624,
+      "inside_selected_region": null,
+      "target_grasp": true,
+      "wrong_object_grasp_ever": false,
+      "wrong_object_contact_ever": false,
+      "released": false,
+      "gripper_open_fraction": 0.4305430406320691,
+      "TCP_retreat_m": 0.015522683830177958,
+      "stable_release_condition": false,
+      "states": 21001,
+      "missing_native_intervals": 0,
+      "unsafe_states": 0,
+      "ever_target_grasp": true,
+      "ever_target_lift20mm": true,
+      "maximum_lift_m": 0.025141244520602624,
+      "longest_grasp_lift_hold_s": 1.1440000000013981,
+      "longest_stable_released_retreat_s": 0.0,
+      "events": {
+        "base80mm": {
+          "native_step": 10547,
+          "native_time_s": 21.093999999999188
+        },
+        "target_grasp": {
+          "native_step": 23395,
+          "native_time_s": 46.79000000001122
+        },
+        "target_lift20mm": {
+          "native_step": 26131,
+          "native_time_s": 52.262000000017906
+        }
+      },
+      "task_privileged_truth_in_student_input": false,
+      "clock": "ACTUAL_2MS_NATIVE_STREAM"
+    },
+    "actual_SLA_queries": 84,
+    "expert_queries": 0,
+    "consumed_task_atoms": 840,
+    "ever_grasp": true,
+    "maximum_lift_m": 0.025141244520602624,
+    "longest_grasp_lift_hold_s": 1.1440000000013981,
+    "valid_policy_rejection": null,
+    "terminal_native_step": 26703,
+    "terminal_reason": "TASK_SUCCESS",
+    "initial_mount": [
+      [
+        0.999408813607826,
+        0.0056486363598050905,
+        0.033913363004462474,
+        -0.05490683391690254
+      ],
+      [
+        -0.004069473974775872,
+        0.9989121246977671,
+        -0.04645434870236802,
+        -0.0011124019511044025
+      ],
+      [
+        -0.03413887321758552,
+        0.04628887597541409,
+        0.9983445684213273,
+        0.43690696358680725
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "initial_TCP": [
+      [
+        0.980519235684959,
+        0.006839082079048507,
+        0.19630398724452236,
+        0.25883708661574156
+      ],
+      [
+        -0.0021465381037273426,
+        0.9997070726081854,
+        -0.024107288344798312,
+        -0.014009129296392144
+      ],
+      [
+        -0.19641135615322963,
+        0.023216285953744614,
+        0.9802466950929041,
+        0.7086547454152182
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fixed_frame": [
+      [
+        0.9999957866721839,
+        -0.0005690311058188689,
+        0.002846549046844681,
+        0.04989660782672148
+      ],
+      [
+        0.0005797341340725067,
+        0.9999927609080245,
+        -0.0037605903625860903,
+        0.0015676877726566174
+      ],
+      [
+        -0.002844388547521776,
+        0.003762224759632897,
+        0.9999888774974669,
+        0.4991239098905104
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "cancel": {
+      "kind": "operator_cancel",
+      "native_step": 26703,
+      "mode": "HOLD",
+      "physics_stop": "NOT_IMPLIED_BY_MODE_ACK"
+    },
+    "teacher_phase_input": false,
+    "teacher_takeover": false,
+    "BASE_reference_present": false,
+    "strict_wall_realtime_qualified": false,
+    "controller_selected_reference": "UNKNOWN"
+  },
+  "shutdown_clean": true,
+  "owned_process_exits": [
+    {
+      "name": "planner",
+      "pid": 2897527,
+      "exit_code": 0,
+      "signals": [
+        "SIGINT"
+      ],
+      "display_child_lookup_error": null
+    },
+    {
+      "name": "controller",
+      "pid": 2897524,
+      "exit_code": 0,
+      "signals": [
+        "SIGINT"
+      ],
+      "display_child_lookup_error": null
+    },
+    {
+      "name": "solver",
+      "pid": 2897506,
+      "exit_code": 0,
+      "signals": [
+        "SIGINT"
+      ],
+      "display_child_lookup_error": null
+    },
+    {
+      "name": "sim",
+      "pid": 2897495,
+      "exit_code": 0,
+      "signals": [
+        "SIGINT"
+      ],
+      "display_child_lookup_error": null
+    }
+  ],
+  "trace_audit": {
+    "schema": "WM02_INIT_TRACE_EVIDENCE_AUDIT_V1",
+    "status": "RECORDED_TRACE_CHECKS_PASS",
+    "errors": [],
+    "missing": [],
+    "records": 206694,
+    "writer": {
+      "events": 206694,
+      "written": 206694,
+      "dropped": 0,
+      "stop_latched": false,
+      "sealed_at_explicit_pause": true
+    },
+    "full_payload_records": 2671,
+    "full_payloads_not_retained": 0,
+    "first_two_policy_evidence": [
+      {
+        "policy": 1,
+        "output_count": 12,
+        "input": [
+          {
+            "status": "INLINE_COMPLETE",
+            "count": 88,
+            "encoding": "f32 promoted to raw f64",
+            "sha256": "98fcd6fa5c37c7c384e52c8fb5d10201d5fd2dd97fed0cd22898047939366c6c"
+          }
+        ],
+        "history": [
+          {
+            "status": "SNAPSHOT_COMPLETE",
+            "count": 2640,
+            "original_count": 2640,
+            "sha256": "64d31e9df5581820678f500d0815b7f640125d20e6da2339ae4d1663f70c60db",
+            "encoding": "f32"
+          }
+        ]
+      },
+      {
+        "policy": 2,
+        "output_count": 12,
+        "input": [
+          {
+            "status": "INLINE_COMPLETE",
+            "count": 88,
+            "encoding": "f32 promoted to raw f64",
+            "sha256": "361d4ca8947bc4a74e73997768c3b2723cc66baf8fd851705ead042f883c820a"
+          }
+        ],
+        "history": [
+          {
+            "status": "SNAPSHOT_COMPLETE",
+            "count": 2640,
+            "original_count": 2640,
+            "sha256": "07ec2e4fc3826cdcc80eaeffa46a2cd8734b548cf8edd5effdc1a9ec9b111257",
+            "encoding": "f32"
+          }
+        ]
+      }
+    ],
+    "legacy_publish_channels_unknown": 0,
+    "applied_mixed_versions": 0,
+    "unmatched_apply_versions": 0,
+    "native_step_records": 26703,
+    "PD_callbacks_recorded": 18514,
+    "integrations_after_first_STOP": null,
+    "STOP_observed": false,
+    "STOP_check": "NOT_TESTED",
+    "source_clock_note": "PUBLISH/CONSUME/APPLY sim_time=0 is an instrumentation sentinel; use monotonic_ns and version causality, not physics time for those records.",
+    "input_files_sha256": {
+      "init.trace": "dc726e9e0a4b7be9e793d35727c699f111eafcdaf25ba84925d6658708e1c28a",
+      "init.trace.snapshots": "c921d679f0c32fb207c61e9ded401ec4d29adfa88d4019dc7f18f8eab87e6dcd",
+      "init.trace.summary": "56f4b3ff05607786630eadc1b0b6eaf47553962543c5bcd947821cfdada696a0"
+    },
+    "target_qualification": "NOT_ESTABLISHED: independent owner admission, original safety/contacts and trace overhead still required",
+    "new_effects_of_audit": {
+      "target_integrations": 0,
+      "policy_queries": 0
+    },
+    "state_payload": {
+      "model_abi": [
+        41,
+        38,
+        20
+      ],
+      "inline_values": 96,
+      "trailing_ctrl_values_not_retained": 3,
+      "full_post_step_state_source": "ACTUAL_NATIVE_STATE_JOURNAL"
+    }
+  },
+  "wall_s": 433.1465299241245,
+  "CPU_s": 203.222246998,
+  "optimizer_updates": 0,
+  "training_visits": 0,
+  "model_generations": 84,
+  "physical_requests": 1,
+  "source_sha": "a3b376871916d1e0c2a1b933ce7014e30e169625",
+  "WBC_changes": false,
+  "raw_fixed_root_IK_is_shadow": true,
+  "metrics": {
+    "task_atoms": 840,
+    "task_integrations": 21000,
+    "actual_base_translation_m": [
+      0.10889755035113236,
+      0.033655944030284414,
+      -0.0007482557263350786
+    ],
+    "actual_base_yaw_rad": 0.00180093923497947,
+    "actual_base_path_m": 0.2880347895590593,
+    "directional_motion": 0.10889755035113236,
+    "movement_demonstrated": true,
+    "movement_observed": true,
+    "EEF_translation_RMS_m": 0.01966628020653104,
+    "EEF_rotation_RMS_rad": 0.07898314539879503,
+    "exact_solver_target_confirmed_atoms": 840,
+    "arm_request_atoms": 840,
+    "base_command_atoms": 840,
+    "all_sampled_contacts_valid": true,
+    "foot_contact_counts": [
+      2,
+      3,
+      4
+    ],
+    "contact_tangent_speed_max_m_s": 0.38750989235076344,
+    "grasped_atoms": 133,
+    "task_success": true,
+    "controller_selected_policy_identity": "NOT_EXPORTED_DERIVED_ONLY",
+    "task_and_required_motion_success": true
+  }
+}

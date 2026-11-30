@@ -1,5 +1,13 @@
 # V9.2 SLA-base first — actual execution
 
+## 首个F7-B真实TRAIN移动HOLD成功；第二资格卡运行中 · 2026-11-30
+
+V95_F7B_SE_R2_01自然自主成功：移动108.898mm、蓝块抬升25.141mm、保持1.144s；26703tick/84组合252组件/840真实消费atom，非法接触和STOP均无，原trace/ACK及安全消费资格通过、case租约CLOSED。冻结Control250＋F7-B250，实际RGB/state/真实前耗命令，无Teacher/GT actor；已见TRAIN场景，不是官方PT零目标训练迁移或A_FAST/A_GATE晋级。第二张原固定F2卡在首卡实际安全结算后运行，结果仍待。余10未派发。
+
+真实噪声1440已封存、完整actual-worker/site/原生两卡CPU通过，后台unit为wm02-V95-F7B-SE-QUAL2-01，当前阶段只含两卡71406tick/240请求/720组件。R4已闭合3卡65803tick195请求。value样本上界审查：当前R4三卡＋SE最多六TRAIN仅9，原需12TRAIN，不重标Teacher/DEV；value/RECAP更新0。当前在途物理不做虚假全局终态合计。
+
+[首个真实成功与限制](V95_SE_FIRST_F1_SUCCESS_20261130.md) · [实际结果](V95_SE_FIRST_F1_RESULT_ACTUAL.json)。原F8-S/旧门阴性仍保留，下一项是完整结算第二卡及后继判定。下文历史时点保留。
+
 ## V9.5实绩：F8-S250/180阴性关闭；R4192真实转移；SE12原生CPU入口通过 · 2026-11-30
 
 742458.hopper-m-02 F/Exit0，4工程/冷恢复后fresh250，实际16000访问和全部250batch匹配B，22成员SHA回Core。F8-S250全部20 CLOSE方向正确、LIFT大幅改善；固定/额外/head留出CLOSE4.208/2.737/3.695mm，额外raw25%与保持门未过，两端点不准入原生、不续训。156头＋8冷请求24组件全部180/180闭合，原资源profile网络前拒绝保留。
