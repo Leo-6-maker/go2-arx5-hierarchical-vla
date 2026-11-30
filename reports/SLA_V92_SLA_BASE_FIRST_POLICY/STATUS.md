@@ -1,5 +1,15 @@
 # V9.2 SLA-base first — actual execution
 
+## F6与G40真实读取资格进入CPU准备；新增科学范围尚未分配 · 2026-11-30
+
+按用户附上的BALANCE审计，停止继续搜索全局梯度权重。BALANCE的6/8阴性、554/553离线分母、正式1250与工程36/历史26保持。新F6采用冻结Control250运动组件＋零输出夹爪头，不继承其Adam/EMA；这一新架构组件例外仍待实际分配。
+
+已完成：400个不同窗口（120/60/180/40）锁定，原48机制窗不训练头部；四个episode头部留出，实际训练282窗（87/37/136/22），新留出面板30窗（8/8/8/6），总实际cache活动集合360。冻结基准曾见过全部20episodes，不称端到端独立测试。320808参数头部CPU结构/单位/自动微分通过，零头整体复现、非零头仍逐位保持EEF前九通道。真实prefix资格/cache/正式未运行。
+
+控制器并行完成新的同进程API读取观察器：open/close/invalid_high/reordered四个CPU完整guard-chain场景，实际动态加载新driver API、记录pre/post序号/时钟/TID/内部参考，控制调用结果与旧R2相同；真实MuJoCo积分0，新ELF未部署。已登记独立新API坏包STOP单卡请求6204tick，完整native入口/新独占租约与实际样本分配是前置，不转移旧STOP资格。
+
+[新PLAN](../../docs/protocols/SLA_F6_FACTORIZED_GRIPPER_PLAN_20261130.md) · [RUNBOOK](../../docs/protocols/SLA_F6_FACTORIZED_GRIPPER_RUNBOOK_20261130.md) · [REGISTRY](../../docs/protocols/SLA_F6_FACTORIZED_GRIPPER_REGISTRY_20261130.json)。F6-A拟申请最多900前向组件调用＋真实资格通过后的250正式头部更新；B独立另行，工程次数不设上限，正式/总GPU/物理预算不重置。新增实际SLA前向、优化更新、物理均0。以下BALANCE结项与所有旧结果保留。
+
 ## 当前最终实绩：BALANCE250＋96次配对完成，250通过6/8但不晋级 · 2026-11-30
 
 **741716.hopper-m-02 F/Exit0，250次真实更新，完整0/100/250；Core96 START/COMPLETE、0未知新调用、全部raw输出SHA及配对packet/noise一致，服务success/Exit0/MainPID0。** 正式作业未续训，两站算力已释放。唯一因素仍是用户批准的全局辅助梯度比例0.25，从官方SLA-base fresh参数/新AdamEMA开始，原数据/身份/评分/WBC/L1/PD与安全门保持。
