@@ -1,0 +1,73 @@
+{
+  "site": "Corelab",
+  "plan_sha": "4f8d815afabaf3d410cea78176c5cdb53d4a11c7",
+  "time_sgt": "2026-11-29T14:40:41.646873+08:00",
+  "uid": 2009,
+  "host": "corelab-4080s",
+  "CPU_available": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "GPU": {
+    "argv": [
+      "nvidia-smi",
+      "--query-gpu=index,uuid,name,memory.total,memory.used,memory.free,utilization.gpu",
+      "--format=csv"
+    ],
+    "returncode": 0,
+    "stdout": "index, uuid, name, memory.total [MiB], memory.used [MiB], memory.free [MiB], utilization.gpu [%]\n0, GPU-fef928e1-b12e-2f20-4b2e-a868e6e0faad, NVIDIA GeForce RTX 4080 SUPER, 32760 MiB, 120 MiB, 32110 MiB, 0 %\n1, GPU-845348f1-1511-dc19-0877-cc97658e3edd, NVIDIA GeForce RTX 4080 SUPER, 16376 MiB, 25 MiB, 15912 MiB, 0 %\n",
+    "stderr": ""
+  },
+  "GPU_compute": {
+    "argv": [
+      "nvidia-smi",
+      "--query-compute-apps=gpu_uuid,pid,process_name,used_gpu_memory",
+      "--format=csv"
+    ],
+    "returncode": 0,
+    "stdout": "gpu_uuid, pid, process_name, used_gpu_memory [MiB]\n",
+    "stderr": ""
+  },
+  "RAM": {
+    "argv": [
+      "free",
+      "-b"
+    ],
+    "returncode": 0,
+    "stdout": "               total        used        free      shared  buff/cache   available\nMem:     66645958656 10226450432 21183508480   189579264 36149760000 56419508224\nSwap:     8589930496  8589484032      446464\n",
+    "stderr": ""
+  },
+  "disk": {
+    "argv": [
+      "df",
+      "-B1",
+      "/var/tmp",
+      "/mnt/local/hdd1"
+    ],
+    "returncode": 0,
+    "stdout": "Filesystem         1B-blocks          Used    Available Use% Mounted on\n/dev/nvme0n1p6 1905283825664 1748504457216  59948830720  97% /\n/dev/sda2      4000768323584 3508311756800 492456566784  88% /mnt/local/hdd1\n",
+    "stderr": ""
+  },
+  "new_model_calls": 0,
+  "new_updates": 0,
+  "new_physics": 0,
+  "scheduler": "EXISTING_SINGLE_OWNER_ONLY_NO_NEW_DAEMON"
+}

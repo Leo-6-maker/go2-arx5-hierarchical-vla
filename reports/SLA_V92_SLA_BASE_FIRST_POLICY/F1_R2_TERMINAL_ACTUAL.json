@@ -1,0 +1,71 @@
+{
+  "status": "REAL_H200_FULL_SLA_BASE_TARGET_FM_GRADIENT_4OPT_COLD_RESTORE_NEXT_AND_H40_PASS",
+  "time_sgt": "2026-11-29T16:29:18.792551+08:00",
+  "job": "739989.hopper-m-02",
+  "terminal": {
+    "state": "F",
+    "exit_status": 0,
+    "owner": "e1192548",
+    "project": "CFP04-CF-007",
+    "host": "hopper-19/2*12",
+    "resources": {
+      "am_job_cache": "{\"job.ngpus\": 1.0, \"job.walltime\": 3600, \"job.ncpus\": 12.0, \"job.queue_charge_rate\": 1.0, \"am_cloud_enabled\": false}",
+      "mem": "225gb",
+      "ncpus": 12,
+      "ngpus": 1,
+      "nodect": 1,
+      "nodes": 1,
+      "place": "free",
+      "queue_charge_rate": 1,
+      "select": "1:ngpus=1:gpu_model=H200:ncpus=12:mem=225GB",
+      "walltime": "01:00:00"
+    },
+    "used": {
+      "cpupercent": 607,
+      "cput": "00:14:51",
+      "mem": "59178152kb",
+      "ncpus": 12,
+      "vmem": "224903240kb",
+      "walltime": "00:13:56"
+    },
+    "start": "Sun Nov 29 16:10:23 2026",
+    "end": "Sun Nov 29 16:24:28 2026"
+  },
+  "qualification": {
+    "FM_microbatch_forwards": 32,
+    "WBC_changes": 0,
+    "active_gradients_all3groups": true,
+    "actual_engineering_optimizer_invocations": 4,
+    "binding_sha256": "3aae6a14d0570ca6461ea8fcb3b39b4e3a34906d7bdb74c9cc2ce268af0a46d1",
+    "cold_process_pid": 2837977,
+    "deployment_H40_shape": [
+      1,
+      40,
+      32
+    ],
+    "deployment_generations": 1,
+    "engineering_state_not_formal_parent": true,
+    "formal_updates": 0,
+    "frozen_parameters_bytes_unchanged": true,
+    "full_saved_state_sha256": "4ef9c1250a39932d637830f876d9fc0758779f54b884fe90a32f8997aa910b73",
+    "job": "739989.hopper-m-02",
+    "next_step_comparison": {
+      "EMA": true,
+      "loss": true,
+      "optimizer": true,
+      "parameters": true
+    },
+    "physics_ticks": 0,
+    "real_target_batches": true,
+    "status": "REAL_H200_FULL_SLA_BASE_TARGET_FM_GRADIENT_4OPT_COLD_RESTORE_NEXT_AND_H40_PASS"
+  },
+  "source_receipt_sha256": "c7a4c88314c7ca28fa04eb538d6e1e6bbdf4c8db16fed7136a7c46d9eb74c931",
+  "qualification_sha256": "d665b45fa7b5d88fb82256865c4202c2a64af93777e7bbd2645f2e0e2669e191",
+  "engineering_invocations_cumulative": 4,
+  "formal_updates": 0,
+  "native_attempts": 0,
+  "physics_ticks": 0,
+  "reservation_upper_seconds": 579600,
+  "reservation_upper_not_actual_consumption": true,
+  "usage_snapshots_not_additive": true
+}

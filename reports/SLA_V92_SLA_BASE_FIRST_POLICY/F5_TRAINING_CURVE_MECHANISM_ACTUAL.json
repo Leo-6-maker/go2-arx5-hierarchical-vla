@@ -1,0 +1,104 @@
+{
+  "status": "ACTUAL_MATCHED250_TRAINING_CURVES_NOT_TASK_METRICS",
+  "models": {
+    "CONTROL": {
+      "windows": [
+        {
+          "start": 1,
+          "end": 25,
+          "mean_total_loss": 0.053093757182359695,
+          "mean_FM": 0.053093757182359695,
+          "mean_progress": null,
+          "mean_gradient_norm": 0.19976107716560365
+        },
+        {
+          "start": 76,
+          "end": 100,
+          "mean_total_loss": 0.01737149991095066,
+          "mean_FM": 0.01737149991095066,
+          "mean_progress": null,
+          "mean_gradient_norm": 0.05475101411342621
+        },
+        {
+          "start": 226,
+          "end": 250,
+          "mean_total_loss": 0.00797974804416299,
+          "mean_FM": 0.00797974804416299,
+          "mean_progress": null,
+          "mean_gradient_norm": 0.05197057910263538
+        }
+      ],
+      "last": {
+        "kind": "COMPLETE",
+        "logical_step": 249,
+        "label": "FORMAL",
+        "coefficient": 0.0,
+        "PID": 3815950,
+        "loss": 0.007581604644656181,
+        "gradient_norm": 0.05603615194559097,
+        "group_gradient_norms": {
+          "expert": 0.045541174709796906,
+          "io": 0.03104790672659874,
+          "vlm_lora": 0.010103457607328892
+        },
+        "wall_seconds": 2.2873156419955194,
+        "real_FM_samples": 64,
+        "auxiliary_model_trajectories": 0
+      }
+    },
+    "F5": {
+      "windows": [
+        {
+          "start": 1,
+          "end": 25,
+          "mean_total_loss": 3.382680587768555,
+          "mean_FM": 0.05434847116470337,
+          "mean_progress": 3.328332099914551,
+          "mean_gradient_norm": 309.3784684222937
+        },
+        {
+          "start": 76,
+          "end": 100,
+          "mean_total_loss": 3.2236716413497923,
+          "mean_FM": 0.028910292983055114,
+          "mean_progress": 3.194761343002319,
+          "mean_gradient_norm": 23.796870634257793
+        },
+        {
+          "start": 226,
+          "end": 250,
+          "mean_total_loss": 0.22591736286878586,
+          "mean_FM": 0.03601808346807957,
+          "mean_progress": 0.18989927798509598,
+          "mean_gradient_norm": 11.416949377059936
+        }
+      ],
+      "last": {
+        "kind": "COMPLETE",
+        "logical_step": 249,
+        "label": "FORMAL",
+        "coefficient": 1.0,
+        "PID": 1422007,
+        "loss": 0.07574139535427094,
+        "gradient_norm": 5.846766948699951,
+        "clip_multiplier": 0.17103469371795654,
+        "group_gradient_norms": {
+          "expert": 0.7889150977134705,
+          "io": 0.6118171811103821,
+          "vlm_lora": 0.05738091841340065
+        },
+        "wall_seconds": 3.4829035992734134,
+        "real_FM_samples": 64,
+        "auxiliary_model_trajectories": 16,
+        "eligible_auxiliary_rows": 16,
+        "FM": 0.028314463794231415,
+        "progress": 0.04742693156003952
+      }
+    }
+  },
+  "all_updates": 250,
+  "loss_improvement_not_capability_or_native_admission": true,
+  "no_new_model_calls": true,
+  "optimizer_updates_added": 0,
+  "physics_ticks": 0
+}

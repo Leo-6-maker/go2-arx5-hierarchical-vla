@@ -1,0 +1,94 @@
+{
+  "status": "LOCKED_BEFORE_ANY_NEW_ENDPOINT_INFERENCE_MATCH_TRAINING_EXPOSURE",
+  "plan": "89e03b01fc761acbb27999cf3aa83a591a1c7909",
+  "conditions": [
+    {
+      "role": "CONTROL",
+      "panel": "FIXED",
+      "step": 100,
+      "calls": 24
+    },
+    {
+      "role": "CONTROL",
+      "panel": "EXTRA",
+      "step": 100,
+      "calls": 24
+    },
+    {
+      "role": "CONTROL",
+      "panel": "EXTRA",
+      "step": 250,
+      "calls": 24
+    },
+    {
+      "role": "R4",
+      "panel": "EXTRA",
+      "step": 250,
+      "calls": 24
+    },
+    {
+      "role": "F5",
+      "panel": "FIXED",
+      "step": 100,
+      "calls": 24
+    },
+    {
+      "role": "F5",
+      "panel": "EXTRA",
+      "step": 100,
+      "calls": 24
+    },
+    {
+      "role": "F5",
+      "panel": "FIXED",
+      "step": 250,
+      "calls": 24
+    },
+    {
+      "role": "F5",
+      "panel": "EXTRA",
+      "step": 250,
+      "calls": 24
+    }
+  ],
+  "maximum_new_panel_calls": 192,
+  "optional_cross_process_repeat_cases": [
+    "DIAG06",
+    "DIAG11"
+  ],
+  "optional_repeat_calls_per_endpoint": 2,
+  "maximum_with_cold_repeats": 196,
+  "prior_offline_attempts_after_qualification": 184,
+  "prior_offline_confirmed": 183,
+  "original_offline_cap": 1800,
+  "Control100": "EXISTING_SEALED_OLD_CONTROL_STEP0100_NO_RETRAIN; TRUE_MATCHED100_COMPARISON",
+  "Control250": "EXISTING_SEALED_OLD_CONTROL250",
+  "exact_reuse_old_Control250_FIXED24": true,
+  "exact_reuse_old_R4_FIXED24": true,
+  "R4_extra_once_reused_both_endpoints": true,
+  "no_new_neural_outputs_seen": true,
+  "lambda_already_locked_from_TRAIN_only": 1.0,
+  "matched100_effect_gate": "CLOSE_MAE<=.75*Control100; no new nonjaw violations vs Control100/R4; same prelocked0.1mm/0.05mm noninferiority formula",
+  "native_promotion_additionally_requires_original_Control250_benchmark": "F5_PROGRESS_NONINFERIORITY_REGISTRY_ACTUAL.json; NOT_LOOSENED_FOR100",
+  "matched250_gate": "F5_PROGRESS_NONINFERIORITY_REGISTRY_ACTUAL.json; oldControl2505.956394mm, F5max4.467296mm",
+  "extra_phase_masks_and_actor_identity": "F5_EXTRA24_PACKETS_CPU_ACTUAL.json and F5_EXTRA24_INPUT_AND_LABEL_CPU_ACTUAL.json",
+  "all_panels_TRAIN_mechanism_not_independent_DEV": true,
+  "raw_original_G40_primary": true,
+  "actual_noise_tensor_SHA_must_match": true,
+  "no_automatic_training_extension_or_physics": true,
+  "formal_healthy250_continues": true,
+  "source_members": [
+    {
+      "file": "v92_progress_eval.py",
+      "SHA256": "a8bd5f5fedc92a913173fa678a5a2becaa571f59f8b357d2835fdb98d21f07db"
+    },
+    {
+      "file": "v92_progress_r4_extra.py",
+      "SHA256": "ebb0fd55166a70ee74099dd3b0768f49e9eedca90b9e2a86ad1ec0f5927a0ef6"
+    },
+    {
+      "file": "v92_progress_transfer.py",
+      "SHA256": "8a656f444f965e4195f3917c856af633b0382aca2077b24aa1ad25bbd1ac2e35"
+    }
+  ]
+}

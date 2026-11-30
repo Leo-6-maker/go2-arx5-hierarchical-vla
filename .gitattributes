@@ -16,3 +16,20 @@ reports/PI0266/** -text whitespace=cr-at-eol
 scripts/pi0266_*.py text eol=lf
 reports/PI0288/execution/** -text whitespace=cr-at-eol
 reports/PI0294/tf-r2-20261016/*.pdf binary
+
+# Preserve exact site receipt/source bytes for the independently reviewed STOP panel.
+reports/SLA_V92_SLA_BASE_FIRST_POLICY/GQ/GQ_STOP_NATIVE04*.json -text
+reports/SLA_V92_SLA_BASE_FIRST_POLICY/GQ/GQ_STOP_NATIVE_ENTRY04_CPU_ACTUAL.json -text
+reports/SLA_V92_SLA_BASE_FIRST_POLICY/GQ/GQ_REFERENCE_EXPIRY_CPU_ACTUAL.json -text
+scripts/sla/gq_stop_terminal_review.py -text
+scripts/sla/gq_reference_expiry_cpu.py -text
+scripts/sla/v92_progress*.py -text
+scripts/sla/v92_balance*.py -text
+scripts/sla/v92_frozen_duplicate_audit.py -text
+scripts/sla/v92_frozen_coalesce*.py -text
+scripts/sla/gq_measured_state_substitution_cpu.py -text
+reports/SLA_V92_SLA_BASE_FIRST_POLICY/F5_*ACTUAL.json -text whitespace=cr-at-eol
+reports/SLA_V92_SLA_BASE_FIRST_POLICY/F5_POSTTRAIN_GRADIENT_MODEL_CALLS.jsonl -text
+reports/SLA_V92_SLA_BASE_FIRST_POLICY/F5_BALANCE_OPTIMIZER_INVOCATIONS.jsonl -text
+reports/SLA_V92_SLA_BASE_FIRST_POLICY/GQ/GQ_MEASURED_STATE_SUBSTITUTION_CPU_ACTUAL.json -text
+reports/SLA_V92_SLA_BASE_FIRST_POLICY/AUTHORITY_ENGINEERING_UNCAPPED_ACTUAL.json -text

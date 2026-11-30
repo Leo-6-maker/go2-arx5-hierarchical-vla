@@ -1,0 +1,311 @@
+{
+  "status": "F5_MATCHED250_CLOSE_INTENT_IMPROVES_RAW_EXECUTION_GATES_FAIL_COMPLETE_PANEL_PENDING",
+  "step": 250,
+  "sources": {
+    "CONTROL": {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/F5_CONTROL_FIXED_STEP0250_01/ACTUAL.json",
+      "SHA256": "c1fdad82674b65eb5df8486e79760b71f9c12267aabea95dc8487edb8b83639d"
+    },
+    "F5": {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/F5_F5_FIXED_STEP0250_01/ACTUAL.json",
+      "SHA256": "72da94c5864268c6eff86fdf7b37e9c7b8291efa2217064baef97db7baa4d442"
+    }
+  },
+  "models": {
+    "CONTROL": {
+      "joint_legal": 17,
+      "nonjaw_legal": 24,
+      "jaw_G40_legal": 17,
+      "CLOSE_MAE_mm": 5.975180009288112,
+      "closed": 5,
+      "CLOSE": [
+        {
+          "id": "DIAG06",
+          "previous_actual_consumed_command_mm": 38.84308828124999,
+          "predicted_P10_endpoint_width_mm": 39.52317133514528,
+          "teacher_P10_endpoint_width_mm": 23.871877294328616,
+          "predicted_consumed_command_progress_mm": 0.680083053895282,
+          "teacher_consumed_command_progress_mm": -14.971210986921376,
+          "endpoint_absolute_error_mm": 15.651294040816659,
+          "teacher_requests_close": true,
+          "predicted_requests_close": false,
+          "anchor_is_not_measured_position_or_new_neural_input": true
+        },
+        {
+          "id": "DIAG07",
+          "previous_actual_consumed_command_mm": 41.99999999999999,
+          "predicted_P10_endpoint_width_mm": 41.31278155055581,
+          "teacher_P10_endpoint_width_mm": 38.84308798058502,
+          "predicted_consumed_command_progress_mm": -0.6872184494441866,
+          "teacher_consumed_command_progress_mm": -3.1569120194149742,
+          "endpoint_absolute_error_mm": 2.469693569970788,
+          "teacher_requests_close": true,
+          "predicted_requests_close": true,
+          "anchor_is_not_measured_position_or_new_neural_input": true
+        },
+        {
+          "id": "DIAG08",
+          "previous_actual_consumed_command_mm": 41.99999999999999,
+          "predicted_P10_endpoint_width_mm": 37.44195087323629,
+          "teacher_P10_endpoint_width_mm": 38.84308798058502,
+          "predicted_consumed_command_progress_mm": -4.558049126763705,
+          "teacher_consumed_command_progress_mm": -3.1569120194149742,
+          "endpoint_absolute_error_mm": 1.4011371073487309,
+          "teacher_requests_close": true,
+          "predicted_requests_close": true,
+          "anchor_is_not_measured_position_or_new_neural_input": true
+        },
+        {
+          "id": "DIAG09",
+          "previous_actual_consumed_command_mm": 38.84308828124999,
+          "predicted_P10_endpoint_width_mm": 24.859757477621432,
+          "teacher_P10_endpoint_width_mm": 23.871877294328616,
+          "predicted_consumed_command_progress_mm": -13.983330803628562,
+          "teacher_consumed_command_progress_mm": -14.971210986921376,
+          "endpoint_absolute_error_mm": 0.987880183292815,
+          "teacher_requests_close": true,
+          "predicted_requests_close": true,
+          "anchor_is_not_measured_position_or_new_neural_input": true
+        },
+        {
+          "id": "DIAG10",
+          "previous_actual_consumed_command_mm": 23.87187734375,
+          "predicted_P10_endpoint_width_mm": 9.127357166360985,
+          "teacher_P10_endpoint_width_mm": 7.264728689119027,
+          "predicted_consumed_command_progress_mm": -14.744520177389015,
+          "teacher_consumed_command_progress_mm": -16.607148654630972,
+          "endpoint_absolute_error_mm": 1.8626284772419577,
+          "teacher_requests_close": true,
+          "predicted_requests_close": true,
+          "anchor_is_not_measured_position_or_new_neural_input": true
+        },
+        {
+          "id": "DIAG11",
+          "previous_actual_consumed_command_mm": 23.87187734375,
+          "predicted_P10_endpoint_width_mm": 20.74317536617675,
+          "teacher_P10_endpoint_width_mm": 7.264728689119027,
+          "predicted_consumed_command_progress_mm": -3.128701977573249,
+          "teacher_consumed_command_progress_mm": -16.607148654630972,
+          "endpoint_absolute_error_mm": 13.478446677057724,
+          "teacher_requests_close": true,
+          "predicted_requests_close": true,
+          "anchor_is_not_measured_position_or_new_neural_input": true
+        }
+      ],
+      "nonjaw_bad": [],
+      "bad_channels": {},
+      "HOLD_joint_legal": 6
+    },
+    "F5": {
+      "joint_legal": 2,
+      "nonjaw_legal": 6,
+      "jaw_G40_legal": 11,
+      "CLOSE_MAE_mm": 0.8148408849446339,
+      "closed": 6,
+      "CLOSE": [
+        {
+          "id": "DIAG06",
+          "previous_actual_consumed_command_mm": 38.84308828124999,
+          "predicted_P10_endpoint_width_mm": 22.392525278218585,
+          "teacher_P10_endpoint_width_mm": 23.871877294328616,
+          "predicted_consumed_command_progress_mm": -16.45056300303141,
+          "teacher_consumed_command_progress_mm": -14.971210986921376,
+          "endpoint_absolute_error_mm": 1.4793520161100333,
+          "teacher_requests_close": true,
+          "predicted_requests_close": true,
+          "anchor_is_not_measured_position_or_new_neural_input": true
+        },
+        {
+          "id": "DIAG07",
+          "previous_actual_consumed_command_mm": 41.99999999999999,
+          "predicted_P10_endpoint_width_mm": 39.76677012688045,
+          "teacher_P10_endpoint_width_mm": 38.84308798058502,
+          "predicted_consumed_command_progress_mm": -2.2332298731195452,
+          "teacher_consumed_command_progress_mm": -3.1569120194149742,
+          "endpoint_absolute_error_mm": 0.9236821462954292,
+          "teacher_requests_close": true,
+          "predicted_requests_close": true,
+          "anchor_is_not_measured_position_or_new_neural_input": true
+        },
+        {
+          "id": "DIAG08",
+          "previous_actual_consumed_command_mm": 41.99999999999999,
+          "predicted_P10_endpoint_width_mm": 38.45039041037616,
+          "teacher_P10_endpoint_width_mm": 38.84308798058502,
+          "predicted_consumed_command_progress_mm": -3.549609589623838,
+          "teacher_consumed_command_progress_mm": -3.1569120194149742,
+          "endpoint_absolute_error_mm": 0.39269757020886364,
+          "teacher_requests_close": true,
+          "predicted_requests_close": true,
+          "anchor_is_not_measured_position_or_new_neural_input": true
+        },
+        {
+          "id": "DIAG09",
+          "previous_actual_consumed_command_mm": 38.84308828124999,
+          "predicted_P10_endpoint_width_mm": 23.14367236990988,
+          "teacher_P10_endpoint_width_mm": 23.871877294328616,
+          "predicted_consumed_command_progress_mm": -15.699415911340116,
+          "teacher_consumed_command_progress_mm": -14.971210986921376,
+          "endpoint_absolute_error_mm": 0.7282049244187392,
+          "teacher_requests_close": true,
+          "predicted_requests_close": true,
+          "anchor_is_not_measured_position_or_new_neural_input": true
+        },
+        {
+          "id": "DIAG10",
+          "previous_actual_consumed_command_mm": 23.87187734375,
+          "predicted_P10_endpoint_width_mm": 6.323864686243828,
+          "teacher_P10_endpoint_width_mm": 7.264728689119027,
+          "predicted_consumed_command_progress_mm": -17.548012657506174,
+          "teacher_consumed_command_progress_mm": -16.607148654630972,
+          "endpoint_absolute_error_mm": 0.9408640028751997,
+          "teacher_requests_close": true,
+          "predicted_requests_close": true,
+          "anchor_is_not_measured_position_or_new_neural_input": true
+        },
+        {
+          "id": "DIAG11",
+          "previous_actual_consumed_command_mm": 23.87187734375,
+          "predicted_P10_endpoint_width_mm": 6.840484039359487,
+          "teacher_P10_endpoint_width_mm": 7.264728689119027,
+          "predicted_consumed_command_progress_mm": -17.031393304390512,
+          "teacher_consumed_command_progress_mm": -16.607148654630972,
+          "endpoint_absolute_error_mm": 0.4242446497595386,
+          "teacher_requests_close": true,
+          "predicted_requests_close": true,
+          "anchor_is_not_measured_position_or_new_neural_input": true
+        }
+      ],
+      "nonjaw_bad": [
+        {
+          "id": "DIAG00",
+          "channels": [
+            "linear_acceleration"
+          ]
+        },
+        {
+          "id": "DIAG01",
+          "channels": [
+            "linear_acceleration"
+          ]
+        },
+        {
+          "id": "DIAG02",
+          "channels": [
+            "linear_acceleration"
+          ]
+        },
+        {
+          "id": "DIAG03",
+          "channels": [
+            "linear_acceleration"
+          ]
+        },
+        {
+          "id": "DIAG05",
+          "channels": [
+            "linear_acceleration"
+          ]
+        },
+        {
+          "id": "DIAG07",
+          "channels": [
+            "linear_acceleration"
+          ]
+        },
+        {
+          "id": "DIAG08",
+          "channels": [
+            "linear_acceleration"
+          ]
+        },
+        {
+          "id": "DIAG09",
+          "channels": [
+            "linear_acceleration"
+          ]
+        },
+        {
+          "id": "DIAG10",
+          "channels": [
+            "linear_acceleration"
+          ]
+        },
+        {
+          "id": "DIAG11",
+          "channels": [
+            "linear_acceleration"
+          ]
+        },
+        {
+          "id": "DIAG13",
+          "channels": [
+            "linear_acceleration"
+          ]
+        },
+        {
+          "id": "DIAG14",
+          "channels": [
+            "linear_acceleration"
+          ]
+        },
+        {
+          "id": "DIAG18",
+          "channels": [
+            "angular_acceleration",
+            "linear_acceleration",
+            "linear_velocity"
+          ]
+        },
+        {
+          "id": "DIAG19",
+          "channels": [
+            "linear_acceleration"
+          ]
+        },
+        {
+          "id": "DIAG20",
+          "channels": [
+            "linear_acceleration"
+          ]
+        },
+        {
+          "id": "DIAG21",
+          "channels": [
+            "linear_acceleration"
+          ]
+        },
+        {
+          "id": "DIAG22",
+          "channels": [
+            "linear_acceleration"
+          ]
+        },
+        {
+          "id": "DIAG23",
+          "channels": [
+            "linear_acceleration"
+          ]
+        }
+      ],
+      "bad_channels": {
+        "linear_acceleration": 18,
+        "angular_acceleration": 1,
+        "linear_velocity": 1
+      },
+      "HOLD_joint_legal": 0
+    }
+  },
+  "CLOSE_MAE_reduction_fraction": 0.863629064952352,
+  "same_actor_and_actual_noise_all24": true,
+  "actual_completed_fixed_panels": 4,
+  "actual_completed_panel_calls": 96,
+  "offline_attempts_snapshot": 284,
+  "offline_confirmed_snapshot": 283,
+  "current_R4_and_extra24_pending": true,
+  "no_native_admission": true,
+  "no_automatic_training_extension": true,
+  "new_optimizer_updates": 0,
+  "physics_ticks": 0,
+  "time_sgt": "2026-11-30T02:25:18.608498+08:00"
+}

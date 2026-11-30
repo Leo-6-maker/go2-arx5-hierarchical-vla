@@ -1,0 +1,69 @@
+{
+  "status": "FOUR_REAL_REPEAT_CALLS_CHARACTERIZED_NOT_AUTOMATIC_NUMERIC_PASS",
+  "plan": "3af4c69f74f1e907bc520fc32655918d72cfdd48",
+  "summaries": {
+    "PROCESS_A": {
+      "pid": 2662683,
+      "noise_sha256": "2d3f89a765fa29e42450c951900253e1ebdf500aa0a848bc67b474cadfa82621",
+      "within_process_max_abs": {
+        "normalized": 0.0,
+        "physical_H40": 0.0
+      },
+      "G7": [
+        {
+          "first_seam_speed_m_s": 8.30896947887072e-05,
+          "maximum_speed_m_s": 0.7998429037124811,
+          "training_margin_exceeded": true,
+          "original_execution_speed_exceeded": true,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        },
+        {
+          "first_seam_speed_m_s": 8.30896947887072e-05,
+          "maximum_speed_m_s": 0.7998429037124811,
+          "training_margin_exceeded": true,
+          "original_execution_speed_exceeded": true,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        }
+      ]
+    },
+    "PROCESS_B": {
+      "pid": 2663658,
+      "noise_sha256": "2d3f89a765fa29e42450c951900253e1ebdf500aa0a848bc67b474cadfa82621",
+      "within_process_max_abs": {
+        "normalized": 0.0,
+        "physical_H40": 0.0
+      },
+      "G7": [
+        {
+          "first_seam_speed_m_s": 8.361576842710883e-05,
+          "maximum_speed_m_s": 0.7998425196803434,
+          "training_margin_exceeded": true,
+          "original_execution_speed_exceeded": true,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        },
+        {
+          "first_seam_speed_m_s": 8.361576842710883e-05,
+          "maximum_speed_m_s": 0.7998425196803434,
+          "training_margin_exceeded": true,
+          "original_execution_speed_exceeded": true,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        }
+      ]
+    }
+  },
+  "cross_process_max_abs": {
+    "normalized": 1.342705488204956,
+    "physical_H40": 0.994886782159789
+  },
+  "actual_new_model_calls": 4,
+  "fixed_offline_cumulative": 10,
+  "optimizer_updates": 0,
+  "physics_ticks": 0,
+  "prior_five_calls_and_rejection_preserved": true,
+  "no_threshold_or_model_or_noise_changed": true,
+  "task_success_claim": false
+}

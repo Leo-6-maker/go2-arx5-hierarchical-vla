@@ -1,0 +1,361 @@
+{
+  "status": "READ_ONLY_STEP_AND_SIGACTION_OBSERVER_CPU_CHAIN_PASS_NOT_NATIVE",
+  "library_SHA256": "1c35390e86529fbd05a7e8ecfe33c34fbc2b229863f1811e63c14026e489bfb7",
+  "source_SHA256": "84b744b15b1ee66bbddcafd5c2c39d276a3612ad7294d03dbe7a1c0f60e8a914",
+  "parser_SHA256": "48661bdb3d18ad5e54b699d1da0ac9c0ff20b07bcf0b728329d38c000a12ab62",
+  "worker_SHA256": "b674a55e3f8d17b635c143b999e98f82e2915950bd478b231c1e1630d98d7fa6",
+  "record_bytes": 864,
+  "records_per_completed_attempt": 2,
+  "no_state_control_signal_handler_or_reference_mutation": true,
+  "all24_CPU_call_results_exact_without_observer": true,
+  "pre_step_driver_fault_ctrl_and_state_unchanged": true,
+  "actual_runtime_sigaction_and_native_counter_pending": true,
+  "first_checker_interruption_preserved": "REORDERED_HAS_ONE_VALID_CONTROL_UPDATE_BEFORE_FAULT; R1_NOT_A_NATIVE_ATTEMPT",
+  "original_R2_observed_defect": "R1_DRIVER_PARTIAL_LEFT_CTRL_WRITE_BEFORE_RIGHT_SPEED_FAULT; R2_DRIVER_PREVALIDATES_BOTH_FIRST",
+  "results": {
+    "G40_STOP_LATCH": {
+      "open": {
+        "before_after_pairs": 4,
+        "original_call_results_exact": true,
+        "step_trace_SHA256": "726ef2ed89b1089ecf6968b0c67f218d62b188f47c38c412ef6d34bda16a49cf",
+        "signal_identity_SHA256": "c0ba6286a1b6e0ce99ef36cf9f2701617bca3bb43525f7cd3ec77df9790277f3",
+        "actual_step_counter_matches_bottom_stub": true,
+        "maximum_ctrl_change_per_attempt": [
+          2.615786906880191e-05,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "physics_integrations": 0
+      },
+      "close": {
+        "before_after_pairs": 4,
+        "original_call_results_exact": true,
+        "step_trace_SHA256": "8ea5e5ff4665a2a55839927b3d4b2401b3dd99748ad9ca7d83d98b86bbcb20a0",
+        "signal_identity_SHA256": "bb4863f4152472929fbe69f7187ca169b06291ad4769d76080483fb412c2d56b",
+        "actual_step_counter_matches_bottom_stub": true,
+        "maximum_ctrl_change_per_attempt": [
+          0.052387754896741315,
+          0.0319999999999987,
+          0.031999999999998696,
+          0.031999999999998696
+        ],
+        "physics_integrations": 0
+      },
+      "expired_hold": {
+        "before_after_pairs": 4,
+        "original_call_results_exact": true,
+        "step_trace_SHA256": "8c1cab5d35eba1df8006150836c331b0ae4ad5906f9dd21059eef465b7438f80",
+        "signal_identity_SHA256": "ce8de9f36403fec4539ee4912ce23bd62f6d951a6c34593a7d6e3d27dcf2e21c",
+        "actual_step_counter_matches_bottom_stub": true,
+        "maximum_ctrl_change_per_attempt": [
+          2.615786906880191e-05,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "physics_integrations": 0
+      },
+      "invalid_low": {
+        "before_after_pairs": 4,
+        "original_call_results_exact": true,
+        "step_trace_SHA256": "307b1f8089233031daf60a75aafe9f73837aee9c4c51e5343eaffcd5dfc8c7d1",
+        "signal_identity_SHA256": "6743fa035b561f39444fb9f34781764d76eacdd905dcabbef269aead0c528b1f",
+        "actual_step_counter_matches_bottom_stub": true,
+        "maximum_ctrl_change_per_attempt": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "physics_integrations": 0
+      },
+      "invalid_high": {
+        "before_after_pairs": 4,
+        "original_call_results_exact": true,
+        "step_trace_SHA256": "5312fe3de8a65ff4509f0d7209dc52328aad1645da39dde7c2818e50a5cb83b9",
+        "signal_identity_SHA256": "74722aba66b4ee498d779b5d6b8b9fd901b4b8dae63ff5da9f365ea104721097",
+        "actual_step_counter_matches_bottom_stub": true,
+        "maximum_ctrl_change_per_attempt": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "physics_integrations": 0
+      },
+      "nan_packet": {
+        "before_after_pairs": 4,
+        "original_call_results_exact": true,
+        "step_trace_SHA256": "1e2c3baf6306304b5e615ae1f4d479bd45d66f0bc9a9e19ad3bd8d8261ddae3c",
+        "signal_identity_SHA256": "f6367df0580bcd3e69bdbeede69c13fa0c6605e9504906dae1dcfbc755dbe177",
+        "actual_step_counter_matches_bottom_stub": true,
+        "maximum_ctrl_change_per_attempt": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "physics_integrations": 0
+      },
+      "future_packet": {
+        "before_after_pairs": 4,
+        "original_call_results_exact": true,
+        "step_trace_SHA256": "c73691d8b01cd0a208991620f2b2c29bdad00364b827c5524cb3a409191d9bb0",
+        "signal_identity_SHA256": "2a61b87edfe29299433d20862d562444412c991c2bfcd01cadd0041b2b095045",
+        "actual_step_counter_matches_bottom_stub": true,
+        "maximum_ctrl_change_per_attempt": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "physics_integrations": 0
+      },
+      "stale_packet": {
+        "before_after_pairs": 4,
+        "original_call_results_exact": true,
+        "step_trace_SHA256": "4623ae8128695335cf9f8e84e44e10173f6307772770b045a22554303a02c0c8",
+        "signal_identity_SHA256": "9d4ba94490cab16382fc4f396d69d1051e0d369b861253fa5bee5a1db7b3f699",
+        "actual_step_counter_matches_bottom_stub": true,
+        "maximum_ctrl_change_per_attempt": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "physics_integrations": 0
+      },
+      "reordered": {
+        "before_after_pairs": 4,
+        "original_call_results_exact": true,
+        "step_trace_SHA256": "e19dae34480227c3aec1157a7c309d0123dd3ee41161125fd767eda4ee038291",
+        "signal_identity_SHA256": "daea2bad6cf29e2fccd3a59bc6ab32c1a960a0333c94db3cb04dc8d6622d574d",
+        "actual_step_counter_matches_bottom_stub": true,
+        "maximum_ctrl_change_per_attempt": [
+          2.615786906880191e-05,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "physics_integrations": 0
+      },
+      "actual_speed_left": {
+        "before_after_pairs": 4,
+        "original_call_results_exact": true,
+        "step_trace_SHA256": "5b42eca52cca1fa1acfe64f11f22c986be1a8c60ad004fddbcf5e9c2f6476a31",
+        "signal_identity_SHA256": "d6c8572352b914a7bb799c378a05521e3d96e5b6bf95220460e729b3c6d8ecad",
+        "actual_step_counter_matches_bottom_stub": true,
+        "maximum_ctrl_change_per_attempt": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "physics_integrations": 0
+      },
+      "actual_speed_right": {
+        "before_after_pairs": 4,
+        "original_call_results_exact": true,
+        "step_trace_SHA256": "f6c7a58400c1128643446587601f6490ef55628426167dacf6a7343adabd6145",
+        "signal_identity_SHA256": "b60685bdc90f33accddc4bc03e6c6bbc36eb8778f6be996633edaee721465699",
+        "actual_step_counter_matches_bottom_stub": true,
+        "maximum_ctrl_change_per_attempt": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "physics_integrations": 0
+      },
+      "outside_range_right": {
+        "before_after_pairs": 4,
+        "original_call_results_exact": true,
+        "step_trace_SHA256": "f9df44970d9dbb7888462a74d2ad03d87750c769d028e61e730e736a3990b28a",
+        "signal_identity_SHA256": "fc054114ac0009f644d428cde30351d50149cf8de86e75f8138a8e99c250f25f",
+        "actual_step_counter_matches_bottom_stub": true,
+        "maximum_ctrl_change_per_attempt": [
+          0.01161412208888377,
+          0.0319999999999987,
+          0.031999999999998696,
+          0.031999999999998696
+        ],
+        "physics_integrations": 0
+      }
+    },
+    "G60_STOP_LATCH": {
+      "open": {
+        "before_after_pairs": 4,
+        "original_call_results_exact": true,
+        "step_trace_SHA256": "da3abc8cc3189f0dbbce1f6190801495555aeb41b7c193af0d20809b30e3d63c",
+        "signal_identity_SHA256": "ad135642ae988802454a36e24f02a62d410f51ff6ed9452ae68eb8956db38faa",
+        "actual_step_counter_matches_bottom_stub": true,
+        "maximum_ctrl_change_per_attempt": [
+          2.615786906880191e-05,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "physics_integrations": 0
+      },
+      "close": {
+        "before_after_pairs": 4,
+        "original_call_results_exact": true,
+        "step_trace_SHA256": "e6c5092eafe545e67de0ad7c66b2a95c9307190af19ecaaf4ca1700fb6b2a085",
+        "signal_identity_SHA256": "eea48f6cd11fa25734e2be4028353eff028f3f407e2a4f55e75a9e4dfe0907a6",
+        "actual_step_counter_matches_bottom_stub": true,
+        "maximum_ctrl_change_per_attempt": [
+          0.06838775489674344,
+          0.04800000000000083,
+          0.04800000000000082,
+          0.04800000000000082
+        ],
+        "physics_integrations": 0
+      },
+      "expired_hold": {
+        "before_after_pairs": 4,
+        "original_call_results_exact": true,
+        "step_trace_SHA256": "063c154fdf72bdd5b463e02bee54f1770743ebab63f8f2ad4351901c51e91b42",
+        "signal_identity_SHA256": "7f62e694878fe5c217867b67a28abaadea59640657734e0e099b819efbbacc53",
+        "actual_step_counter_matches_bottom_stub": true,
+        "maximum_ctrl_change_per_attempt": [
+          2.615786906880191e-05,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "physics_integrations": 0
+      },
+      "invalid_low": {
+        "before_after_pairs": 4,
+        "original_call_results_exact": true,
+        "step_trace_SHA256": "2edf9d976e6af80aa8b49c1fa0574033c4020d854496789c25c0f7e02d84d5c5",
+        "signal_identity_SHA256": "3b035319cc3062cbd54a5f9454b99835d43363c04dede322d1e985317951d142",
+        "actual_step_counter_matches_bottom_stub": true,
+        "maximum_ctrl_change_per_attempt": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "physics_integrations": 0
+      },
+      "invalid_high": {
+        "before_after_pairs": 4,
+        "original_call_results_exact": true,
+        "step_trace_SHA256": "19a789cb9582c50b65ed0bb3ac6ba5a6c6af5cf6413f38c2a289b92902f81138",
+        "signal_identity_SHA256": "f947d62f7d8729ee746c3029b0eaa2415c75c5e441e53694444c57310582b8de",
+        "actual_step_counter_matches_bottom_stub": true,
+        "maximum_ctrl_change_per_attempt": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "physics_integrations": 0
+      },
+      "nan_packet": {
+        "before_after_pairs": 4,
+        "original_call_results_exact": true,
+        "step_trace_SHA256": "5af4a581c919b3b0164d402a14e6d49730a9ae4b9a549999dfe01a6039cd667e",
+        "signal_identity_SHA256": "f255e6e23e682440c324239938c97f934e97f0fe2b66d573031e896e9253a770",
+        "actual_step_counter_matches_bottom_stub": true,
+        "maximum_ctrl_change_per_attempt": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "physics_integrations": 0
+      },
+      "future_packet": {
+        "before_after_pairs": 4,
+        "original_call_results_exact": true,
+        "step_trace_SHA256": "a3fa8abb4e564f9352ac020859144790a381e093aa5615ae16361db9efdf048f",
+        "signal_identity_SHA256": "9be59d242355bdffd0fee999329755871097d192e1d35df5aebfd329bd306fc8",
+        "actual_step_counter_matches_bottom_stub": true,
+        "maximum_ctrl_change_per_attempt": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "physics_integrations": 0
+      },
+      "stale_packet": {
+        "before_after_pairs": 4,
+        "original_call_results_exact": true,
+        "step_trace_SHA256": "429cc3c0404868fb1fc76fea763771c05f30d27f2ae177d060829647e5cbaa76",
+        "signal_identity_SHA256": "186defcda3fa55e57c43a0a3601e33c3bf543fc4b4bffcd8eccaff0facbd923c",
+        "actual_step_counter_matches_bottom_stub": true,
+        "maximum_ctrl_change_per_attempt": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "physics_integrations": 0
+      },
+      "reordered": {
+        "before_after_pairs": 4,
+        "original_call_results_exact": true,
+        "step_trace_SHA256": "508c8ae9ea5decb183c667b13cfe029a31e2a9cbe05afcfd8369fd46b060e6de",
+        "signal_identity_SHA256": "a069e9ecbcfb92eb14eaf07871987c01e1d7a10d3c47f94760420746d0bd1657",
+        "actual_step_counter_matches_bottom_stub": true,
+        "maximum_ctrl_change_per_attempt": [
+          2.615786906880191e-05,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "physics_integrations": 0
+      },
+      "actual_speed_left": {
+        "before_after_pairs": 4,
+        "original_call_results_exact": true,
+        "step_trace_SHA256": "e95841535c9020ea16a86ecca05429f58f95f805b499546b4a091768b183538e",
+        "signal_identity_SHA256": "845e51c1cd89c9732056766200e1f88feceddef16f15003ca20a642c54275c9a",
+        "actual_step_counter_matches_bottom_stub": true,
+        "maximum_ctrl_change_per_attempt": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "physics_integrations": 0
+      },
+      "actual_speed_right": {
+        "before_after_pairs": 4,
+        "original_call_results_exact": true,
+        "step_trace_SHA256": "fc369d02d3a4f0e95d80bdf6759b08d81e3dd9116e6c5a5b0c33875cade16aea",
+        "signal_identity_SHA256": "9d9cef075bfe6d397d8c7721e09ba971278c8a83d79ad78dcd14ea882b7e90e8",
+        "actual_step_counter_matches_bottom_stub": true,
+        "maximum_ctrl_change_per_attempt": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "physics_integrations": 0
+      },
+      "outside_range_right": {
+        "before_after_pairs": 4,
+        "original_call_results_exact": true,
+        "step_trace_SHA256": "96aca7f0361014a122bf7ac205385be79f17e362fc9267cc14d3f8a728dd0e69",
+        "signal_identity_SHA256": "d7782f22c376bdf88fc3a1701ad4968fa00cc855f173901fe0f8f0c4064ac897",
+        "actual_step_counter_matches_bottom_stub": true,
+        "maximum_ctrl_change_per_attempt": [
+          0.027614122088885893,
+          0.04800000000000083,
+          0.04800000000000082,
+          0.04800000000000082
+        ],
+        "physics_integrations": 0
+      }
+    }
+  },
+  "new_physics_starts": 0,
+  "new_physics_ticks": 0,
+  "new_model_calls": 0,
+  "new_optimizer_updates": 0
+}

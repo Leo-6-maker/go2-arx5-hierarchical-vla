@@ -1,0 +1,353 @@
+{
+  "status": "SIX_LOCKED_DEV_TEACHER_NATIVE_COMPLETE6_OF6_ORIGINAL_MFREE_HOLD_PASS",
+  "time_sgt": "2026-11-29T18:28:58.333584+08:00",
+  "plan": "3af4c69f74f1e907bc520fc32655918d72cfdd48",
+  "service": "wm02-V92-DEV-TEACHER-NATIVE-02.service",
+  "unit_terminal": {
+    "MainPID": "0",
+    "ExecMainStatus": "0",
+    "ActiveState": "inactive"
+  },
+  "rows": [
+    {
+      "id": "V92-DEV-F1-0-TEACHER",
+      "family": "F1",
+      "scene_sha256": "35bf64daebd9e71a94952babde45f9ed23c1d2dccafe037fd511320313b9ab82",
+      "reset": 1491438376,
+      "result_sha256": "cefd497db53639dff12bee3d2023e72bfaddddaa9e35acd0b9c905498f768162",
+      "spec_sha256": "ff11526e8e4a15285b61f271c9c45d85be56ce5d4e3553cb0b3d564d09cf6000",
+      "loaded_controller_sha256": "9e8ce46837d09bc39ae04d4b49f1ce4dd8c8c2d31bea39eac56c5806d108c1f3",
+      "actual_integrations": 24703,
+      "score": {
+        "schema": "SLA_V6_MULTITASK_NATIVE_SCORE",
+        "instruction": "HOLD-blue",
+        "task_success": true,
+        "native_step": 24703,
+        "base_directional_motion_m": 0.10276339182376759,
+        "lift_m": 0.024872876608344363,
+        "inside_selected_region": null,
+        "target_grasp": true,
+        "wrong_object_grasp_ever": false,
+        "wrong_object_contact_ever": false,
+        "released": false,
+        "gripper_open_fraction": 0.43078471898547366,
+        "TCP_retreat_m": 0.01921940551300247,
+        "stable_release_condition": false,
+        "states": 19001,
+        "missing_native_intervals": 0,
+        "unsafe_states": 0,
+        "ever_target_grasp": true,
+        "ever_target_lift20mm": true,
+        "maximum_lift_m": 0.024872876608344363,
+        "longest_grasp_lift_hold_s": 1.1500000000014055,
+        "longest_stable_released_retreat_s": 0.0,
+        "events": {
+          "base80mm": {
+            "native_step": 11127,
+            "native_time_s": 22.253999999998545
+          },
+          "target_grasp": {
+            "native_step": 21767,
+            "native_time_s": 43.53400000000724
+          },
+          "target_lift20mm": {
+            "native_step": 24128,
+            "native_time_s": 48.25600000001301
+          }
+        },
+        "task_privileged_truth_in_student_input": false,
+        "clock": "ACTUAL_2MS_NATIVE_STREAM"
+      },
+      "shutdown_clean": true,
+      "actual_requests": 1,
+      "new_TRAIN": false,
+      "hard_STOP": false
+    },
+    {
+      "id": "V92-DEV-F1-1-TEACHER",
+      "family": "F1",
+      "scene_sha256": "2b6c28cfa851b254091833eb1d49ec569edc0cead172fd77ac3f458f6e817b78",
+      "reset": 2070013103,
+      "result_sha256": "1a171435e4a95d729347298c48254046ed61505dabf6c61435e9f7de6fa46cab",
+      "spec_sha256": "5e345bd549b2255ec016a7ad8228eae090aa2ca161bdb2cea705091ea633ba57",
+      "loaded_controller_sha256": "9e8ce46837d09bc39ae04d4b49f1ce4dd8c8c2d31bea39eac56c5806d108c1f3",
+      "actual_integrations": 23703,
+      "score": {
+        "schema": "SLA_V6_MULTITASK_NATIVE_SCORE",
+        "instruction": "HOLD-blue",
+        "task_success": true,
+        "native_step": 23703,
+        "base_directional_motion_m": 0.10650343698794328,
+        "lift_m": 0.02511102237351459,
+        "inside_selected_region": null,
+        "target_grasp": true,
+        "wrong_object_grasp_ever": false,
+        "wrong_object_contact_ever": false,
+        "released": false,
+        "gripper_open_fraction": 0.4335255579086004,
+        "TCP_retreat_m": 0.02022557141515979,
+        "stable_release_condition": false,
+        "states": 18001,
+        "missing_native_intervals": 0,
+        "unsafe_states": 0,
+        "ever_target_grasp": true,
+        "ever_target_lift20mm": true,
+        "maximum_lift_m": 0.02511102237351459,
+        "longest_grasp_lift_hold_s": 1.094000000001337,
+        "longest_stable_released_retreat_s": 0.0,
+        "events": {
+          "base80mm": {
+            "native_step": 10959,
+            "native_time_s": 21.91799999999873
+          },
+          "target_grasp": {
+            "native_step": 20774,
+            "native_time_s": 41.54800000000481
+          },
+          "target_lift20mm": {
+            "native_step": 23156,
+            "native_time_s": 46.312000000010634
+          }
+        },
+        "task_privileged_truth_in_student_input": false,
+        "clock": "ACTUAL_2MS_NATIVE_STREAM"
+      },
+      "shutdown_clean": true,
+      "actual_requests": 1,
+      "new_TRAIN": false,
+      "hard_STOP": false
+    },
+    {
+      "id": "V92-DEV-F1-2-TEACHER",
+      "family": "F1",
+      "scene_sha256": "edb8a89eea865f8b7fbb0f498a32568baf8e0b531f249e745fe3ff3218780a30",
+      "reset": 815921871,
+      "result_sha256": "2ab7d2fb52de9c56ade375bbd9de9ce5340b5e8cc27be34c84804943496a1074",
+      "spec_sha256": "a8eb5f9f9f6bcb0e75b478ded77c98b88ed7e539c85134e42a9de59e90bc4957",
+      "loaded_controller_sha256": "9e8ce46837d09bc39ae04d4b49f1ce4dd8c8c2d31bea39eac56c5806d108c1f3",
+      "actual_integrations": 23203,
+      "score": {
+        "schema": "SLA_V6_MULTITASK_NATIVE_SCORE",
+        "instruction": "HOLD-blue",
+        "task_success": true,
+        "native_step": 23203,
+        "base_directional_motion_m": 0.10185412448037287,
+        "lift_m": 0.02490521450439176,
+        "inside_selected_region": null,
+        "target_grasp": true,
+        "wrong_object_grasp_ever": false,
+        "wrong_object_contact_ever": false,
+        "released": false,
+        "gripper_open_fraction": 0.43362510786890335,
+        "TCP_retreat_m": 0.019086760207818805,
+        "stable_release_condition": false,
+        "states": 17501,
+        "missing_native_intervals": 0,
+        "unsafe_states": 0,
+        "ever_target_grasp": true,
+        "ever_target_lift20mm": true,
+        "maximum_lift_m": 0.02490521450439176,
+        "longest_grasp_lift_hold_s": 1.1320000000013835,
+        "longest_stable_released_retreat_s": 0.0,
+        "events": {
+          "base80mm": {
+            "native_step": 11262,
+            "native_time_s": 22.523999999998395
+          },
+          "target_grasp": {
+            "native_step": 20266,
+            "native_time_s": 40.53200000000357
+          },
+          "target_lift20mm": {
+            "native_step": 22637,
+            "native_time_s": 45.274000000009366
+          }
+        },
+        "task_privileged_truth_in_student_input": false,
+        "clock": "ACTUAL_2MS_NATIVE_STREAM"
+      },
+      "shutdown_clean": true,
+      "actual_requests": 1,
+      "new_TRAIN": false,
+      "hard_STOP": false
+    },
+    {
+      "id": "V92-DEV-F2-0-TEACHER",
+      "family": "F2",
+      "scene_sha256": "df305f35b4456bbb040d46d646d5dc23c10de1ad065d176374266ad124ba78a5",
+      "reset": 2313812873,
+      "result_sha256": "293b39940260c3c6e2a9d0d6958c6f335844901ad4b788bcb3e1b6ea59e70100",
+      "spec_sha256": "42efdaf6b4cf0834619e2f49190808af96068af7dc7c14d4eb57f820eb3a94e9",
+      "loaded_controller_sha256": "9e8ce46837d09bc39ae04d4b49f1ce4dd8c8c2d31bea39eac56c5806d108c1f3",
+      "actual_integrations": 23453,
+      "score": {
+        "schema": "SLA_V6_MULTITASK_NATIVE_SCORE",
+        "instruction": "HOLD-blue",
+        "task_success": true,
+        "native_step": 23453,
+        "base_directional_motion_m": 0.09558656919105961,
+        "lift_m": 0.024832434416579008,
+        "inside_selected_region": null,
+        "target_grasp": true,
+        "wrong_object_grasp_ever": false,
+        "wrong_object_contact_ever": false,
+        "released": false,
+        "gripper_open_fraction": 0.4336946386171402,
+        "TCP_retreat_m": 0.02573094984580736,
+        "stable_release_condition": false,
+        "states": 17751,
+        "missing_native_intervals": 0,
+        "unsafe_states": 0,
+        "ever_target_grasp": true,
+        "ever_target_lift20mm": true,
+        "maximum_lift_m": 0.024832434416579008,
+        "longest_grasp_lift_hold_s": 1.148000000001403,
+        "longest_stable_released_retreat_s": 0.0,
+        "events": {
+          "base80mm": {
+            "native_step": 13180,
+            "native_time_s": 26.35999999999627
+          },
+          "target_grasp": {
+            "native_step": 20517,
+            "native_time_s": 41.034000000004184
+          },
+          "target_lift20mm": {
+            "native_step": 22879,
+            "native_time_s": 45.75800000000996
+          }
+        },
+        "task_privileged_truth_in_student_input": false,
+        "clock": "ACTUAL_2MS_NATIVE_STREAM"
+      },
+      "shutdown_clean": true,
+      "actual_requests": 1,
+      "new_TRAIN": false,
+      "hard_STOP": false
+    },
+    {
+      "id": "V92-DEV-F2-1-TEACHER",
+      "family": "F2",
+      "scene_sha256": "9b60991b7af616817be79841c1765140f8f007762d4a511adaee09b607966f6c",
+      "reset": 2822411251,
+      "result_sha256": "85765404c91af35f86e8c0274d0e1daeca4da422c91b8938218dee572c76f507",
+      "spec_sha256": "9b47206dcc65c3a906fbbb4430b6ea31d08ca3f023908c1238c3ae7bcf627d33",
+      "loaded_controller_sha256": "9e8ce46837d09bc39ae04d4b49f1ce4dd8c8c2d31bea39eac56c5806d108c1f3",
+      "actual_integrations": 23453,
+      "score": {
+        "schema": "SLA_V6_MULTITASK_NATIVE_SCORE",
+        "instruction": "HOLD-blue",
+        "task_success": true,
+        "native_step": 23453,
+        "base_directional_motion_m": 0.08450246584666116,
+        "lift_m": 0.025023339056629457,
+        "inside_selected_region": null,
+        "target_grasp": true,
+        "wrong_object_grasp_ever": false,
+        "wrong_object_contact_ever": false,
+        "released": false,
+        "gripper_open_fraction": 0.43367094207078405,
+        "TCP_retreat_m": 0.025309592195369306,
+        "stable_release_condition": false,
+        "states": 17751,
+        "missing_native_intervals": 0,
+        "unsafe_states": 0,
+        "ever_target_grasp": true,
+        "ever_target_lift20mm": true,
+        "maximum_lift_m": 0.025023339056629457,
+        "longest_grasp_lift_hold_s": 1.1900000000014543,
+        "longest_stable_released_retreat_s": 0.0,
+        "events": {
+          "base80mm": {
+            "native_step": 12079,
+            "native_time_s": 24.15799999999749
+          },
+          "target_grasp": {
+            "native_step": 20518,
+            "native_time_s": 41.03600000000419
+          },
+          "target_lift20mm": {
+            "native_step": 22858,
+            "native_time_s": 45.716000000009906
+          }
+        },
+        "task_privileged_truth_in_student_input": false,
+        "clock": "ACTUAL_2MS_NATIVE_STREAM"
+      },
+      "shutdown_clean": true,
+      "actual_requests": 1,
+      "new_TRAIN": false,
+      "hard_STOP": false
+    },
+    {
+      "id": "V92-DEV-F2-2-TEACHER",
+      "family": "F2",
+      "scene_sha256": "5e34c10564efb76244f572c367fecb3ecf6d3841ed7101dfdf4624946e235f41",
+      "reset": 2001292450,
+      "result_sha256": "d8127cb6060ad17897f368e217752bbf9fa8f140af759c578d85ebf193b3f7de",
+      "spec_sha256": "fbfe29ad3a370adec7d6d35a726ac596ce7c4232adb5c88918475e6305c082dc",
+      "loaded_controller_sha256": "9e8ce46837d09bc39ae04d4b49f1ce4dd8c8c2d31bea39eac56c5806d108c1f3",
+      "actual_integrations": 23453,
+      "score": {
+        "schema": "SLA_V6_MULTITASK_NATIVE_SCORE",
+        "instruction": "HOLD-blue",
+        "task_success": true,
+        "native_step": 23453,
+        "base_directional_motion_m": 0.08916451404084842,
+        "lift_m": 0.024816543351670384,
+        "inside_selected_region": null,
+        "target_grasp": true,
+        "wrong_object_grasp_ever": false,
+        "wrong_object_contact_ever": false,
+        "released": false,
+        "gripper_open_fraction": 0.43371509176700856,
+        "TCP_retreat_m": 0.025477664369927575,
+        "stable_release_condition": false,
+        "states": 17751,
+        "missing_native_intervals": 0,
+        "unsafe_states": 0,
+        "ever_target_grasp": true,
+        "ever_target_lift20mm": true,
+        "maximum_lift_m": 0.024816543351670384,
+        "longest_grasp_lift_hold_s": 1.134000000001386,
+        "longest_stable_released_retreat_s": 0.0,
+        "events": {
+          "base80mm": {
+            "native_step": 10319,
+            "native_time_s": 20.63799999999944
+          },
+          "target_grasp": {
+            "native_step": 20523,
+            "native_time_s": 41.0460000000042
+          },
+          "target_lift20mm": {
+            "native_step": 22886,
+            "native_time_s": 45.772000000009974
+          }
+        },
+        "task_privileged_truth_in_student_input": false,
+        "clock": "ACTUAL_2MS_NATIVE_STREAM"
+      },
+      "shutdown_clean": true,
+      "actual_requests": 1,
+      "new_TRAIN": false,
+      "hard_STOP": false
+    }
+  ],
+  "actual_requests": 6,
+  "actual_integrations": 141968,
+  "complete_successes": 6,
+  "technical_failures": 0,
+  "hard_STOP": 0,
+  "teacher_remaining": 14,
+  "new_TRAIN": 0,
+  "student_attempts": 0,
+  "neural_model_calls": 0,
+  "optimizer_updates": 0,
+  "per_card_native_cap": 35703,
+  "per_card_query_cap": 120,
+  "all_original_loaded_controller_identity": true,
+  "candidate_or_R4_success_not_inferred": true,
+  "source_commit": "9a170112c08f0b706b4a23777c9a59443d8635fb",
+  "source_terminal_sha256": "72a338a2e0b8e404f836180a02163cabfbeb634bc533f14994ebdd2e907a539a"
+}

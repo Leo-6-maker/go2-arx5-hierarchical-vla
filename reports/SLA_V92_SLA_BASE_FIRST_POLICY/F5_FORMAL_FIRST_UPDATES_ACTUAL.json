@@ -1,0 +1,60 @@
+{
+  "status": "F5_FORMAL_REAL_UPDATES_ONGOING_NOT_A_SEALED_ENDPOINT",
+  "job": "740933.hopper-m-02",
+  "time_sgt": "2026-11-30T01:25:21.568770+08:00",
+  "formal_START": 97,
+  "formal_COMPLETE": 96,
+  "in_progress_or_unknown_START": 1,
+  "actual_FM_visits_completed": 6144,
+  "actual_aux_trajectories_completed": 1536,
+  "first": {
+    "kind": "COMPLETE",
+    "logical_step": 0,
+    "label": "FORMAL",
+    "coefficient": 1.0,
+    "PID": 1422007,
+    "loss": 4.373987674713135,
+    "gradient_norm": 0.23442625999450684,
+    "clip_multiplier": 1.0,
+    "group_gradient_norms": {
+      "expert": 0.1635356843471527,
+      "io": 0.16746173799037933,
+      "vlm_lora": 0.012973618693649769
+    },
+    "wall_seconds": 3.560132963117212,
+    "real_FM_samples": 64,
+    "auxiliary_model_trajectories": 16,
+    "eligible_auxiliary_rows": 16,
+    "FM": 0.06496647000312805,
+    "progress": 4.30902099609375
+  },
+  "last": {
+    "kind": "COMPLETE",
+    "logical_step": 95,
+    "label": "FORMAL",
+    "coefficient": 1.0,
+    "PID": 1422007,
+    "loss": 3.135561227798462,
+    "gradient_norm": 20.433313369750977,
+    "clip_multiplier": 0.04893968999385834,
+    "group_gradient_norms": {
+      "expert": 0.7599215507507324,
+      "io": 0.6420324444770813,
+      "vlm_lora": 0.10155655443668365
+    },
+    "wall_seconds": 3.487447852268815,
+    "real_FM_samples": 64,
+    "auxiliary_model_trajectories": 16,
+    "eligible_auxiliary_rows": 16,
+    "FM": 0.02933897078037262,
+    "progress": 3.106222152709961
+  },
+  "kernel_seconds_median": 3.476760662626475,
+  "original_complete_20_episodes_not_new_demonstrations": true,
+  "formal_cap": 250,
+  "training_healthy_at_snapshot": true,
+  "frozen_checked_at_next_seal": true,
+  "no_task_success_claim": true,
+  "physics_ticks": 0,
+  "source_ledger_SHA256_snapshot": "e085b98b86130857c32e0bf2fe382b429dda07062dfb1c6b6a280700e41517c5"
+}

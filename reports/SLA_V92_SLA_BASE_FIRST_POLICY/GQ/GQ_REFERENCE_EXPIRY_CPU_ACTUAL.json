@@ -1,0 +1,70 @@
+{
+  "status": "ORIGINAL_COMPLETE_ATOM_REFERENCE_TTL_ADMISSION_CPU_GRID_PASS_NOT_NATIVE_EXPIRY_QUALIFICATION",
+  "original_receiver_source_SHA256": "d381a1de67f63d5b00ca28130144610374ef1d497054a8815a5c12ee06a544e2",
+  "reference_expired_function_AST_SHA256": "1f8dd5cbc33bbf913aec542a6f67afe25baf50a1d2537978c15cc9b0f4d1564b",
+  "original_target_reference_source_SHA256": "93111f13988a7952237099e637daa3c844dfaa7b252115b42f794eba6200be52",
+  "checks": 2510,
+  "accepted": 700,
+  "rejected": 1810,
+  "minimum_accepted_expiry_margin_s": 0.0019999999999988916,
+  "accepted_normal_clock_window_never_reaches_reference_expiry": true,
+  "examples": [
+    {
+      "source_age_s": 0.0,
+      "safe_atoms": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "source_age_s": 0.025,
+      "safe_atoms": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "source_age_s": 0.1,
+      "safe_atoms": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "source_age_s": 0.3,
+      "safe_atoms": [
+        1
+      ]
+    },
+    {
+      "source_age_s": 0.35,
+      "safe_atoms": []
+    }
+  ],
+  "original_one_tick_request_still_rejected": true,
+  "receiver_expiry_action": "ORIGINAL_NATIVE_HOLD; NOT_AN_INTEGRATOR_STOP_PRIMITIVE",
+  "valid_jaw_expiry_action": "BOUND_DRIVER_HOLDS_INTERNAL_TARGET; NOT_SAME_AS_INVALID_PACKET_STOP",
+  "bounded_paused_clock_implication": "NORMAL_LEGAL_GRANTS_END_BEFORE_TTL; NO_FURTHER_INTEGRATION_WITHOUT_FRESH_AUTHORIZED_GRANT",
+  "caveat": "SOURCE_PROPERTY_ONLY; NOT_PROOF_OF_ALL_NATIVE_DISPATCH_ROUTES_OR_ASYNCHRONOUS_CLOCK_EXPIRY",
+  "deliberate_whole_reference_expiry_native_fault": "NOT_TESTED; REQUIRES_ITS_OWN_CAUSAL_CLOCK_CONTRACT_AND_SCOPE",
+  "bad_packet_native_STOP_remains_separate": true,
+  "no_TTL_or_clock_or_driver_change": true,
+  "new_native_starts": 0,
+  "new_physics_ticks": 0,
+  "new_model_calls": 0,
+  "new_optimizer_updates": 0,
+  "source_SHA256": "c21efa5c805748ffe3c38775c3eb63849fb0aa124091d1e9c937e5e063cdbe67"
+}

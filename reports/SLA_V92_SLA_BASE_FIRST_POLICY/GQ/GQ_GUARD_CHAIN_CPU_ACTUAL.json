@@ -1,0 +1,991 @@
+{
+  "status": "EXACT_GUARD_ELF_CPU_INTERPOSITION_NOT_NATIVE_QUALIFICATION",
+  "original_library_SHA256": {
+    "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/fusion-night1-trace-capacity-build-03/build-01/libwm02_init_trace.so": "d4734afc5cb82faa9755b1c94222a1ccbace50d43eb6fafb2001779dd46a2f83",
+    "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/mobile-wbc-sla-boundary-v1-build-20261115-02/mobile_safety_v1.so": "38635077b1322d08ba798a4197ebc01357e83225205400671ff651d0eb35abf2",
+    "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v6-multitask-f2-regions-20261118-01/task_actuation.so": "1d40b6c8c1060df9010f20cf6fe03bad62ac6ec9e0867e993a95a871108f375e",
+    "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v6-multitask-binding-audit-20261118-01/observer.so": "48b082c21dd61d91dc1ec5a2b18b91646c76a604b1287f77209b92cd67d693a5"
+  },
+  "candidate_SHA256": "e41745d795d269030625b940633080f37df1aa3d27339bde87f737fc0ffc7dab",
+  "harness_SHA256": "3c642ca5486084f7f5fed75bea82e510240eae168c0bac683edf6f09b8449c46",
+  "bottom_stub_SHA256": "4c0db290de5f4940ea3b6b2ee9060db558e8b72b4d168ba126d4833e0a77993d",
+  "source_SHA256": "7ef989756be4c9c706578b304cfde47980ab774814d42750b41261bd01b3eb0b",
+  "scene_SHA256": "35bf64daebd9e71a94952babde45f9ed23c1d2dccafe037fd511320313b9ab82",
+  "archived_state_SHA256": "a3a92b9220115ee97656738eb686c3bf04b919c7787e17097830cea33ad81eea",
+  "archived_state_time_s": 11.408000000000479,
+  "records": {
+    "G40": {
+      "open": {
+        "exit_code": 0,
+        "scenario": "open",
+        "first_step_library": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/mobile-wbc-sla-boundary-v1-build-20261115-02/mobile_safety_v1.so",
+        "outer_next": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v6-multitask-binding-audit-20261118-01/observer.so",
+        "observer_next": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/GQ/GUARD_CHAIN_CPU_01/bottom_stub.so",
+        "calls": [
+          {
+            "attempt": 0,
+            "signals": 0,
+            "bottom_stub_calls": 1,
+            "synthetic_time_s": 11.41000000000048
+          },
+          {
+            "attempt": 1,
+            "signals": 0,
+            "bottom_stub_calls": 2,
+            "synthetic_time_s": 11.41200000000048
+          },
+          {
+            "attempt": 2,
+            "signals": 0,
+            "bottom_stub_calls": 3,
+            "synthetic_time_s": 11.414000000000481
+          },
+          {
+            "attempt": 3,
+            "signals": 0,
+            "bottom_stub_calls": 4,
+            "synthetic_time_s": 11.416000000000482
+          }
+        ],
+        "actual_MuJoCo_integrations": 0,
+        "controller_or_GUI_started": false,
+        "all_expected_library_paths_in_CPU_process_map": true,
+        "errors": []
+      },
+      "close": {
+        "exit_code": 0,
+        "scenario": "close",
+        "first_step_library": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/mobile-wbc-sla-boundary-v1-build-20261115-02/mobile_safety_v1.so",
+        "outer_next": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v6-multitask-binding-audit-20261118-01/observer.so",
+        "observer_next": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/GQ/GUARD_CHAIN_CPU_01/bottom_stub.so",
+        "calls": [
+          {
+            "attempt": 0,
+            "signals": 0,
+            "bottom_stub_calls": 1,
+            "synthetic_time_s": 11.41000000000048
+          },
+          {
+            "attempt": 1,
+            "signals": 0,
+            "bottom_stub_calls": 2,
+            "synthetic_time_s": 11.41200000000048
+          },
+          {
+            "attempt": 2,
+            "signals": 0,
+            "bottom_stub_calls": 3,
+            "synthetic_time_s": 11.414000000000481
+          },
+          {
+            "attempt": 3,
+            "signals": 0,
+            "bottom_stub_calls": 4,
+            "synthetic_time_s": 11.416000000000482
+          }
+        ],
+        "actual_MuJoCo_integrations": 0,
+        "controller_or_GUI_started": false,
+        "all_expected_library_paths_in_CPU_process_map": true,
+        "errors": []
+      },
+      "expired_hold": {
+        "exit_code": 0,
+        "scenario": "expired_hold",
+        "first_step_library": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/mobile-wbc-sla-boundary-v1-build-20261115-02/mobile_safety_v1.so",
+        "outer_next": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v6-multitask-binding-audit-20261118-01/observer.so",
+        "observer_next": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/GQ/GUARD_CHAIN_CPU_01/bottom_stub.so",
+        "calls": [
+          {
+            "attempt": 0,
+            "signals": 0,
+            "bottom_stub_calls": 1,
+            "synthetic_time_s": 11.41000000000048
+          },
+          {
+            "attempt": 1,
+            "signals": 0,
+            "bottom_stub_calls": 2,
+            "synthetic_time_s": 11.41200000000048
+          },
+          {
+            "attempt": 2,
+            "signals": 0,
+            "bottom_stub_calls": 3,
+            "synthetic_time_s": 11.414000000000481
+          },
+          {
+            "attempt": 3,
+            "signals": 0,
+            "bottom_stub_calls": 4,
+            "synthetic_time_s": 11.416000000000482
+          }
+        ],
+        "actual_MuJoCo_integrations": 0,
+        "controller_or_GUI_started": false,
+        "all_expected_library_paths_in_CPU_process_map": true,
+        "errors": []
+      },
+      "invalid_low": {
+        "exit_code": 0,
+        "scenario": "invalid_low",
+        "first_step_library": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/mobile-wbc-sla-boundary-v1-build-20261115-02/mobile_safety_v1.so",
+        "outer_next": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v6-multitask-binding-audit-20261118-01/observer.so",
+        "observer_next": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/GQ/GUARD_CHAIN_CPU_01/bottom_stub.so",
+        "calls": [
+          {
+            "attempt": 0,
+            "signals": 1,
+            "bottom_stub_calls": 1,
+            "synthetic_time_s": 11.41000000000048
+          },
+          {
+            "attempt": 1,
+            "signals": 2,
+            "bottom_stub_calls": 2,
+            "synthetic_time_s": 11.41200000000048
+          },
+          {
+            "attempt": 2,
+            "signals": 3,
+            "bottom_stub_calls": 3,
+            "synthetic_time_s": 11.414000000000481
+          },
+          {
+            "attempt": 3,
+            "signals": 4,
+            "bottom_stub_calls": 4,
+            "synthetic_time_s": 11.416000000000482
+          }
+        ],
+        "actual_MuJoCo_integrations": 0,
+        "controller_or_GUI_started": false,
+        "all_expected_library_paths_in_CPU_process_map": true,
+        "errors": [
+          "INVALID_GRIPPER_PACKET",
+          "INVALID_GRIPPER_PACKET",
+          "INVALID_GRIPPER_PACKET",
+          "INVALID_GRIPPER_PACKET"
+        ]
+      },
+      "invalid_high": {
+        "exit_code": 0,
+        "scenario": "invalid_high",
+        "first_step_library": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/mobile-wbc-sla-boundary-v1-build-20261115-02/mobile_safety_v1.so",
+        "outer_next": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v6-multitask-binding-audit-20261118-01/observer.so",
+        "observer_next": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/GQ/GUARD_CHAIN_CPU_01/bottom_stub.so",
+        "calls": [
+          {
+            "attempt": 0,
+            "signals": 1,
+            "bottom_stub_calls": 1,
+            "synthetic_time_s": 11.41000000000048
+          },
+          {
+            "attempt": 1,
+            "signals": 2,
+            "bottom_stub_calls": 2,
+            "synthetic_time_s": 11.41200000000048
+          },
+          {
+            "attempt": 2,
+            "signals": 3,
+            "bottom_stub_calls": 3,
+            "synthetic_time_s": 11.414000000000481
+          },
+          {
+            "attempt": 3,
+            "signals": 4,
+            "bottom_stub_calls": 4,
+            "synthetic_time_s": 11.416000000000482
+          }
+        ],
+        "actual_MuJoCo_integrations": 0,
+        "controller_or_GUI_started": false,
+        "all_expected_library_paths_in_CPU_process_map": true,
+        "errors": [
+          "INVALID_GRIPPER_PACKET",
+          "INVALID_GRIPPER_PACKET",
+          "INVALID_GRIPPER_PACKET",
+          "INVALID_GRIPPER_PACKET"
+        ]
+      },
+      "nan_packet": {
+        "exit_code": 0,
+        "scenario": "nan_packet",
+        "first_step_library": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/mobile-wbc-sla-boundary-v1-build-20261115-02/mobile_safety_v1.so",
+        "outer_next": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v6-multitask-binding-audit-20261118-01/observer.so",
+        "observer_next": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/GQ/GUARD_CHAIN_CPU_01/bottom_stub.so",
+        "calls": [
+          {
+            "attempt": 0,
+            "signals": 1,
+            "bottom_stub_calls": 1,
+            "synthetic_time_s": 11.41000000000048
+          },
+          {
+            "attempt": 1,
+            "signals": 2,
+            "bottom_stub_calls": 2,
+            "synthetic_time_s": 11.41200000000048
+          },
+          {
+            "attempt": 2,
+            "signals": 3,
+            "bottom_stub_calls": 3,
+            "synthetic_time_s": 11.414000000000481
+          },
+          {
+            "attempt": 3,
+            "signals": 4,
+            "bottom_stub_calls": 4,
+            "synthetic_time_s": 11.416000000000482
+          }
+        ],
+        "actual_MuJoCo_integrations": 0,
+        "controller_or_GUI_started": false,
+        "all_expected_library_paths_in_CPU_process_map": true,
+        "errors": [
+          "INVALID_GRIPPER_PACKET",
+          "INVALID_GRIPPER_PACKET",
+          "INVALID_GRIPPER_PACKET",
+          "INVALID_GRIPPER_PACKET"
+        ]
+      },
+      "future_packet": {
+        "exit_code": 0,
+        "scenario": "future_packet",
+        "first_step_library": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/mobile-wbc-sla-boundary-v1-build-20261115-02/mobile_safety_v1.so",
+        "outer_next": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v6-multitask-binding-audit-20261118-01/observer.so",
+        "observer_next": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/GQ/GUARD_CHAIN_CPU_01/bottom_stub.so",
+        "calls": [
+          {
+            "attempt": 0,
+            "signals": 1,
+            "bottom_stub_calls": 1,
+            "synthetic_time_s": 11.41000000000048
+          },
+          {
+            "attempt": 1,
+            "signals": 1,
+            "bottom_stub_calls": 2,
+            "synthetic_time_s": 11.41200000000048
+          },
+          {
+            "attempt": 2,
+            "signals": 1,
+            "bottom_stub_calls": 3,
+            "synthetic_time_s": 11.414000000000481
+          },
+          {
+            "attempt": 3,
+            "signals": 1,
+            "bottom_stub_calls": 4,
+            "synthetic_time_s": 11.416000000000482
+          }
+        ],
+        "actual_MuJoCo_integrations": 0,
+        "controller_or_GUI_started": false,
+        "all_expected_library_paths_in_CPU_process_map": true,
+        "errors": [
+          "INVALID_GRIPPER_PACKET"
+        ]
+      },
+      "stale_packet": {
+        "exit_code": 0,
+        "scenario": "stale_packet",
+        "first_step_library": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/mobile-wbc-sla-boundary-v1-build-20261115-02/mobile_safety_v1.so",
+        "outer_next": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v6-multitask-binding-audit-20261118-01/observer.so",
+        "observer_next": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/GQ/GUARD_CHAIN_CPU_01/bottom_stub.so",
+        "calls": [
+          {
+            "attempt": 0,
+            "signals": 1,
+            "bottom_stub_calls": 1,
+            "synthetic_time_s": 11.41000000000048
+          },
+          {
+            "attempt": 1,
+            "signals": 2,
+            "bottom_stub_calls": 2,
+            "synthetic_time_s": 11.41200000000048
+          },
+          {
+            "attempt": 2,
+            "signals": 3,
+            "bottom_stub_calls": 3,
+            "synthetic_time_s": 11.414000000000481
+          },
+          {
+            "attempt": 3,
+            "signals": 4,
+            "bottom_stub_calls": 4,
+            "synthetic_time_s": 11.416000000000482
+          }
+        ],
+        "actual_MuJoCo_integrations": 0,
+        "controller_or_GUI_started": false,
+        "all_expected_library_paths_in_CPU_process_map": true,
+        "errors": [
+          "INVALID_GRIPPER_PACKET",
+          "INVALID_GRIPPER_PACKET",
+          "INVALID_GRIPPER_PACKET",
+          "INVALID_GRIPPER_PACKET"
+        ]
+      },
+      "reordered": {
+        "exit_code": 0,
+        "scenario": "reordered",
+        "first_step_library": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/mobile-wbc-sla-boundary-v1-build-20261115-02/mobile_safety_v1.so",
+        "outer_next": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v6-multitask-binding-audit-20261118-01/observer.so",
+        "observer_next": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/GQ/GUARD_CHAIN_CPU_01/bottom_stub.so",
+        "calls": [
+          {
+            "attempt": 0,
+            "signals": 0,
+            "bottom_stub_calls": 1,
+            "synthetic_time_s": 11.41000000000048
+          },
+          {
+            "attempt": 1,
+            "signals": 1,
+            "bottom_stub_calls": 2,
+            "synthetic_time_s": 11.41200000000048
+          },
+          {
+            "attempt": 2,
+            "signals": 2,
+            "bottom_stub_calls": 3,
+            "synthetic_time_s": 11.414000000000481
+          },
+          {
+            "attempt": 3,
+            "signals": 3,
+            "bottom_stub_calls": 4,
+            "synthetic_time_s": 11.416000000000482
+          }
+        ],
+        "actual_MuJoCo_integrations": 0,
+        "controller_or_GUI_started": false,
+        "all_expected_library_paths_in_CPU_process_map": true,
+        "errors": [
+          "STALE_OR_REORDERED_GRIPPER_PACKET",
+          "STALE_OR_REORDERED_GRIPPER_PACKET",
+          "STALE_OR_REORDERED_GRIPPER_PACKET"
+        ]
+      },
+      "actual_speed_left": {
+        "exit_code": 0,
+        "scenario": "actual_speed_left",
+        "first_step_library": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/mobile-wbc-sla-boundary-v1-build-20261115-02/mobile_safety_v1.so",
+        "outer_next": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v6-multitask-binding-audit-20261118-01/observer.so",
+        "observer_next": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/GQ/GUARD_CHAIN_CPU_01/bottom_stub.so",
+        "calls": [
+          {
+            "attempt": 0,
+            "signals": 1,
+            "bottom_stub_calls": 0,
+            "synthetic_time_s": 11.408000000000479
+          },
+          {
+            "attempt": 1,
+            "signals": 2,
+            "bottom_stub_calls": 0,
+            "synthetic_time_s": 11.408000000000479
+          },
+          {
+            "attempt": 2,
+            "signals": 3,
+            "bottom_stub_calls": 0,
+            "synthetic_time_s": 11.408000000000479
+          },
+          {
+            "attempt": 3,
+            "signals": 4,
+            "bottom_stub_calls": 0,
+            "synthetic_time_s": 11.408000000000479
+          }
+        ],
+        "actual_MuJoCo_integrations": 0,
+        "controller_or_GUI_started": false,
+        "all_expected_library_paths_in_CPU_process_map": true,
+        "errors": [
+          "GRIPPER_FINITE_SPEED_SAFETY",
+          "GRIPPER_FINITE_SPEED_SAFETY",
+          "GRIPPER_FINITE_SPEED_SAFETY",
+          "GRIPPER_FINITE_SPEED_SAFETY"
+        ]
+      },
+      "actual_speed_right": {
+        "exit_code": 0,
+        "scenario": "actual_speed_right",
+        "first_step_library": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/mobile-wbc-sla-boundary-v1-build-20261115-02/mobile_safety_v1.so",
+        "outer_next": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v6-multitask-binding-audit-20261118-01/observer.so",
+        "observer_next": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/GQ/GUARD_CHAIN_CPU_01/bottom_stub.so",
+        "calls": [
+          {
+            "attempt": 0,
+            "signals": 1,
+            "bottom_stub_calls": 0,
+            "synthetic_time_s": 11.408000000000479
+          },
+          {
+            "attempt": 1,
+            "signals": 2,
+            "bottom_stub_calls": 0,
+            "synthetic_time_s": 11.408000000000479
+          },
+          {
+            "attempt": 2,
+            "signals": 3,
+            "bottom_stub_calls": 0,
+            "synthetic_time_s": 11.408000000000479
+          },
+          {
+            "attempt": 3,
+            "signals": 4,
+            "bottom_stub_calls": 0,
+            "synthetic_time_s": 11.408000000000479
+          }
+        ],
+        "actual_MuJoCo_integrations": 0,
+        "controller_or_GUI_started": false,
+        "all_expected_library_paths_in_CPU_process_map": true,
+        "errors": [
+          "GRIPPER_FINITE_SPEED_SAFETY",
+          "GRIPPER_FINITE_SPEED_SAFETY",
+          "GRIPPER_FINITE_SPEED_SAFETY",
+          "GRIPPER_FINITE_SPEED_SAFETY"
+        ]
+      },
+      "outside_range_right": {
+        "exit_code": 0,
+        "scenario": "outside_range_right",
+        "first_step_library": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/mobile-wbc-sla-boundary-v1-build-20261115-02/mobile_safety_v1.so",
+        "outer_next": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v6-multitask-binding-audit-20261118-01/observer.so",
+        "observer_next": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/GQ/GUARD_CHAIN_CPU_01/bottom_stub.so",
+        "calls": [
+          {
+            "attempt": 0,
+            "signals": 1,
+            "bottom_stub_calls": 1,
+            "synthetic_time_s": 11.41000000000048
+          },
+          {
+            "attempt": 1,
+            "signals": 2,
+            "bottom_stub_calls": 1,
+            "synthetic_time_s": 11.41000000000048
+          },
+          {
+            "attempt": 2,
+            "signals": 3,
+            "bottom_stub_calls": 1,
+            "synthetic_time_s": 11.41000000000048
+          },
+          {
+            "attempt": 3,
+            "signals": 4,
+            "bottom_stub_calls": 1,
+            "synthetic_time_s": 11.41000000000048
+          }
+        ],
+        "actual_MuJoCo_integrations": 0,
+        "controller_or_GUI_started": false,
+        "all_expected_library_paths_in_CPU_process_map": true,
+        "errors": []
+      }
+    },
+    "G60": {
+      "open": {
+        "exit_code": 0,
+        "scenario": "open",
+        "first_step_library": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/mobile-wbc-sla-boundary-v1-build-20261115-02/mobile_safety_v1.so",
+        "outer_next": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v6-multitask-binding-audit-20261118-01/observer.so",
+        "observer_next": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/GQ/GUARD_CHAIN_CPU_01/bottom_stub.so",
+        "calls": [
+          {
+            "attempt": 0,
+            "signals": 0,
+            "bottom_stub_calls": 1,
+            "synthetic_time_s": 11.41000000000048
+          },
+          {
+            "attempt": 1,
+            "signals": 0,
+            "bottom_stub_calls": 2,
+            "synthetic_time_s": 11.41200000000048
+          },
+          {
+            "attempt": 2,
+            "signals": 0,
+            "bottom_stub_calls": 3,
+            "synthetic_time_s": 11.414000000000481
+          },
+          {
+            "attempt": 3,
+            "signals": 0,
+            "bottom_stub_calls": 4,
+            "synthetic_time_s": 11.416000000000482
+          }
+        ],
+        "actual_MuJoCo_integrations": 0,
+        "controller_or_GUI_started": false,
+        "all_expected_library_paths_in_CPU_process_map": true,
+        "errors": []
+      },
+      "close": {
+        "exit_code": 0,
+        "scenario": "close",
+        "first_step_library": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/mobile-wbc-sla-boundary-v1-build-20261115-02/mobile_safety_v1.so",
+        "outer_next": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v6-multitask-binding-audit-20261118-01/observer.so",
+        "observer_next": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/GQ/GUARD_CHAIN_CPU_01/bottom_stub.so",
+        "calls": [
+          {
+            "attempt": 0,
+            "signals": 0,
+            "bottom_stub_calls": 1,
+            "synthetic_time_s": 11.41000000000048
+          },
+          {
+            "attempt": 1,
+            "signals": 0,
+            "bottom_stub_calls": 2,
+            "synthetic_time_s": 11.41200000000048
+          },
+          {
+            "attempt": 2,
+            "signals": 0,
+            "bottom_stub_calls": 3,
+            "synthetic_time_s": 11.414000000000481
+          },
+          {
+            "attempt": 3,
+            "signals": 0,
+            "bottom_stub_calls": 4,
+            "synthetic_time_s": 11.416000000000482
+          }
+        ],
+        "actual_MuJoCo_integrations": 0,
+        "controller_or_GUI_started": false,
+        "all_expected_library_paths_in_CPU_process_map": true,
+        "errors": []
+      },
+      "expired_hold": {
+        "exit_code": 0,
+        "scenario": "expired_hold",
+        "first_step_library": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/mobile-wbc-sla-boundary-v1-build-20261115-02/mobile_safety_v1.so",
+        "outer_next": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v6-multitask-binding-audit-20261118-01/observer.so",
+        "observer_next": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/GQ/GUARD_CHAIN_CPU_01/bottom_stub.so",
+        "calls": [
+          {
+            "attempt": 0,
+            "signals": 0,
+            "bottom_stub_calls": 1,
+            "synthetic_time_s": 11.41000000000048
+          },
+          {
+            "attempt": 1,
+            "signals": 0,
+            "bottom_stub_calls": 2,
+            "synthetic_time_s": 11.41200000000048
+          },
+          {
+            "attempt": 2,
+            "signals": 0,
+            "bottom_stub_calls": 3,
+            "synthetic_time_s": 11.414000000000481
+          },
+          {
+            "attempt": 3,
+            "signals": 0,
+            "bottom_stub_calls": 4,
+            "synthetic_time_s": 11.416000000000482
+          }
+        ],
+        "actual_MuJoCo_integrations": 0,
+        "controller_or_GUI_started": false,
+        "all_expected_library_paths_in_CPU_process_map": true,
+        "errors": []
+      },
+      "invalid_low": {
+        "exit_code": 0,
+        "scenario": "invalid_low",
+        "first_step_library": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/mobile-wbc-sla-boundary-v1-build-20261115-02/mobile_safety_v1.so",
+        "outer_next": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v6-multitask-binding-audit-20261118-01/observer.so",
+        "observer_next": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/GQ/GUARD_CHAIN_CPU_01/bottom_stub.so",
+        "calls": [
+          {
+            "attempt": 0,
+            "signals": 1,
+            "bottom_stub_calls": 1,
+            "synthetic_time_s": 11.41000000000048
+          },
+          {
+            "attempt": 1,
+            "signals": 2,
+            "bottom_stub_calls": 2,
+            "synthetic_time_s": 11.41200000000048
+          },
+          {
+            "attempt": 2,
+            "signals": 3,
+            "bottom_stub_calls": 3,
+            "synthetic_time_s": 11.414000000000481
+          },
+          {
+            "attempt": 3,
+            "signals": 4,
+            "bottom_stub_calls": 4,
+            "synthetic_time_s": 11.416000000000482
+          }
+        ],
+        "actual_MuJoCo_integrations": 0,
+        "controller_or_GUI_started": false,
+        "all_expected_library_paths_in_CPU_process_map": true,
+        "errors": [
+          "INVALID_GRIPPER_PACKET",
+          "INVALID_GRIPPER_PACKET",
+          "INVALID_GRIPPER_PACKET",
+          "INVALID_GRIPPER_PACKET"
+        ]
+      },
+      "invalid_high": {
+        "exit_code": 0,
+        "scenario": "invalid_high",
+        "first_step_library": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/mobile-wbc-sla-boundary-v1-build-20261115-02/mobile_safety_v1.so",
+        "outer_next": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v6-multitask-binding-audit-20261118-01/observer.so",
+        "observer_next": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/GQ/GUARD_CHAIN_CPU_01/bottom_stub.so",
+        "calls": [
+          {
+            "attempt": 0,
+            "signals": 1,
+            "bottom_stub_calls": 1,
+            "synthetic_time_s": 11.41000000000048
+          },
+          {
+            "attempt": 1,
+            "signals": 2,
+            "bottom_stub_calls": 2,
+            "synthetic_time_s": 11.41200000000048
+          },
+          {
+            "attempt": 2,
+            "signals": 3,
+            "bottom_stub_calls": 3,
+            "synthetic_time_s": 11.414000000000481
+          },
+          {
+            "attempt": 3,
+            "signals": 4,
+            "bottom_stub_calls": 4,
+            "synthetic_time_s": 11.416000000000482
+          }
+        ],
+        "actual_MuJoCo_integrations": 0,
+        "controller_or_GUI_started": false,
+        "all_expected_library_paths_in_CPU_process_map": true,
+        "errors": [
+          "INVALID_GRIPPER_PACKET",
+          "INVALID_GRIPPER_PACKET",
+          "INVALID_GRIPPER_PACKET",
+          "INVALID_GRIPPER_PACKET"
+        ]
+      },
+      "nan_packet": {
+        "exit_code": 0,
+        "scenario": "nan_packet",
+        "first_step_library": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/mobile-wbc-sla-boundary-v1-build-20261115-02/mobile_safety_v1.so",
+        "outer_next": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v6-multitask-binding-audit-20261118-01/observer.so",
+        "observer_next": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/GQ/GUARD_CHAIN_CPU_01/bottom_stub.so",
+        "calls": [
+          {
+            "attempt": 0,
+            "signals": 1,
+            "bottom_stub_calls": 1,
+            "synthetic_time_s": 11.41000000000048
+          },
+          {
+            "attempt": 1,
+            "signals": 2,
+            "bottom_stub_calls": 2,
+            "synthetic_time_s": 11.41200000000048
+          },
+          {
+            "attempt": 2,
+            "signals": 3,
+            "bottom_stub_calls": 3,
+            "synthetic_time_s": 11.414000000000481
+          },
+          {
+            "attempt": 3,
+            "signals": 4,
+            "bottom_stub_calls": 4,
+            "synthetic_time_s": 11.416000000000482
+          }
+        ],
+        "actual_MuJoCo_integrations": 0,
+        "controller_or_GUI_started": false,
+        "all_expected_library_paths_in_CPU_process_map": true,
+        "errors": [
+          "INVALID_GRIPPER_PACKET",
+          "INVALID_GRIPPER_PACKET",
+          "INVALID_GRIPPER_PACKET",
+          "INVALID_GRIPPER_PACKET"
+        ]
+      },
+      "future_packet": {
+        "exit_code": 0,
+        "scenario": "future_packet",
+        "first_step_library": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/mobile-wbc-sla-boundary-v1-build-20261115-02/mobile_safety_v1.so",
+        "outer_next": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v6-multitask-binding-audit-20261118-01/observer.so",
+        "observer_next": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/GQ/GUARD_CHAIN_CPU_01/bottom_stub.so",
+        "calls": [
+          {
+            "attempt": 0,
+            "signals": 1,
+            "bottom_stub_calls": 1,
+            "synthetic_time_s": 11.41000000000048
+          },
+          {
+            "attempt": 1,
+            "signals": 1,
+            "bottom_stub_calls": 2,
+            "synthetic_time_s": 11.41200000000048
+          },
+          {
+            "attempt": 2,
+            "signals": 1,
+            "bottom_stub_calls": 3,
+            "synthetic_time_s": 11.414000000000481
+          },
+          {
+            "attempt": 3,
+            "signals": 1,
+            "bottom_stub_calls": 4,
+            "synthetic_time_s": 11.416000000000482
+          }
+        ],
+        "actual_MuJoCo_integrations": 0,
+        "controller_or_GUI_started": false,
+        "all_expected_library_paths_in_CPU_process_map": true,
+        "errors": [
+          "INVALID_GRIPPER_PACKET"
+        ]
+      },
+      "stale_packet": {
+        "exit_code": 0,
+        "scenario": "stale_packet",
+        "first_step_library": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/mobile-wbc-sla-boundary-v1-build-20261115-02/mobile_safety_v1.so",
+        "outer_next": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v6-multitask-binding-audit-20261118-01/observer.so",
+        "observer_next": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/GQ/GUARD_CHAIN_CPU_01/bottom_stub.so",
+        "calls": [
+          {
+            "attempt": 0,
+            "signals": 1,
+            "bottom_stub_calls": 1,
+            "synthetic_time_s": 11.41000000000048
+          },
+          {
+            "attempt": 1,
+            "signals": 2,
+            "bottom_stub_calls": 2,
+            "synthetic_time_s": 11.41200000000048
+          },
+          {
+            "attempt": 2,
+            "signals": 3,
+            "bottom_stub_calls": 3,
+            "synthetic_time_s": 11.414000000000481
+          },
+          {
+            "attempt": 3,
+            "signals": 4,
+            "bottom_stub_calls": 4,
+            "synthetic_time_s": 11.416000000000482
+          }
+        ],
+        "actual_MuJoCo_integrations": 0,
+        "controller_or_GUI_started": false,
+        "all_expected_library_paths_in_CPU_process_map": true,
+        "errors": [
+          "INVALID_GRIPPER_PACKET",
+          "INVALID_GRIPPER_PACKET",
+          "INVALID_GRIPPER_PACKET",
+          "INVALID_GRIPPER_PACKET"
+        ]
+      },
+      "reordered": {
+        "exit_code": 0,
+        "scenario": "reordered",
+        "first_step_library": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/mobile-wbc-sla-boundary-v1-build-20261115-02/mobile_safety_v1.so",
+        "outer_next": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v6-multitask-binding-audit-20261118-01/observer.so",
+        "observer_next": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/GQ/GUARD_CHAIN_CPU_01/bottom_stub.so",
+        "calls": [
+          {
+            "attempt": 0,
+            "signals": 0,
+            "bottom_stub_calls": 1,
+            "synthetic_time_s": 11.41000000000048
+          },
+          {
+            "attempt": 1,
+            "signals": 1,
+            "bottom_stub_calls": 2,
+            "synthetic_time_s": 11.41200000000048
+          },
+          {
+            "attempt": 2,
+            "signals": 2,
+            "bottom_stub_calls": 3,
+            "synthetic_time_s": 11.414000000000481
+          },
+          {
+            "attempt": 3,
+            "signals": 3,
+            "bottom_stub_calls": 4,
+            "synthetic_time_s": 11.416000000000482
+          }
+        ],
+        "actual_MuJoCo_integrations": 0,
+        "controller_or_GUI_started": false,
+        "all_expected_library_paths_in_CPU_process_map": true,
+        "errors": [
+          "STALE_OR_REORDERED_GRIPPER_PACKET",
+          "STALE_OR_REORDERED_GRIPPER_PACKET",
+          "STALE_OR_REORDERED_GRIPPER_PACKET"
+        ]
+      },
+      "actual_speed_left": {
+        "exit_code": 0,
+        "scenario": "actual_speed_left",
+        "first_step_library": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/mobile-wbc-sla-boundary-v1-build-20261115-02/mobile_safety_v1.so",
+        "outer_next": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v6-multitask-binding-audit-20261118-01/observer.so",
+        "observer_next": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/GQ/GUARD_CHAIN_CPU_01/bottom_stub.so",
+        "calls": [
+          {
+            "attempt": 0,
+            "signals": 1,
+            "bottom_stub_calls": 0,
+            "synthetic_time_s": 11.408000000000479
+          },
+          {
+            "attempt": 1,
+            "signals": 2,
+            "bottom_stub_calls": 0,
+            "synthetic_time_s": 11.408000000000479
+          },
+          {
+            "attempt": 2,
+            "signals": 3,
+            "bottom_stub_calls": 0,
+            "synthetic_time_s": 11.408000000000479
+          },
+          {
+            "attempt": 3,
+            "signals": 4,
+            "bottom_stub_calls": 0,
+            "synthetic_time_s": 11.408000000000479
+          }
+        ],
+        "actual_MuJoCo_integrations": 0,
+        "controller_or_GUI_started": false,
+        "all_expected_library_paths_in_CPU_process_map": true,
+        "errors": [
+          "GRIPPER_FINITE_SPEED_SAFETY",
+          "GRIPPER_FINITE_SPEED_SAFETY",
+          "GRIPPER_FINITE_SPEED_SAFETY",
+          "GRIPPER_FINITE_SPEED_SAFETY"
+        ]
+      },
+      "actual_speed_right": {
+        "exit_code": 0,
+        "scenario": "actual_speed_right",
+        "first_step_library": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/mobile-wbc-sla-boundary-v1-build-20261115-02/mobile_safety_v1.so",
+        "outer_next": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v6-multitask-binding-audit-20261118-01/observer.so",
+        "observer_next": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/GQ/GUARD_CHAIN_CPU_01/bottom_stub.so",
+        "calls": [
+          {
+            "attempt": 0,
+            "signals": 1,
+            "bottom_stub_calls": 0,
+            "synthetic_time_s": 11.408000000000479
+          },
+          {
+            "attempt": 1,
+            "signals": 2,
+            "bottom_stub_calls": 0,
+            "synthetic_time_s": 11.408000000000479
+          },
+          {
+            "attempt": 2,
+            "signals": 3,
+            "bottom_stub_calls": 0,
+            "synthetic_time_s": 11.408000000000479
+          },
+          {
+            "attempt": 3,
+            "signals": 4,
+            "bottom_stub_calls": 0,
+            "synthetic_time_s": 11.408000000000479
+          }
+        ],
+        "actual_MuJoCo_integrations": 0,
+        "controller_or_GUI_started": false,
+        "all_expected_library_paths_in_CPU_process_map": true,
+        "errors": [
+          "GRIPPER_FINITE_SPEED_SAFETY",
+          "GRIPPER_FINITE_SPEED_SAFETY",
+          "GRIPPER_FINITE_SPEED_SAFETY",
+          "GRIPPER_FINITE_SPEED_SAFETY"
+        ]
+      },
+      "outside_range_right": {
+        "exit_code": 0,
+        "scenario": "outside_range_right",
+        "first_step_library": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/mobile-wbc-sla-boundary-v1-build-20261115-02/mobile_safety_v1.so",
+        "outer_next": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v6-multitask-binding-audit-20261118-01/observer.so",
+        "observer_next": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/GQ/GUARD_CHAIN_CPU_01/bottom_stub.so",
+        "calls": [
+          {
+            "attempt": 0,
+            "signals": 1,
+            "bottom_stub_calls": 1,
+            "synthetic_time_s": 11.41000000000048
+          },
+          {
+            "attempt": 1,
+            "signals": 2,
+            "bottom_stub_calls": 1,
+            "synthetic_time_s": 11.41000000000048
+          },
+          {
+            "attempt": 2,
+            "signals": 3,
+            "bottom_stub_calls": 1,
+            "synthetic_time_s": 11.41000000000048
+          },
+          {
+            "attempt": 3,
+            "signals": 4,
+            "bottom_stub_calls": 1,
+            "synthetic_time_s": 11.41000000000048
+          }
+        ],
+        "actual_MuJoCo_integrations": 0,
+        "controller_or_GUI_started": false,
+        "all_expected_library_paths_in_CPU_process_map": true,
+        "errors": []
+      }
+    }
+  },
+  "final_downstream_is_nonintegrating_stub": true,
+  "signal_handler": "CPU_HARNESS_COUNTS_AND_RETURNS; NOT_ORIGINAL_NATIVE_GUI_HANDLER",
+  "original_native_GUI_and_controller_not_run": true,
+  "actual_native_STOP_zero_integration": "NOT_TESTED",
+  "native_qualification": false,
+  "new_physics_starts": 0,
+  "new_physics_ticks": 0,
+  "new_model_calls": 0,
+  "new_optimizer_updates": 0
+}

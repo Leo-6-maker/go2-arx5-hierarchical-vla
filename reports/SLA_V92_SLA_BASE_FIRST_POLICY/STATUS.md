@@ -1,0 +1,362 @@
+# V9.2 SLA-base first — actual execution
+
+## G40 Governor首张真实无接触卡PASS · 2026-11-30
+
+原单owner/新租约执行已批1卡：6203积分、20真实查询/安装ACK/25tick消费、12408同线程API记录，内部slew参考逐步误差≤3.47e-18m；双指实测峰行程19.48mm，故障前速度约40mm/s。原43mm坏包STOP后0积分/0ctrl写入/0新增安装；所有进程退出0、父子租约CLOSED。未提高任何原物理门限，WBC/L1/driver保持。
+
+[完整结果](GQ/GQ_GOVERNOR_FIRST_NATIVE_RESULT_20261130.md)。本轮无模型/更新/Teacher/Student/TRAIN；旧5/27315保留，GQ累计6启动33518tick。只通过实际API驱动的无接触参考生成与坏包STOP，不等于whole-reference TTL、接触、臂底盘或任务能力通过。F6-A保持阴性，不因Governor结果续训或晋级。下一步推进TTL同步停止保护的独立工程资格与范围，再接触/Teacher回归；以下历史申请状态已由后来的用户明确分配及本次终态替代。
+
+## 首张Governor卡已获明确分配，完整冷入口准备通过 · 2026-11-30
+
+用户批准061e178d登记单卡。新增参考生成body在未注册的冷overlay经过完整bootstrap/501快照/20波形及整段execute_episode CPU边界夹具复演；严格native validator仍拒绝缺科学分配。CPU复演发现旧N1的终点净位移判据不适用于回到开放端点的反向波形，现按登记“实际运动”要求保留>=0.5mm阈值检查全段每指最大位移，故障前真实速度仍须>=1mm/s。consume真实返回测量状态，消费边界从observe及真实ledger验证。未修改driver/观察器/物理保护。将新授权绑定新runtime/独占租约后仅启动登记1卡/6204tick；当前此快照新增积分0。
+
+## Governor实际API归档回放完成，独立无接触单卡待分配 · 2026-11-30
+
+N1真实20命令区间500个2ms内部参考复算全部误差0；原20mm/s合法目标由Governor编译仍逐位保持。实际API reader501个有效快照通过、15个异常/部分/故障/过期夹具拒绝。预定20次极端目标query的完整H40/首缝/原工作域CPU通过，未新增物理、网络或优化更新。具体[独立单卡请求](GQ/GQ_G40_GOVERNOR_FIRST_NATIVE_REQUEST.json)为1启动/6204tick、原G40/driver/observer/WBC，零训练/模型，需新明确物理分配及完整入口CPU/独占租约；N1授权不含Governor。TTL真正整机STOP仍单独未合格，不把HOLD当STOP。见[说明](GQ/GQ_G40_GOVERNOR_READY_AND_SCOPE_20261130.md)。以下F6/N1已结项不重开。
+
+## F6-A250结项阴性；GQ-N1读取与坏包STOP通过 · 2026-11-30
+
+**真实PBS741994.hopper-m-02 F/Exit0；工程4＋新头正式250已完成，Core完整恢复及100/250固定156评价、8次端到端完成。** 冻结Control组件/SLA参数/Adam未训练；同次输入输出EEF0…8逐位保持。250固定CLOSE MAE5.975→3.985mm（−33.30%），额外2.682→4.338mm（+61.74%），留出4.085→3.879mm；LIFT/HOLD夹爪误差退化，工作域全H40拒绝20/24、16/24、23/30。不晋级、不续训、不自动F6-B，不声称可用自主策略。
+
+实际课程批内采用无放回采样，登记为有放回；完整数据隔离/阶段曝光通过，但本端点不称严格登记采样实验。评分技术中断额外重算1次头部已计入：F6共853/853组件（672cache＋156头评价＋技术1＋24端到端），总900内，分类偏差保留。两冷进程baseXYZ峰差≤0.04155mm、头jaw峰差0.27385mm；结构隔离不等于跨进程逐位重复。
+
+**GQ-N1实际1卡/6203积分，12408 API记录与实际step线程/时钟匹配；43mm坏包后0积分/0ctrl写入/0新增安装，全部进程退出、租约CLOSED。** 前两次服务0物理入口技术失败保留。仅G40读取与坏包STOP通过，非TTL/Governor/接触/Teacher/Student资格；旧GQ分母4/21112保留，累计5/27315。
+
+[完整报告](F6_A250_AND_GQ_N1_RESULT_20261130.md) · [课程与分类偏差](F6_EXECUTION_DEVIATIONS_ACTUAL.json) · [头250逐窗](F6_HEAD_STEP0250_ACTUAL.json) · [真实读取/STOP独立复核](GQ/F6_N1_INDEPENDENT_READBACK_ACTUAL.json)。新formal累计1500，engineering40/历史26，offline1407/1406（旧缺完成1）。两站本轮服务关闭，未盲续新训练。以下均为历史时点，不覆盖本结项。
+
+## F6-A与GQ-N1已获独立授权，360窗真实特征缓存完成 · 2026-11-30
+
+用户明确批准F6-A900组件前向与原A_FAST预留定向250正式、GQ-N1单卡6204tick。F6-B不自动启动。两项真实授权回执已绑定39b1b03d合同；工程不限次数、GPU共享和原预算/安全门保持。
+
+360窗CPU封包与原48 Actor观测在canonical F0输入处逐位一致；复用先前已核验RGB224与输入库，不重新扫描8245窗。已在Core真实完成**672 START/COMPLETE**＝312 ordinary基准动作＋360独立prefix，复用48份同输入/噪声/哈希的Control动作；不存在未知新调用。小型cache5.48MB已全部SHA转到Hopper，未传旧Control Adam/模型权重。当前offline1226尝试/1225确认（旧缺完成1保留）；formal1250、engineering36/历史26、physics0新增。
+
+首轮缓存路径检查在任何模型START前技术退出，旧CACHE_01失败保留；已核对正确受保护Control250封存身份后另起已关闭前向0的后继CACHE_02，成功完成。头部部署合成另外修正为host端复制原float64 EEF再只加jaw残差，避免JAX训练视图float32重写XYZ/rotation；零/非零头float64逐位检查及特征/prefix函数AST一致验证通过，科学参数/输入/目标未改。
+
+新GQ读API完整单卡入口CPU通过（原成功clock/full25tick freshness源码完全一致，新driver/observer正确绑定），尚无新增积分。Hopper将先在真实cache上完成4次工程更新与完整冷恢复，再全新零头/Adam正式250；不从资格头继承。实际JobID与新API卡结果随后追加，不将准备当作运行。
+
+## F6与G40真实读取资格进入CPU准备；新增科学范围尚未分配 · 2026-11-30
+
+按用户附上的BALANCE审计，停止继续搜索全局梯度权重。BALANCE的6/8阴性、554/553离线分母、正式1250与工程36/历史26保持。新F6采用冻结Control250运动组件＋零输出夹爪头，不继承其Adam/EMA；这一新架构组件例外仍待实际分配。
+
+已完成：400个不同窗口（120/60/180/40）锁定，原48机制窗不训练头部；四个episode头部留出，实际训练282窗（87/37/136/22），新留出面板30窗（8/8/8/6），总实际cache活动集合360。冻结基准曾见过全部20episodes，不称端到端独立测试。320808参数头部CPU结构/单位/自动微分通过，零头整体复现、非零头仍逐位保持EEF前九通道。真实prefix资格/cache/正式未运行。
+
+控制器并行完成新的同进程API读取观察器：open/close/invalid_high/reordered四个CPU完整guard-chain场景，实际动态加载新driver API、记录pre/post序号/时钟/TID/内部参考，控制调用结果与旧R2相同；真实MuJoCo积分0，新ELF未部署。已登记独立新API坏包STOP单卡请求6204tick，完整native入口/新独占租约与实际样本分配是前置，不转移旧STOP资格。
+
+[新PLAN](../../docs/protocols/SLA_F6_FACTORIZED_GRIPPER_PLAN_20261130.md) · [RUNBOOK](../../docs/protocols/SLA_F6_FACTORIZED_GRIPPER_RUNBOOK_20261130.md) · [REGISTRY](../../docs/protocols/SLA_F6_FACTORIZED_GRIPPER_REGISTRY_20261130.json)。F6-A拟申请最多900前向组件调用＋真实资格通过后的250正式头部更新；B独立另行，工程次数不设上限，正式/总GPU/物理预算不重置。新增实际SLA前向、优化更新、物理均0。以下BALANCE结项与所有旧结果保留。
+
+## 当前最终实绩：BALANCE250＋96次配对完成，250通过6/8但不晋级 · 2026-11-30
+
+**741716.hopper-m-02 F/Exit0，250次真实更新，完整0/100/250；Core96 START/COMPLETE、0未知新调用、全部raw输出SHA及配对packet/noise一致，服务success/Exit0/MainPID0。** 正式作业未续训，两站算力已释放。唯一因素仍是用户批准的全局辅助梯度比例0.25，从官方SLA-base fresh参数/新AdamEMA开始，原数据/身份/评分/WBC/L1/PD与安全门保持。
+
+250固定CLOSE MAE **5.975→2.733mm（−54.25%）**，额外却 **2.682→3.416mm（+27.35%）**。两个面板非jaw均24/24，HOLD参考均6/6，恢复了原F5_250的非jaw6/8与HOLD0/3退化；raw全参考合法17/24、12/24与Control相同。固定关键DIAG06/11明显改善，所有CLOSE方向正确，但DIAG09过闭合误差9.176mm及额外四窗退化保留。
+
+原8项必要门中250通过6项，仍失败于额外CLOSE改善和LIFT非劣：4窗垂直参考相对Control少0.1125–0.2130mm（原容差0.1mm），其中EXTRA13 jaw相对宽0.3566mm（容差0.05mm）。这是短前缀参考差异，不是已经执行的20mm实际抬升失败；不放宽原门。100通过2/8。**不进入原生，不自动续训，未声称任务成功或独立泛化。**
+
+训练全局裁剪0/250、梯度峰0.2724、末25FM均值0.008072（Control约0.007980、原F5约0.036018）；梯度与训练尺度改善不替代行为评价。实际3.4675秒/步，PBS26分34秒。
+
+只读G60使250固定/额外raw合法20/24、15/24；假设内部参考等于上一消费命令的Governor G40可生成24/24、24/24合法参考，但最大改动8.059/5.063mm，真实内部状态与时序/接触未验证，不改写原G40结果。192次CPU生成没有新增模型或物理。快照接口14类CPU拒绝完成，未部署新读取ELF或Governor。
+
+当前累计：正式新1250（五条独立250），工程新36/历史26，离线**554尝试/553确认**，旧1次缺完成保留。本轮新增原生/积分/TRAIN/Recovery均0。无本用户live PBS，Core无计算进程，未清理历史资产。Hopper scratch实际可用248.11GB，Core可用内存56.39GB/HDD448.00GB。首版可用自主移动抓取、A_FAST和独立A_GATE仍未完成。
+
+[完整结项报告与缺口](F5_BALANCE250_AND_PAIRED96_RESULT_20261130.md) · [训练真实终态](F5_BALANCE_FORMAL_TERMINAL_ACTUAL.json) · [96次配对终态](F5_BALANCE_PAIRED96_TERMINAL_ACTUAL.json) · [250原判定](F5_BALANCE_STEP0250_DECISION_ACTUAL.json)。以下均为保留的历史时点，不覆盖此结项、不叠加计数。
+
+## BALANCE250实际封存并释放H200，96次配对评价待完成 · 2026-11-30
+
+741716.hopper-m-02已F/Exit0，250次START/COMPLETE连续完整、0未知更新。完整0/100/250与32个冻结成员身份核验通过；全部250步FM/aux数据、bank/RNG/噪声/dropout/标签证据与原F5一致，课程label与本次唯一改变的coefficient不作数据身份比较。[实际终态](F5_BALANCE_FORMAL_TERMINAL_ACTUAL.json)。
+
+真实稳态中位3.468秒/步，worker总1583.64秒，FM16000/aux4000次重复访问。全局梯度最大0.2724、裁剪0/250（旧F5为183/250）；末25步FM均值0.008072、进度Huber0.3004。全部实际参数变化在FM梯度方向的点积为负，aux方向为负213/250；原始梯度几何界不能保证Adam每步同时改善两目标。最大比例0.25000003属于记录中的有限浮点误差，原5e-6技术容差内，没有新严格浮点门。训练loss与这些梯度量不证明行为能力保持。
+
+正式新累计1250为五条独立250课程；工程新36/历史26、离线458尝试/457确认暂未增加。100端点63成员已完整交接，250端点交接进行中；二者完成后以原.60配置串行执行100/250各固定24+额外24，共最多96。旧Control/R4结果复用。未自动续训，原生/物理仍0新增，首版可用策略与A_FAST/A_GATE尚未完成。
+
+## BALANCE已完成真实首批更新 · 2026-11-30
+
+741716仍R，已获得真实H200并核对官方base初始参数/冻结指纹，完整step0已封存。首批回执记录25次已完成更新及1条当时在途START；已完成更新全部有限、CLOSE16全部有效、动态加权比例最大0.25。暂态稳态中位3.461秒/步（24个非首步样本），编译75.869秒；编译内存上界44.73GB，不能当实测峰值或把90%显存池当工作集。[首批真实回执](F5_BALANCE_FORMAL_FIRST_UPDATES_ACTUAL.json)。正式新累计1025是此时点快照，非训练终点，不与旧快照相加。离线458/457、工程36/历史26、物理0新增保持。继续封存100/250后完成已批96次配对，不自动续训。
+
+## BALANCE正式作业已启动：741716.hopper-m-02 · 2026-11-30
+
+原PBS入口已接收并返回R，实际分配hopper-29/1*12，单H200/12CPU/225GB/1小时；使用官方base fresh参数/新AdamEMA、唯一0.25全局辅助梯度配重。完整0/100/250，不自动续训。授权与合同SHA、项目资格、原owner、真实账户scratch可用约262.44GiB及60GiB/在途存储门已复核。登录过期在qsub前被拒后按既有授权刷新，无额外任务产生。原源代码/数据保留hpctmp，新状态存于已核验scratch，经原owner单别名发现，不建第二调度器。
+
+[真实接收回执](F5_BALANCE_FORMAL_PBS_ACCEPTED_ACTUAL.json)记录接收时0次更新；PBS运行不代表端点或科学成功。Core并行准备100/250固定/额外24各一组，最多96次新前向，复用原匹配Control/R4。Governor与控制器只推进合法准备，不新增未经分配的原生样本。此前待授权段落均为历史时点。
+
+## F5-BALANCE250已获明确分配，进入现场派发复核 · 2026-11-30
+
+用户已明确批准将备用Control250重分配为单变量BALANCE250，并配套最多96次离线评价；完整0cff9db0合同不变。[真实授权回执](F5_BALANCE_FORMAL_ALLOCATION_ACTUAL.json)绑定原机读合同SHA，官方base fresh参数/新AdamEMA、梯度比例上限0.25、原数据与评价、单owner及安全门保持。正在复核实际资源、存储、PBS及项目资格；本授权回执本身不代表已提交或已训练。此前等待授权的段落为历史状态。
+
+## 当前状态：梯度平衡后继已准备，待剩余250步用途确认 · 2026-11-30
+
+原F5正式250和240次匹配评价已完成：CLOSE误差改善86.36%/63.34%，但非jaw、接近/抬升及HOLD能力保持门失败，未开放原生、未自动续训。独立30次梯度计算确认后期辅助/FM失衡；新的全局0.25比例方案已通过6次H200工程更新和完整冷恢复，尚无新课程的科学结果。
+
+从官方SLA-base fresh参数/新AdamEMA开始的单变量250步及最多96次离线前向，代码、固定合同、原对照复用、存储写读、Core评价入口和16项判定验证均已准备。账户scratch实测可用约262.44GiB，保留原60GiB门和在途预留。沿用现役owner/PBS/Journal，未创建生产胶囊或新调度器。
+
+固定F5计划将剩余250仅留作无法复用Control时的补训。该对照已严格复用，现已向用户提出一次科研用途重分配确认；这不是工程次数或GPU共享申请。分配前不提交新PBS，不伪造授权回执。见[完整合同](F5_BALANCE_FORMAL_CANDIDATE.md)和[真实准备回执](F5_BALANCE_FORMAL_READINESS_20261130.md)。
+
+等待期间新增[已有六批梯度的参数组分解](F5_GRADIENT_GROUP_DECOMPOSITION_20261130.md)：F5_250 bank382/527的IO分别占全局负点积约99.69%/52.73%，后者Expert也占约47.24%；不支持将冲突统一归于LoRA。全局0.25限制不是逐组限制，更不直接保证Adam更新或策略行为保持。仅CPU标量分析，0新增模型调用/更新/物理。
+
+当前累计正式新1000（四条独立250）、工程新36/历史26、离线458尝试/457确认；本准备阶段新增原生/积分/TRAIN/Recovery均0。冻结副本合并三次均在数组替换前停止，实际删除/替换/释放0；现有scratch空间已足够，不使清理继续阻塞训练。首版可用自主移动抓取、A_FAST与A_GATE仍未完成。以下段落均保留各自历史时点，不叠加计数。
+
+## Actual balanced-gradient engineering6/cold complete;1419-row control-state audit — 2026-11-30
+
+**741127 F/Exit0**,8m1s,Hopper-19. Finiteengineering6actualSTART/COMPLETE fromfreshofficialbase/newAdamEMA:4consecutive+reference/coldnext. Actualweightedaux/FMratio max.25,allfinite,all16auxsupported,parameters/Adam/EMA/loss/coefficient/frozen coldexact. All6actualparameterchangeshave negativeFM/auxprojections; no behavior-retention claim or formal/native parent. No newformalcourse. Engineeringnew36/history26,formalnew1000,offline458/457unchanged;30modelbackwardcomputations belongtothesixengineeringapplies,notnewevaluationcalls. H200released/noliveself-ownedPBS.
+
+Core1419rowscalarread confirms measuredopening isnotpreviousconsumedcommand: LIFT180rowsmeanabsgap16.57mm,HOLD40rows17.08mm,all220>5mm. Originalcodec0.044*observedfraction matchesrecordedmeasurementwithin1.81e-9m; actioncodecunchanged. Phaseinventorycountsarenotbankexposure (still16/phase/64). ThisdoesnotproveidenticalfullRGB/stateoruniquecausalreason. CPUreference-typesubstitutionlikewiseprovesall220LIFT/HOLDfirstintervals emptyifmeasurementismistakenforbothinternalreferencesunderG40/G60; notnativefailures,realinternaltelemetrynotclaimed.
+
+Boundedread-only4closedengineeringcheckpointfrozen-copyaudit finds25.17GBunsharedallocatedcandidates,**0actuallyfreed**. FullfileSHA/readerchecksrequiredbeforeanyrebinding;originalbase/R4/formal/Adamprotected. CurrentHopperavailable27.42GBsnapshot. Nextlegalpreparationisboundedstorageverificationandconcreteformalsuccessorcontract;remaining250roleisnotautomaticallyrepurposed. See [engineering and control-state results](F5_BALANCE_ENGINEERING_RESULT_20261130.md). OriginalF5scientificnegativeandallGQphysicalscopeconstraintsremain.
+
+## F5 final240 matched generations and30 real gradient diagnostics complete — 2026-11-30
+
+**Local CLOSE learning is positive; retention and native promotion are negative.** All10current shared-profile conditions completed24START/COMPLETE each,240raw files SHA-verified. Fixed/extra250 CLOSE MAE Control5.975/2.682mm versus F5.815/.983mm (86.36/63.34percent reduction), bothF5closingdirections6/6. Yet rawG40jointlegal17/12 ->2/3 of24, nonjaw24/24 ->6/8 of24 and HOLD6/6 ->0/3 of6.100alsofails. Both paired prelocked decisions are negative; no automatic500/1K or native launch.
+
+Hopper readonly **741075 F/Exit0**,30forward/backward calls,zerooptimizerapplies,unchangedparameter/frozenfingerprints/inputhashes. F5_250 samepresealedbanks382/527 nowaux/FMnormratio42.30/24.13,cosine-.212/-.222,versusinitial~.1. Actualformalcurve retains183/250clipped and third-update7709norm spike. Initialbalancing didnotpersist; no claimfixednewlambda curesbehavior. Allsource/rawnegative outcomes preserved.
+
+Completed576CPUchannelcounterfactualreferences and30CPUscalargradientcounterfactuals,0newmodel/physics/updates. JawGovernor alonecannotrepairnonjawdefects. ControlEEF+F5jawcanbecome24/24referencelegal onlyunderexplicitinternal-referencehypotheses, notonepolicy/nativequalification; F5jawstill~2mmwiderthanTeacherinLIFT/HOLD. Nooutputfusiondeployed, noTeacherphaseoracle. Sameprevious-commandanchorcancelsinendpointloss; Actorhasnotreceivednewconsumed-commandconditioning.
+
+Finaloffline458attempts/457confirmed (originalhistoricalmissing1kept), formalnew1000=fourseparate250courses,engineeringnew30/history26separate,aggregatecapnull. This diagnosticadds0native/physics/TRAIN/Recovery. SharedCoreunitExit0/MainPID0/inactive, ownGPUcomputereleased; Hoppernoliveself-ownedPBS. Otheruserjobsuntouched. ExistingGQbadpacketSTOP2/2result remains limitedscope; fullG60/Governor/selectedWBCreferencephysicalqualificationisnotclaimed. Longgoalnotachieved.
+
+See [complete F5 decision](F5_DECISION.md), [computed paired source-hash summary](F5_FIXED24_AND_EXTRA_MATCHED_ACTUAL.json), [final250 gates](F5_MATCHED_STEP0250_DECISION_ACTUAL.json), [actual separate gradients](F5_POSTTRAIN_GRADIENT_ACTUAL.json), [terminal reconciliation](F5_POSTTRAIN_GRADIENT_TERMINAL_ACTUAL.json). Older sections below are historical snapshots, not current pending jobs or additive usage.
+
+## Actual matched250: closure improves86.36percent; execution/retention still fails
+
+Samecurrentprofile24actors/actualnoisetensors: Control250 CLOSE P10endpointMAE5.97518mm versus F5_2500.814841mm (86.36percentreduction), closingdirection5/6->6/6. DIAG06F5error1.479mm andDIAG11.424mm, with correctclosure. This is real offlineTRAINmechanism improvement, not grasp success. Original rawG40 jointlegal17/24->2/24, nonjaw24/24->6/24, jaw17/24->11/24, HOLD6/6->0/6. F5has18linearacceleration illegalwindows, one additionallylinearvelocity/angularacceleration. JawGovernor alone cannot repair this. No nativeadmission orautomatictrainingextension.
+
+Trainingcurve audit shows combinedgrad norm max7709.16 atthirdformalupdate and183/250clipped, despite initialcalibrationratio.1035. Last25FMmean.036018vsControl.007980 whileprogressHuber drops3.33->.1899. Localprogresswaslearned with substantialretentioncost; actualaux/FMposttraining gradients are not inferred from loss magnitudes. A finite necessaryread-only H200 diagnostic **741075.hopper-m-02 was acceptedR**, up to30model forward/backwardcalls, **zerooptimizerapplies**, fixedinitialcalibrationbanks382/527 onControl250/F5_100/F5_250. No newscientifictraining orfailedlineagecontinuation; existingPBSowner/admission/Journal andactualtime/project/offlinecapschecked. Core completes remaining R4/extra24conditions concurrently.
+
+Firstfourfixedpanels completed96calls; snapshotoffline284attempts/283complete, subsequentregisteredcallsinflight. Actual all250F5/Control FMrows,slotkeys,FMnoise,tau,dropout identitiesmatch; dataexposureconfound not supported by recordedinputs. Fullpairedextra/R4decision pending; currentnecessaryretentiongate already negative. See F5_FIRST_MATCHED250_FIXED24_ACTUAL.json and F5_POSTTRAIN_GRADIENT_PBS_ACCEPTED_ACTUAL.json.
+
+## First actual F5 matched100 fixed24 is negative; full registered panel continues
+
+Current shared-profile same24actor/noise comparison: Control100jointlegal14/24, F5_1000/24; CLOSE P10endpointMAE12.7519->17.8258mm (39.79percentworse), correctclosingdirection4/6->3/6. This is an offlineTRAINmechanism panel, **not24native failures**. Separate original nonjawchecks pass21/24Control vs3/24F5; jaw40check16/24vs2/24. F5has21linearacceleration,7linearvelocity,7angularacceleration and2angularvelocity illegalwindows; simplegripperGovernor cannot remove those nonjaw defects. This crosses preregistered necessary gates negatively without relying on oldcachedbaseline or tinycoldvariance.
+
+Keep the independent250andextra24/R4panels running to completion under their fixedscope; no newoptimizer/native/data launched. Noformal500ornewlosscoefficientselection. Actual completed48panelcalls gives snapshotoffline236attempts/235complete; later in-flightSTARTs are reconciled separately. See F5_FIRST_MATCHED100_FIXED24_NEGATIVE_ACTUAL.json and fullrawmetricreceipts. No usableF5candidate/nativeadmission is claimed.
+
+## Current shared-profile Control100 first24 complete; F5pending
+
+The running matched panel actually completed its first24Control100 generations, allactualSTART/COMPLETE, same locked actors/noise and original rawG40 gates. Jointlegal14/24, CLOSE endpointMAE12.7518786mm; same-step relative25percent gate is9.5639089mm by the preregistered formula, originalControl250absolute4.467296mm promotion benchmark unchanged. This is the100-stepControl, not the250-step17/24result and not F5 improvement. Offline snapshot212attempts/211complete; no newoptimizer orphysics. F5fixed100 is next/actuallystarted loading under the same owner.
+
+## SharedGPU current-profile matched240 panel actually accepted
+
+R4originalprovider/loader restored and completed one knownDIAG06 generation under own24GiBcgroup/.60pool. ActualRSSpeak10.886GB/GPUpeak9.733GB, oldR4normalized/physical output bitwiseequal (TCP/jaw/SO3difference0). This is memory/one-point restore evidence, not newtasksuccess. Total4knownresource/cold probes complete, offline188attempts/187confirmed, optimizer/physics0.
+
+Existing Journal accepted **wm02-V92-F5-SHARED-MATCHED-EVAL-01.service**, finite10x24max240calls, max2h/ownMemoryMax24GiB, nooptimizer/physics. All63endpoint files are verified. A versioned common compute profile uses.60pool, nonpreallocate, measured-memory-based32GiBhostadmission, original headroom and model/physical gates unchanged; original36GiBprofile refusal and all cold numeric negatives retained. Newly generated currentControl100/250andR4fixed/extra baselines avoid declaring oldControlcache numerically identical; every packet/noisetensor pair remains matched. Current-source/registryhashes were checked and previousprobeowners actuallyterminal before dispatch; no second scheduler or otheruser interruption. The first launch precheck had a typo before anyJournal/service/model effect; corrected once before actual acceptance. NoF5score is claimed until actual panel receipts.
+
+## Explicit GPU sharing; independently labeled common-resource evaluation prepared
+
+User explicitly confirmed GPUsharing. A finite oldControl250DIAG06 probe under.60pool uses actualRSS7.48GB/GPUpeak14.01GB, showing co-residency fits with a24GiBowncgroupcap. Its historical jaw replay differs0.234mm beyond original0.05mm physical parity; negative retained. Two cold diagnostics under original.75and.60 also differ from old cache and from each other (jaw0.052–0.261mm); no numerical qualification PASS or sole pool cause is claimed. Three new known-input forward calls are confirmed, offline187attempts/186complete; optimizer/physics0.
+
+To proceed scientifically without relabeling those negatives, a new **common shared resource profile** is registered before anyF5output. All oldControl100/250andR4 fixed/extra reference panels will be generated under the same current profile, not silently cached reuse. Ten24call conditions=240newpanelcalls within1800; old panels preserved, original action/physical gates and predeclared25percent progress criteria unchanged. Ordinary model/provider/infer math/codec/noise unchanged, .60pool/nonpreallocate/32GiBhostadmission/ownMemoryMax24GiB apply only to separately versioned compute resource admission. R4originalprovider one-known-input memory proof is actually running before panel admission; no newF5evaluation result or native grant is claimed yet.
+
+The actual new paired scorer passed CPU checks against24oldControl outputs: anchored endpoint error exact, identity gain1 cannot satisfy25percent improvement, actual noise mismatch rejected and0.100001mm injected LIFT loss detected. A submit receipt had an incorrect hardcoded source label; original retained, exact actual7e780a2e/sourceSHA correction published; no relaunch or source mutation.
+
+## F5 complete250 and three verified transfers; Core resource admission pending
+
+Hopper740933 isF/Exit0, actual250START/COMPLETE,16000FMvisits/4000auxiliarytrajectoryvisits, full0/100/250sealed with frozenbytes unchanged. End-to-end median3.50636s, total1279.17s including init/compile/saves; actualPBS21m24s. Confirmed newformal cumulative1000 (four independent250courses), engineering30/history26, F5used250/500 and noautoextension. Three inference subsets (F5 100/250 and oldControl100) each verify all63members;11.69GBfrozen shared per subset, only1.83GBactive transferred. Independent paired results remain pending.
+
+Core launch preflight found new UID1001IsaacLab tasks on bothGPUs, GPU0free25377MiB and MemAvailable37333176kB. Original25.76GBallocator-plus-headroom and36GiBhost admission refused before service/model creation. Otheruser tasks preserved; no GPUcall/physics/optimizer from this refusal. Existing service notfound/MainPID0, not a stuck/unknown evaluation. Continue CPU scoring and presealed paired100/250 preparation; no second owner or threshold change. RawG40 and same-stepControl comparisons remain fixed. See F5_FORMAL_TERMINAL_RECONCILED_ACTUAL.json and F5_CORE_EVAL_RESOURCE_PREFLIGHT_ACTUAL.json.
+
+## F5 real qualification F/Exit0; formal250 accepted R — 2026-11-30
+
+Qualification740908 is terminalF/Exit0. Actual10engineering applies:4independent Adam probes+2lambda0Control updates+Treatment2/reference1/cold1. Full cold parameters/Adam/EMA/loss/frozen fingerprints match, fixedlambda1 and ordinary/cached sampler parity pass. All250oldControl actual banks and slot keys match; reuse its250 instead of repeating it. Actual engineering cumulative30 (history26 separate), no aggregate count ceiling. Read-only diagnostics22complete; offline cumulative184attempts/183confirmed, original missingcompletion retained.
+
+Existing PBS owner/admission/Journal now accepted **740933.hopper-m-02, actuallyR**, fresh officialSLA-base/newAdam/EMA formal0->250,lambda1,B64/micro64,original2Kschedule,checkpoints0/100/250,1h. Qualification checkpoint/failed weights are not parents. Before submission actual storage/free and checkpoint reserve, project membership/balance, noother live optimizer and original time/deadline were checked. **No new formal update or endpoint is counted until its actual ledger/seal.** Current confirmed formal750 remains three old250courses. GQ not required to finish before this offline course; native remains separately qualified. Core extra24actors/raw-provider tensors/real previous-command andTeacher endpoint labels match. Formal evaluation/relay are prepared, no new inference or physics from preparation.
+
+## F5 four calibration batches and independent Adam probes complete
+
+On actualH200 job740908, all4presealed TRAIN calibration banks completed fullFM64 plus four groupedCLOSE4 sampler gradients. Separate three-group gradients are finite/nonzero. Lambda1 is the only registered coefficient with an allowed median norm ratio:0.10348499, individual0.0993–0.1183. Other candidates.03/.1/.3 are below the allowed median0.1. Two rawFM/aux cosines are negative and two positive; all4actual independent Adam parameter changes have negative auxiliary projection. This is a local first-order direction check, not observed task success or loss decrease. Four real engineering probe applies are confirmed; the total active job count is still reconciled at terminal, never assumed to be its reserved10. Model diagnostics completed22calls (2parity+4FM+16aux-group backward), preserving the original incomplete historical call. Control replay and full cold qualification remain pending; formal250 is not yet admitted. See F5_GRADIENT_LAMBDA_ACTUAL.json. Scalar progress loss2.50–3.75 does not mean it dominates gradients: auxiliary norm is only about10% ofFM atlambda1.
+
+## F5 real GPU initialization and10-step sampler parity pass
+
+PBS740908 is actuallyR onHopper-18 and initialized the pinned official base. Ordinary and differentiable ten-step generation on the same4realobservations/noise match with0normalized/TCP/jaw differences and2.78e-17degreeSO3 difference;2sampler calls/8trajectory visits. Actual device-memory live14.04GB/initial peak27.68GB, reserved pool135.10GB: pool reservation is not live model usage. No new engineering apply or selectedlambda/cold qualification is claimed by this milestone. Four sealed TRAIN gradient batches run next. Formal250 remains gated on actual qualification; independent masked data/extra24 evaluation/transfer source preparation continues without new native starts. See F5_GPU_STARTED_ACTUAL.json and F5_SAMPLER_PARITY_ACTUAL.json.
+
+## F5 accepted by PBS; engineering count ceilings removed — 2026-11-30 00:59 SGT
+
+Actual qualification **740908.hopper-m-02** was acceptedQ and subsequently observedR onHopper-18. This is oneH200/12CPU/225GB/1h, finite10engineering updates maximum/0formal; no aggregate engineering count ceiling. Project-report login expired before capsule creation, was refreshed under existing user authorization, then all admission checks were repeated before one actual submission. No GPU sampler/gradient/optimizer success is claimed before its actual receipts. Existing F4/code/negative states are preserved. Core extra24realactor/scoring packets are now sealed from6episodes with original support40x18,20x6;0model/physics/updates. Formal250 source/preflight is prepared separately, never hotpatched into the running qualification and never dispatched before real qualification terminal.
+
+Latest explicit user goal adopts PR530 fixedF5 `89e03b01fc761acbb27999cf3aa83a591a1c7909`, read in full and cherry-picked into this existing execution branch. Active engineering aggregate/A/B update caps are now null; old20new/26historical actuals and all original receipts remain. Each qualification still has a finite technical work order; time/GPU/project/offline/formal/physical caps remain. F4 stays negative/closed; its unused500 repair reserve now holds F5first250 plus conditional matchedControl250 only. No GQ completion dependency for isolated offline F5.
+
+Hopper reconciled all9knownjobs terminal, no live self-owned optimizer. New Hopper/A reservation upper39343s, conservative combined GPU bound674653s before new qualification, both within original time budgets; original deadline unchanged. Core CPU data and three actual FM batch input comparisons pass: same64row bank, keys/noise/tau/dropout/augmentation/FM tensors, all16CLOSEslots eligible P10 in all2000banks. Four output-independent TRAIN calibration banks382/527/751/916 and24extra mechanism rows are sealed, disjoint from fixed24. HOLD extra rows retain10/20real support; no fabricated fullH40 labels. Grouped masked Huber values/gradients and units pass CPU. Actual GPU gradient/lambda/cold/Control-match qualification is next, not yet claimed passed or formally trained. See F5_DATA_CPU_ACTUAL.json, F5_INPUT_CPU_ACTUAL.json and AUTHORITY_ENGINEERING_UNCAPPED_ACTUAL.json.
+
+## Native invalid-packet STOP passes both cards — 2026-11-30 00:36 SGT
+
+The explicitly allocated full-entry successor completed **G40_STOP_LATCH-03 and G60_STOP_LATCH-03, both PASS for invalid-packet STOP only**. Each completed5703startup+500unloaded-motion ticks. On actual call6204 the driver consumed the registered43mm invalid packet and raised INVALID_GRIPPER_PACKET: **0 further integrations, 0 changed q/v/ctrl fields and 0 new planner accept/install events**. Original inner tokens, outer observations and driver journals agree on6203actualticks per card. Actual post-initialization SIGINT handler and loaded libraries were observed. All owned processes exit0, case/parent leases CLOSED; service04 terminal success/MainPID0.
+
+This panel used2starts/12406ticks within12408. Including both earlier technical interruptions, GQ cumulative is **4starts/21112ticks**, two real driver-fault entries. Old2503+6203 negatives remain; neither unstartedG60 was silently reused. No Teacher/student reassignment, new model call, optimizer update or TRAIN data. Original G40 default/WBC/L1/physical bounds/F4 results remain unchanged. This does not qualify G60 speed, contact, arm/base coupling, other native fault classes, repeated native calls after STOP or Governor deployment.
+
+An additional2510-case original-source CPU TTL audit passes. Normal legal complete-atom windows end before reference expiry; the receiver's expiry action is HOLD, not an integrator-STOP primitive. Deliberate whole-reference expiry remains separately untested. F4 stays CLOSED_NEGATIVE; no blind continuation or new multi-source work. See [native STOP result and limits](GQ/GQ_STOP_NATIVE04_RESULT_20261130.md) and [independent terminal review](GQ/GQ_STOP_NATIVE04_INDEPENDENT_TERMINAL_ACTUAL.json). First usable policy/A_GATE remain unachieved.
+
+## Actual unloaded motion; fault clock gate technical rejection — 2026-11-30 00:20 SGT
+
+The allocated successor G40 completed5703startup+500motion ticks, actual6203, final fingers22.919/23.020mm. Its intended invalid packet never reached the driver: original complete25tick EEF freshness validation rejected the proposed one-tick fault clock grant before ENTER. G60unstarted, all children exit0/leases CLOSED. GQ cumulative2technicalstarts/8706ticks,0driverfaultentries, no native STOP PASS or unsafe violation. Both negative panels are closed without retry.
+
+Full real advance/freshness/once-ENTER CPU rehearsal now passes14cases, preserving original25tick EEF freshness/normal route and6204hard physical cap. This fixes the missing entry-path test; no TTL/safety relaxation. A concrete ending03two-card successor scope is proposed separately, not allocated. F4 stays closed, original G40 default unchanged, no new training/modelcalls. Source-reconstructed Governor and5078atom tracking evidence remain useful but not deployment qualification.
+
+## STOP successor actually allocated/accepted; reference reconstruction audited — 2026-11-30 00:13 SGT
+
+The technical successor grant arrived explicitly, newG40/G60 ending02cards,2starts/12408ticks max, prior2503ticks unchanged. Cold repaired entry passed CPU and wm02-V92-GQ-STOP-NATIVE-03 was accepted by the existing registry/launcher; physical outcome pending. No additional fault/capacity/Governor scope or new training allocation.
+
+Source-causal replay across16archive cases/377498actualticks reproduces every finger motor control exactly (max error0N). All24diagnostic internal references inferred at query boundaries equal previous consumed command;192compiled Governor outputs are bitwise unchanged with these reconstructed inputs. This is strong offline source-replay evidence, not direct telemetry. Independent Teacher nominal tracking analysis covers5078confirmed50ms atoms, HOLD TCP RMS3.25–10.82mm; direct controller-selected reference missing5078/5078, so tracking/A_GATE qualification remains incomplete. Governor still cannot repair missing closure intent; no F5/multisource or blind continuation launched.
+
+## Governor CPU mechanism checked; physical STOP remains unqualified — 2026-11-30 00:04 SGT
+
+New Governor prototype and384 generated-reference evaluations completed with0new model calls/updates/physics. It preserves all raw output and non-jaw fields, uses causal command/internal-reference inputs and rejects invalid/infeasible goals. Under explicitly synthetic internal targets equal to previous command, full evaluator legal counts atG40 become original24/24, Control24/24, Treatment22/24, R424/24. This is compiled-reference legality, not original raw compliance, task success or runtime admission.
+
+Governor cannot create missing closure: originalDIAG06 still opens+0.716mm vsTeacher closing14.918mm. CLOSE endpoint MAE original5.917→6.174mm underG40; R4stays1.755mm. Original maximum curve distortion12.461mm. Actual internal reference telemetry, physical STOP/capacity, preregistered distortion/task-progress and cold-provider admission remain unresolved. F5 remains a conditional design only, no new SFT/multisource/GPU launch.
+
+Original STOP panel is closed:1technical request/2503actualticks, fault not reached, all processes exit0 and leases closed; G60unstarted. Technical input endpoint repair passed original-gate and20H40 CPU checks; a concrete successor2starts/12408ticks request is pending, not taken from old unused slots. See [complete CPU/STOP actual report](GQ/GQ_GOVERNOR_CPU_AND_STOP_TERMINAL_20261130.md). Long-term first-usable-policy goal is not achieved.
+
+## Actual first STOP card technical terminal — 2026-11-29 23:58 SGT
+
+User allocated the two GQ STOP cards; first actual G40 reached2503ticks then its first hold reference was rejected by the unchanged Python working-range gate. Literal.042/.044 exceeds canonical(.044-.002)/.044 by two ULP. Fault injection and task gripper motion were not reached. All owned processes exit0, leases CLOSED, outer/inner/driver counters agree2503. **1 new technical native start/2503ticks, no STOP PASS.** Per the fixed order G60 remains unstarted; no retry consumed its slot. Earlier parent-import bootstrap used0 starts/ticks and is preserved separately.
+
+Corrected all normal hold/waveform expressions use original contract constants; CPU checks all20 H40s and first seams and reproduces the rejected literal. Independent read-only instrumentation additionally caught a partial-left-control write on right-finger fault; the isolated R2 common repair validates both fingers before accepting a packet or writing controls. Sixteen fault/recovery cases, exact normal path and full guard-chain CPU checks pass. WBC/L1/safety bounds and G40 default unchanged. Actual post-initialization fault STOP remains unqualified.
+
+A concrete new technical successor scope (2starts/12408ticks, prior2503retained) is registered for explicit allocation; original failed card is not retried under leftover allowance. Latest review7257914304 read in full: F4 remains CLOSED_NEGATIVE, no500/newSFT/multisource; Governor CPU-only preparation is READY independently. Full capacity/Governor native and other faults have no new grant.
+
+## GQ stop-latch CPU repair and contact setup feasibility — 2026-11-29 23:15 SGT
+
+Fresh PBS reconciliation shows no active Hopper optimizer; prior Core paired evaluator is terminal Exit0. Core GPU0/1 idle apart from display, about52GiB available host RAM and457.7GB HDD free. No new job, model call, update or native world was launched. F4 stays closed at250 per arm after its failed preregistered extension gate.
+
+The exact native ELF passes ROS init option3 (None verified using the build headers), preserving its explicitly registered returning SIGINT handler at that call. Separate negative-path stop-latch proposals passed16 fault/repaired-input tests each, three exact normal-source CPU comparisons and12 complete configured-library CPU-chain scenarios each. They are additional common repair proposals, not current defaults or a silently changed G40/G60 experiment. Original WBC/L1/PD/physical caps remain unchanged; native STOP still requires actual testing.
+
+Archived successful Teacher first CLOSE occurs28–31seconds after5703-tick initialization. Those exact contact preparations do not fit a5-second/8203-total-tick card; no time compression or live state reset is substituted. Two unloaded STOP qualification cards are now proposed,2starts/12408ticks total, with static geometry and sealed20mm/s full-H40/first-seam preparation complete. New-role allocation=false; no Teacher/student reclassification. Existing-entry CPU dry-run, explicit scope/contract coverage and independent leases must precede dispatch. Original24 capacity panel remains unallocated.
+
+See [GQ repair and first native scope](GQ/GQ_STOP_REPAIR_AND_FIRST_NATIVE_SCOPE.md) and its linked machine evidence. No additional training, RL or B unlock follows from this CPU progress.
+
+## F4 paired250 closed at original40; GQ audit extended — 2026-11-29 22:43 SGT
+
+Both formal jobs740410/740520 are F/Exit0 at250, full endpoints sealed. Matched banks/RNG match all250 updates; Control2.31177s/step, Treatment2.61485s/step. New cumulative formal750 is three separate250 courses, not one750 model; F4 actual500/1000, engineering20/A32. Both63-file inference transfers are verified.
+
+The independent same24 original40 diagnostics are complete: **Control17/24, Treatment15/24, R420/24**, historical originalSLA25018/24. CLOSE0/6→1/6, but Treatment adds DIAG03/05 approach-acceleration and DIAG17 lift-seam failures where Control is legal. Its -2 legal gain fails the preregistered >=+2 requirement and non-regression requirements. HOLD remains6/6. **Stop this repair at250 per arm; no500 continuation and no native admission.** Fixed-offline cumulative162attempts/161confirmed; present pair48complete. All earlier failures stay. Student/R4 native0, Teacher6/6/141968ticks unchanged.
+
+Attempt02 was systemd-oomd killed before any model call. A sequential mmap/H2D loader preserves all61 payloads and actor/inference math, with no system policy change; attempt03 completed both arms, Exit0. Live Core RAM62.07GiB/52.52GiB available, swap8GiB nearly full; this is not currently exhausted RAM. Exact prior pressure trigger remains unmeasured. See CORE_MEMORY_AND_F4_RECOVERY_ACTUAL.json.
+
+Additive GQ a31c0c1 is implemented only in isolated CPU/archive work: original whole-driver ELF exact; fixed2–42mm working range independent of40/60, actual-speed250mm/s STOP and motor8N unchanged. Exact configured guard ELFs were CPU-loaded with a nonintegrating downstream stub. Packet SIGINT does not itself latch that chain when the test handler returns; actual native GUI/STOP still requires qualification. Six existing Teacher per-tick journals cover all141968ticks; peak measured finger speed64.392mm/s and per-pad summed normal contact6.9353N over full initialization+task archives are observations, not new thresholds.
+
+Sealed-output G60 sensitivity: originalSLA21/24, Control20/24, Treatment19/24, R423/24. None is full24 and this does not alter the F4 fixed40 decision. GQ new starts/ticks/model calls/updates all0. G60 is not deployed/qualified. Physical numeric profile acceptance, full native STOP proof and actual new-role allocation are still required; no Teacher/student budget reclassification, G80, new SFT, RL or B unlock.
+
+See [complete actual analysis](F4_PAIR_AND_GQ_ACTUAL_20261129.md), [fixed40 decision](F4_FIXED24_MATCHED_DECISION_ACTUAL.json), and [GQ current evidence](GQ/GQ_STATUS.md). WBC/L1/old safety and the existing owner/admission/Journal remain unchanged.
+
+## Formal Control250 complete; matched Treatment running — 2026-11-29 20:55 SGT
+
+**Control job740410.hopper-m-02 is F/Exit0** with250/250 START/COMPLETE updates,16000 repeated FM visits, official-base/newAdam ancestry and complete0/100/250 raw/EMA/Adam states. STEP0250 complete SHA1dee5c67ae7733517464279ba3e0e86cfd281fa49663b0bf0ae5a4cdeda46f48. Across249 post-first updates, actual end-to-end median2.31177s; data/model init, compile and checkpoint saves included in total914.99s (15m15s). PBS wall15m24s. This reproduces the performance gain over a real250-step formal run, approximately12.24x versus the old28.3011s step median; different H200 allocations remain a comparison limitation. It does not prove a task gain.
+
+**Treatment job740520.hopper-m-02 has been accepted and is actually R on Hopper-30**, singleH200/12CPU/225GB,1h cap. At20:54:56 it was still initializing, with no completed optimizer ledger yet. It starts fresh from the same official SLA-base/newAdam/EMA and differs only by the registered0.1 physical command-delta term. No failed250 or qualification state is loaded. Prior Control terminal, fresh membership/balance/disk and original caps passed before submission. Existing PBS owner/admission/Journal reused; no second scheduler. Treatment receipt is F4_TREATMENT_FORMAL_PBS_ACCEPTED_ACTUAL.json.
+
+Confirmed formal cumulative500 means **two separate250-step courses**, old original and new matchedControl; it is not a single500-step endpoint. Engineering cumulative20 (A remaining12/32). The F4 repair has spent250/1000 formal updates before Treatment; its pending250 is reserved, not already consumed. Student/R4 native0, Teacher6/6 and all earlier safety failures unchanged. Both new F4 endpoints still require the locked24 raw diagnostic before choosing native DEV; old original25018/24 versus R420/24 is not relabeled as the new Control result. Continue Treatment and move Control's sealed inference subset to independent Core evaluation; no blind500 extension.
+
+## F4 real qualification complete — 2026-11-29 20:08 SGT
+
+Job740362 is F/Exit0. Both arms completed exactly4 engineering START/COMPLETE invocations,8 total: two updates, next reference and restored next replay each. In the exec-restarted interpreter phase, parameters/Adam/EMA/loss/frozen fingerprints matched both reference witnesses. Ordinary/cached H40 physical parity passed before updates, all three active gradient groups finite/nonzero, frozen bytes unchanged. This is an engineering qualification, not a task result. New engineering cumulative20/32A, remaining12; formal still250. See F4_DELTA_QUALIFICATION_ACTUAL.json and F4_DELTA_QUAL_TERMINAL_ACTUAL.json.
+
+The formal host pipeline now accepts the original two-batch/two-worker prefetch without changing model update/step/sampler functions. Real banks0/1/2 CPU inputs, all leaves and evidence hashes match the qualified direct path exactly; function-source hashes for the neural kernels are identical. The running qualification's immutable CODE_F4_DELTA_Q1 was never edited. Full formal0/100/250 writer/metrics and single-arm existing-PBS admission are prepared; they require the terminal qualification, fresh budget/site and source checks. No formal admission is claimed until a real Job ID exists. Each formal arm will initialize official base and new Adam/EMA; qualification states are not parents.
+
+## Actual F4 qualification dispatch — 2026-11-29 19:55 SGT
+
+First real GPU/sampler milestone: official-base initialization completed. Ordinary and differentiable cached10-step samplers were compared on the four same real auxiliary observations/noise. Normalized/TCP/jaw maximum differences are0, SO(3)2.78e-17degree; the preregistered physical parity gate passed. Two sampler calls/eight trajectory visits completed, not a task success. CONTROL has begun its first actual engineering invocation; update/cold qualification is still pending, so do not count the reserved8 as completed or dispatch formal training. See F4_DELTA_SAMPLER_PARITY_ACTUAL.json and F4_DELTA_GPU_STARTED_ACTUAL.json.
+
+The existing PBS admission accepted **740362.hopper-m-02**, source08c30f3be585d4a64e9570d74d215d2a52d35465, and the latest scheduler check shows R. This is a singleH200/12CPU/225GB,1h, at most8 engineering applies/0 formal qualification: two fresh-base arms, sampler physical-parity check before updates, full2-update save/reference and cold next replay for each arm. Qualification states cannot parent formal training; no automatic formal successor. Original F_PERF8/8 is not reopened. See [actual PBS receipt](F4_DELTA_QUAL_PBS_ACCEPTED_ACTUAL.json).
+
+Initial submission stopped at expired project-report authentication **before** any capsule/qsub. Existing user-authorized interactive login was refreshed, then actual owner/member/balance/space/caps rechecked and the still-absent capsule admitted once. No duplicate job or permission expansion. First observed R snapshot was still in model initialization, with no optimizer ledger or qualified endpoint. A-engineering before job12; maximum qualification8 reserved, not8 actual updates yet. New formal remains250. Sampler parity allowance2 calls is reserved within fixed-offline114 maximum, not preclaimed completed.
+
+Real FM64+aux4 CPU payload, locked independent auxiliary noise, full40 supported selection and source SHA passed. Hopper's pinned field-extraction/import and sidecar member SHA preflight passed without a model call. All previous diagnostic processes are terminal. Continue other READY preparation while this immutable qualification runs; inspect its first sampler/update/seal/failure events and reconcile terminal before any formal admission.
+
+## Latest mechanism evidence — 2026-11-29 19:38 SGT
+
+Gradient PBS740303 is F/Exit0,20/20 read-only calls,0 optimizer, frozen bytes unchanged. In the fixed CLOSE batch padded25 contributes0.88% of FM loss/6.04% of effective-channel gradient norm; effective suffix contributes89.21%, and gripper channel accounts for41.49% of total loss. This does not support padding dominance as the first closure repair. Core's earlier managed-OOM remains2 starts/1 complete, no limits changed.
+
+All1419 real previous-command contexts were recovered. Command/measured differences>2mm occur in220 LIFT/HOLD rows,0/60 CLOSE; CLOSE median0.04969mm. The previous command is not a current neural input, but this inventory does not establish it as the new CLOSE failure's cause. Eight precision calls also completed: two new cold processes repeat exactly for each precision, but highest fails both selected closure cases and does not rescue behavior. Preserve old base cold negatives and old250 DIAG08 rejection; new default's near-threshold DIAG08 pass does not replace it. Original provider and safety remain fixed.
+
+See [actual mechanism report](F4_MECHANISM_ACTUAL_20261129.md). A single physical command-delta auxiliary is now [registered as the bounded matched F4 candidate](F4_PHYSICAL_DELTA_MATCHED_REGISTRATION.md), Control0/Treatment0.1, both fresh official SLA-base. CPU data/unit checks passed; actual sampler parity, combined gradients/cold recovery and formal training are not yet qualified. No formal500 or native request has been submitted. New totals remain250 formal/12 engineering;90 sampler calls plus21 completed FM gradient calls and1 uncompleted START, conservatively112 charged fixed-offline attempts/111 confirmed completions. All diagnostic processes are terminal. New typed resource receipt distinguishes the inherited+Hopper subtotal from a conservative bound covering both Core GPUs since the authority snapshot; no claim of measured GPU hours is made.
+
+## Latest actual snapshot — 2026-11-29 19:05 SGT
+
+**Performance engineering passed; policy science gate has not.** Formal250 job740019 is F/Exit0 with the complete raw/Adam/EMA endpoint and16000 FM visits. New performance job740235 is F/Exit0: micro64 full-step JIT/donation/prefetch median2.29917s per real compiled end-to-end update versus original formal28.3011s, an observed cross-job12.309x ratio. Micro32 is2.30019s, effectively tied over3 updates per arm. Eight actual engineering invocations completed, including the fresh-process next-update repeat; parameters/Adam/EMA/loss/frozen fingerprints matched exactly. Actual H200 update telemetry median100%GPU utilization;0.90 pool configured. Pool reservation is not live tensor use. Kernel traces/TensorCore occupancy remain unmeasured. Full report: [F_PERF_END_TO_END_ACTUAL_20261129.md](F_PERF_END_TO_END_ACTUAL_20261129.md).
+
+The first performance job740191 failed before any optimizer update; its257s and negative are retained. R2 spent446s conservative actual time: combined703/3600s and8/8 performance updates. New engineering cumulative12 (F1 four plus performance eight), formal250, fixed offline82, Teacher6/141968ticks, student/R4 native0. No quota reset or extra engineering allocation.
+
+The fixed24 matched original H40/G7 diagnostic improved14/24 at100 to18/24 at250; protected R4 is20/24. Approach and HOLD now6/6, lift5/6, but CLOSE1/6 versus R4's3/6. DIAG08 andDIAG11 remain new illegal CLOSE cases where same-input/same-actual-noise R4 is legal. Original40mm/s and full-H40 gate remain. Candidate250 is not native-admitted; no formal500 was submitted. The corrected physical jaw-delta rescore changes no original gate value or decision. All6 DEV Teacher tasks did succeed under the original executor; this is not student success. See [matched comparison](F3_FIXED24_100_250_R4_COMPARISON.json).
+
+The actual inactive camera is right_wrist_0_rgb in this SLA-base input mapping. CPU-only structural removal preserves retained masks/positions in48/48 real row/dropout cases (1008→752 tokens); full model/gradient/action equivalence and GPU benefit remain NOT_RUN. Fused attention and changed Remat are not enabled. Scientific follow-up prioritizes closure/previous actual command mechanisms and one bounded registered repair, rather than automatic extra steps or more speculative performance spending. WBC/L1/safety, A_GATE/B_GPU lock and Vanda pause remain unchanged.
+
+The sections below retain dated historical snapshots. Their earlier RUNNING/PENDING counts are not the current state and must not be added together.
+
+Governing plan: PR #530, `3af4c69f74f1e907bc520fc32655918d72cfdd48`. All five files were read in full and merged into the existing execution branch/PR #531. The active Goal uses V9.2. The only new base is official `haofuly/SLA_base@5bbdf3012ab643554aa2eb83ddeae9ace3dce476`; R4 remains a protected comparison model. The original single PBS admission/Journal is reused.
+
+## Live training entry
+
+**Current formal PBS Job740019.hopper-m-02** was accepted and entered R on hopper-25 at16:30SGT,2026-11-29. It starts from pinned official SLA-base with fresh Adam/EMA, never from qualification weights. Segment0→250, B64/micro8, one H200/12CPU/225GB, hard wall3h; save0/100/250; no automatic successor. Real remaining membership/balance and228,247,207,936B free storage passed. At admission actual formal updates0; job acceptance is not a saved endpoint or scientific result. Binding/source: F2_FORMAL_PBS_ACCEPTED_ACTUAL.json, source commit449d048113f6294a4fd43f07337c0d051e6ac51e.
+
+**F1 has actually passed.** Job739989.hopper-m-02 closed F/Exit0 at16:24:28SGT after13m56s PBS wall and14m51s CPU, peak host memory59,178,152KiB. Four real engineering optimizer invocations, three trainable groups finite/nonzero, full19,020,843,736B save, fresh-process cold restore and matching parameters/Adam/EMA/loss on the next update, frozen bytes unchanged and finite ordinary [1,40,32] H40 generation all passed. Full receipt: F1_R2_TERMINAL_ACTUAL.json. No native physics/task success is implied.
+
+Original qualification Job739984.hopper-m-02 closed exit1 after1m39s wall,0 model FM forward/0 optimizer, because full official LoRA leaf names were not recognized. Its negative result remains. Revision used an immutable CODE_R2 tree and source22791a6cb036d8d025de8abe486ed5f826f8bd2f; no active code was changed. Qualification step0 took49.19s including compilation and step1 took26.03s. These are engineering timings, not steady formal throughput. Both1h reservations remain in the conservative upper ledger.
+
+Qualification initializes the official SLA-base with a new Adam/EMA state, runs two real target-only updates, saves full trainable/frozen/Adam/EMA/cursor state, computes a next-update witness and execs a fresh process to restore and repeat the next update. The repeated witness is counted as another actual engineering optimizer invocation:4 total, not3. Then it checks ordinary H40 generation. Actual full-model gradients, finite state, frozen parameter identity and cold restore are gates, not inferred from CPU tests. No formal course auto-starts from the engineering endpoint. A later formal capsule starts again from official base, with fresh Adam.
+
+After obtaining the real Job ID/owner/resource binding, work switched to Core evidence and the formal/evaluation handoff; the main process does not wait on a training loop. Low frequency PBS monitoring remains10–20minutes plus critical first-GPU/update/seal/failure events. Healthy or unknown jobs are never duplicated.
+
+## F0 completed and reused
+
+- Exactly the already fixed20 M_FREE blue-HOLD TRAIN episodes,1419 windows,55560 supported points and60 partial windows. No new teacher collection and no second inverse transport. The original8245-input journal is preserved, not scanned again wholesale.
+- The1419 selected real input hashes, including RGB/state/actions/prompt/masks, were individually matched to the old journal **before** replacing only normalization-dependent tensors/tokens with the previously sealed20-episode TRAIN statistics. Both normal and state-token-dropped token streams are saved. Original body and single physical wrist slots are retained.
+- All20 original actual Teacher results were checked: genuine grasp,>=20mm lift,>=1s hold **and>=80mm directional motion** under M_FREE with the original controller. These are historical feasibility results, not20 newly executed trials and not proof the new DEV scenes are feasible. `F0_HISTORICAL_TEACHER20.json` preserves each original result identity.
+- The complete2K bank and five logical RNG-key streams are locked before any new candidate output. Every batch64 has16 examples from each of approach/descend, close, lift and hold;32 F1/32 F2;8 different episodes per phase/family cell. This is explicit event/episode sampling, not a uniform-window course. First1K is64000 **repeated visits**, not new independent data. The sparse60 CLOSE/40 HOLD windows receive substantial repeated exposure; actual accesses/gradients/results must decide later continuation.
+- Fixed24 TRAIN mechanism windows span four phases,6 distinct episodes per phase. The six DEV entries use protected, non-TRAIN scene hashes (three per family), fresh reset/noise identities and identical R4 matching. Prior project evaluation exposure is explicitly possible; no claim of historically virgin layouts. TEST layout candidates are disjoint but their history/independence and physical qualification remain pending; A_GATE cannot use them without that audit.
+- CPU checks exercised a real eight-example batch through upstream preprocessing, state dropout, mask/noise and real NNX state metadata restore. The initial graph-pickle approach failed on local initializer closures; cloudpickle was unavailable and not installed. The corrected path reconstructs the graph from pinned code/config and saves the complete array tree/metadata, including bfloat16 recovery. These failures were CPU only, with zero model/optimizer/physics effects.
+- Hopper received the592,814,080-byte portable target/source package. All201 official SLA-base files were SHA256-verified at the training site,12,471,050,953B total, matching Core's pinned member list. No failed-lineage weights or optimizer states were used. This transfer is necessary training-site staging; public data preparation remains Core work.
+
+## Fixed course and gates
+
+`A_SLA_FAST`: B64/micro8, full Action Expert + target IO + VLM LoRA; frozen SigLIP and non-LoRA VLM. Standard FM-only over all32 channels, canonical invalid labels before noise, valid-time loss mask, original H40/P10 and clocks. State-token dropout0.25, EMA0.999, one global clip1 before AdamW(.9,.95,eps1e-8,wd1e-10). Peak Expert/IO1e-5, VLM LoRA2e-6,100 warmup and the **V9.2 fixed2K cosine**. The earlier V9.1 CPU-only1K schedule is historical and not this course's schedule. No spatial teacher/alignment, public replay or added auxiliary loss.
+
+First formal tranche remains at most1K; save0/100/250/500/1000. Qualification and fresh-process restoration have passed. The bounded0→250 formal segment is actually running with3h reservation; screen actual250/500/1000 endpoints early. At most two six-case candidate DEV screens, paired R4 up to6; the earliest eligible candidate is evaluated without rerunning scientific failures. The canceled pi0.5 arm's1K is only an evidence-triggered SLA reserve, not automatically transferred/spent.
+
+`A_FAST_USABLE` still needs>=5/6 actual complete outcomes,>=2/3 per family, zero forbidden-contact STOP across all attempts, no rejection on admitted successful cards, original grasp/lift20mm/hold1s/direction80mm, no takeover. Deliver the actual restored model/provider/native evidence only after this gate. This is finite task usability, not broad generalization or full PLACE.
+
+Full WBC observability/mode matrices are no longer prerequisites to pure offline F1/F2. Exact original runtime/safety, actual training qualification and same-mode Teacher feasibility remain mandatory. The limited DEV uses only the qualified frozen original executor; no unqualified observer is installed. Missing direct selected-reference evidence is declared. The independent A_GATE still requires the complete actual selected/tracking qualification and its12+12 mobile test (>=10/12,>=3/4 each layout,80mm/20mm/1s,zero contact STOP). **Track B joint GPU qualification and formal training remain locked.**
+
+## Parallel D0 evidence completed since the previous public snapshot
+
+The previously failing outer-node identity was resolved using official pinned rclcpp28.1.22 headers in a **private task directory**. The original whole node object, disabled-hook node object and disabled complete controller binary now reproduce the frozen byte identity. No system header/library was downgraded. The observer candidate itself has not been deployed in native physics.
+
+Real ROS nodes were tested in a private localhost namespace with synthetic MPC/clock messages, no MuJoCo or solver. Original/observed40 measured command messages match exactly, with40 direct selected-use→ROS-delivery joins. Held clock emitted no extra command, expired policy emitted none, stale odometry generated the actual HOLD request. Both nodes exited cleanly. This is ROS delivery/clock evidence, not actuator ACK, physical tracking or real-time qualification.
+
+Three closed real D1 archives supplied81454 correctly mapped PD callback pairs. All17 retained callback channels match original PD algebra within sensor-recording quantization;46884 exact actual-physics-use comparisons cover all18 SDK motor channels and also pass.116240 physical step-token/post-state joins were exact. The original callback trace truncates the final3 actuator cells: these are kept missing at that callback, while the complete separate physical packet is joined only at a proven step/time/order boundary. Direct internal controller-selected targets remain missing in those old archives. Original unsafe/assisted-recovery denominators remain unchanged; no physics was added. Receipts remain in `../SLA_V91_TASK_MASTERY_FIRST/`.
+
+## Authority and remaining work
+
+Old actual10100 formal/26 engineering/46 student/17 Recovery stays unchanged. V9/V9.2 qualification cumulative actualengineering4; formal0 at formal job admission, native0, physics0. Historical2-update and4-update snapshots are not additive. R1 consumed0 engineering updates; its reserved hour is retained in the conservative resource upper bound. Real qualification model calls/updates will be counted from the worker and PBS terminal; they are not predeclared successes. H200 qualification reservations2h plus live formal3h remain inside the prior80h ceiling and320h inherited cap; conservative inherited reservation upper after formal admission590400s (164h), distinct from actual consumption; the historical159h is a reservation upper bound, not measured consumption. Deadline2026-12-05 12:41:52SGT remains. Fresh authority/site snapshots are adjacent. No additional RL or controller-only physical scope is implicitly allocated.
+
+pi0.5 R2 download had already closed and verified all29 objects before the user's cancellation. Files, partial R1 dependencies and receipts are preserved. **No pi0.5 download, model qualification, forward, training or comparison successor remains.** Original WBC/L1/PD/leg policy and safety are unchanged; Vanda is paused.
+
+Next: keep the existing healthy formal PBS owner, inspect key GPU/first-update/seal/failure events at low frequency, and prepare original-ABI provider and fixed offline/native screening on Corelab. No pi0.5 successor remains. In parallel complete the necessary native runtime/safety/DEV Teacher checks and independent layout audit. Do not wait for full controller factorial experiments, and do not start formal training merely because a job was accepted.
+
+The formal checkpoint writer now reuses immutable, unchanged frozen arrays as actual same-filesystem hardlinks to STEP0000; each checkpoint still contains readable full-state members, original hashes and complete raw/EMA/Adam arrays. CPU save/restore/hash/inode verification passed (`CPU_SHARED_FROZEN_SAVE_ACTUAL.json`). This is storage/I/O reuse, not reduced model or optimizer state. No active qualification source was changed.
+
+F3 input seam:24 real raw RGB256/state/instruction samples now reproduce sealed F0 deployment observations exactly (state maximum error0, token/masks/images/padding all equal). The initial harness compared post-Observation float RGB to pre-Observation uint8 and falsely rejected all images; R1 is preserved, the corrected harness compares through the identical pinned conversion, and no provider behavior changed. This is CPU input parity only, not a GPU provider or native pass. The sealed formal STEP0000 inference subset may now be relayed to Core for early deployment qualification without optimizer/EMA or a training-reader dependency; candidate250 evaluation remains later.
+
+At16:41:32SGT formal job740019 remained R with14 real completed updates/896 FM visits, new engineering cumulative4. Post-first-update median26.856s across13 completed updates; this is a short formal timing sample, not final throughput. STEP0000 is completely sealed (manifest125fdd796e6e4eea3fef0b2ff9ac219632e9a08f675160f6d456b3106be9b06c). No new native attempt/tick. See F2_FIRST_ACTUAL_TRAIN_PROGRESS.json; cumulative snapshots must not be summed.
+
+The four real actor-only packets (fixed DIAG indices0/6/12/18) are sealed without phase/object/teacher/future/label inputs. The initial inference subset is in an active coordinator binary relay:13,525,220,032B array bytes/61 model arrays plus inference manifest/tree, no Adam/EMA. Its source is immutable STEP0000 while training proceeds; a transfer intent is not completion, actual reader or inference qualification. Preserve/reconcile active transfer rather than repeat it. After all member SHA checks finish, qualify the real Core cold provider under the original GPU0 owner lock and actual resources, within fixed offline budget. This initial check is not a candidate native screen. Continue DEV Teacher role/lease/static qualification in parallel and retain original safety/scene/reset contracts.
+
+## Actual17:23SGT milestone and F_PERF steering
+
+- Formal job740019 remains healthy; **100 complete actual updates/6400 repeated FM visits** are sealed. STEP0100 full manifest05399b15cf4709d7b4243ceb036196e867e65d4ff9171ddc76513782beee73a6, raw+EMA/Adam/cursor complete, frozen bytes unchanged. No250 endpoint or student task success exists yet. The100 inference subset is being relayed now: only changed1.832GB parameters/metadata are sent; Core locally verifies/hardlinks11.693GB immutable frozen arrays from its complete initial transfer.
+- The initial transfer finished:63 inference files/13.525GB, allSHA verified,848.97s. Real Core GPU loaded the raw reader in fresh processes and performed5 calls; its strict cold-repeat check **rejected** (normalized0.117; TCP translation0.0146mm, jaw0.0119mm). A fixed4-call follow-up found exact within-process repeat in both processes, but cross-process jaw can differ by0.9949 nominal fraction at some knots. Other physical pose differences remain small. Cause is unresolved; this is NOT approved as negligible floating-point variation, NOT a passed deployment repeat, and NOT a reason to stop the healthy training. Original masks/weights/noise were unchanged and every call is retained. New fixed offline cumulative10 including the H200 qualification generation. Initial4 actor packets had3 original full-G7 violations; no unsafe output is repaired or physically executed.
+- The fixed24 real actor packets and separate privileged scoring context are now sealed before any candidate output. Original world/policy and accepted-reference frames were checked against real TCP; accepted!=direct selected remains declared. No phase/object/teacher/future values enter the provider.
+- New DEV Teacher service02 is actually running under the original single-world lease/Journal. At17:21 two closed successes from3 actual starts, with one pending. First case24.87mm lift/1.15s hold/102.76mm direction; second25.11mm/1.094s/106.50mm. Closed48406ticks; successful outcomes are Teacher, not students. All are QUAL-only, zero new TRAIN admission. Original HOLD runtime is35703ticks/120queries; the earlier50703 preparation was an outer budget, not a supported HOLD duration. All future paired actors retain the same original35703/120. R1 service bootstrap rejected the new plan before creating any case/physics; its exact terminal0-request evidence is retained, lease closed, separate service02 used after repair. No safety or frozen control change.
+- User added F_PERF via comment7253650992. Code preparation now includes full-step gradient scan/global clip/Adam/EMA JIT, per-slot batch preprocessing, bounded two-batch host prefetch and micro8/16/32/64 candidates. CPU real-row/dropout/cursor identities match; toy full32 FM/Adam/EMA updates match across micro sizes. CPU image preprocessing differs by at most1.788e-6 from fused-vs-unfused arithmetic, retained as a diagnostic requiring real full-model review, not a scientific/safety gate relaxation. Zero actual neural updates were run by CPU tests. No H200 speedup/qualification is claimed.
+- F_PERF reserves at most8 engineering applies and1h only within remaining A28 engineering/A15h reservation at this snapshot, after current250 F/Exit0 and single owner free. Prepared design uses6 actual applies; fullgrad-only benchmarks are explicitly not training. Same-source/rows/RNG/loss/active/frozen/Adam/EMA/LR/clock/ABI remain fixed. The existing job has no kernel telemetry; bounded allocated-node SSH reads were terminated with exit-signal255, so real GPU-util/peakHBM/SM/Tensor metrics are **missing**, not inferred from PBS host memory. Do not modify credentials/access or inject changes into the healthy job; instrument the isolated next qualification inside its allocation. F_PERF3 only after actual250 scientific admission, qualified fast kernel and remaining resources. See F_PERF_REGISTRY.json.
+
+## Actual endpoint100 and all six Teacher outcomes
+
+The six locked DEV Teacher evaluations have now all completed successfully, with real loaded frozen controller identity verified per case, independent leases closed and service exit0. Total6 requests/141968ticks; lifts24.82–25.11mm, holds1.094–1.190s and all original80mm direction predicates pass. Teacher remaining14/20. No new TRAIN admission; student/R4 native remains0. These qualify the numerical DEV layouts only, not the learned model.
+
+The sealed100 subset transferred in166.73s:1,831,909,079B actual wire files,11,693,345,728B frozen arrays locallySHA-verified and hardlinked. Fixed24 actual candidate100 forwards completed (fixed offline cumulative34, not34 new calls). Geometry16/24, G7 16/24 and both14/24 pass. Per-phase geometry/G7: approach4/6 and6/6; close2/6 and1/6; lift4/6 and3/6; hold6/6 and6/6. Candidate100 is NOT native-admitted. Full first-failure observed values/thresholds are in F3_STEP100_FAILURE_ATTRIBUTION.json. Original250 health/endpoint scope continues; no blind500 or performance-derived expansion.
+
+R4 matched24 offline baseline is now running via its protected original provider/statistics. Its direct-key sampler receives2026111200+the sealedV92 logical ID so its **actual noise tensor** matches candidate100 exactly; IDs alone were not assumed equivalent. Candidate100 outputs and law remain unchanged. No new student/native attempts. F_PERF worker and existing-owner submission code are staged only; real H200 qualification waits current250 F/Exit0, remaining authority and grant. It cannot release a formal successor before the actual scientific gate.
+
+R4 fixed24 baseline has actually completed:20/24 are jointly original geometry/G7 legal versus14/24 for SLA100. All24 actual noise tensorSHA match despite different predictor ID conventions; original R4 parameters/statistics/provider are unchanged. Candidate100 has6 new illegal cases where R4 is legal:2approach,2close,2lift. Candidate100 raw safety gate fails. Its8 G7 violations include6first-seam exceedances and2with legalfirst seam but illegalinternal/suffix;8geometry failures first attribute2linear-acceleration and6finger-velocity,3inP10/5suffix. This does not prove a causal input or loss defect by itself. No500 expansion is authorized merely by speed orloss. Fixed offline cumulative58 including all earlier actual calls; native student/R4 attempts0. The complete250 same-roster result remains the next scientific decision point.
+
+## Formal250 actual terminal and independent F_PERF admission
+
+Job740019 finished F/Exit0 after2h08m09s PBS wall; all250 optimizer START/COMPLETE invocations are present and steps0..249 contiguous,16000 repeated FM visits. Full250 manifest1225cca7e17505bffaa35af1ab8ccb8bb76be0a352d4f78936935118fdee8b9d is sealed with raw/EMA/Adam/cursor and frozen identity unchanged. Post-first-update median28.3011s across249 actual updates; this is training throughput, not task success. Formal500 has NOT been submitted. The250 changed inference arrays are in the same sealed/hash-verified transfer route to Core and fixed24 same-noise screening is next.
+
+F_PERF job740191.hopper-m-02 was actually accepted Q only after the prior formal owner was F/0 and actual project/member/balance/disk/caps passed. SingleH200,12CPU225GB, hard1h,6actual engineering invocations maximum within original8suggestion/A32; new engineering actual before this job4, formal cumulative250. GPU qualification has not yet passed or produced acceleration evidence. Source10e1dc094d8950ad07cc12a3e558cb3116564393 is in separate immutable CODE_PERF; original formal CODE_FORMAL remains fixed. Project conservative reservation upper now594000s/165h (not measured consumption), A reservations6h of20h. No automatic formal successor and no performance endpoint becomes a formal parent; original250 science/resource gates govern later decisions. Actual scalar timings, HBM/util/MIG and optional operator trace will be collected inside the allocation, not inferred from hostRAM.

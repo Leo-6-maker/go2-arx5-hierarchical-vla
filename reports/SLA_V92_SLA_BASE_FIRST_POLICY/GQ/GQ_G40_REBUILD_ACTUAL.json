@@ -1,0 +1,28 @@
+{
+  "status": "ACTUAL_CURRENT_GRIPPER_SOURCE_PRIVATE_REBUILD",
+  "command": [
+    "g++",
+    "-std=c++17",
+    "-O2",
+    "-shared",
+    "-fPIC",
+    "-I/var/cache/users/liuyu-nfs/Projects/go2-arx5/executor-candidates/wbc-mujoco-6dd13098/wbc_mujoco_minimal/src/ctrl/rl_sar/library/mujoco/include",
+    "-I/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/pilot2-sources/8563ba85485e78f1d683a9b6c614a8c3d55213e8-01/scripts/pi0294",
+    "-I/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/pilot2-c10-serialized-key-build-02/candidate-01",
+    "-ldl",
+    "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/GQ/G40_BUILD_BINDING_01/task_actuation.cpp",
+    "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/pilot2-c10-serialized-key-build-02/candidate-01/libwm02_init_trace.so",
+    "/var/cache/users/liuyu-nfs/Projects/go2-arx5/executor-candidates/wbc-mujoco-6dd13098/wbc_mujoco_minimal/src/ctrl/rl_sar/library/mujoco/lib/libmujoco.so",
+    "-Wl,-rpath,/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/pilot2-c10-serialized-key-build-02/candidate-01",
+    "-Wl,-rpath,/var/cache/users/liuyu-nfs/Projects/go2-arx5/executor-candidates/wbc-mujoco-6dd13098/wbc_mujoco_minimal/src/ctrl/rl_sar/library/mujoco/lib",
+    "-o",
+    "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/GQ/G40_BUILD_BINDING_01/task_actuation.so"
+  ],
+  "exit_code": 0,
+  "actual_original_library_SHA256": "1d40b6c8c1060df9010f20cf6fe03bad62ac6ec9e0867e993a95a871108f375e",
+  "source_SHA256": "0d64f75138775db6ce5d3223f3bd43b677b7906563241ac734be656793881762",
+  "rebuild_SHA256": "1d40b6c8c1060df9010f20cf6fe03bad62ac6ec9e0867e993a95a871108f375e",
+  "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "physics_ticks": 0,
+  "whole_ELF_exact": true
+}

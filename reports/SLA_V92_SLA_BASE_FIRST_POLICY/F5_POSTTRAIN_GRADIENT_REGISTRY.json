@@ -1,0 +1,62 @@
+{
+  "status": "FINITE_READONLY_POSTTRAIN_FM_AUX_GRADIENT_DIAG_REGISTERED_NO_NEW_TRAINING",
+  "plan": "89e03b01fc761acbb27999cf3aa83a591a1c7909",
+  "reason": "MatchedF5_100 safety/closure negative;250 improves closure but loses nonjaw/HOLD; formal combined gradient peaks7709.16 and clips183/250 despite initial calibrationratio0.1035",
+  "model_calls_max": 30,
+  "engineering_updates": 0,
+  "formal_updates": 0,
+  "optimizer_created_or_applied": false,
+  "physics_ticks": 0,
+  "endpoints": [
+    [
+      "CONTROL",
+      250
+    ],
+    [
+      "F5",
+      100
+    ],
+    [
+      "F5",
+      250
+    ]
+  ],
+  "banks": [
+    382,
+    527
+  ],
+  "bank_selection": "FIRST2_ALREADY_PRESEALED_TRAIN_CALIBRATION_BANKS_NO_NEW_DATA_OR_OUTPUT_BASED_SELECTION",
+  "independent_evaluations": 6,
+  "per_evaluation": {
+    "FM64_forward_backward": 1,
+    "aux16_group4_forward_backward": 4
+  },
+  "ordinary_training_codecs_masks_noise_tau_dropout_and_full32FM_unchanged": true,
+  "measurements": [
+    "FM/aux/combined raw norm",
+    "group norms/cosines",
+    "posttraining weighted ratio lambda1",
+    "hypothetical original clip multiplier",
+    "saturation and actual labels"
+  ],
+  "compare_initial_calibration": "F5_GRADIENT_LAMBDA_ACTUAL.json; report change rather than retune lambda",
+  "all_current_Core_reserved_calls_upper": 428,
+  "offline_cap": 1800,
+  "conservative_after_this_job": 458,
+  "resource": {
+    "site": "Hopper",
+    "GPU": "H200",
+    "max_seconds": 3600,
+    "ncpus": 12,
+    "RAM_GB": 225,
+    "minimum_storage_bytes": 10737418240,
+    "new_full_checkpoint_writes": 0
+  },
+  "no_followup_training_or_qualification_parent": true,
+  "worker_SHA256": "63c547c9cbf6f7a736b2502684335a0243238d441e82ec1beb011953b736dc6c",
+  "source_SHA256": {
+    "v92_progress_postgrad.py": "63c547c9cbf6f7a736b2502684335a0243238d441e82ec1beb011953b736dc6c",
+    "v92_progress_postgrad_submit.py": "77642e19180f217771c5e57403797ff7174bb7077363246d6b1379f9350a0cc0"
+  },
+  "time_sgt": "2026-11-30T02:28:34.750712+08:00"
+}

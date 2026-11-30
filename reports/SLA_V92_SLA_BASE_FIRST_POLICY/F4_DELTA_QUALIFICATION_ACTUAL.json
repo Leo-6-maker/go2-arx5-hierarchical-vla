@@ -1,0 +1,46 @@
+{
+  "status": "F4_REAL8_BOTH_ARMS_SAMPLER_PARITY_FULL_COLD_NEXT_PASS",
+  "job": "740362.hopper-m-02",
+  "actual_engineering_updates": 8,
+  "formal_updates": 0,
+  "cold_checks": {
+    "CONTROL": {
+      "parameters": true,
+      "optimizer": true,
+      "EMA": true,
+      "loss": true,
+      "frozen": true
+    },
+    "TREATMENT": {
+      "parameters": true,
+      "optimizer": true,
+      "EMA": true,
+      "loss": true,
+      "frozen": true
+    }
+  },
+  "sampler_parity": {
+    "normalized_max_abs": 0.0,
+    "TCP_max_m": 0.0,
+    "SO3_max_deg": 2.778117141310986e-17,
+    "jaw_max_m": 0.0,
+    "sampler_calls": 2,
+    "trajectories": 8,
+    "physical_parity_pass": true,
+    "ordinary_and_cached_same_noise": true,
+    "ordinary_sampler_not_replaced": true
+  },
+  "frozen_bytes_unchanged": true,
+  "initial_parent": "OFFICIAL_SLA_BASE_NEW_ADAM_EMA",
+  "engineering_weights_never_formal_parent": true,
+  "ordinary_provider_unchanged": true,
+  "physics_ticks": 0,
+  "automatic_formal_submission": false,
+  "binding_SHA256": "457f0f3a1897e83a4f817c003afe152e11f96ddb1af7d2c393518ad9177d5585",
+  "raw_checkpoints": {
+    "CONTROL": "e8db68ee862ceac56cc3f43a7b8613feaa7a88010d40748056367d22e19f4cec",
+    "TREATMENT": "4b438f9b23065a480a7e7a14e5b8be904d2fe221427f2f1df5e1bd2ec6bbd438"
+  },
+  "sampler_generation_calls": 2,
+  "sampler_trajectory_visits": 8
+}

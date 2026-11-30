@@ -1,0 +1,108 @@
+{
+  "status": "ALL10_ACTUAL_UPSTREAM_LORA_NAMES_EXPLICITLY_MAPPED_A5_B5",
+  "source_shape_report_sha256": "89d414085b5b38238b06ebd2ae0a3d8b2272165caa2a9a3c4cb95075ee6b5062",
+  "leaves": [
+    {
+      "path": "PaliGemma/llm/layers/attn/attn_vec_einsum/lora_a",
+      "shape": [
+        18,
+        8,
+        256,
+        16
+      ],
+      "initialization": "A_RANDOM"
+    },
+    {
+      "path": "PaliGemma/llm/layers/attn/attn_vec_einsum/lora_b",
+      "shape": [
+        18,
+        8,
+        16,
+        2048
+      ],
+      "initialization": "B_ZERO"
+    },
+    {
+      "path": "PaliGemma/llm/layers/attn/kv_einsum/lora_a",
+      "shape": [
+        18,
+        2,
+        1,
+        2048,
+        16
+      ],
+      "initialization": "A_RANDOM"
+    },
+    {
+      "path": "PaliGemma/llm/layers/attn/kv_einsum/lora_b",
+      "shape": [
+        18,
+        2,
+        1,
+        16,
+        256
+      ],
+      "initialization": "B_ZERO"
+    },
+    {
+      "path": "PaliGemma/llm/layers/attn/q_einsum/lora_a",
+      "shape": [
+        18,
+        8,
+        2048,
+        16
+      ],
+      "initialization": "A_RANDOM"
+    },
+    {
+      "path": "PaliGemma/llm/layers/attn/q_einsum/lora_b",
+      "shape": [
+        18,
+        8,
+        16,
+        256
+      ],
+      "initialization": "B_ZERO"
+    },
+    {
+      "path": "PaliGemma/llm/layers/mlp/gating_einsum_lora_a",
+      "shape": [
+        18,
+        2,
+        2048,
+        16
+      ],
+      "initialization": "A_RANDOM"
+    },
+    {
+      "path": "PaliGemma/llm/layers/mlp/gating_einsum_lora_b",
+      "shape": [
+        18,
+        2,
+        16,
+        16384
+      ],
+      "initialization": "B_ZERO"
+    },
+    {
+      "path": "PaliGemma/llm/layers/mlp/linear_lora_a",
+      "shape": [
+        18,
+        16384,
+        16
+      ],
+      "initialization": "A_RANDOM"
+    },
+    {
+      "path": "PaliGemma/llm/layers/mlp/linear_lora_b",
+      "shape": [
+        18,
+        16,
+        2048
+      ],
+      "initialization": "B_ZERO"
+    }
+  ],
+  "actual_optimizer_updates": 0,
+  "model_forwards": 0
+}

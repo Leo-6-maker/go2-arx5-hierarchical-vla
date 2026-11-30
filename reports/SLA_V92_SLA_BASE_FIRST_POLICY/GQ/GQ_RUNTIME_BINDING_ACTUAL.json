@@ -1,0 +1,826 @@
+{
+  "status": "GQ_CURRENT_FILES_AND_WHOLE_ELF_DRIVER_BINDING_WITH_SIX_ARCHIVED_CONTROL_MAPS",
+  "current_files": [
+    {
+      "role": "native_binary",
+      "SHA256": "39e5136603f51c092b2f3e595245468dbb0c12dbca79818b0df08da8dd4af7dd",
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/task-learning-native-ui-build-20261109-03/candidate-01/rl_sim_mujoco",
+      "provenance": "CURRENT_ON_DISK_HASH_NOT_LIVE_MAP"
+    },
+    {
+      "role": "solver_binary",
+      "SHA256": "4a5f5aa6e0b9d4bde62f4d1da73135ef97e5268945a0cecf114d9190d3e04fd0",
+      "path": "/var/cache/users/liuyu-nfs/Projects/go2-arx5/executor-candidates/wbc-mujoco-6dd13098/wbc_mujoco_minimal/install/lib/ocs2_mobile_manipulator_ros/mobile_manipulator_mpc_node",
+      "provenance": "CURRENT_ON_DISK_HASH_NOT_LIVE_MAP"
+    },
+    {
+      "role": "controller_binary",
+      "SHA256": "9e8ce46837d09bc39ae04d4b49f1ce4dd8c8c2d31bea39eac56c5806d108c1f3",
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-frozen-controller-byte-custody-v7-20261114-01/go2_x5_ocs2_node",
+      "provenance": "CURRENT_ON_DISK_HASH_NOT_LIVE_MAP"
+    },
+    {
+      "role": "model_path",
+      "SHA256": "0cb262f32873f66f90869105bbb71b64cd2b44c8de56129a457f31851468fc76",
+      "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-multienv-static-geometry-20261122-01/MEV1-TRAIN-F1-NEAR_NEG-01.mjb",
+      "provenance": "CURRENT_ON_DISK_HASH_NOT_LIVE_MAP"
+    },
+    {
+      "role": "mobile_safety_library",
+      "SHA256": "38635077b1322d08ba798a4197ebc01357e83225205400671ff651d0eb35abf2",
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/mobile-wbc-sla-boundary-v1-build-20261115-02/mobile_safety_v1.so",
+      "provenance": "CURRENT_ON_DISK_HASH_NOT_LIVE_MAP"
+    },
+    {
+      "role": "outer_library",
+      "SHA256": "1d40b6c8c1060df9010f20cf6fe03bad62ac6ec9e0867e993a95a871108f375e",
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v6-multitask-f2-regions-20261118-01/task_actuation.so",
+      "provenance": "CURRENT_ON_DISK_HASH_NOT_LIVE_MAP"
+    },
+    {
+      "role": "observer_library",
+      "SHA256": "48b082c21dd61d91dc1ec5a2b18b91646c76a604b1287f77209b92cd67d693a5",
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v6-multitask-binding-audit-20261118-01/observer.so",
+      "provenance": "CURRENT_ON_DISK_HASH_NOT_LIVE_MAP"
+    },
+    {
+      "role": "terminal_step_library",
+      "SHA256": "43de4483b6be58d9e983fb0029a19b7932a87a9cf174e577065527609431ca83",
+      "path": "/var/tmp/sla-interface-v1-e0.zR0vKd/terminal-whole-step-01/terminal_step.so",
+      "provenance": "CURRENT_ON_DISK_HASH_NOT_LIVE_MAP"
+    }
+  ],
+  "driver_rebuild": {
+    "status": "ACTUAL_CURRENT_GRIPPER_SOURCE_PRIVATE_REBUILD",
+    "command": [
+      "g++",
+      "-std=c++17",
+      "-O2",
+      "-shared",
+      "-fPIC",
+      "-I/var/cache/users/liuyu-nfs/Projects/go2-arx5/executor-candidates/wbc-mujoco-6dd13098/wbc_mujoco_minimal/src/ctrl/rl_sar/library/mujoco/include",
+      "-I/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/pilot2-sources/8563ba85485e78f1d683a9b6c614a8c3d55213e8-01/scripts/pi0294",
+      "-I/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/pilot2-c10-serialized-key-build-02/candidate-01",
+      "-ldl",
+      "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/GQ/G40_BUILD_BINDING_01/task_actuation.cpp",
+      "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/pilot2-c10-serialized-key-build-02/candidate-01/libwm02_init_trace.so",
+      "/var/cache/users/liuyu-nfs/Projects/go2-arx5/executor-candidates/wbc-mujoco-6dd13098/wbc_mujoco_minimal/src/ctrl/rl_sar/library/mujoco/lib/libmujoco.so",
+      "-Wl,-rpath,/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/pilot2-c10-serialized-key-build-02/candidate-01",
+      "-Wl,-rpath,/var/cache/users/liuyu-nfs/Projects/go2-arx5/executor-candidates/wbc-mujoco-6dd13098/wbc_mujoco_minimal/src/ctrl/rl_sar/library/mujoco/lib",
+      "-o",
+      "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/GQ/G40_BUILD_BINDING_01/task_actuation.so"
+    ],
+    "exit_code": 0,
+    "actual_original_library_SHA256": "1d40b6c8c1060df9010f20cf6fe03bad62ac6ec9e0867e993a95a871108f375e",
+    "source_SHA256": "0d64f75138775db6ce5d3223f3bd43b677b7906563241ac734be656793881762",
+    "rebuild_SHA256": "1d40b6c8c1060df9010f20cf6fe03bad62ac6ec9e0867e993a95a871108f375e",
+    "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+    "physics_ticks": 0,
+    "whole_ELF_exact": true
+  },
+  "archived_native_cases": [
+    {
+      "case": "V92-DEV-F1-0-TEACHER",
+      "task_success": true,
+      "controller_loaded_SHA256": "9e8ce46837d09bc39ae04d4b49f1ce4dd8c8c2d31bea39eac56c5806d108c1f3",
+      "configured_preload": [
+        {
+          "file": "libwm02_init_trace.so",
+          "SHA256": "d4734afc5cb82faa9755b1c94222a1ccbace50d43eb6fafb2001779dd46a2f83",
+          "included_in_archived_loaded_map": true
+        },
+        {
+          "file": "mobile_safety_v1.so",
+          "SHA256": "38635077b1322d08ba798a4197ebc01357e83225205400671ff651d0eb35abf2",
+          "included_in_archived_loaded_map": false
+        },
+        {
+          "file": "task_actuation.so",
+          "SHA256": "1d40b6c8c1060df9010f20cf6fe03bad62ac6ec9e0867e993a95a871108f375e",
+          "included_in_archived_loaded_map": false
+        },
+        {
+          "file": "observer.so",
+          "SHA256": "48b082c21dd61d91dc1ec5a2b18b91646c76a604b1287f77209b92cd67d693a5",
+          "included_in_archived_loaded_map": false
+        }
+      ],
+      "archived_loaded_map_SHA256": "3e1ec77acc0dbdfd1b447bc9cdf0bee69a47f7fc67428f44bcf1ed241a322e52",
+      "command_launch_SHA256": "d5d690d05be7a46e61282dcd07d15befd57d41954cacaa9862a17ace17d5b1b9",
+      "actual_integrations": 24703,
+      "original_result_SHA256": "cefd497db53639dff12bee3d2023e72bfaddddaa9e35acd0b9c905498f768162"
+    },
+    {
+      "case": "V92-DEV-F1-1-TEACHER",
+      "task_success": true,
+      "controller_loaded_SHA256": "9e8ce46837d09bc39ae04d4b49f1ce4dd8c8c2d31bea39eac56c5806d108c1f3",
+      "configured_preload": [
+        {
+          "file": "libwm02_init_trace.so",
+          "SHA256": "d4734afc5cb82faa9755b1c94222a1ccbace50d43eb6fafb2001779dd46a2f83",
+          "included_in_archived_loaded_map": true
+        },
+        {
+          "file": "mobile_safety_v1.so",
+          "SHA256": "38635077b1322d08ba798a4197ebc01357e83225205400671ff651d0eb35abf2",
+          "included_in_archived_loaded_map": false
+        },
+        {
+          "file": "task_actuation.so",
+          "SHA256": "1d40b6c8c1060df9010f20cf6fe03bad62ac6ec9e0867e993a95a871108f375e",
+          "included_in_archived_loaded_map": false
+        },
+        {
+          "file": "observer.so",
+          "SHA256": "48b082c21dd61d91dc1ec5a2b18b91646c76a604b1287f77209b92cd67d693a5",
+          "included_in_archived_loaded_map": false
+        }
+      ],
+      "archived_loaded_map_SHA256": "e3ea8040eac1813a79920eb5dc148f045ffb698259b28069cd1ee0001fd59d8c",
+      "command_launch_SHA256": "b9a75a914b24c70f74b76fdbc72d984a831d879a7effd66de67ba3bbbd9f3f64",
+      "actual_integrations": 23703,
+      "original_result_SHA256": "1a171435e4a95d729347298c48254046ed61505dabf6c61435e9f7de6fa46cab"
+    },
+    {
+      "case": "V92-DEV-F1-2-TEACHER",
+      "task_success": true,
+      "controller_loaded_SHA256": "9e8ce46837d09bc39ae04d4b49f1ce4dd8c8c2d31bea39eac56c5806d108c1f3",
+      "configured_preload": [
+        {
+          "file": "libwm02_init_trace.so",
+          "SHA256": "d4734afc5cb82faa9755b1c94222a1ccbace50d43eb6fafb2001779dd46a2f83",
+          "included_in_archived_loaded_map": true
+        },
+        {
+          "file": "mobile_safety_v1.so",
+          "SHA256": "38635077b1322d08ba798a4197ebc01357e83225205400671ff651d0eb35abf2",
+          "included_in_archived_loaded_map": false
+        },
+        {
+          "file": "task_actuation.so",
+          "SHA256": "1d40b6c8c1060df9010f20cf6fe03bad62ac6ec9e0867e993a95a871108f375e",
+          "included_in_archived_loaded_map": false
+        },
+        {
+          "file": "observer.so",
+          "SHA256": "48b082c21dd61d91dc1ec5a2b18b91646c76a604b1287f77209b92cd67d693a5",
+          "included_in_archived_loaded_map": false
+        }
+      ],
+      "archived_loaded_map_SHA256": "dd5942a2703df6d581624bcf34bb1089fe1d80eecadf9b860ef0b468eba4e06a",
+      "command_launch_SHA256": "772da4020e2150d6d84378c9b9f7879ff49f4d70d6a0ecc84dc726ed61b12351",
+      "actual_integrations": 23203,
+      "original_result_SHA256": "2ab7d2fb52de9c56ade375bbd9de9ce5340b5e8cc27be34c84804943496a1074"
+    },
+    {
+      "case": "V92-DEV-F2-0-TEACHER",
+      "task_success": true,
+      "controller_loaded_SHA256": "9e8ce46837d09bc39ae04d4b49f1ce4dd8c8c2d31bea39eac56c5806d108c1f3",
+      "configured_preload": [
+        {
+          "file": "libwm02_init_trace.so",
+          "SHA256": "d4734afc5cb82faa9755b1c94222a1ccbace50d43eb6fafb2001779dd46a2f83",
+          "included_in_archived_loaded_map": true
+        },
+        {
+          "file": "mobile_safety_v1.so",
+          "SHA256": "38635077b1322d08ba798a4197ebc01357e83225205400671ff651d0eb35abf2",
+          "included_in_archived_loaded_map": false
+        },
+        {
+          "file": "task_actuation.so",
+          "SHA256": "1d40b6c8c1060df9010f20cf6fe03bad62ac6ec9e0867e993a95a871108f375e",
+          "included_in_archived_loaded_map": false
+        },
+        {
+          "file": "observer.so",
+          "SHA256": "48b082c21dd61d91dc1ec5a2b18b91646c76a604b1287f77209b92cd67d693a5",
+          "included_in_archived_loaded_map": false
+        }
+      ],
+      "archived_loaded_map_SHA256": "292d89b512b9c6d43b23e19da440eb187a56d9e658d17e958d33ed47eef538db",
+      "command_launch_SHA256": "08adaf071d0fdcbef24c4aed7e527537756b42047ec8bce43d6e1245e5579214",
+      "actual_integrations": 23453,
+      "original_result_SHA256": "293b39940260c3c6e2a9d0d6958c6f335844901ad4b788bcb3e1b6ea59e70100"
+    },
+    {
+      "case": "V92-DEV-F2-1-TEACHER",
+      "task_success": true,
+      "controller_loaded_SHA256": "9e8ce46837d09bc39ae04d4b49f1ce4dd8c8c2d31bea39eac56c5806d108c1f3",
+      "configured_preload": [
+        {
+          "file": "libwm02_init_trace.so",
+          "SHA256": "d4734afc5cb82faa9755b1c94222a1ccbace50d43eb6fafb2001779dd46a2f83",
+          "included_in_archived_loaded_map": true
+        },
+        {
+          "file": "mobile_safety_v1.so",
+          "SHA256": "38635077b1322d08ba798a4197ebc01357e83225205400671ff651d0eb35abf2",
+          "included_in_archived_loaded_map": false
+        },
+        {
+          "file": "task_actuation.so",
+          "SHA256": "1d40b6c8c1060df9010f20cf6fe03bad62ac6ec9e0867e993a95a871108f375e",
+          "included_in_archived_loaded_map": false
+        },
+        {
+          "file": "observer.so",
+          "SHA256": "48b082c21dd61d91dc1ec5a2b18b91646c76a604b1287f77209b92cd67d693a5",
+          "included_in_archived_loaded_map": false
+        }
+      ],
+      "archived_loaded_map_SHA256": "893ce38886317d9bc2cfdee6f49bdc6b991599f32380f648414de0c929bd48f8",
+      "command_launch_SHA256": "1c9aad7c228b926142f4be78edb0d2295d70a65dd8f3de9b563bc81b390c86f5",
+      "actual_integrations": 23453,
+      "original_result_SHA256": "85765404c91af35f86e8c0274d0e1daeca4da422c91b8938218dee572c76f507"
+    },
+    {
+      "case": "V92-DEV-F2-2-TEACHER",
+      "task_success": true,
+      "controller_loaded_SHA256": "9e8ce46837d09bc39ae04d4b49f1ce4dd8c8c2d31bea39eac56c5806d108c1f3",
+      "configured_preload": [
+        {
+          "file": "libwm02_init_trace.so",
+          "SHA256": "d4734afc5cb82faa9755b1c94222a1ccbace50d43eb6fafb2001779dd46a2f83",
+          "included_in_archived_loaded_map": true
+        },
+        {
+          "file": "mobile_safety_v1.so",
+          "SHA256": "38635077b1322d08ba798a4197ebc01357e83225205400671ff651d0eb35abf2",
+          "included_in_archived_loaded_map": false
+        },
+        {
+          "file": "task_actuation.so",
+          "SHA256": "1d40b6c8c1060df9010f20cf6fe03bad62ac6ec9e0867e993a95a871108f375e",
+          "included_in_archived_loaded_map": false
+        },
+        {
+          "file": "observer.so",
+          "SHA256": "48b082c21dd61d91dc1ec5a2b18b91646c76a604b1287f77209b92cd67d693a5",
+          "included_in_archived_loaded_map": false
+        }
+      ],
+      "archived_loaded_map_SHA256": "7a49b54108fdd2ff6faea3ac741db4dac7296e08dc5ec09116073ecf84f0f9f9",
+      "command_launch_SHA256": "6baf046a239c997267042586eb5fb5331c0c911ab2d553de5bae52daebe992c2",
+      "actual_integrations": 23453,
+      "original_result_SHA256": "d8127cb6060ad17897f368e217752bbf9fa8f140af759c578d85ebf193b3f7de"
+    }
+  ],
+  "static_scenes": [
+    {
+      "case": "V92-DEV-F1-0-TEACHER",
+      "scene_SHA256": "35bf64daebd9e71a94952babde45f9ed23c1d2dccafe037fd511320313b9ab82",
+      "nq": 41,
+      "nv": 38,
+      "nu": 20,
+      "physics_dt_s": 0.002,
+      "fingers": [
+        {
+          "side": "left",
+          "joint_id": 19,
+          "qpos_address": 25,
+          "qvel_address": 24,
+          "actuator": 18,
+          "gear": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "joint_range_m": [
+            0.0,
+            0.044
+          ],
+          "joint_limited": true,
+          "joint_damping": 3.0,
+          "ctrl_limited": true,
+          "ctrl_range": [
+            -8.0,
+            8.0
+          ],
+          "pad_geom_id": 75,
+          "pad_size": [
+            0.02,
+            0.003,
+            0.017
+          ],
+          "pad_friction": [
+            1.2,
+            0.02,
+            0.002
+          ]
+        },
+        {
+          "side": "right",
+          "joint_id": 20,
+          "qpos_address": 26,
+          "qvel_address": 25,
+          "actuator": 19,
+          "gear": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "joint_range_m": [
+            0.0,
+            0.044
+          ],
+          "joint_limited": true,
+          "joint_damping": 3.0,
+          "ctrl_limited": true,
+          "ctrl_range": [
+            -8.0,
+            8.0
+          ],
+          "pad_geom_id": 77,
+          "pad_size": [
+            0.02,
+            0.003,
+            0.017
+          ],
+          "pad_friction": [
+            1.2,
+            0.02,
+            0.002
+          ]
+        }
+      ]
+    },
+    {
+      "case": "V92-DEV-F1-1-TEACHER",
+      "scene_SHA256": "2b6c28cfa851b254091833eb1d49ec569edc0cead172fd77ac3f458f6e817b78",
+      "nq": 41,
+      "nv": 38,
+      "nu": 20,
+      "physics_dt_s": 0.002,
+      "fingers": [
+        {
+          "side": "left",
+          "joint_id": 19,
+          "qpos_address": 25,
+          "qvel_address": 24,
+          "actuator": 18,
+          "gear": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "joint_range_m": [
+            0.0,
+            0.044
+          ],
+          "joint_limited": true,
+          "joint_damping": 3.0,
+          "ctrl_limited": true,
+          "ctrl_range": [
+            -8.0,
+            8.0
+          ],
+          "pad_geom_id": 75,
+          "pad_size": [
+            0.02,
+            0.003,
+            0.017
+          ],
+          "pad_friction": [
+            1.2,
+            0.02,
+            0.002
+          ]
+        },
+        {
+          "side": "right",
+          "joint_id": 20,
+          "qpos_address": 26,
+          "qvel_address": 25,
+          "actuator": 19,
+          "gear": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "joint_range_m": [
+            0.0,
+            0.044
+          ],
+          "joint_limited": true,
+          "joint_damping": 3.0,
+          "ctrl_limited": true,
+          "ctrl_range": [
+            -8.0,
+            8.0
+          ],
+          "pad_geom_id": 77,
+          "pad_size": [
+            0.02,
+            0.003,
+            0.017
+          ],
+          "pad_friction": [
+            1.2,
+            0.02,
+            0.002
+          ]
+        }
+      ]
+    },
+    {
+      "case": "V92-DEV-F1-2-TEACHER",
+      "scene_SHA256": "edb8a89eea865f8b7fbb0f498a32568baf8e0b531f249e745fe3ff3218780a30",
+      "nq": 41,
+      "nv": 38,
+      "nu": 20,
+      "physics_dt_s": 0.002,
+      "fingers": [
+        {
+          "side": "left",
+          "joint_id": 19,
+          "qpos_address": 25,
+          "qvel_address": 24,
+          "actuator": 18,
+          "gear": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "joint_range_m": [
+            0.0,
+            0.044
+          ],
+          "joint_limited": true,
+          "joint_damping": 3.0,
+          "ctrl_limited": true,
+          "ctrl_range": [
+            -8.0,
+            8.0
+          ],
+          "pad_geom_id": 75,
+          "pad_size": [
+            0.02,
+            0.003,
+            0.017
+          ],
+          "pad_friction": [
+            1.2,
+            0.02,
+            0.002
+          ]
+        },
+        {
+          "side": "right",
+          "joint_id": 20,
+          "qpos_address": 26,
+          "qvel_address": 25,
+          "actuator": 19,
+          "gear": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "joint_range_m": [
+            0.0,
+            0.044
+          ],
+          "joint_limited": true,
+          "joint_damping": 3.0,
+          "ctrl_limited": true,
+          "ctrl_range": [
+            -8.0,
+            8.0
+          ],
+          "pad_geom_id": 77,
+          "pad_size": [
+            0.02,
+            0.003,
+            0.017
+          ],
+          "pad_friction": [
+            1.2,
+            0.02,
+            0.002
+          ]
+        }
+      ]
+    },
+    {
+      "case": "V92-DEV-F2-0-TEACHER",
+      "scene_SHA256": "df305f35b4456bbb040d46d646d5dc23c10de1ad065d176374266ad124ba78a5",
+      "nq": 41,
+      "nv": 38,
+      "nu": 20,
+      "physics_dt_s": 0.002,
+      "fingers": [
+        {
+          "side": "left",
+          "joint_id": 19,
+          "qpos_address": 25,
+          "qvel_address": 24,
+          "actuator": 18,
+          "gear": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "joint_range_m": [
+            0.0,
+            0.044
+          ],
+          "joint_limited": true,
+          "joint_damping": 3.0,
+          "ctrl_limited": true,
+          "ctrl_range": [
+            -8.0,
+            8.0
+          ],
+          "pad_geom_id": 75,
+          "pad_size": [
+            0.02,
+            0.003,
+            0.017
+          ],
+          "pad_friction": [
+            1.2,
+            0.02,
+            0.002
+          ]
+        },
+        {
+          "side": "right",
+          "joint_id": 20,
+          "qpos_address": 26,
+          "qvel_address": 25,
+          "actuator": 19,
+          "gear": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "joint_range_m": [
+            0.0,
+            0.044
+          ],
+          "joint_limited": true,
+          "joint_damping": 3.0,
+          "ctrl_limited": true,
+          "ctrl_range": [
+            -8.0,
+            8.0
+          ],
+          "pad_geom_id": 77,
+          "pad_size": [
+            0.02,
+            0.003,
+            0.017
+          ],
+          "pad_friction": [
+            1.2,
+            0.02,
+            0.002
+          ]
+        }
+      ]
+    },
+    {
+      "case": "V92-DEV-F2-1-TEACHER",
+      "scene_SHA256": "9b60991b7af616817be79841c1765140f8f007762d4a511adaee09b607966f6c",
+      "nq": 41,
+      "nv": 38,
+      "nu": 20,
+      "physics_dt_s": 0.002,
+      "fingers": [
+        {
+          "side": "left",
+          "joint_id": 19,
+          "qpos_address": 25,
+          "qvel_address": 24,
+          "actuator": 18,
+          "gear": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "joint_range_m": [
+            0.0,
+            0.044
+          ],
+          "joint_limited": true,
+          "joint_damping": 3.0,
+          "ctrl_limited": true,
+          "ctrl_range": [
+            -8.0,
+            8.0
+          ],
+          "pad_geom_id": 75,
+          "pad_size": [
+            0.02,
+            0.003,
+            0.017
+          ],
+          "pad_friction": [
+            1.2,
+            0.02,
+            0.002
+          ]
+        },
+        {
+          "side": "right",
+          "joint_id": 20,
+          "qpos_address": 26,
+          "qvel_address": 25,
+          "actuator": 19,
+          "gear": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "joint_range_m": [
+            0.0,
+            0.044
+          ],
+          "joint_limited": true,
+          "joint_damping": 3.0,
+          "ctrl_limited": true,
+          "ctrl_range": [
+            -8.0,
+            8.0
+          ],
+          "pad_geom_id": 77,
+          "pad_size": [
+            0.02,
+            0.003,
+            0.017
+          ],
+          "pad_friction": [
+            1.2,
+            0.02,
+            0.002
+          ]
+        }
+      ]
+    },
+    {
+      "case": "V92-DEV-F2-2-TEACHER",
+      "scene_SHA256": "5e34c10564efb76244f572c367fecb3ecf6d3841ed7101dfdf4624946e235f41",
+      "nq": 41,
+      "nv": 38,
+      "nu": 20,
+      "physics_dt_s": 0.002,
+      "fingers": [
+        {
+          "side": "left",
+          "joint_id": 19,
+          "qpos_address": 25,
+          "qvel_address": 24,
+          "actuator": 18,
+          "gear": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "joint_range_m": [
+            0.0,
+            0.044
+          ],
+          "joint_limited": true,
+          "joint_damping": 3.0,
+          "ctrl_limited": true,
+          "ctrl_range": [
+            -8.0,
+            8.0
+          ],
+          "pad_geom_id": 75,
+          "pad_size": [
+            0.02,
+            0.003,
+            0.017
+          ],
+          "pad_friction": [
+            1.2,
+            0.02,
+            0.002
+          ]
+        },
+        {
+          "side": "right",
+          "joint_id": 20,
+          "qpos_address": 26,
+          "qvel_address": 25,
+          "actuator": 19,
+          "gear": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "joint_range_m": [
+            0.0,
+            0.044
+          ],
+          "joint_limited": true,
+          "joint_damping": 3.0,
+          "ctrl_limited": true,
+          "ctrl_range": [
+            -8.0,
+            8.0
+          ],
+          "pad_geom_id": 77,
+          "pad_size": [
+            0.02,
+            0.003,
+            0.017
+          ],
+          "pad_friction": [
+            1.2,
+            0.02,
+            0.002
+          ]
+        }
+      ]
+    }
+  ],
+  "protection": {
+    "driver_source_SHA256": "0d64f75138775db6ce5d3223f3bd43b677b7906563241ac734be656793881762",
+    "driver_source_whole_ELF_bound": true,
+    "gripper_reference_slew_m_s": 0.04,
+    "physical_speed_pre_step_STOP_m_s": 0.25,
+    "motor_input_cap_N": 8,
+    "PD_kp": 400,
+    "PD_kd": 3,
+    "packet_future_and_stale_s": 0.025,
+    "packet_expiry_max_s": 0.400000001,
+    "packet_working_range_m": [
+      0.002,
+      0.042
+    ],
+    "range_margin_speed_independent_candidate": true,
+    "WBC_axes": 18,
+    "independent_finger_actuators": [
+      18,
+      19
+    ],
+    "observer_source": "7e305c296ba2706ae0d546048d6f4c46a6a65ac374d43afd537eebf029daf272",
+    "observer_library": "48b082c21dd61d91dc1ec5a2b18b91646c76a604b1287f77209b92cd67d693a5",
+    "joint_guard_source_values": {
+      "slide_warning_m": 1e-06,
+      "slide_immediate_STOP_excess_m": 0.0001,
+      "persistent_warning_duration_s": 0.02,
+      "hinge_warning_rad": 0.0001,
+      "hinge_immediate_STOP_excess_rad": 0.001
+    },
+    "allowed_task_contact_penetration_source_m": 0.004,
+    "motor_input_cap_not_contact_force_cap": true,
+    "actual_contact_force_guard_limit_N": null,
+    "actual_slew_internal_target_not_in_old_state_journal": true,
+    "configured_preview_full_H40": true,
+    "direct_controller_selected_preview_still_not_observed": true,
+    "original_gripper_contract_source": "ccb3eb07388586b43c9deb8068fd42204648163ec1a523c8590dfac4b23220e8",
+    "original_state_reader_source": "3b0ce89af592b3508051df70eeaa5c5978dcadf227251538bf4f2c0e7c93d41c",
+    "receiver_source": "d381a1de67f63d5b00ca28130144610374ef1d497054a8815a5c12ee06a544e2"
+  },
+  "live_native_process_or_fresh_map_checked": false,
+  "missing": [
+    "ACTUAL_GRIPPER_AND_GUARD_MAPS_NOT_INCLUDED_IN_CLOSED_EXECUTOR_MAP_WHITELIST",
+    "INTERNAL_SLEW_TARGET_FIELD_ABSENT_IN_ORIGINAL_STATE_JOURNAL",
+    "WHOLE_CHAIN_STOP_FAULT_QUALIFICATION_FOR_G60_NOT_RUN",
+    "PHYSICAL_CONTACT_FORCE_AND_IMPULSE_NUMERIC_QUALIFICATION_LIMITS_NOT_PREREGISTERED"
+  ],
+  "G60_native_admitted": false,
+  "new_physics_ticks": 0,
+  "new_model_calls": 0,
+  "new_optimizer_updates": 0,
+  "source_SHA256": "608652fb1b7ab8ee8fd3b962d4e9af10c9124c6de01e52a8f66e0f90df4b93af"
+}

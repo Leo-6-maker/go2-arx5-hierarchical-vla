@@ -1,0 +1,88 @@
+{
+  "status": "ONE_READ_API_STOP_CARD_CLOSED",
+  "records": [
+    {
+      "status": "QUALIFIED_INVALID_PACKET_ONLY",
+      "source_sha": "4be01fae70085e185a978f2af5af4e583799b1c1",
+      "card": "GQ-F6-G40-READAPI-STOP-01",
+      "variant": "G40_STOP_LATCH",
+      "scope": "SLA_F6_GQ_N1_READ_API_SINGLE",
+      "physical_requests": 1,
+      "actual_native_integrations": 6203,
+      "unknown_tick_charge": null,
+      "passed": true,
+      "failure": null,
+      "detail": {
+        "status": "GQ_N1_ACTUAL_READ_API_AND_INVALID_PACKET_STOP_QUALIFIED_ONLY",
+        "actual_integrations": 6203,
+        "driver_journal_samples": 6203,
+        "pre_step_fault_attempts": 1,
+        "integrations_after_fault": 0,
+        "new_ctrl_after_fault": 0,
+        "new_installs_after_fault": 0,
+        "actual_runtime_SIGINT_handler": "PINNED_NATIVE_SIGNAL_HANDLER_OBSERVED_AFTER_INITIALIZATION",
+        "original_inner_pre_and_post_step_tokens_match_all_actual_integrations": true,
+        "inner_trace_SHA256": "bda46951e3e2d14d104c5349c9e4c2a10ff8f05a30954c7fff9b35a15fdeac4f",
+        "controller_selected_reference_still_not_exported": true,
+        "signal_identity_SHA256": "f4e74b924e918891e909543c6c8a7396ce079f1af5431690fde951394b0d7deb",
+        "step_trace_SHA256": "f9ae21beae2fa7c9f06c4ad6fccd32c59615445a09522d5726171bc038162c71",
+        "broader_stale_reordered_whole_reference_expiry_not_physically_qualified": true,
+        "reference_records": 12408,
+        "same_thread_step_clock_joins": 12408,
+        "actual_pre_fault_consumed_sequence": 147,
+        "fault_not_accepted_as_new_command": true,
+        "actual_internal_slew_references_not_measured_joint_positions": true,
+        "reference_trace_SHA256": "7f0fad9c66d9dd6064296f0bd909e5f4b33dc42e3e72ddc0631d68c296d19c51",
+        "whole_TTL_Governor_contact_and_WBC_selected_reference_not_qualified": true
+      },
+      "owned_process_exits": [
+        {
+          "name": "planner",
+          "pid": 2830230,
+          "exit_code": 0,
+          "signals": [
+            "SIGINT"
+          ],
+          "display_child_lookup_error": null
+        },
+        {
+          "name": "controller",
+          "pid": 2830229,
+          "exit_code": 0,
+          "signals": [
+            "SIGINT"
+          ],
+          "display_child_lookup_error": null
+        },
+        {
+          "name": "solver",
+          "pid": 2830228,
+          "exit_code": 0,
+          "signals": [
+            "SIGINT"
+          ],
+          "display_child_lookup_error": null
+        },
+        {
+          "name": "sim",
+          "pid": 2830216,
+          "exit_code": 0,
+          "signals": [],
+          "display_child_lookup_error": null
+        }
+      ],
+      "wall_seconds": 65.86912103369832,
+      "model_calls": 0,
+      "optimizer_updates": 0,
+      "Teacher_or_student_count": 0,
+      "new_training_data": 0,
+      "original_G40_and_F4_unchanged": true
+    }
+  ],
+  "actual_native_starts": 1,
+  "actual_integrations": 6203,
+  "unstarted_cards": [],
+  "model_calls": 0,
+  "optimizer_updates": 0,
+  "original24_capacity_panel_not_started": true
+}

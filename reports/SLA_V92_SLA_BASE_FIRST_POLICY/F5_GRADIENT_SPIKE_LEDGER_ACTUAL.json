@@ -1,0 +1,98 @@
+{
+  "status": "ACTUAL250_COMBINED_GRADIENT_SPIKE_AND_GLOBAL_CLIP_LEDGER_AUDIT",
+  "models": {
+    "CONTROL": {
+      "count": 250,
+      "direct_logged_clipped_count": null,
+      "observed_gradient_norm_above_original_global_clip1_count": 0,
+      "maximum_gradient_norm": 0.2643360197544098,
+      "clip_multiplier_directly_logged": false,
+      "top6": [
+        {
+          "logical_step": 204,
+          "gradient_norm": 0.2643360197544098,
+          "loss": 0.009097735397517681
+        },
+        {
+          "logical_step": 5,
+          "gradient_norm": 0.2545110881328583,
+          "loss": 0.06497519463300705
+        },
+        {
+          "logical_step": 124,
+          "gradient_norm": 0.2515386939048767,
+          "loss": 0.013228096999228
+        },
+        {
+          "logical_step": 2,
+          "gradient_norm": 0.2476043552160263,
+          "loss": 0.06044694408774376
+        },
+        {
+          "logical_step": 245,
+          "gradient_norm": 0.24381746351718903,
+          "loss": 0.009217893704771996
+        },
+        {
+          "logical_step": 0,
+          "gradient_norm": 0.23498637974262238,
+          "loss": 0.06496647000312805
+        }
+      ],
+      "raw_ledger_SHA256": "2baff13987a9dcbf413c8df9e66ab1738a49ac0b9c8852d7c92a8fa78ab22c50"
+    },
+    "F5": {
+      "count": 250,
+      "direct_logged_clipped_count": 183,
+      "observed_gradient_norm_above_original_global_clip1_count": 183,
+      "maximum_gradient_norm": 7709.15673828125,
+      "clip_multiplier_directly_logged": true,
+      "top6": [
+        {
+          "logical_step": 2,
+          "gradient_norm": 7709.15673828125,
+          "clip_multiplier": 0.00012971587420906872,
+          "loss": 4.16501522064209
+        },
+        {
+          "logical_step": 27,
+          "gradient_norm": 832.98193359375,
+          "clip_multiplier": 0.001200506230816245,
+          "loss": 4.473083019256592
+        },
+        {
+          "logical_step": 57,
+          "gradient_norm": 98.81012725830078,
+          "clip_multiplier": 0.010120419785380363,
+          "loss": 3.1255452632904053
+        },
+        {
+          "logical_step": 64,
+          "gradient_norm": 90.34630584716797,
+          "clip_multiplier": 0.011068521067500114,
+          "loss": 2.7093653678894043
+        },
+        {
+          "logical_step": 89,
+          "gradient_norm": 79.03600311279297,
+          "clip_multiplier": 0.012652461417019367,
+          "loss": 3.1970033645629883
+        },
+        {
+          "logical_step": 74,
+          "gradient_norm": 74.65127563476562,
+          "clip_multiplier": 0.01339561864733696,
+          "loss": 3.2115631103515625
+        }
+      ],
+      "raw_ledger_SHA256": "5eefc2e1b50a21e390ca6086bf7e320a80e1e41f1aaeb7f8ca7992fea34fc4a2"
+    }
+  },
+  "raw_FM_and_aux_gradient_separation_not_proved_by_combined_norm_alone": true,
+  "read_only_h200_job": "741075.hopper-m-02",
+  "initial_audit_schema_KeyError_before_output_was_fixed_without_rewriting_original_logs": true,
+  "model_calls_added": 0,
+  "optimizer_updates_added": 0,
+  "physics_ticks": 0,
+  "time_sgt": "2026-11-30T02:38:25.522083+08:00"
+}

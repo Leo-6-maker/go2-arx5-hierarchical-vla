@@ -1,0 +1,548 @@
+{
+  "status": "SOURCE_BOUND_G40_G60_SLEW_ONLY_BUILD_AND_CPU_STUB_CHARACTERIZATION",
+  "original_library_SHA256": "1d40b6c8c1060df9010f20cf6fe03bad62ac6ec9e0867e993a95a871108f375e",
+  "original_source_SHA256": "0d64f75138775db6ce5d3223f3bd43b677b7906563241ac734be656793881762",
+  "candidate_source_SHA256": "f3b4d5a2c7e9d42fed0816dcb02f26a2eecade6e3b1450605d9f84edcc7e1f50",
+  "candidate_library_SHA256": "e41745d795d269030625b940633080f37df1aa3d27339bde87f737fc0ffc7dab",
+  "exact_single_source_replacement": [
+    "-.04*m->opt.timestep,.04*m->opt.timestep",
+    "-.06*m->opt.timestep,.06*m->opt.timestep"
+  ],
+  "fixed_packet_working_range_m": [
+    0.002,
+    0.042
+  ],
+  "mechanical_range_expected_m": [
+    0,
+    0.044
+  ],
+  "physical_velocity_stop_m_s": 0.25,
+  "motor_input_cap_N": 8,
+  "PD_gains": [
+    400,
+    3
+  ],
+  "harness_SHA256": "eaa019ca0422885b11e390bca3d84adf1ffab9a9f1aca5b4d4c94542293617f8",
+  "scene_SHA256": "35bf64daebd9e71a94952babde45f9ed23c1d2dccafe037fd511320313b9ab82",
+  "results": {
+    "G40": {
+      "open": {
+        "scenario": "open",
+        "signals": 0,
+        "stub_downstream_calls": 25,
+        "synthetic_time_s": 0.05000000000000003,
+        "left_target_m": 0.024000000000000004,
+        "right_target_m": 0.024000000000000004,
+        "first_left_target_m": 0.02208,
+        "left_ctrl_N": 0.800000000000002,
+        "right_ctrl_N": 0.800000000000002,
+        "actual_physics_integrations": 0,
+        "error": []
+      },
+      "close": {
+        "scenario": "close",
+        "signals": 0,
+        "stub_downstream_calls": 25,
+        "synthetic_time_s": 0.05000000000000003,
+        "left_target_m": 0.019999999999999993,
+        "right_target_m": 0.019999999999999993,
+        "first_left_target_m": 0.02192,
+        "left_ctrl_N": -0.800000000000002,
+        "right_ctrl_N": -0.800000000000002,
+        "actual_physics_integrations": 0,
+        "error": []
+      },
+      "expired_hold": {
+        "scenario": "expired_hold",
+        "signals": 0,
+        "stub_downstream_calls": 25,
+        "synthetic_time_s": 0.05000000000000003,
+        "left_target_m": 0.02248,
+        "right_target_m": 0.02248,
+        "first_left_target_m": 0.02208,
+        "left_ctrl_N": 0.1920000000000005,
+        "right_ctrl_N": 0.1920000000000005,
+        "actual_physics_integrations": 0,
+        "error": []
+      },
+      "outside_low": {
+        "scenario": "outside_low",
+        "signals": 1,
+        "stub_downstream_calls": 1,
+        "synthetic_time_s": 0.002,
+        "left_target_m": 0.022,
+        "right_target_m": 0.022,
+        "first_left_target_m": 0.022,
+        "left_ctrl_N": 0,
+        "right_ctrl_N": 0,
+        "actual_physics_integrations": 0,
+        "error": [
+          "INVALID_GRIPPER_PACKET"
+        ]
+      },
+      "outside_high": {
+        "scenario": "outside_high",
+        "signals": 1,
+        "stub_downstream_calls": 1,
+        "synthetic_time_s": 0.002,
+        "left_target_m": 0.022,
+        "right_target_m": 0.022,
+        "first_left_target_m": 0.022,
+        "left_ctrl_N": 0,
+        "right_ctrl_N": 0,
+        "actual_physics_integrations": 0,
+        "error": [
+          "INVALID_GRIPPER_PACKET"
+        ]
+      },
+      "nan_packet": {
+        "scenario": "nan_packet",
+        "signals": 1,
+        "stub_downstream_calls": 1,
+        "synthetic_time_s": 0.002,
+        "left_target_m": 0.022,
+        "right_target_m": 0.022,
+        "first_left_target_m": 0.022,
+        "left_ctrl_N": 0,
+        "right_ctrl_N": 0,
+        "actual_physics_integrations": 0,
+        "error": [
+          "INVALID_GRIPPER_PACKET"
+        ]
+      },
+      "inf_packet": {
+        "scenario": "inf_packet",
+        "signals": 1,
+        "stub_downstream_calls": 1,
+        "synthetic_time_s": 0.002,
+        "left_target_m": 0.022,
+        "right_target_m": 0.022,
+        "first_left_target_m": 0.022,
+        "left_ctrl_N": 0,
+        "right_ctrl_N": 0,
+        "actual_physics_integrations": 0,
+        "error": [
+          "INVALID_GRIPPER_PACKET"
+        ]
+      },
+      "stale_packet": {
+        "scenario": "stale_packet",
+        "signals": 1,
+        "stub_downstream_calls": 1,
+        "synthetic_time_s": 0.002,
+        "left_target_m": 0.022,
+        "right_target_m": 0.022,
+        "first_left_target_m": 0.022,
+        "left_ctrl_N": 0,
+        "right_ctrl_N": 0,
+        "actual_physics_integrations": 0,
+        "error": [
+          "INVALID_GRIPPER_PACKET"
+        ]
+      },
+      "future_packet": {
+        "scenario": "future_packet",
+        "signals": 1,
+        "stub_downstream_calls": 1,
+        "synthetic_time_s": 0.002,
+        "left_target_m": 0.022,
+        "right_target_m": 0.022,
+        "first_left_target_m": 0.022,
+        "left_ctrl_N": 0,
+        "right_ctrl_N": 0,
+        "actual_physics_integrations": 0,
+        "error": [
+          "INVALID_GRIPPER_PACKET"
+        ]
+      },
+      "expired_packet": {
+        "scenario": "expired_packet",
+        "signals": 1,
+        "stub_downstream_calls": 1,
+        "synthetic_time_s": 0.002,
+        "left_target_m": 0.022,
+        "right_target_m": 0.022,
+        "first_left_target_m": 0.022,
+        "left_ctrl_N": 0,
+        "right_ctrl_N": 0,
+        "actual_physics_integrations": 0,
+        "error": [
+          "INVALID_GRIPPER_PACKET"
+        ]
+      },
+      "reordered": {
+        "scenario": "reordered",
+        "signals": 1,
+        "stub_downstream_calls": 2,
+        "synthetic_time_s": 0.004,
+        "left_target_m": 0.02216,
+        "right_target_m": 0.02216,
+        "first_left_target_m": 0.02208,
+        "left_ctrl_N": 0.06400000000000017,
+        "right_ctrl_N": 0.06400000000000017,
+        "actual_physics_integrations": 0,
+        "error": [
+          "STALE_OR_REORDERED_GRIPPER_PACKET"
+        ]
+      },
+      "actual_speed_left": {
+        "scenario": "actual_speed_left",
+        "signals": 1,
+        "stub_downstream_calls": 0,
+        "synthetic_time_s": 0,
+        "left_target_m": 0.022,
+        "right_target_m": 0.022,
+        "first_left_target_m": 0.022,
+        "left_ctrl_N": 0,
+        "right_ctrl_N": 0,
+        "actual_physics_integrations": 0,
+        "error": [
+          "GRIPPER_FINITE_SPEED_SAFETY"
+        ]
+      },
+      "actual_speed_right": {
+        "scenario": "actual_speed_right",
+        "signals": 1,
+        "stub_downstream_calls": 0,
+        "synthetic_time_s": 0,
+        "left_target_m": 0.02208,
+        "right_target_m": 0.022,
+        "first_left_target_m": 0.02208,
+        "left_ctrl_N": 0.032000000000000084,
+        "right_ctrl_N": 0,
+        "actual_physics_integrations": 0,
+        "error": [
+          "GRIPPER_FINITE_SPEED_SAFETY"
+        ]
+      },
+      "nonfinite_left": {
+        "scenario": "nonfinite_left",
+        "signals": 1,
+        "stub_downstream_calls": 0,
+        "synthetic_time_s": 0,
+        "left_target_m": null,
+        "right_target_m": 0.022,
+        "first_left_target_m": null,
+        "left_ctrl_N": 0,
+        "right_ctrl_N": 0,
+        "actual_physics_integrations": 0,
+        "error": [
+          "GRIPPER_FINITE_SPEED_SAFETY"
+        ]
+      },
+      "nonfinite_right": {
+        "scenario": "nonfinite_right",
+        "signals": 1,
+        "stub_downstream_calls": 0,
+        "synthetic_time_s": 0,
+        "left_target_m": 0.02208,
+        "right_target_m": null,
+        "first_left_target_m": 0.02208,
+        "left_ctrl_N": 0.032000000000000084,
+        "right_ctrl_N": 0,
+        "actual_physics_integrations": 0,
+        "error": [
+          "GRIPPER_FINITE_SPEED_SAFETY"
+        ]
+      },
+      "outside_actual_right": {
+        "scenario": "outside_actual_right",
+        "signals": 0,
+        "stub_downstream_calls": 25,
+        "synthetic_time_s": 0.05000000000000003,
+        "left_target_m": 0.024000000000000004,
+        "right_target_m": 0.04200010000000008,
+        "first_left_target_m": 0.02208,
+        "left_ctrl_N": 0.800000000000002,
+        "right_ctrl_N": -0.7999999999999674,
+        "actual_physics_integrations": 0,
+        "error": []
+      }
+    },
+    "G60": {
+      "open": {
+        "scenario": "open",
+        "signals": 0,
+        "stub_downstream_calls": 25,
+        "synthetic_time_s": 0.05000000000000003,
+        "left_target_m": 0.024999999999999963,
+        "right_target_m": 0.024999999999999963,
+        "first_left_target_m": 0.022119999999999997,
+        "left_ctrl_N": 1.1999999999999857,
+        "right_ctrl_N": 1.1999999999999857,
+        "actual_physics_integrations": 0,
+        "error": []
+      },
+      "close": {
+        "scenario": "close",
+        "signals": 0,
+        "stub_downstream_calls": 25,
+        "synthetic_time_s": 0.05000000000000003,
+        "left_target_m": 0.019000000000000034,
+        "right_target_m": 0.019000000000000034,
+        "first_left_target_m": 0.02188,
+        "left_ctrl_N": -1.1999999999999857,
+        "right_ctrl_N": -1.1999999999999857,
+        "actual_physics_integrations": 0,
+        "error": []
+      },
+      "expired_hold": {
+        "scenario": "expired_hold",
+        "signals": 0,
+        "stub_downstream_calls": 25,
+        "synthetic_time_s": 0.05000000000000003,
+        "left_target_m": 0.02271999999999999,
+        "right_target_m": 0.02271999999999999,
+        "first_left_target_m": 0.022119999999999997,
+        "left_ctrl_N": 0.2879999999999966,
+        "right_ctrl_N": 0.2879999999999966,
+        "actual_physics_integrations": 0,
+        "error": []
+      },
+      "outside_low": {
+        "scenario": "outside_low",
+        "signals": 1,
+        "stub_downstream_calls": 1,
+        "synthetic_time_s": 0.002,
+        "left_target_m": 0.022,
+        "right_target_m": 0.022,
+        "first_left_target_m": 0.022,
+        "left_ctrl_N": 0,
+        "right_ctrl_N": 0,
+        "actual_physics_integrations": 0,
+        "error": [
+          "INVALID_GRIPPER_PACKET"
+        ]
+      },
+      "outside_high": {
+        "scenario": "outside_high",
+        "signals": 1,
+        "stub_downstream_calls": 1,
+        "synthetic_time_s": 0.002,
+        "left_target_m": 0.022,
+        "right_target_m": 0.022,
+        "first_left_target_m": 0.022,
+        "left_ctrl_N": 0,
+        "right_ctrl_N": 0,
+        "actual_physics_integrations": 0,
+        "error": [
+          "INVALID_GRIPPER_PACKET"
+        ]
+      },
+      "nan_packet": {
+        "scenario": "nan_packet",
+        "signals": 1,
+        "stub_downstream_calls": 1,
+        "synthetic_time_s": 0.002,
+        "left_target_m": 0.022,
+        "right_target_m": 0.022,
+        "first_left_target_m": 0.022,
+        "left_ctrl_N": 0,
+        "right_ctrl_N": 0,
+        "actual_physics_integrations": 0,
+        "error": [
+          "INVALID_GRIPPER_PACKET"
+        ]
+      },
+      "inf_packet": {
+        "scenario": "inf_packet",
+        "signals": 1,
+        "stub_downstream_calls": 1,
+        "synthetic_time_s": 0.002,
+        "left_target_m": 0.022,
+        "right_target_m": 0.022,
+        "first_left_target_m": 0.022,
+        "left_ctrl_N": 0,
+        "right_ctrl_N": 0,
+        "actual_physics_integrations": 0,
+        "error": [
+          "INVALID_GRIPPER_PACKET"
+        ]
+      },
+      "stale_packet": {
+        "scenario": "stale_packet",
+        "signals": 1,
+        "stub_downstream_calls": 1,
+        "synthetic_time_s": 0.002,
+        "left_target_m": 0.022,
+        "right_target_m": 0.022,
+        "first_left_target_m": 0.022,
+        "left_ctrl_N": 0,
+        "right_ctrl_N": 0,
+        "actual_physics_integrations": 0,
+        "error": [
+          "INVALID_GRIPPER_PACKET"
+        ]
+      },
+      "future_packet": {
+        "scenario": "future_packet",
+        "signals": 1,
+        "stub_downstream_calls": 1,
+        "synthetic_time_s": 0.002,
+        "left_target_m": 0.022,
+        "right_target_m": 0.022,
+        "first_left_target_m": 0.022,
+        "left_ctrl_N": 0,
+        "right_ctrl_N": 0,
+        "actual_physics_integrations": 0,
+        "error": [
+          "INVALID_GRIPPER_PACKET"
+        ]
+      },
+      "expired_packet": {
+        "scenario": "expired_packet",
+        "signals": 1,
+        "stub_downstream_calls": 1,
+        "synthetic_time_s": 0.002,
+        "left_target_m": 0.022,
+        "right_target_m": 0.022,
+        "first_left_target_m": 0.022,
+        "left_ctrl_N": 0,
+        "right_ctrl_N": 0,
+        "actual_physics_integrations": 0,
+        "error": [
+          "INVALID_GRIPPER_PACKET"
+        ]
+      },
+      "reordered": {
+        "scenario": "reordered",
+        "signals": 1,
+        "stub_downstream_calls": 2,
+        "synthetic_time_s": 0.004,
+        "left_target_m": 0.022239999999999996,
+        "right_target_m": 0.022239999999999996,
+        "first_left_target_m": 0.022119999999999997,
+        "left_ctrl_N": 0.09599999999999886,
+        "right_ctrl_N": 0.09599999999999886,
+        "actual_physics_integrations": 0,
+        "error": [
+          "STALE_OR_REORDERED_GRIPPER_PACKET"
+        ]
+      },
+      "actual_speed_left": {
+        "scenario": "actual_speed_left",
+        "signals": 1,
+        "stub_downstream_calls": 0,
+        "synthetic_time_s": 0,
+        "left_target_m": 0.022,
+        "right_target_m": 0.022,
+        "first_left_target_m": 0.022,
+        "left_ctrl_N": 0,
+        "right_ctrl_N": 0,
+        "actual_physics_integrations": 0,
+        "error": [
+          "GRIPPER_FINITE_SPEED_SAFETY"
+        ]
+      },
+      "actual_speed_right": {
+        "scenario": "actual_speed_right",
+        "signals": 1,
+        "stub_downstream_calls": 0,
+        "synthetic_time_s": 0,
+        "left_target_m": 0.022119999999999997,
+        "right_target_m": 0.022,
+        "first_left_target_m": 0.022119999999999997,
+        "left_ctrl_N": 0.04799999999999943,
+        "right_ctrl_N": 0,
+        "actual_physics_integrations": 0,
+        "error": [
+          "GRIPPER_FINITE_SPEED_SAFETY"
+        ]
+      },
+      "nonfinite_left": {
+        "scenario": "nonfinite_left",
+        "signals": 1,
+        "stub_downstream_calls": 0,
+        "synthetic_time_s": 0,
+        "left_target_m": null,
+        "right_target_m": 0.022,
+        "first_left_target_m": null,
+        "left_ctrl_N": 0,
+        "right_ctrl_N": 0,
+        "actual_physics_integrations": 0,
+        "error": [
+          "GRIPPER_FINITE_SPEED_SAFETY"
+        ]
+      },
+      "nonfinite_right": {
+        "scenario": "nonfinite_right",
+        "signals": 1,
+        "stub_downstream_calls": 0,
+        "synthetic_time_s": 0,
+        "left_target_m": 0.022119999999999997,
+        "right_target_m": null,
+        "first_left_target_m": 0.022119999999999997,
+        "left_ctrl_N": 0.04799999999999943,
+        "right_ctrl_N": 0,
+        "actual_physics_integrations": 0,
+        "error": [
+          "GRIPPER_FINITE_SPEED_SAFETY"
+        ]
+      },
+      "outside_actual_right": {
+        "scenario": "outside_actual_right",
+        "signals": 0,
+        "stub_downstream_calls": 25,
+        "synthetic_time_s": 0.05000000000000003,
+        "left_target_m": 0.024999999999999963,
+        "right_target_m": 0.042,
+        "first_left_target_m": 0.022119999999999997,
+        "left_ctrl_N": 1.1999999999999857,
+        "right_ctrl_N": -0.8000399999999991,
+        "actual_physics_integrations": 0,
+        "error": []
+      }
+    }
+  },
+  "existing_packet_fault_signal_semantics_preserved": {
+    "open": true,
+    "close": true,
+    "expired_hold": true,
+    "outside_low": true,
+    "outside_high": true,
+    "nan_packet": true,
+    "inf_packet": true,
+    "stale_packet": true,
+    "future_packet": true,
+    "expired_packet": true,
+    "reordered": true,
+    "actual_speed_left": true,
+    "actual_speed_right": true,
+    "nonfinite_left": true,
+    "nonfinite_right": true,
+    "outside_actual_right": true
+  },
+  "driver_alone_not_whole_STOP_chain": true,
+  "post_signal_stub_calls_observed": {
+    "G40": {
+      "outside_low": 1,
+      "outside_high": 1,
+      "nan_packet": 1,
+      "inf_packet": 1,
+      "stale_packet": 1,
+      "future_packet": 1,
+      "expired_packet": 1,
+      "reordered": 2
+    },
+    "G60": {
+      "outside_low": 1,
+      "outside_high": 1,
+      "nan_packet": 1,
+      "inf_packet": 1,
+      "stale_packet": 1,
+      "future_packet": 1,
+      "expired_packet": 1,
+      "reordered": 2
+    }
+  },
+  "driver_local_joint_range_guard": "NOT_PRESENT_IN_BOUND_SOURCE; NEED_FULL_NATIVE_GUARD_BINDING",
+  "driver_local_contact_force_guard": "NOT_PRESENT; 8N_MOTOR_CAP_IS_NOT_CONTACT_FORCE_CAP",
+  "real_native_STOP_zero_integration": "NOT_TESTED_BY_THIS_STUB",
+  "candidate_native_admitted": false,
+  "physical_qualification": false,
+  "new_physics_starts": 0,
+  "new_physics_ticks": 0,
+  "new_model_calls": 0,
+  "new_optimizer_updates": 0,
+  "source_SHA256": "f47916513050ad159943e82cc81a34ddc3ce06e9ece6c5a3a8a8b875d8305cd6"
+}

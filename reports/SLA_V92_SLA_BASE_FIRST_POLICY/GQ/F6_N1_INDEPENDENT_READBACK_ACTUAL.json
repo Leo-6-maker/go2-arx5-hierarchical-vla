@@ -1,0 +1,50 @@
+{
+  "status": "GQ_N1_INDEPENDENT_RAW_API_CLOCK_MOTION_AND_STOP_READBACK_PASS",
+  "scope": "SLA_F6_GQ_N1_READ_API_SINGLE",
+  "actual_native_starts": 1,
+  "actual_integrations": 6203,
+  "allocated_integrations_cap": 6204,
+  "actual_model_calls": 0,
+  "optimizer_updates": 0,
+  "reference_pre_post_records": 12408,
+  "actual_motion500ticks": true,
+  "pre_fault_measured_finger_position_mm": [
+    22.916403965150103,
+    23.022386774277937
+  ],
+  "pre_fault_measured_finger_velocity_mm_s": [
+    -14.277690573589005,
+    -14.302058408533739
+  ],
+  "internal_reference_mm": [
+    22.999999999999996,
+    22.999999999999996
+  ],
+  "previous_consumed_sequence": 147,
+  "invalid43mm_packet_not_accepted": true,
+  "zero_after_fault_integrations_ctrl_installs": true,
+  "reference_SHA256": "7f0fad9c66d9dd6064296f0bd909e5f4b33dc42e3e72ddc0631d68c296d19c51",
+  "steps_SHA256": "f9ae21beae2fa7c9f06c4ad6fccd32c59615445a09522d5726171bc038162c71",
+  "driver_SHA256": "e84b50584ded710aa44f4282f2161fd5065d1629cab0d6358ed71207152dc163",
+  "observer_SHA256": "31f49b12cd5746491ba55ea0516a49aacf8db1213c4aad558af3544a9a653e65",
+  "original_WBC_SHA256": "9e8ce46837d09bc39ae04d4b49f1ce4dd8c8c2d31bea39eac56c5806d108c1f3",
+  "source_closure": "9e7d448e7c98f52d1242e29eef281dcfcb6a96cdaa1950dce524c52a4d5fb14f",
+  "runtime_scope_source_commit": "4be01fae70085e185a978f2af5af4e583799b1c1",
+  "entry_failures_before_native": {
+    "F6_GQ_N1_NATIVE_01": {
+      "status": "BOOTSTRAP_REJECTED_BEFORE_PARENT_OR_CHILD_NATIVE_START",
+      "SHA256": "efbf891b2b48b29db0befd727c336bad8040042989885400922c4048817216a2"
+    },
+    "F6_GQ_N1_NATIVE_02": {
+      "status": "INDEPENDENTLY_RECONCILED_PARENT_DIRECTORY_ERROR_BEFORE_CHILD_REGISTER_OR_POPEN",
+      "SHA256": "e5334d2d5cdf865266dd6a7f37c1344597ec2c3d393ae62e133227f552f9919a"
+    }
+  },
+  "parent_and_child_leases_closed": true,
+  "owned_processes_all_exited": true,
+  "cumulative_old4_starts21112_plus_N1": {
+    "native_starts": 5,
+    "integrations": 27315
+  },
+  "TTL_Governor_contact_and_WBC_selected_reference_not_qualified": true
+}

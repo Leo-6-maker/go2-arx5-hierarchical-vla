@@ -1,0 +1,98 @@
+{
+  "status": "REAL_PBS_ACCEPTED_RUNNING_NOT_ENDPOINT_OR_TASK_SUCCESS",
+  "binding_sha256": "57ba926bfc083a6665fb14b1b972f758fbfbc05aebe0128972e69a0109b848e3",
+  "code_commit": "449d048113f6294a4fd43f07337c0d051e6ac51e",
+  "expected_end_step": 250,
+  "formal_updates_max": 250,
+  "job": "740019.hopper-m-02",
+  "owner": "e1192548",
+  "project": "CFP04-CF-007",
+  "state": "R",
+  "time_sgt": "2026-11-29T16:30:08+08:00",
+  "host": "hopper-25/3*12",
+  "resources": {
+    "am_job_cache": "{\"job.ngpus\": 1.0, \"job.walltime\": 10800, \"job.ncpus\": 12.0, \"job.queue_charge_rate\": 1.0, \"am_cloud_enabled\": false}",
+    "mem": "225gb",
+    "ncpus": 12,
+    "ngpus": 1,
+    "nodect": 1,
+    "nodes": 1,
+    "place": "free",
+    "queue_charge_rate": 1,
+    "select": "1:ngpus=1:gpu_model=H200:ncpus=12:mem=225GB",
+    "walltime": "03:00:00"
+  },
+  "grant": {
+    "account": "e1192548",
+    "balance_gpu_units": 854757.6559999987,
+    "balance_su": 854757.6559999987,
+    "expiry_epoch": 1804867200.0,
+    "observed_epoch": 1795941008.1690977,
+    "project": "CFP04-CF-007",
+    "required_units_at_queue_rate_one": 300.0,
+    "source": "HOPPER_AMGR_MEMBERSHIP_BALANCE_AND_CLUSTER_FORMULA",
+    "units_per_gpu_hour_at_queue_rate_one": 100.0,
+    "valid_from_epoch": 1773331200.0
+  },
+  "source_receipt_sha256": "8764b95be6100fcf6ea26799d67edb2821a57aa9bebbe2092d1fa0866313538f",
+  "binding": {
+    "EMA": 0.999,
+    "FM_only": true,
+    "WBC_changes": 0,
+    "asset_sha256": "9e2426da5ac863ac9fb2c35d69b2025869e5e3760550f4372f8da9f850ff0cd6",
+    "authority_sha256": "483f4110eafaaef123c9023285c7568d915f51cec0355e409a389f14dc95c0fd",
+    "automatic_continuation": false,
+    "checkpoints": [
+      0,
+      100,
+      250
+    ],
+    "code_commit": "449d048113f6294a4fd43f07337c0d051e6ac51e",
+    "data_sha256": "b2ba11d762896bd42bc9b02d6858e2f77aaa795b9494af16569a54729ea807dd",
+    "effective_batch": 64,
+    "end_step": 250,
+    "endpoint_is_not_task_success": true,
+    "engineering_updates": 0,
+    "engineering_weights_or_optimizer_not_loaded": true,
+    "formal_updates_max": 250,
+    "microbatch": 8,
+    "new_Adam": true,
+    "parent_repo": "haofuly/SLA_base",
+    "parent_revision": "5bbdf3012ab643554aa2eb83ddeae9ace3dce476",
+    "phase": "FORMAL",
+    "physics_ticks": 0,
+    "plan": "3af4c69f74f1e907bc520fc32655918d72cfdd48",
+    "qualification_job": "739989.hopper-m-02",
+    "qualification_receipt": {
+      "path": "/hpctmp/e1192548/SLA-V92-SLA-BASE-FIRST-20261129-01/F1-QUALIFICATION-02/QUALIFICATION.json",
+      "sha256": "d665b45fa7b5d88fb82256865c4202c2a64af93777e7bbd2645f2e0e2669e191"
+    },
+    "remaining_course_steps_after_segment": 750,
+    "schedule": "WARMUP100_FIXED_COSINE2000",
+    "scope": "V92_A_SLA_FAST_FRESH_BASE0_TO250",
+    "start_step": 0,
+    "state_dropout": 0.25,
+    "teacher_feasibility_sha256": "335d0f413e14fa902f02bc7723173be7b6f04a07227aa591044e2b0230831975"
+  },
+  "reserved_h200_hours": 3,
+  "upper_reservation_after_admission_seconds": 590400,
+  "actual_formal_updates_at_admission": 0,
+  "actual_engineering_cumulative": 4,
+  "native_attempts": 0,
+  "physics_ticks": 0,
+  "predecessor_job": "739989.hopper-m-02",
+  "predecessor_terminal": "F_EXIT0_QUALIFICATION_PASS",
+  "pre_qsub_issues": [
+    {
+      "issue": "SHELL_PYTHON_VARIABLE_UNSET",
+      "effect": "NO_PBS_OR_OPTIMIZER_EFFECT",
+      "resolution": "EXPLICIT_PINNED_RUNTIME_INTERPRETER"
+    },
+    {
+      "issue": "AMGR_REPORT_TOKEN_EXPIRED",
+      "effect": "ADMISSION_STOPPED_BEFORE_CAPSULE_AND_QSUB",
+      "resolution": "USER_PREAUTHORIZED_INTERACTIVE_LOGIN_AND_FRESH_REAL_GRANT"
+    }
+  ],
+  "next": "CORELAB_FIXED_OFFLINE_AND_NATIVE_PREPARATION_WHILE_SINGLE_PBS_JOB_RUNS"
+}

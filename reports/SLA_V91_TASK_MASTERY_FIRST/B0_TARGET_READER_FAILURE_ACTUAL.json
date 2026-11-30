@@ -1,0 +1,24 @@
+{
+  "status": "ALL_8245_REAL_INPUT_ROWS_READ_THEN_NORMALIZED_ROUNDTRIP_DIAGNOSTIC_ASSERTION_FAILED",
+  "rows": 8245,
+  "row_ids_exact": true,
+  "last_row": {
+    "row": 8244,
+    "episode": "V7_D1_EARLY_TRAIN_19",
+    "anchor": 113,
+    "phase_audit_only": "WITHDRAW",
+    "split": "TRAIN_RECOVERY",
+    "task": "PLACE-red-right",
+    "support": 10,
+    "actual_input_sha256": "1e2a7a67c7eb8d62a422c9c96e53fdf07a4f5f4162f3b24bd4fdf2b107e0e904",
+    "scene_group_sha256": "0cb262f32873f66f90869105bbb71b64cd2b44c8de56129a457f31851468fc76",
+    "is_early214": true,
+    "is_recovery": true
+  },
+  "journal_sha256": "3deff1861a329de7d227703e188049e08e46a79e747d0306df382f3110c96956",
+  "original_worker_sha256": "78c611fcdab89b20a2ca259fdbdafbf270dc75716a3c37923332bd03ef380e5c",
+  "stderr": "Traceback (most recent call last):\n  File \"/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v9-base-multisource-20261129-01/CODE/v9_target_data.py\", line 89, in <module>\n    p=argparse.ArgumentParser(description=__doc__);p.add_argument('work',type=Path);p.add_argument('root',type=Path);run(**vars(p.parse_args()))\n                                                                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v9-base-multisource-20261129-01/CODE/v9_target_data.py\", line 56, in run\n    assert max_roundtrip<1e-8\n           ^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+  "optimizer_updates": 0,
+  "model_forwards": 0,
+  "numeric_state_not_saved": true
+}

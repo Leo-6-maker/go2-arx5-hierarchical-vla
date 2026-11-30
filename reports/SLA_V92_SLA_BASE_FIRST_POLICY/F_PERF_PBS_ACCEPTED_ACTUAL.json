@@ -1,0 +1,50 @@
+{
+  "binding_sha256": "e5ed0f30766103ff01db9bd28f69d9233d9144517ff4d7ad29028708602dcd57",
+  "code_commit": "10e1dc094d8950ad07cc12a3e558cb3116564393",
+  "engineering_updates_max": 6,
+  "formal_updates": 0,
+  "job": "740191.hopper-m-02",
+  "owner": "e1192548",
+  "project": "CFP04-CF-007",
+  "state": "Q",
+  "status": "REAL_F_PERF_PBS_ACCEPTED_QUEUED_NOT_GPU_QUALIFIED",
+  "time_sgt": "2026-11-29T18:40:22.908546+08:00",
+  "PBS": {
+    "job_state": "Q",
+    "Job_Owner": "e1192548@hopper-l-01.cm.cluster",
+    "project": "CFP04-CF-007",
+    "Resource_List": {
+      "am_job_cache": "{\"job.ngpus\": 1.0, \"job.walltime\": 3600, \"job.ncpus\": 12.0, \"job.queue_charge_rate\": 1.0, \"formula_constants\": \"\", \"am_cloud_enabled\": false}",
+      "mem": "225gb",
+      "ncpus": 12,
+      "ngpus": 1,
+      "nodect": 1,
+      "nodes": 1,
+      "place": "free",
+      "queue_charge_rate": 1,
+      "select": "1:ngpus=1:gpu_model=H200:ncpus=12:mem=225GB",
+      "walltime": "01:00:00"
+    },
+    "exec_host": null,
+    "qtime": "Sun Nov 29 18:39:24 2026"
+  },
+  "grant": {
+    "account": "e1192548",
+    "balance_gpu_units": 854457.6559999987,
+    "balance_su": 854457.6559999987,
+    "expiry_epoch": 1804867200.0,
+    "observed_epoch": 1795948764.520278,
+    "project": "CFP04-CF-007",
+    "required_units_at_queue_rate_one": 100.0,
+    "source": "HOPPER_AMGR_MEMBERSHIP_BALANCE_AND_CLUSTER_FORMULA",
+    "units_per_gpu_hour_at_queue_rate_one": 100.0,
+    "valid_from_epoch": 1773331200.0
+  },
+  "actual_engineering_before": 4,
+  "reserved_engineering": 6,
+  "actual_formal_cumulative": 250,
+  "no_formal_successor": true,
+  "project_reservation_upper_seconds": 594000,
+  "reservation_not_measured_consumption": true,
+  "source_receipt_sha256": "fef264f845124c5f07f3b817782fcb58c6447cc47563e178d81e1290c40b24b4"
+}

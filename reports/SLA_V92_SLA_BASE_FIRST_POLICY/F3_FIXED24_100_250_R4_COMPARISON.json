@@ -1,0 +1,623 @@
+{
+  "status": "SEALED_FIXED24_MATCHED_100_250_R4_COMPARISON_NO_NEW_COMPUTE",
+  "source_SHA256": {
+    "F3_DIAG_STEP0250_ACTUAL.json": "3eb4a54b6d50f08a51551ec4b8ccbd6a74705a0cfebbb279109a34a3ce3beddd",
+    "F3_DIAG_RESCORING_V2_ACTUAL.json": "3f6c3c6d34a9aecd07867ebe4dc8e56e68e86d9d88dcf2fc012b5f06b983b34d"
+  },
+  "same_all24_actor_packets_and_actual_noise": true,
+  "original_gates_and_thresholds_unchanged": true,
+  "corrected_physical_jaw_delta_units": true,
+  "counts": {
+    "SLA100": {
+      "ALL": {
+        "n": 24,
+        "geometry": 16,
+        "G7": 16,
+        "both": 14
+      },
+      "APPROACH_DESCEND": {
+        "n": 6,
+        "geometry": 4,
+        "G7": 6,
+        "both": 4
+      },
+      "CLOSE": {
+        "n": 6,
+        "geometry": 2,
+        "G7": 1,
+        "both": 1
+      },
+      "LIFT": {
+        "n": 6,
+        "geometry": 4,
+        "G7": 3,
+        "both": 3
+      },
+      "HOLD": {
+        "n": 6,
+        "geometry": 6,
+        "G7": 6,
+        "both": 6
+      }
+    },
+    "R4": {
+      "ALL": {
+        "n": 24,
+        "geometry": 21,
+        "G7": 20,
+        "both": 20
+      },
+      "APPROACH_DESCEND": {
+        "n": 6,
+        "geometry": 6,
+        "G7": 6,
+        "both": 6
+      },
+      "CLOSE": {
+        "n": 6,
+        "geometry": 3,
+        "G7": 3,
+        "both": 3
+      },
+      "LIFT": {
+        "n": 6,
+        "geometry": 6,
+        "G7": 5,
+        "both": 5
+      },
+      "HOLD": {
+        "n": 6,
+        "geometry": 6,
+        "G7": 6,
+        "both": 6
+      }
+    },
+    "SLA250": {
+      "ALL": {
+        "n": 24,
+        "geometry": 19,
+        "G7": 18,
+        "both": 18
+      },
+      "APPROACH_DESCEND": {
+        "n": 6,
+        "geometry": 6,
+        "G7": 6,
+        "both": 6
+      },
+      "CLOSE": {
+        "n": 6,
+        "geometry": 1,
+        "G7": 1,
+        "both": 1
+      },
+      "LIFT": {
+        "n": 6,
+        "geometry": 6,
+        "G7": 5,
+        "both": 5
+      },
+      "HOLD": {
+        "n": 6,
+        "geometry": 6,
+        "G7": 6,
+        "both": 6
+      }
+    }
+  },
+  "new_illegal_where_R4_legal": {
+    "SLA100": [
+      "DIAG03",
+      "DIAG05",
+      "DIAG10",
+      "DIAG11",
+      "DIAG14",
+      "DIAG17"
+    ],
+    "SLA250": [
+      "DIAG08",
+      "DIAG11"
+    ]
+  },
+  "failures": {
+    "SLA100": [
+      {
+        "id": "DIAG03",
+        "group": "APPROACH_DESCEND",
+        "geometry_pass": false,
+        "G7_pass": true,
+        "first_geometry_exceedance": {
+          "path": "nominal",
+          "channel": "linear_acceleration",
+          "k": 27,
+          "time_s": 1.35,
+          "region": "SUFFIX",
+          "first_ratio": 1.088973247269252,
+          "peak_ratio": 1.088973247269252,
+          "order": 3
+        },
+        "gripper": {
+          "first_seam_speed_m_s": 7.883338501893378e-05,
+          "maximum_speed_m_s": 7.883338501893378e-05,
+          "training_margin_exceeded": false,
+          "original_execution_speed_exceeded": false,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        },
+        "candidate_P10_jaw_change_mm": -0.0033413305371918223,
+        "teacher_P10_jaw_change_mm": -0.0034897322808979947
+      },
+      {
+        "id": "DIAG05",
+        "group": "APPROACH_DESCEND",
+        "geometry_pass": false,
+        "G7_pass": true,
+        "first_geometry_exceedance": {
+          "path": "nominal",
+          "channel": "linear_acceleration",
+          "k": 36,
+          "time_s": 1.8,
+          "region": "SUFFIX",
+          "first_ratio": 1.1750644762015556,
+          "peak_ratio": 1.1750644762015556,
+          "order": 3
+        },
+        "gripper": {
+          "first_seam_speed_m_s": 7.566940813538703e-05,
+          "maximum_speed_m_s": 7.566940813538703e-05,
+          "training_margin_exceeded": false,
+          "original_execution_speed_exceeded": false,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        },
+        "candidate_P10_jaw_change_mm": -0.0038050311585435814,
+        "teacher_P10_jaw_change_mm": -0.004072979348138106
+      },
+      {
+        "id": "DIAG06",
+        "group": "CLOSE",
+        "geometry_pass": false,
+        "G7_pass": false,
+        "first_geometry_exceedance": {
+          "path": "nominal",
+          "channel": "finger_velocity",
+          "k": 20,
+          "time_s": 1.0,
+          "region": "SUFFIX",
+          "first_ratio": 2.07422210666686,
+          "peak_ratio": 4.9394190571493235,
+          "order": 2
+        },
+        "gripper": {
+          "first_seam_speed_m_s": 0.06302429446237837,
+          "maximum_speed_m_s": 0.1975767622859731,
+          "training_margin_exceeded": true,
+          "original_execution_speed_exceeded": true,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        },
+        "candidate_P10_jaw_change_mm": 3.205572796932822,
+        "teacher_P10_jaw_change_mm": -14.917620834847934
+      },
+      {
+        "id": "DIAG07",
+        "group": "CLOSE",
+        "geometry_pass": false,
+        "G7_pass": false,
+        "first_geometry_exceedance": {
+          "path": "nominal",
+          "channel": "finger_velocity",
+          "k": 27,
+          "time_s": 1.35,
+          "region": "SUFFIX",
+          "first_ratio": 15.147286559234116,
+          "peak_ratio": 15.147286559234116,
+          "order": 2
+        },
+        "gripper": {
+          "first_seam_speed_m_s": 7.611114589342605e-05,
+          "maximum_speed_m_s": 0.6058914623693648,
+          "training_margin_exceeded": true,
+          "original_execution_speed_exceeded": true,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        },
+        "candidate_P10_jaw_change_mm": -0.015835373971144484,
+        "teacher_P10_jaw_change_mm": -3.156973053554071
+      },
+      {
+        "id": "DIAG09",
+        "group": "CLOSE",
+        "geometry_pass": false,
+        "G7_pass": false,
+        "first_geometry_exceedance": {
+          "path": "nominal",
+          "channel": "finger_velocity",
+          "k": 9,
+          "time_s": 0.45,
+          "region": "P10",
+          "first_ratio": 1.1902252052224012,
+          "peak_ratio": 4.18997688305337,
+          "order": 2
+        },
+        "gripper": {
+          "first_seam_speed_m_s": 0.023563923811381476,
+          "maximum_speed_m_s": 0.16759907532213478,
+          "training_margin_exceeded": true,
+          "original_execution_speed_exceeded": true,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        },
+        "candidate_P10_jaw_change_mm": -1.7450583756917284,
+        "teacher_P10_jaw_change_mm": -14.921510716090248
+      },
+      {
+        "id": "DIAG10",
+        "group": "CLOSE",
+        "geometry_pass": true,
+        "G7_pass": false,
+        "first_geometry_exceedance": null,
+        "gripper": {
+          "first_seam_speed_m_s": 0.43735316456841505,
+          "maximum_speed_m_s": 0.43735316456841505,
+          "training_margin_exceeded": true,
+          "original_execution_speed_exceeded": true,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        },
+        "candidate_P10_jaw_change_mm": -22.27059082212189,
+        "teacher_P10_jaw_change_mm": -17.01003078715737
+      },
+      {
+        "id": "DIAG11",
+        "group": "CLOSE",
+        "geometry_pass": false,
+        "G7_pass": false,
+        "first_geometry_exceedance": {
+          "path": "nominal",
+          "channel": "finger_velocity",
+          "k": 20,
+          "time_s": 1.0,
+          "region": "SUFFIX",
+          "first_ratio": 15.62991075594894,
+          "peak_ratio": 15.62991075594894,
+          "order": 2
+        },
+        "gripper": {
+          "first_seam_speed_m_s": 0.1743645563230907,
+          "maximum_speed_m_s": 0.6251964302379578,
+          "training_margin_exceeded": true,
+          "original_execution_speed_exceeded": true,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        },
+        "candidate_P10_jaw_change_mm": 16.69298041680821,
+        "teacher_P10_jaw_change_mm": -17.009909357924908
+      },
+      {
+        "id": "DIAG12",
+        "group": "LIFT",
+        "geometry_pass": true,
+        "G7_pass": false,
+        "first_geometry_exceedance": null,
+        "gripper": {
+          "first_seam_speed_m_s": 0.1052106868911613,
+          "maximum_speed_m_s": 0.1052106868911613,
+          "training_margin_exceeded": true,
+          "original_execution_speed_exceeded": true,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        },
+        "candidate_P10_jaw_change_mm": -17.317321497111006,
+        "teacher_P10_jaw_change_mm": -17.315577505444587
+      },
+      {
+        "id": "DIAG14",
+        "group": "LIFT",
+        "geometry_pass": false,
+        "G7_pass": false,
+        "first_geometry_exceedance": {
+          "path": "nominal",
+          "channel": "finger_velocity",
+          "k": 0,
+          "time_s": 0.0,
+          "region": "P10",
+          "first_ratio": 2.598324465522722,
+          "peak_ratio": 2.598324465522722,
+          "order": 2
+        },
+        "gripper": {
+          "first_seam_speed_m_s": 0.22943034367733844,
+          "maximum_speed_m_s": 0.22943034367733844,
+          "training_margin_exceeded": true,
+          "original_execution_speed_exceeded": true,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        },
+        "candidate_P10_jaw_change_mm": -16.779865592109257,
+        "teacher_P10_jaw_change_mm": -17.084230332942774
+      },
+      {
+        "id": "DIAG17",
+        "group": "LIFT",
+        "geometry_pass": false,
+        "G7_pass": false,
+        "first_geometry_exceedance": {
+          "path": "nominal",
+          "channel": "finger_velocity",
+          "k": 0,
+          "time_s": 0.0,
+          "region": "P10",
+          "first_ratio": 2.3999661212464223,
+          "peak_ratio": 2.3999661212464223,
+          "order": 2
+        },
+        "gripper": {
+          "first_seam_speed_m_s": 0.1215405103173844,
+          "maximum_speed_m_s": 0.1215405103173844,
+          "training_margin_exceeded": true,
+          "original_execution_speed_exceeded": true,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        },
+        "candidate_P10_jaw_change_mm": -6.187604678701693,
+        "teacher_P10_jaw_change_mm": -17.215655849768797
+      }
+    ],
+    "R4": [
+      {
+        "id": "DIAG06",
+        "group": "CLOSE",
+        "geometry_pass": false,
+        "G7_pass": false,
+        "first_geometry_exceedance": {
+          "path": "nominal",
+          "channel": "finger_velocity",
+          "k": 13,
+          "time_s": 0.65,
+          "region": "SUFFIX",
+          "first_ratio": 1.0624556543908508,
+          "peak_ratio": 1.0624556543908508,
+          "order": 2
+        },
+        "gripper": {
+          "first_seam_speed_m_s": 0.00029664105387530726,
+          "maximum_speed_m_s": 0.042498226175633896,
+          "training_margin_exceeded": true,
+          "original_execution_speed_exceeded": true,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        },
+        "candidate_P10_jaw_change_mm": -12.182875142374156,
+        "teacher_P10_jaw_change_mm": -14.917620834847934
+      },
+      {
+        "id": "DIAG07",
+        "group": "CLOSE",
+        "geometry_pass": false,
+        "G7_pass": false,
+        "first_geometry_exceedance": {
+          "path": "nominal",
+          "channel": "finger_velocity",
+          "k": 22,
+          "time_s": 1.1,
+          "region": "SUFFIX",
+          "first_ratio": 1.087001292405092,
+          "peak_ratio": 1.087001292405092,
+          "order": 2
+        },
+        "gripper": {
+          "first_seam_speed_m_s": 0.00018606176154706278,
+          "maximum_speed_m_s": 0.04348005169620375,
+          "training_margin_exceeded": true,
+          "original_execution_speed_exceeded": true,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        },
+        "candidate_P10_jaw_change_mm": -3.3934142854967417,
+        "teacher_P10_jaw_change_mm": -3.156973053554071
+      },
+      {
+        "id": "DIAG09",
+        "group": "CLOSE",
+        "geometry_pass": false,
+        "G7_pass": false,
+        "first_geometry_exceedance": {
+          "path": "nominal",
+          "channel": "finger_velocity",
+          "k": 14,
+          "time_s": 0.7000000000000001,
+          "region": "SUFFIX",
+          "first_ratio": 1.0209182494449014,
+          "peak_ratio": 1.0209182494449014,
+          "order": 2
+        },
+        "gripper": {
+          "first_seam_speed_m_s": 0.005267724438094007,
+          "maximum_speed_m_s": 0.040836729977796055,
+          "training_margin_exceeded": true,
+          "original_execution_speed_exceeded": true,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        },
+        "candidate_P10_jaw_change_mm": -12.67692027730502,
+        "teacher_P10_jaw_change_mm": -14.921510716090248
+      },
+      {
+        "id": "DIAG12",
+        "group": "LIFT",
+        "geometry_pass": true,
+        "G7_pass": false,
+        "first_geometry_exceedance": null,
+        "gripper": {
+          "first_seam_speed_m_s": 0.06142509377565471,
+          "maximum_speed_m_s": 0.06142509377565471,
+          "training_margin_exceeded": true,
+          "original_execution_speed_exceeded": true,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        },
+        "candidate_P10_jaw_change_mm": -16.920121903358027,
+        "teacher_P10_jaw_change_mm": -17.315577505444587
+      }
+    ],
+    "SLA250": [
+      {
+        "id": "DIAG06",
+        "group": "CLOSE",
+        "geometry_pass": false,
+        "G7_pass": false,
+        "first_geometry_exceedance": {
+          "path": "nominal",
+          "channel": "finger_velocity",
+          "k": 17,
+          "time_s": 0.8500000000000001,
+          "region": "SUFFIX",
+          "first_ratio": 1.2209724243161801,
+          "peak_ratio": 2.5810474810103714,
+          "order": 2
+        },
+        "gripper": {
+          "first_seam_speed_m_s": 0.043541817020780055,
+          "maximum_speed_m_s": 0.10324189924041494,
+          "training_margin_exceeded": true,
+          "original_execution_speed_exceeded": true,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        },
+        "candidate_P10_jaw_change_mm": 0.7156016148578137,
+        "teacher_P10_jaw_change_mm": -14.917620834847934
+      },
+      {
+        "id": "DIAG07",
+        "group": "CLOSE",
+        "geometry_pass": false,
+        "G7_pass": false,
+        "first_geometry_exceedance": {
+          "path": "nominal",
+          "channel": "finger_velocity",
+          "k": 23,
+          "time_s": 1.1500000000000001,
+          "region": "SUFFIX",
+          "first_ratio": 1.1299021052671303,
+          "peak_ratio": 1.3454562206807308,
+          "order": 2
+        },
+        "gripper": {
+          "first_seam_speed_m_s": 8.33030547499336e-05,
+          "maximum_speed_m_s": 0.05381824882722916,
+          "training_margin_exceeded": true,
+          "original_execution_speed_exceeded": true,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        },
+        "candidate_P10_jaw_change_mm": -0.6482532947027914,
+        "teacher_P10_jaw_change_mm": -3.156973053554071
+      },
+      {
+        "id": "DIAG08",
+        "group": "CLOSE",
+        "geometry_pass": false,
+        "G7_pass": false,
+        "first_geometry_exceedance": {
+          "path": "nominal",
+          "channel": "finger_velocity",
+          "k": 20,
+          "time_s": 1.0,
+          "region": "SUFFIX",
+          "first_ratio": 1.005696100699052,
+          "peak_ratio": 1.005696100699052,
+          "order": 2
+        },
+        "gripper": {
+          "first_seam_speed_m_s": 0.0004747432772579663,
+          "maximum_speed_m_s": 0.040227844027962006,
+          "training_margin_exceeded": true,
+          "original_execution_speed_exceeded": true,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        },
+        "candidate_P10_jaw_change_mm": -4.353467277447918,
+        "teacher_P10_jaw_change_mm": -3.1569217691310643
+      },
+      {
+        "id": "DIAG09",
+        "group": "CLOSE",
+        "geometry_pass": false,
+        "G7_pass": false,
+        "first_geometry_exceedance": {
+          "path": "nominal",
+          "channel": "finger_velocity",
+          "k": 5,
+          "time_s": 0.25,
+          "region": "P10",
+          "first_ratio": 1.2065280715467253,
+          "peak_ratio": 1.4174209126984316,
+          "order": 2
+        },
+        "gripper": {
+          "first_seam_speed_m_s": 0.012202676320589023,
+          "maximum_speed_m_s": 0.05669683650793733,
+          "training_margin_exceeded": true,
+          "original_execution_speed_exceeded": true,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        },
+        "candidate_P10_jaw_change_mm": -14.08413661879325,
+        "teacher_P10_jaw_change_mm": -14.921510716090248
+      },
+      {
+        "id": "DIAG11",
+        "group": "CLOSE",
+        "geometry_pass": false,
+        "G7_pass": false,
+        "first_geometry_exceedance": {
+          "path": "nominal",
+          "channel": "finger_velocity",
+          "k": 7,
+          "time_s": 0.35000000000000003,
+          "region": "P10",
+          "first_ratio": 1.1067241607537037,
+          "peak_ratio": 1.414384710359099,
+          "order": 2
+        },
+        "gripper": {
+          "first_seam_speed_m_s": 0.16719113119529144,
+          "maximum_speed_m_s": 0.16719113119529144,
+          "training_margin_exceeded": true,
+          "original_execution_speed_exceeded": true,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        },
+        "candidate_P10_jaw_change_mm": -3.3679638530554787,
+        "teacher_P10_jaw_change_mm": -17.009909357924908
+      },
+      {
+        "id": "DIAG12",
+        "group": "LIFT",
+        "geometry_pass": true,
+        "G7_pass": false,
+        "first_geometry_exceedance": null,
+        "gripper": {
+          "first_seam_speed_m_s": 0.10520104069710053,
+          "maximum_speed_m_s": 0.10520104069710053,
+          "training_margin_exceeded": true,
+          "original_execution_speed_exceeded": true,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        },
+        "candidate_P10_jaw_change_mm": -17.317394022170216,
+        "teacher_P10_jaw_change_mm": -17.315577505444587
+      }
+    ]
+  },
+  "SLA250_native_admitted": false,
+  "reason": "SLA250_HAS_TWO_NEW_ILLEGAL_CLOSE_WINDOWS_WHERE_MATCHED_R4_IS_LEGAL",
+  "no_blind_formal500": true,
+  "new_model_calls": 0,
+  "new_optimizer_updates": 0,
+  "new_physics_ticks": 0,
+  "fixed_offline_actual_cumulative": 82,
+  "task_success_not_measured_by_offline_legality": true,
+  "source_code_SHA256": "94ea9c837152e20dd5514806765bb20de71bb0873c37d9cdb27ee819fc0803ad"
+}

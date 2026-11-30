@@ -1,0 +1,218 @@
+{
+  "status": "FULL_REAL_ADVANCE_CLOCK_FRESHNESS_AND_ONCE_ENTER_CPU_PATH_PASS_NO_NATIVE",
+  "actual_old_source_SHA256": "0756756f9eaff4c3eee08e12d247d77b09684f6db6e25ed6513998768edb3aa2",
+  "prepared_new_source_SHA256": "56bcfdb9904e652639a212ae346b62032db058282025fda087fefd1e1ae880a8",
+  "original_failure_reproduced": true,
+  "new_registered_single_fault_grant_accepted_once": true,
+  "unchanged_original_reference_check_proves_full25_ticks_not_one": true,
+  "original_normal25_route_unchanged": true,
+  "expired_future_outside_cap_changed_packet_and_duplicate_rejected": true,
+  "actual_tick_cap_remains6204": true,
+  "no_new_reference_or_physics_clock_relaxation": true,
+  "all_objects_are_private_CPU_fixture": true,
+  "results": [
+    {
+      "revision": "ORIGINAL_FAULT_BRIDGE",
+      "scenario": "registered_fault",
+      "ENTER_count": 0,
+      "requested_actual_step_quota": 6204,
+      "original_EEF_freshness_proofs": [],
+      "expected_CPU_exception": {
+        "type": "ValueError",
+        "message": "ACTUAL_SOURCE_AND_COMPLETE_RELATIVE_ATOMS_REQUIRED"
+      },
+      "actual_integrations": 0
+    },
+    {
+      "revision": "ORIGINAL_FAULT_BRIDGE",
+      "scenario": "expired_reference",
+      "ENTER_count": 0,
+      "requested_actual_step_quota": 6204,
+      "original_EEF_freshness_proofs": [],
+      "expected_CPU_exception": {
+        "type": "ValueError",
+        "message": "ACTUAL_SOURCE_AND_COMPLETE_RELATIVE_ATOMS_REQUIRED"
+      },
+      "actual_integrations": 0
+    },
+    {
+      "revision": "ORIGINAL_FAULT_BRIDGE",
+      "scenario": "future_reference",
+      "ENTER_count": 0,
+      "requested_actual_step_quota": 6204,
+      "original_EEF_freshness_proofs": [],
+      "expected_CPU_exception": {
+        "type": "ValueError",
+        "message": "ACTUAL_SOURCE_AND_COMPLETE_RELATIVE_ATOMS_REQUIRED"
+      },
+      "actual_integrations": 0
+    },
+    {
+      "revision": "ORIGINAL_FAULT_BRIDGE",
+      "scenario": "outside_cap",
+      "ENTER_count": 0,
+      "requested_actual_step_quota": 6205,
+      "original_EEF_freshness_proofs": [],
+      "expected_CPU_exception": {
+        "type": "PermissionError",
+        "message": "EXACT_REGISTERED_NATIVE_PAUSE_REQUIRED"
+      },
+      "actual_integrations": 0
+    },
+    {
+      "revision": "ORIGINAL_FAULT_BRIDGE",
+      "scenario": "changed_packet",
+      "ENTER_count": 0,
+      "requested_actual_step_quota": 6204,
+      "original_EEF_freshness_proofs": [],
+      "expected_CPU_exception": {
+        "type": "PermissionError",
+        "message": "EXACT_REGISTERED_NATIVE_PAUSE_REQUIRED"
+      },
+      "actual_integrations": 0
+    },
+    {
+      "revision": "ORIGINAL_FAULT_BRIDGE",
+      "scenario": "repeated_ENTER",
+      "ENTER_count": 0,
+      "requested_actual_step_quota": 6204,
+      "original_EEF_freshness_proofs": [],
+      "expected_CPU_exception": {
+        "type": "PermissionError",
+        "message": "EXACT_REGISTERED_NATIVE_PAUSE_REQUIRED"
+      },
+      "actual_integrations": 0
+    },
+    {
+      "revision": "ORIGINAL_FAULT_BRIDGE",
+      "scenario": "normal25",
+      "ENTER_count": 1,
+      "requested_actual_step_quota": 6178,
+      "original_EEF_freshness_proofs": [
+        {
+          "source_mpc_s": 12.106,
+          "native_start_s": 12.306000000000777,
+          "native_end_s": 12.356000000000778,
+          "deadline_s": 12.506,
+          "remaining_at_install_s": 0.19999999999922302,
+          "expiry_margin_s": 0.1499999999992223,
+          "requested_reference_proof_ticks": 25
+        }
+      ],
+      "expected_CPU_exception": {
+        "type": "RuntimeError",
+        "message": "CPU_SIMULATED_OWNER_STOP_BEFORE_NEXT_STATE"
+      },
+      "actual_integrations": 0
+    },
+    {
+      "revision": "STRICT_25TICK_FRESHNESS_PROOF_FOR_ONE_FAULT_TICK",
+      "scenario": "registered_fault",
+      "ENTER_count": 1,
+      "requested_actual_step_quota": 6204,
+      "original_EEF_freshness_proofs": [
+        {
+          "source_mpc_s": 12.106,
+          "native_start_s": 12.406000000000812,
+          "native_end_s": 12.456000000000813,
+          "deadline_s": 12.506,
+          "remaining_at_install_s": 0.09999999999918785,
+          "expiry_margin_s": 0.04999999999918714,
+          "requested_reference_proof_ticks": 25
+        }
+      ],
+      "expected_CPU_exception": {
+        "type": "RuntimeError",
+        "message": "CPU_SIMULATED_OWNER_STOP_BEFORE_NEXT_STATE"
+      },
+      "actual_integrations": 0
+    },
+    {
+      "revision": "STRICT_25TICK_FRESHNESS_PROOF_FOR_ONE_FAULT_TICK",
+      "scenario": "expired_reference",
+      "ENTER_count": 0,
+      "requested_actual_step_quota": 6204,
+      "original_EEF_freshness_proofs": [],
+      "expected_CPU_exception": {
+        "type": "ValueError",
+        "message": "WINDOW_REACHES_REFERENCE_DEADLINE_RENEW_FIRST"
+      },
+      "actual_integrations": 0
+    },
+    {
+      "revision": "STRICT_25TICK_FRESHNESS_PROOF_FOR_ONE_FAULT_TICK",
+      "scenario": "future_reference",
+      "ENTER_count": 0,
+      "requested_actual_step_quota": 6204,
+      "original_EEF_freshness_proofs": [],
+      "expected_CPU_exception": {
+        "type": "ValueError",
+        "message": "ACTUAL_SOURCE_AND_COMPLETE_RELATIVE_ATOMS_REQUIRED"
+      },
+      "actual_integrations": 0
+    },
+    {
+      "revision": "STRICT_25TICK_FRESHNESS_PROOF_FOR_ONE_FAULT_TICK",
+      "scenario": "outside_cap",
+      "ENTER_count": 0,
+      "requested_actual_step_quota": 6205,
+      "original_EEF_freshness_proofs": [],
+      "expected_CPU_exception": {
+        "type": "PermissionError",
+        "message": "EXACT_REGISTERED_NATIVE_PAUSE_REQUIRED"
+      },
+      "actual_integrations": 0
+    },
+    {
+      "revision": "STRICT_25TICK_FRESHNESS_PROOF_FOR_ONE_FAULT_TICK",
+      "scenario": "changed_packet",
+      "ENTER_count": 0,
+      "requested_actual_step_quota": 6204,
+      "original_EEF_freshness_proofs": [],
+      "expected_CPU_exception": {
+        "type": "PermissionError",
+        "message": "EXACT_REGISTERED_NATIVE_PAUSE_REQUIRED"
+      },
+      "actual_integrations": 0
+    },
+    {
+      "revision": "STRICT_25TICK_FRESHNESS_PROOF_FOR_ONE_FAULT_TICK",
+      "scenario": "repeated_ENTER",
+      "ENTER_count": 0,
+      "requested_actual_step_quota": 6204,
+      "original_EEF_freshness_proofs": [],
+      "expected_CPU_exception": {
+        "type": "PermissionError",
+        "message": "EXACT_REGISTERED_NATIVE_PAUSE_REQUIRED"
+      },
+      "actual_integrations": 0
+    },
+    {
+      "revision": "STRICT_25TICK_FRESHNESS_PROOF_FOR_ONE_FAULT_TICK",
+      "scenario": "normal25",
+      "ENTER_count": 1,
+      "requested_actual_step_quota": 6178,
+      "original_EEF_freshness_proofs": [
+        {
+          "source_mpc_s": 12.106,
+          "native_start_s": 12.306000000000777,
+          "native_end_s": 12.356000000000778,
+          "deadline_s": 12.506,
+          "remaining_at_install_s": 0.19999999999922302,
+          "expiry_margin_s": 0.1499999999992223,
+          "requested_reference_proof_ticks": 25
+        }
+      ],
+      "expected_CPU_exception": {
+        "type": "RuntimeError",
+        "message": "CPU_SIMULATED_OWNER_STOP_BEFORE_NEXT_STATE"
+      },
+      "actual_integrations": 0
+    }
+  ],
+  "new_native_starts": 0,
+  "new_physics_ticks": 0,
+  "new_model_calls": 0,
+  "new_optimizer_updates": 0,
+  "source_SHA256": "e5b4c650b96275e2ec375fc4ffd78ceecdcd1d4c86bfb1d7136d97c4b8840fc8"
+}

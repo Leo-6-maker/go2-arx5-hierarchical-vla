@@ -1,0 +1,45 @@
+{
+  "status": "CPU_PREPROCESS_NUMERIC_DIFFERENCE_REQUIRES_REVIEW",
+  "real_logical_batch64": true,
+  "bank_step": 250,
+  "actual_rows_SHA256": "e3bd8817095eab8e0d83f76932e8dbcd51afe7c5b7216eacca6dbdba29147363",
+  "max_preprocess_leaf_abs": 1.7881393432617188e-06,
+  "all_state_dropout_and_rows_exact": true,
+  "finite_prefetch_cursor_exact": true,
+  "toy_updates": {
+    "8": {
+      "toy_gradient_max_abs": 0.0,
+      "toy_parameter_update_max_abs": 0.0,
+      "loss": 0.6718352437019348,
+      "global_clip_multiplier": 1.0,
+      "finite": true
+    },
+    "16": {
+      "toy_gradient_max_abs": 9.313225746154785e-09,
+      "toy_parameter_update_max_abs": 0.0,
+      "loss": 0.6718352437019348,
+      "global_clip_multiplier": 1.0,
+      "finite": true
+    },
+    "32": {
+      "toy_gradient_max_abs": 9.313225746154785e-09,
+      "toy_parameter_update_max_abs": 0.0,
+      "loss": 0.6718352437019348,
+      "global_clip_multiplier": 1.0,
+      "finite": true
+    },
+    "64": {
+      "toy_gradient_max_abs": 9.313225746154785e-09,
+      "toy_parameter_update_max_abs": 0.0,
+      "loss": 0.6718352437019348,
+      "global_clip_multiplier": 1.0,
+      "finite": true
+    }
+  },
+  "actual_neural_model_calls": 0,
+  "actual_neural_optimizer_updates": 0,
+  "physics_ticks": 0,
+  "not_GPU_qualification": true,
+  "wall_s": 8.990587554872036,
+  "kernel_source_sha256": "2d824a0b07df8834c33cb537a6b49d9ea0c87387df5be61632ed3bd4af0aedcb"
+}

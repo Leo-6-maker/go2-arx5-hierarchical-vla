@@ -1,0 +1,309 @@
+{
+  "status": "EXISTING6_GRADIENT_SNAPSHOTS_18_DISJOINT_GROUPS_CPU_DECOMPOSITION_ONLY",
+  "source_receipt": "F5_POSTTRAIN_GRADIENT_ACTUAL.json",
+  "source_SHA256": "e9fdd2c2e4385bba730e6c7d5f653bd2fa694c17617c7f227ff51646eba61729",
+  "source_GPU_job": "741075.hopper-m-02",
+  "logical_snapshots": 6,
+  "group_rows": 18,
+  "maximum_partition_relative_error": 2.3044756100692468e-07,
+  "rows": [
+    {
+      "role": "CONTROL",
+      "step": 250,
+      "bank": 382,
+      "groups": {
+        "expert": {
+          "FM_norm": 0.04586491361260414,
+          "aux_norm": 8.519493103027344,
+          "raw_dot": -0.10726472735404968,
+          "raw_cosine": -0.27451279881506685,
+          "FM_squared_norm_fraction": 0.7295924276850564,
+          "aux_squared_norm_fraction": 0.7003739371452993,
+          "signed_fraction_of_global_dot": 0.7981250130278266,
+          "hypothetical_global_cap_weighted_group_ratio": 0.24494289017268087,
+          "hypothetical_raw_FM_projection_normalized": 0.9327600416688459
+        },
+        "io": {
+          "FM_norm": 0.02749682031571865,
+          "aux_norm": 5.430754661560059,
+          "raw_dot": -0.0249326154589653,
+          "raw_cosine": -0.16696489916835666,
+          "FM_squared_norm_fraction": 0.2622310473600036,
+          "aux_squared_norm_fraction": 0.28459209479598846,
+          "signed_fraction_of_global_dot": 0.18551619464171593,
+          "hypothetical_global_cap_weighted_group_ratio": 0.2604410095209199,
+          "hypothetical_raw_FM_projection_normalized": 0.9565154931060346
+        },
+        "vlm_lora": {
+          "FM_norm": 0.004855419509112835,
+          "aux_norm": 1.2482010126113892,
+          "raw_dot": -0.0021985643543303013,
+          "raw_cosine": -0.3627670996853821,
+          "FM_squared_norm_fraction": 0.008176598561870682,
+          "aux_squared_norm_fraction": 0.015033895467228858,
+          "signed_fraction_of_global_dot": 0.016358865092254753,
+          "hypothetical_global_cap_weighted_group_ratio": 0.33899198786355356,
+          "hypothetical_raw_FM_projection_normalized": 0.8770248597461564
+        }
+      },
+      "hypothetical_global_cap_coefficient": 0.0013186564460976634,
+      "hypothetical_raw_global_FM_projection_normalized": 0.9385337338944439,
+      "partition_relative_errors": [
+        7.36069306584731e-08,
+        7.25914834138239e-08,
+        7.27617972235983e-08
+      ]
+    },
+    {
+      "role": "CONTROL",
+      "step": 250,
+      "bank": 527,
+      "groups": {
+        "expert": {
+          "FM_norm": 0.040270064026117325,
+          "aux_norm": 20.34341049194336,
+          "raw_dot": 0.3758109211921692,
+          "raw_cosine": 0.4587365183924536,
+          "FM_squared_norm_fraction": 0.6618669877000967,
+          "aux_squared_norm_fraction": 0.7885527701786176,
+          "signed_fraction_of_global_dot": 0.7359330759090407,
+          "hypothetical_global_cap_weighted_group_ratio": 0.27287894635909776,
+          "hypothetical_raw_FM_projection_normalized": 1.1251795377953737
+        },
+        "io": {
+          "FM_norm": 0.02753514237701893,
+          "aux_norm": 9.876949310302734,
+          "raw_dot": 0.11976498365402222,
+          "raw_cosine": 0.4403720107266985,
+          "FM_squared_norm_fraction": 0.30944304983276977,
+          "aux_squared_norm_fraction": 0.18587838339888793,
+          "signed_fraction_of_global_dot": 0.23453020611295933,
+          "hypothetical_global_cap_weighted_group_ratio": 0.19375998208574133,
+          "hypothetical_raw_FM_projection_normalized": 1.085326472909467
+        },
+        "vlm_lora": {
+          "FM_norm": 0.008384239859879017,
+          "aux_norm": 3.663222312927246,
+          "raw_dot": 0.01508321426808834,
+          "raw_cosine": 0.4910966034166254,
+          "FM_squared_norm_fraction": 0.028690192914694608,
+          "aux_squared_norm_fraction": 0.025568767175088006,
+          "signed_fraction_of_global_dot": 0.029536758100846484,
+          "hypothetical_global_cap_weighted_group_ratio": 0.23600878479274118,
+          "hypothetical_raw_FM_projection_normalized": 1.1159031125882004
+        }
+      },
+      "hypothetical_global_cap_coefficient": 0.0005401676698020835,
+      "hypothetical_raw_global_FM_projection_normalized": 1.1125811657533853,
+      "partition_relative_errors": [
+        2.3044756100692468e-07,
+        7.92474064864896e-08,
+        4.0122846526581224e-08
+      ]
+    },
+    {
+      "role": "F5",
+      "step": 100,
+      "bank": 382,
+      "groups": {
+        "expert": {
+          "FM_norm": 0.06805898249149323,
+          "aux_norm": 22.819822311401367,
+          "raw_dot": 0.5825363397598267,
+          "raw_cosine": 0.37508121342783957,
+          "FM_squared_norm_fraction": 0.5724919779419483,
+          "aux_squared_norm_fraction": 0.6300605663233174,
+          "signed_fraction_of_global_dot": 0.5897384947495297,
+          "hypothetical_global_cap_weighted_group_ratio": 0.2622686951517859,
+          "hypothetical_raw_FM_projection_normalized": 1.098372060421668
+        },
+        "io": {
+          "FM_norm": 0.058541376143693924,
+          "aux_norm": 16.808818817138672,
+          "raw_dot": 0.39549076557159424,
+          "raw_cosine": 0.40191685953882494,
+          "FM_squared_norm_fraction": 0.4235691838675964,
+          "aux_squared_norm_fraction": 0.34184731588102696,
+          "signed_fraction_of_global_dot": 0.40038039321579805,
+          "hypothetical_global_cap_weighted_group_ratio": 0.2245918113238931,
+          "hypothetical_raw_FM_projection_normalized": 1.0902672354854355
+        },
+        "vlm_lora": {
+          "FM_norm": 0.005645404569804668,
+          "aux_norm": 4.81850528717041,
+          "raw_dot": 0.009760566055774689,
+          "raw_cosine": 0.3588125251203407,
+          "FM_squared_norm_fraction": 0.003939024141786571,
+          "aux_squared_norm_fraction": 0.02809198721497531,
+          "signed_fraction_of_global_dot": 0.00988124026049453,
+          "hypothetical_global_cap_weighted_group_ratio": 0.6676316524843467,
+          "hypothetical_raw_FM_projection_normalized": 1.2395545990781742
+        }
+      },
+      "hypothetical_global_cap_coefficient": 0.0007822033093782673,
+      "hypothetical_raw_global_FM_projection_normalized": 1.0954952338136656,
+      "partition_relative_errors": [
+        1.859513311304412e-07,
+        1.305806802929953e-07,
+        1.2822582226694203e-07
+      ]
+    },
+    {
+      "role": "F5",
+      "step": 100,
+      "bank": 527,
+      "groups": {
+        "expert": {
+          "FM_norm": 0.09493115544319153,
+          "aux_norm": 16.77608871459961,
+          "raw_dot": -0.13774386048316956,
+          "raw_cosine": -0.08649136867954693,
+          "FM_squared_norm_fraction": 0.6442883915065977,
+          "aux_squared_norm_fraction": 0.42664286849300104,
+          "signed_fraction_of_global_dot": 0.6338284081042355,
+          "hypothetical_global_cap_weighted_group_ratio": 0.20343801081945054,
+          "hypothetical_raw_FM_projection_normalized": 0.9824043680027812
+        },
+        "io": {
+          "FM_norm": 0.07008348405361176,
+          "aux_norm": 19.346052169799805,
+          "raw_dot": -0.08064210414886475,
+          "raw_cosine": -0.05947765161486502,
+          "FM_squared_norm_fraction": 0.35115118653852573,
+          "aux_squared_norm_fraction": 0.567371833067563,
+          "signed_fraction_of_global_dot": 0.37107466219952695,
+          "hypothetical_global_cap_weighted_group_ratio": 0.31778019292922544,
+          "hypothetical_raw_FM_projection_normalized": 0.9810991803948509
+        },
+        "vlm_lora": {
+          "FM_norm": 0.007986665703356266,
+          "aux_norm": 1.9870043992996216,
+          "raw_dot": 0.0010655131191015244,
+          "raw_cosine": 0.06714202973753493,
+          "FM_squared_norm_fraction": 0.0045603039089134965,
+          "aux_squared_norm_fraction": 0.005985228286527149,
+          "signed_fraction_of_global_dot": -0.004902958881254942,
+          "hypothetical_global_cap_weighted_group_ratio": 0.2864068993086347,
+          "hypothetical_raw_FM_projection_normalized": 1.0192299405504155
+        }
+      },
+      "hypothetical_global_cap_coefficient": 0.001151198336913174,
+      "hypothetical_raw_global_FM_projection_normalized": 0.9821139896980355,
+      "partition_relative_errors": [
+        1.1804596312543879e-07,
+        7.015290880935642e-08,
+        1.114225074973634e-07
+      ]
+    },
+    {
+      "role": "F5",
+      "step": 250,
+      "bank": 382,
+      "groups": {
+        "expert": {
+          "FM_norm": 0.15058758854866028,
+          "aux_norm": 7.627589225769043,
+          "raw_dot": -0.0015071779489517212,
+          "raw_cosine": -0.0013121638116693553,
+          "FM_squared_norm_fraction": 0.5092940779777037,
+          "aux_squared_norm_fraction": 0.7304325561730558,
+          "signed_fraction_of_global_dot": 0.0037672156110703436,
+          "hypothetical_global_cap_weighted_group_ratio": 0.29939583643179196,
+          "hypothetical_raw_FM_projection_normalized": 0.9996071436180697
+        },
+        "io": {
+          "FM_norm": 0.14749675989151,
+          "aux_norm": 4.604860305786133,
+          "raw_dot": -0.3988320231437683,
+          "raw_cosine": -0.5872068072653097,
+          "FM_squared_norm_fraction": 0.48860198733848437,
+          "aux_squared_norm_fraction": 0.26621863261187695,
+          "signed_fraction_of_global_dot": 0.9968870794765728,
+          "hypothetical_global_cap_weighted_group_ratio": 0.18453621913626486,
+          "hypothetical_raw_FM_projection_normalized": 0.8916390759361823
+        },
+        "vlm_lora": {
+          "FM_norm": 0.009678659960627556,
+          "aux_norm": 0.5164535641670227,
+          "raw_dot": 0.00026172975776717067,
+          "raw_cosine": 0.05236083844115799,
+          "FM_squared_norm_fraction": 0.002103878875624857,
+          "aux_squared_norm_fraction": 0.003348637115712319,
+          "signed_fraction_of_global_dot": -0.0006541977541722439,
+          "hypothetical_global_cap_weighted_group_ratio": 0.31540144989646113,
+          "hypothetical_raw_FM_projection_normalized": 1.0165146843621355
+        }
+      },
+      "hypothetical_global_cap_coefficient": 0.005910818699761196,
+      "hypothetical_raw_global_FM_projection_normalized": 0.9468893077887864,
+      "partition_relative_errors": [
+        5.580818715579896e-08,
+        1.74099354914061e-07,
+        9.733347096858392e-08
+      ]
+    },
+    {
+      "role": "F5",
+      "step": 250,
+      "bank": 527,
+      "groups": {
+        "expert": {
+          "FM_norm": 0.15564896166324615,
+          "aux_norm": 4.220042705535889,
+          "raw_dot": -0.11727400869131088,
+          "raw_cosine": -0.1785413017163435,
+          "FM_squared_norm_fraction": 0.522523655847589,
+          "aux_squared_norm_fraction": 0.6598369758729212,
+          "signed_fraction_of_global_dot": 0.4723642793624636,
+          "hypothetical_global_cap_weighted_group_ratio": 0.28093468045309966,
+          "hypothetical_raw_FM_projection_normalized": 0.9498415564546386
+        },
+        "io": {
+          "FM_norm": 0.14838294684886932,
+          "aux_norm": 3.0139801502227783,
+          "raw_dot": -0.13091985881328583,
+          "raw_cosine": -0.29273938000715516,
+          "FM_squared_norm_fraction": 0.47487738164388454,
+          "aux_squared_norm_fraction": 0.3365764555067521,
+          "signed_fraction_of_global_dot": 0.5273279685130714,
+          "hypothetical_global_cap_weighted_group_ratio": 0.21047045145242105,
+          "hypothetical_raw_FM_projection_normalized": 0.9383870105319922
+        },
+        "vlm_lora": {
+          "FM_norm": 0.010976864956319332,
+          "aux_norm": 0.31113401055336,
+          "raw_dot": -7.641626143595204e-05,
+          "raw_cosine": -0.02237484204847545,
+          "FM_squared_norm_fraction": 0.0025987837569482054,
+          "aux_squared_norm_fraction": 0.003586723772519357,
+          "signed_fraction_of_global_dot": 0.00030779464834173074,
+          "hypothetical_global_cap_weighted_group_ratio": 0.2936999702141054,
+          "hypothetical_raw_FM_projection_normalized": 0.9934285095568175
+        }
+      },
+      "hypothetical_global_cap_coefficient": 0.010361788815634284,
+      "hypothetical_raw_global_FM_projection_normalized": 0.9445153360700334,
+      "partition_relative_errors": [
+        1.7875157824947202e-07,
+        1.5515219262531256e-07,
+        4.252387674826014e-08
+      ]
+    }
+  ],
+  "fixed_hypothetical_global_cap": 0.25,
+  "global_cap_is_not_per_group_cap": true,
+  "global_raw_gradient_bound": {
+    "FM_projection_normalized_lower_bound": 0.75,
+    "combined_norm_relative_bounds": [
+      0.75,
+      1.25
+    ],
+    "maximum_angle_degrees": 14.477512185929925,
+    "applies_before_Adam_momentum_rounding_and_parameter_change": true
+  },
+  "no_causal_group_freezing_or_behavior_retention_conclusion": true,
+  "no_new_gradient_arrays_or_Adam_update": true,
+  "model_calls": 0,
+  "optimizer_updates": 0,
+  "physics_ticks": 0
+}

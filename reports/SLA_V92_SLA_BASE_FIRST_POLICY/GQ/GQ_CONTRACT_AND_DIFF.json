@@ -1,0 +1,35 @@
+{
+  "status": "GQ_ISOLATED_G60_PREPARED_NOT_NATIVE_ADMITTED",
+  "baseline": "G40",
+  "candidate": "G60",
+  "raw_and_slew_m_s": {
+    "G40": 0.04,
+    "G60": 0.06
+  },
+  "mechanical_range_m": [
+    0,
+    0.044
+  ],
+  "fixed_working_range_m": [
+    0.002,
+    0.042
+  ],
+  "fixed_margin_m": 0.002,
+  "original_float_endpoint_arithmetic_retained": true,
+  "actual_velocity_STOP_m_s": 0.25,
+  "motor_input_cap_N_each": 8,
+  "PD": [
+    400,
+    3
+  ],
+  "command_dt": 0.05,
+  "physics_dt": 0.002,
+  "H40": 40,
+  "P10": 10,
+  "source_and_library_receipt": "GQ_DRIVER_CPU_STUB_ACTUAL.json",
+  "runtime_guard_binding": "GQ_RUNTIME_BINDING_ACTUAL.json",
+  "default_changed": false,
+  "actual_physical_guard_unchanged": true,
+  "CPU_stub_not_native_STOP_qualification": true,
+  "new_physics_role_allocated": false
+}

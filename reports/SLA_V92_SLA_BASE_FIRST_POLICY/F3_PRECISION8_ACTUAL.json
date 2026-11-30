@@ -1,0 +1,1913 @@
+{
+  "status": "PRECISION8_DIAGNOSTIC_COMPLETE_NO_AUTOMATIC_DEPLOYMENT_ADMISSION",
+  "actual_new_model_calls": 8,
+  "optimizer_updates": 0,
+  "physics_ticks": 0,
+  "fixed_offline_upper_after_max": 112,
+  "loads": {
+    "DEFAULT_A": {
+      "PID": 2680201,
+      "label": "DEFAULT_A",
+      "actual_precision": null,
+      "compilation_cache_dir": null,
+      "provider": {
+        "checkpoint": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/F3_PROVIDER_STEP0250_STAGING",
+        "step": 250,
+        "inference_sha256": "470da454684b5564214300f8ed12bdc786d1598cf611f29948079b77b2f134c6",
+        "statistics_sha256": "517edb65b91f73298b07df351ab809a679ffab378579a06dd374f914d6580505",
+        "tokenizer_sha256": "8986bb4f423f07f8c7f70d0dbe3526fb2316056c17bae71b1ea975e77a168fc6",
+        "raw": true,
+        "optimizer_loaded": false,
+        "training_reader_loaded": false,
+        "teacher_loaded": false,
+        "H40": 40,
+        "P10": 10,
+        "command_dt_s": 0.05,
+        "model_source": "OFFICIAL_SLA_BASE_TARGET_ONLY"
+      }
+    },
+    "DEFAULT_B": {
+      "PID": 2681047,
+      "label": "DEFAULT_B",
+      "actual_precision": null,
+      "compilation_cache_dir": null,
+      "provider": {
+        "checkpoint": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/F3_PROVIDER_STEP0250_STAGING",
+        "step": 250,
+        "inference_sha256": "470da454684b5564214300f8ed12bdc786d1598cf611f29948079b77b2f134c6",
+        "statistics_sha256": "517edb65b91f73298b07df351ab809a679ffab378579a06dd374f914d6580505",
+        "tokenizer_sha256": "8986bb4f423f07f8c7f70d0dbe3526fb2316056c17bae71b1ea975e77a168fc6",
+        "raw": true,
+        "optimizer_loaded": false,
+        "training_reader_loaded": false,
+        "teacher_loaded": false,
+        "H40": 40,
+        "P10": 10,
+        "command_dt_s": 0.05,
+        "model_source": "OFFICIAL_SLA_BASE_TARGET_ONLY"
+      }
+    },
+    "HIGHEST_A": {
+      "PID": 2681931,
+      "label": "HIGHEST_A",
+      "actual_precision": "highest",
+      "compilation_cache_dir": null,
+      "provider": {
+        "checkpoint": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/F3_PROVIDER_STEP0250_STAGING",
+        "step": 250,
+        "inference_sha256": "470da454684b5564214300f8ed12bdc786d1598cf611f29948079b77b2f134c6",
+        "statistics_sha256": "517edb65b91f73298b07df351ab809a679ffab378579a06dd374f914d6580505",
+        "tokenizer_sha256": "8986bb4f423f07f8c7f70d0dbe3526fb2316056c17bae71b1ea975e77a168fc6",
+        "raw": true,
+        "optimizer_loaded": false,
+        "training_reader_loaded": false,
+        "teacher_loaded": false,
+        "H40": 40,
+        "P10": 10,
+        "command_dt_s": 0.05,
+        "model_source": "OFFICIAL_SLA_BASE_TARGET_ONLY"
+      }
+    },
+    "HIGHEST_B": {
+      "PID": 2682125,
+      "label": "HIGHEST_B",
+      "actual_precision": "highest",
+      "compilation_cache_dir": null,
+      "provider": {
+        "checkpoint": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/F3_PROVIDER_STEP0250_STAGING",
+        "step": 250,
+        "inference_sha256": "470da454684b5564214300f8ed12bdc786d1598cf611f29948079b77b2f134c6",
+        "statistics_sha256": "517edb65b91f73298b07df351ab809a679ffab378579a06dd374f914d6580505",
+        "tokenizer_sha256": "8986bb4f423f07f8c7f70d0dbe3526fb2316056c17bae71b1ea975e77a168fc6",
+        "raw": true,
+        "optimizer_loaded": false,
+        "training_reader_loaded": false,
+        "teacher_loaded": false,
+        "H40": 40,
+        "P10": 10,
+        "command_dt_s": 0.05,
+        "model_source": "OFFICIAL_SLA_BASE_TARGET_ONLY"
+      }
+    }
+  },
+  "cold": {
+    "DIAG08": {
+      "DEFAULT": {
+        "max_abs": {
+          "normalized": 0.0,
+          "physical_H40": 0.0
+        },
+        "original_cold_threshold_pass": true
+      },
+      "HIGHEST": {
+        "max_abs": {
+          "normalized": 0.0,
+          "physical_H40": 0.0
+        },
+        "original_cold_threshold_pass": true
+      }
+    },
+    "DIAG11": {
+      "DEFAULT": {
+        "max_abs": {
+          "normalized": 0.0,
+          "physical_H40": 0.0
+        },
+        "original_cold_threshold_pass": true
+      },
+      "HIGHEST": {
+        "max_abs": {
+          "normalized": 0.0,
+          "physical_H40": 0.0
+        },
+        "original_cold_threshold_pass": true
+      }
+    }
+  },
+  "results": {
+    "DEFAULT_A_DIAG08": {
+      "noise_SHA256": "2767bae92202513a49bf97395a090e17dd51f5e3905c6b320ff6eb080c0c01b1",
+      "G7": {
+        "first_seam_speed_m_s": 0.0004258616336698384,
+        "maximum_speed_m_s": 0.03931630658224744,
+        "training_margin_exceeded": true,
+        "original_execution_speed_exceeded": false,
+        "labels_not_retimed": true,
+        "representation": "DENSE_REFERENCE_G7_V6"
+      },
+      "metrics": {
+        "original_envelope": {
+          "original_full_H40_pass": true,
+          "paths": {
+            "nominal": {
+              "channels": {
+                "linear_velocity": {
+                  "peak_value": 0.0060875871884181944,
+                  "threshold": 0.05,
+                  "peak_threshold_ratio": 0.12175174376836388,
+                  "margin": 0.04391241281158181,
+                  "peak_k": 5,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.0060875871884181944,
+                  "suffix_peak": 0.005939717840731831,
+                  "zero_velocity_endpoint_padding": false
+                },
+                "angular_velocity": {
+                  "peak_value": 0.006351704247552957,
+                  "threshold": 0.25,
+                  "peak_threshold_ratio": 0.025406816990211828,
+                  "margin": 0.24364829575244704,
+                  "peak_k": 32,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.005694944975255231,
+                  "suffix_peak": 0.006351704247552957,
+                  "zero_velocity_endpoint_padding": false
+                },
+                "finger_velocity": {
+                  "peak_value": 0.0393163065822473,
+                  "threshold": 0.04,
+                  "peak_threshold_ratio": 0.9829076645561825,
+                  "margin": 0.0006836934177526996,
+                  "peak_k": 20,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.021332352812292593,
+                  "suffix_peak": 0.0393163065822473,
+                  "zero_velocity_endpoint_padding": false
+                },
+                "linear_acceleration": {
+                  "peak_value": 0.11905419883381359,
+                  "threshold": 0.25,
+                  "peak_threshold_ratio": 0.47621679533525435,
+                  "margin": 0.13094580116618643,
+                  "peak_k": 6,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.11905419883381359,
+                  "suffix_peak": 0.09292533871661705,
+                  "zero_velocity_endpoint_padding": true
+                },
+                "angular_acceleration": {
+                  "peak_value": 0.06301197760904524,
+                  "threshold": 1.0,
+                  "peak_threshold_ratio": 0.06301197760904524,
+                  "margin": 0.9369880223909548,
+                  "peak_k": 39,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.06292632397318824,
+                  "suffix_peak": 0.06301197760904524,
+                  "zero_velocity_endpoint_padding": true
+                }
+              },
+              "full_H40_pass": true,
+              "first_point_anchor_gap_m": 0.00037457728037029096,
+              "path_length_m": 0.006839076793748498,
+              "endpoint_progress_m": 0.005360689623340421
+            },
+            "reference": {
+              "channels": {
+                "linear_velocity": {
+                  "peak_value": 0.006087587188420376,
+                  "threshold": 0.05,
+                  "peak_threshold_ratio": 0.12175174376840751,
+                  "margin": 0.04391241281157963,
+                  "peak_k": 5,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.006087587188420376,
+                  "suffix_peak": 0.0059397178407317236,
+                  "zero_velocity_endpoint_padding": false
+                },
+                "angular_velocity": {
+                  "peak_value": 0.006351704247553253,
+                  "threshold": 0.25,
+                  "peak_threshold_ratio": 0.02540681699021301,
+                  "margin": 0.24364829575244676,
+                  "peak_k": 32,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.005694944975255852,
+                  "suffix_peak": 0.006351704247553253,
+                  "zero_velocity_endpoint_padding": false
+                },
+                "finger_velocity": {
+                  "peak_value": 0.0393163065822473,
+                  "threshold": 0.04,
+                  "peak_threshold_ratio": 0.9829076645561825,
+                  "margin": 0.0006836934177526996,
+                  "peak_k": 20,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.021332352812292593,
+                  "suffix_peak": 0.0393163065822473,
+                  "zero_velocity_endpoint_padding": false
+                },
+                "linear_acceleration": {
+                  "peak_value": 0.11905419883386158,
+                  "threshold": 0.25,
+                  "peak_threshold_ratio": 0.4762167953354463,
+                  "margin": 0.1309458011661384,
+                  "peak_k": 6,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.11905419883386158,
+                  "suffix_peak": 0.0929253387166583,
+                  "zero_velocity_endpoint_padding": true
+                },
+                "angular_acceleration": {
+                  "peak_value": 0.06301197760904517,
+                  "threshold": 1.0,
+                  "peak_threshold_ratio": 0.06301197760904517,
+                  "margin": 0.9369880223909548,
+                  "peak_k": 39,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.06292632397316904,
+                  "suffix_peak": 0.06301197760904517,
+                  "zero_velocity_endpoint_padding": true
+                }
+              },
+              "full_H40_pass": true,
+              "first_point_anchor_gap_m": 0.00037457728037029134,
+              "path_length_m": 0.0068390767937488595,
+              "endpoint_progress_m": 0.005360689623340402
+            }
+          },
+          "first_temporal_exceedance": null,
+          "original_short_circuit_component": null,
+          "rotation_derivative": "RELATIVE_SO3_LOG_NOT_EULER",
+          "dt_s": 0.05,
+          "prefix_suffix_index_definition": "k<10 prefix; k=10 replan join; acceleration39 is last-segment-to-rest; velocity k is segment k to k+1",
+          "full_suffix_gate_retained": true
+        },
+        "jaw": {
+          "first_seam_speed_m_s": 0.0004258616336698384,
+          "maximum_speed_m_s": 0.03931630658224744,
+          "training_margin_exceeded": true,
+          "original_execution_speed_exceeded": false,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        },
+        "p10_displacement_world_mm": [
+          -0.45069064777747414,
+          -0.7037183614660714,
+          -0.8917904799212728
+        ],
+        "h40_displacement_world_mm": [
+          0.8185537891004513,
+          -3.8261384203195914,
+          -3.291889445223517
+        ],
+        "p10_highest_z_mm": 0.39063483885970474,
+        "h40_highest_z_mm": 0.39063483885970474,
+        "jaw_width_mm_at_1_10_40": [
+          41.9787069183165,
+          37.75221666072737,
+          2.1297535702480226
+        ],
+        "p10_tightest_width_mm": 37.75221666072737,
+        "h40_tightest_width_mm": 2.1297535702480226,
+        "supported_teacher_knots": 40,
+        "teacher_supported_translation_RMS_mm": 0.7989338786201221,
+        "teacher_supported_SO3_mean_deg": 0.2399723573513502,
+        "teacher_supported_jaw_MAE_mm": 2.088480730944513,
+        "p10_teacher_direction_dot_m2": 2.2590906132103334e-06,
+        "p10_teacher_displacement_world_mm": [
+          0.6524273384449497,
+          -1.5031227799948836,
+          -1.6768046383647262
+        ],
+        "p10_candidate_jaw_change_mm": -4.247793088988712,
+        "p10_teacher_jaw_change_mm": -3.1569217691310643,
+        "jaw_delta_definition": "WORKING_COMMAND_WIDTH_MINUS_REAL_MECHANICAL_MEASURED_WIDTH",
+        "actual_measured_width_mm": 42.00000974971608,
+        "original_H40_G7_scoring_unchanged": true
+      }
+    },
+    "DEFAULT_B_DIAG08": {
+      "noise_SHA256": "2767bae92202513a49bf97395a090e17dd51f5e3905c6b320ff6eb080c0c01b1",
+      "G7": {
+        "first_seam_speed_m_s": 0.0004258616336698384,
+        "maximum_speed_m_s": 0.03931630658224744,
+        "training_margin_exceeded": true,
+        "original_execution_speed_exceeded": false,
+        "labels_not_retimed": true,
+        "representation": "DENSE_REFERENCE_G7_V6"
+      },
+      "metrics": {
+        "original_envelope": {
+          "original_full_H40_pass": true,
+          "paths": {
+            "nominal": {
+              "channels": {
+                "linear_velocity": {
+                  "peak_value": 0.0060875871884181944,
+                  "threshold": 0.05,
+                  "peak_threshold_ratio": 0.12175174376836388,
+                  "margin": 0.04391241281158181,
+                  "peak_k": 5,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.0060875871884181944,
+                  "suffix_peak": 0.005939717840731831,
+                  "zero_velocity_endpoint_padding": false
+                },
+                "angular_velocity": {
+                  "peak_value": 0.006351704247552957,
+                  "threshold": 0.25,
+                  "peak_threshold_ratio": 0.025406816990211828,
+                  "margin": 0.24364829575244704,
+                  "peak_k": 32,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.005694944975255231,
+                  "suffix_peak": 0.006351704247552957,
+                  "zero_velocity_endpoint_padding": false
+                },
+                "finger_velocity": {
+                  "peak_value": 0.0393163065822473,
+                  "threshold": 0.04,
+                  "peak_threshold_ratio": 0.9829076645561825,
+                  "margin": 0.0006836934177526996,
+                  "peak_k": 20,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.021332352812292593,
+                  "suffix_peak": 0.0393163065822473,
+                  "zero_velocity_endpoint_padding": false
+                },
+                "linear_acceleration": {
+                  "peak_value": 0.11905419883381359,
+                  "threshold": 0.25,
+                  "peak_threshold_ratio": 0.47621679533525435,
+                  "margin": 0.13094580116618643,
+                  "peak_k": 6,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.11905419883381359,
+                  "suffix_peak": 0.09292533871661705,
+                  "zero_velocity_endpoint_padding": true
+                },
+                "angular_acceleration": {
+                  "peak_value": 0.06301197760904524,
+                  "threshold": 1.0,
+                  "peak_threshold_ratio": 0.06301197760904524,
+                  "margin": 0.9369880223909548,
+                  "peak_k": 39,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.06292632397318824,
+                  "suffix_peak": 0.06301197760904524,
+                  "zero_velocity_endpoint_padding": true
+                }
+              },
+              "full_H40_pass": true,
+              "first_point_anchor_gap_m": 0.00037457728037029096,
+              "path_length_m": 0.006839076793748498,
+              "endpoint_progress_m": 0.005360689623340421
+            },
+            "reference": {
+              "channels": {
+                "linear_velocity": {
+                  "peak_value": 0.006087587188420376,
+                  "threshold": 0.05,
+                  "peak_threshold_ratio": 0.12175174376840751,
+                  "margin": 0.04391241281157963,
+                  "peak_k": 5,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.006087587188420376,
+                  "suffix_peak": 0.0059397178407317236,
+                  "zero_velocity_endpoint_padding": false
+                },
+                "angular_velocity": {
+                  "peak_value": 0.006351704247553253,
+                  "threshold": 0.25,
+                  "peak_threshold_ratio": 0.02540681699021301,
+                  "margin": 0.24364829575244676,
+                  "peak_k": 32,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.005694944975255852,
+                  "suffix_peak": 0.006351704247553253,
+                  "zero_velocity_endpoint_padding": false
+                },
+                "finger_velocity": {
+                  "peak_value": 0.0393163065822473,
+                  "threshold": 0.04,
+                  "peak_threshold_ratio": 0.9829076645561825,
+                  "margin": 0.0006836934177526996,
+                  "peak_k": 20,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.021332352812292593,
+                  "suffix_peak": 0.0393163065822473,
+                  "zero_velocity_endpoint_padding": false
+                },
+                "linear_acceleration": {
+                  "peak_value": 0.11905419883386158,
+                  "threshold": 0.25,
+                  "peak_threshold_ratio": 0.4762167953354463,
+                  "margin": 0.1309458011661384,
+                  "peak_k": 6,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.11905419883386158,
+                  "suffix_peak": 0.0929253387166583,
+                  "zero_velocity_endpoint_padding": true
+                },
+                "angular_acceleration": {
+                  "peak_value": 0.06301197760904517,
+                  "threshold": 1.0,
+                  "peak_threshold_ratio": 0.06301197760904517,
+                  "margin": 0.9369880223909548,
+                  "peak_k": 39,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.06292632397316904,
+                  "suffix_peak": 0.06301197760904517,
+                  "zero_velocity_endpoint_padding": true
+                }
+              },
+              "full_H40_pass": true,
+              "first_point_anchor_gap_m": 0.00037457728037029134,
+              "path_length_m": 0.0068390767937488595,
+              "endpoint_progress_m": 0.005360689623340402
+            }
+          },
+          "first_temporal_exceedance": null,
+          "original_short_circuit_component": null,
+          "rotation_derivative": "RELATIVE_SO3_LOG_NOT_EULER",
+          "dt_s": 0.05,
+          "prefix_suffix_index_definition": "k<10 prefix; k=10 replan join; acceleration39 is last-segment-to-rest; velocity k is segment k to k+1",
+          "full_suffix_gate_retained": true
+        },
+        "jaw": {
+          "first_seam_speed_m_s": 0.0004258616336698384,
+          "maximum_speed_m_s": 0.03931630658224744,
+          "training_margin_exceeded": true,
+          "original_execution_speed_exceeded": false,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        },
+        "p10_displacement_world_mm": [
+          -0.45069064777747414,
+          -0.7037183614660714,
+          -0.8917904799212728
+        ],
+        "h40_displacement_world_mm": [
+          0.8185537891004513,
+          -3.8261384203195914,
+          -3.291889445223517
+        ],
+        "p10_highest_z_mm": 0.39063483885970474,
+        "h40_highest_z_mm": 0.39063483885970474,
+        "jaw_width_mm_at_1_10_40": [
+          41.9787069183165,
+          37.75221666072737,
+          2.1297535702480226
+        ],
+        "p10_tightest_width_mm": 37.75221666072737,
+        "h40_tightest_width_mm": 2.1297535702480226,
+        "supported_teacher_knots": 40,
+        "teacher_supported_translation_RMS_mm": 0.7989338786201221,
+        "teacher_supported_SO3_mean_deg": 0.2399723573513502,
+        "teacher_supported_jaw_MAE_mm": 2.088480730944513,
+        "p10_teacher_direction_dot_m2": 2.2590906132103334e-06,
+        "p10_teacher_displacement_world_mm": [
+          0.6524273384449497,
+          -1.5031227799948836,
+          -1.6768046383647262
+        ],
+        "p10_candidate_jaw_change_mm": -4.247793088988712,
+        "p10_teacher_jaw_change_mm": -3.1569217691310643,
+        "jaw_delta_definition": "WORKING_COMMAND_WIDTH_MINUS_REAL_MECHANICAL_MEASURED_WIDTH",
+        "actual_measured_width_mm": 42.00000974971608,
+        "original_H40_G7_scoring_unchanged": true
+      }
+    },
+    "HIGHEST_A_DIAG08": {
+      "noise_SHA256": "2767bae92202513a49bf97395a090e17dd51f5e3905c6b320ff6eb080c0c01b1",
+      "G7": {
+        "first_seam_speed_m_s": 0.00048289629566891645,
+        "maximum_speed_m_s": 0.0400854921797586,
+        "training_margin_exceeded": true,
+        "original_execution_speed_exceeded": true,
+        "labels_not_retimed": true,
+        "representation": "DENSE_REFERENCE_G7_V6"
+      },
+      "metrics": {
+        "original_envelope": {
+          "original_full_H40_pass": false,
+          "paths": {
+            "nominal": {
+              "channels": {
+                "linear_velocity": {
+                  "peak_value": 0.005928330122664946,
+                  "threshold": 0.05,
+                  "peak_threshold_ratio": 0.1185666024532989,
+                  "margin": 0.04407166987733506,
+                  "peak_k": 5,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.005928330122664946,
+                  "suffix_peak": 0.005927329655297068,
+                  "zero_velocity_endpoint_padding": false
+                },
+                "angular_velocity": {
+                  "peak_value": 0.006115545211740341,
+                  "threshold": 0.25,
+                  "peak_threshold_ratio": 0.024462180846961366,
+                  "margin": 0.24388445478825965,
+                  "peak_k": 32,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.005657522062258905,
+                  "suffix_peak": 0.006115545211740341,
+                  "zero_velocity_endpoint_padding": false
+                },
+                "finger_velocity": {
+                  "peak_value": 0.04008549217975853,
+                  "threshold": 0.04,
+                  "peak_threshold_ratio": 1.0021373044939632,
+                  "margin": -8.549217975852702e-05,
+                  "peak_k": 20,
+                  "first_exceedance_k": 20,
+                  "exceedance_indices": [
+                    20
+                  ],
+                  "prefix_peak": 0.022286420822950487,
+                  "suffix_peak": 0.04008549217975853,
+                  "zero_velocity_endpoint_padding": false
+                },
+                "linear_acceleration": {
+                  "peak_value": 0.11787912731892909,
+                  "threshold": 0.25,
+                  "peak_threshold_ratio": 0.47151650927571637,
+                  "margin": 0.13212087268107092,
+                  "peak_k": 6,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.11787912731892909,
+                  "suffix_peak": 0.08993204987978044,
+                  "zero_velocity_endpoint_padding": true
+                },
+                "angular_acceleration": {
+                  "peak_value": 0.06338639435838486,
+                  "threshold": 1.0,
+                  "peak_threshold_ratio": 0.06338639435838486,
+                  "margin": 0.9366136056416151,
+                  "peak_k": 39,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.059730953685755754,
+                  "suffix_peak": 0.06338639435838486,
+                  "zero_velocity_endpoint_padding": true
+                }
+              },
+              "full_H40_pass": false,
+              "first_point_anchor_gap_m": 0.00037887479621392754,
+              "path_length_m": 0.0067980534386945955,
+              "endpoint_progress_m": 0.005218907464954289
+            },
+            "reference": {
+              "channels": {
+                "linear_velocity": {
+                  "peak_value": 0.0059283301226605,
+                  "threshold": 0.05,
+                  "peak_threshold_ratio": 0.11856660245320999,
+                  "margin": 0.0440716698773395,
+                  "peak_k": 5,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.0059283301226605,
+                  "suffix_peak": 0.005927329655299247,
+                  "zero_velocity_endpoint_padding": false
+                },
+                "angular_velocity": {
+                  "peak_value": 0.006115545211740282,
+                  "threshold": 0.25,
+                  "peak_threshold_ratio": 0.024462180846961126,
+                  "margin": 0.2438844547882597,
+                  "peak_k": 32,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.005657522062258844,
+                  "suffix_peak": 0.006115545211740282,
+                  "zero_velocity_endpoint_padding": false
+                },
+                "finger_velocity": {
+                  "peak_value": 0.04008549217975853,
+                  "threshold": 0.04,
+                  "peak_threshold_ratio": 1.0021373044939632,
+                  "margin": -8.549217975852702e-05,
+                  "peak_k": 20,
+                  "first_exceedance_k": 20,
+                  "exceedance_indices": [
+                    20
+                  ],
+                  "prefix_peak": 0.022286420822950487,
+                  "suffix_peak": 0.04008549217975853,
+                  "zero_velocity_endpoint_padding": false
+                },
+                "linear_acceleration": {
+                  "peak_value": 0.11787912731882394,
+                  "threshold": 0.25,
+                  "peak_threshold_ratio": 0.47151650927529576,
+                  "margin": 0.13212087268117606,
+                  "peak_k": 6,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.11787912731882394,
+                  "suffix_peak": 0.08993204987981483,
+                  "zero_velocity_endpoint_padding": true
+                },
+                "angular_acceleration": {
+                  "peak_value": 0.06338639435838443,
+                  "threshold": 1.0,
+                  "peak_threshold_ratio": 0.06338639435838443,
+                  "margin": 0.9366136056416156,
+                  "peak_k": 39,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.059730953685725785,
+                  "suffix_peak": 0.06338639435838443,
+                  "zero_velocity_endpoint_padding": true
+                }
+              },
+              "full_H40_pass": false,
+              "first_point_anchor_gap_m": 0.00037887479621392646,
+              "path_length_m": 0.006798053438694445,
+              "endpoint_progress_m": 0.005218907464954224
+            }
+          },
+          "first_temporal_exceedance": {
+            "path": "nominal",
+            "channel": "finger_velocity",
+            "k": 20,
+            "time_s": 1.0,
+            "region": "SUFFIX",
+            "first_ratio": 1.0021373044939632,
+            "peak_ratio": 1.0021373044939632,
+            "order": 2
+          },
+          "original_short_circuit_component": {
+            "path": "nominal",
+            "channel": "finger_velocity",
+            "k": 20,
+            "time_s": 1.0,
+            "region": "SUFFIX",
+            "first_ratio": 1.0021373044939632,
+            "peak_ratio": 1.0021373044939632,
+            "order": 2
+          },
+          "rotation_derivative": "RELATIVE_SO3_LOG_NOT_EULER",
+          "dt_s": 0.05,
+          "prefix_suffix_index_definition": "k<10 prefix; k=10 replan join; acceleration39 is last-segment-to-rest; velocity k is segment k to k+1",
+          "full_suffix_gate_retained": true
+        },
+        "jaw": {
+          "first_seam_speed_m_s": 0.00048289629566891645,
+          "maximum_speed_m_s": 0.0400854921797586,
+          "training_margin_exceeded": true,
+          "original_execution_speed_exceeded": true,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        },
+        "p10_displacement_world_mm": [
+          -0.4675774808826638,
+          -0.6976495597978694,
+          -0.8910021417952718
+        ],
+        "h40_displacement_world_mm": [
+          0.7931328761050516,
+          -3.7757823521739757,
+          -3.1582433765462437
+        ],
+        "p10_highest_z_mm": 0.3897017922673829,
+        "h40_highest_z_mm": 0.3897017922673829,
+        "jaw_width_mm_at_1_10_40": [
+          41.975855185216545,
+          37.50553767771448,
+          2.070543861920353
+        ],
+        "p10_tightest_width_mm": 37.50553767771448,
+        "h40_tightest_width_mm": 2.070543861920353,
+        "supported_teacher_knots": 40,
+        "teacher_supported_translation_RMS_mm": 0.8027713641234285,
+        "teacher_supported_SO3_mean_deg": 0.23772446692902194,
+        "teacher_supported_jaw_MAE_mm": 1.7116238257731213,
+        "p10_teacher_direction_dot_m2": 2.237629138571727e-06,
+        "p10_teacher_displacement_world_mm": [
+          0.6524273384449497,
+          -1.5031227799948836,
+          -1.6768046383647262
+        ],
+        "p10_candidate_jaw_change_mm": -4.494472072001606,
+        "p10_teacher_jaw_change_mm": -3.1569217691310643,
+        "jaw_delta_definition": "WORKING_COMMAND_WIDTH_MINUS_REAL_MECHANICAL_MEASURED_WIDTH",
+        "actual_measured_width_mm": 42.00000974971608,
+        "original_H40_G7_scoring_unchanged": true
+      }
+    },
+    "HIGHEST_B_DIAG08": {
+      "noise_SHA256": "2767bae92202513a49bf97395a090e17dd51f5e3905c6b320ff6eb080c0c01b1",
+      "G7": {
+        "first_seam_speed_m_s": 0.00048289629566891645,
+        "maximum_speed_m_s": 0.0400854921797586,
+        "training_margin_exceeded": true,
+        "original_execution_speed_exceeded": true,
+        "labels_not_retimed": true,
+        "representation": "DENSE_REFERENCE_G7_V6"
+      },
+      "metrics": {
+        "original_envelope": {
+          "original_full_H40_pass": false,
+          "paths": {
+            "nominal": {
+              "channels": {
+                "linear_velocity": {
+                  "peak_value": 0.005928330122664946,
+                  "threshold": 0.05,
+                  "peak_threshold_ratio": 0.1185666024532989,
+                  "margin": 0.04407166987733506,
+                  "peak_k": 5,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.005928330122664946,
+                  "suffix_peak": 0.005927329655297068,
+                  "zero_velocity_endpoint_padding": false
+                },
+                "angular_velocity": {
+                  "peak_value": 0.006115545211740341,
+                  "threshold": 0.25,
+                  "peak_threshold_ratio": 0.024462180846961366,
+                  "margin": 0.24388445478825965,
+                  "peak_k": 32,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.005657522062258905,
+                  "suffix_peak": 0.006115545211740341,
+                  "zero_velocity_endpoint_padding": false
+                },
+                "finger_velocity": {
+                  "peak_value": 0.04008549217975853,
+                  "threshold": 0.04,
+                  "peak_threshold_ratio": 1.0021373044939632,
+                  "margin": -8.549217975852702e-05,
+                  "peak_k": 20,
+                  "first_exceedance_k": 20,
+                  "exceedance_indices": [
+                    20
+                  ],
+                  "prefix_peak": 0.022286420822950487,
+                  "suffix_peak": 0.04008549217975853,
+                  "zero_velocity_endpoint_padding": false
+                },
+                "linear_acceleration": {
+                  "peak_value": 0.11787912731892909,
+                  "threshold": 0.25,
+                  "peak_threshold_ratio": 0.47151650927571637,
+                  "margin": 0.13212087268107092,
+                  "peak_k": 6,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.11787912731892909,
+                  "suffix_peak": 0.08993204987978044,
+                  "zero_velocity_endpoint_padding": true
+                },
+                "angular_acceleration": {
+                  "peak_value": 0.06338639435838486,
+                  "threshold": 1.0,
+                  "peak_threshold_ratio": 0.06338639435838486,
+                  "margin": 0.9366136056416151,
+                  "peak_k": 39,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.059730953685755754,
+                  "suffix_peak": 0.06338639435838486,
+                  "zero_velocity_endpoint_padding": true
+                }
+              },
+              "full_H40_pass": false,
+              "first_point_anchor_gap_m": 0.00037887479621392754,
+              "path_length_m": 0.0067980534386945955,
+              "endpoint_progress_m": 0.005218907464954289
+            },
+            "reference": {
+              "channels": {
+                "linear_velocity": {
+                  "peak_value": 0.0059283301226605,
+                  "threshold": 0.05,
+                  "peak_threshold_ratio": 0.11856660245320999,
+                  "margin": 0.0440716698773395,
+                  "peak_k": 5,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.0059283301226605,
+                  "suffix_peak": 0.005927329655299247,
+                  "zero_velocity_endpoint_padding": false
+                },
+                "angular_velocity": {
+                  "peak_value": 0.006115545211740282,
+                  "threshold": 0.25,
+                  "peak_threshold_ratio": 0.024462180846961126,
+                  "margin": 0.2438844547882597,
+                  "peak_k": 32,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.005657522062258844,
+                  "suffix_peak": 0.006115545211740282,
+                  "zero_velocity_endpoint_padding": false
+                },
+                "finger_velocity": {
+                  "peak_value": 0.04008549217975853,
+                  "threshold": 0.04,
+                  "peak_threshold_ratio": 1.0021373044939632,
+                  "margin": -8.549217975852702e-05,
+                  "peak_k": 20,
+                  "first_exceedance_k": 20,
+                  "exceedance_indices": [
+                    20
+                  ],
+                  "prefix_peak": 0.022286420822950487,
+                  "suffix_peak": 0.04008549217975853,
+                  "zero_velocity_endpoint_padding": false
+                },
+                "linear_acceleration": {
+                  "peak_value": 0.11787912731882394,
+                  "threshold": 0.25,
+                  "peak_threshold_ratio": 0.47151650927529576,
+                  "margin": 0.13212087268117606,
+                  "peak_k": 6,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.11787912731882394,
+                  "suffix_peak": 0.08993204987981483,
+                  "zero_velocity_endpoint_padding": true
+                },
+                "angular_acceleration": {
+                  "peak_value": 0.06338639435838443,
+                  "threshold": 1.0,
+                  "peak_threshold_ratio": 0.06338639435838443,
+                  "margin": 0.9366136056416156,
+                  "peak_k": 39,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.059730953685725785,
+                  "suffix_peak": 0.06338639435838443,
+                  "zero_velocity_endpoint_padding": true
+                }
+              },
+              "full_H40_pass": false,
+              "first_point_anchor_gap_m": 0.00037887479621392646,
+              "path_length_m": 0.006798053438694445,
+              "endpoint_progress_m": 0.005218907464954224
+            }
+          },
+          "first_temporal_exceedance": {
+            "path": "nominal",
+            "channel": "finger_velocity",
+            "k": 20,
+            "time_s": 1.0,
+            "region": "SUFFIX",
+            "first_ratio": 1.0021373044939632,
+            "peak_ratio": 1.0021373044939632,
+            "order": 2
+          },
+          "original_short_circuit_component": {
+            "path": "nominal",
+            "channel": "finger_velocity",
+            "k": 20,
+            "time_s": 1.0,
+            "region": "SUFFIX",
+            "first_ratio": 1.0021373044939632,
+            "peak_ratio": 1.0021373044939632,
+            "order": 2
+          },
+          "rotation_derivative": "RELATIVE_SO3_LOG_NOT_EULER",
+          "dt_s": 0.05,
+          "prefix_suffix_index_definition": "k<10 prefix; k=10 replan join; acceleration39 is last-segment-to-rest; velocity k is segment k to k+1",
+          "full_suffix_gate_retained": true
+        },
+        "jaw": {
+          "first_seam_speed_m_s": 0.00048289629566891645,
+          "maximum_speed_m_s": 0.0400854921797586,
+          "training_margin_exceeded": true,
+          "original_execution_speed_exceeded": true,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        },
+        "p10_displacement_world_mm": [
+          -0.4675774808826638,
+          -0.6976495597978694,
+          -0.8910021417952718
+        ],
+        "h40_displacement_world_mm": [
+          0.7931328761050516,
+          -3.7757823521739757,
+          -3.1582433765462437
+        ],
+        "p10_highest_z_mm": 0.3897017922673829,
+        "h40_highest_z_mm": 0.3897017922673829,
+        "jaw_width_mm_at_1_10_40": [
+          41.975855185216545,
+          37.50553767771448,
+          2.070543861920353
+        ],
+        "p10_tightest_width_mm": 37.50553767771448,
+        "h40_tightest_width_mm": 2.070543861920353,
+        "supported_teacher_knots": 40,
+        "teacher_supported_translation_RMS_mm": 0.8027713641234285,
+        "teacher_supported_SO3_mean_deg": 0.23772446692902194,
+        "teacher_supported_jaw_MAE_mm": 1.7116238257731213,
+        "p10_teacher_direction_dot_m2": 2.237629138571727e-06,
+        "p10_teacher_displacement_world_mm": [
+          0.6524273384449497,
+          -1.5031227799948836,
+          -1.6768046383647262
+        ],
+        "p10_candidate_jaw_change_mm": -4.494472072001606,
+        "p10_teacher_jaw_change_mm": -3.1569217691310643,
+        "jaw_delta_definition": "WORKING_COMMAND_WIDTH_MINUS_REAL_MECHANICAL_MEASURED_WIDTH",
+        "actual_measured_width_mm": 42.00000974971608,
+        "original_H40_G7_scoring_unchanged": true
+      }
+    },
+    "DEFAULT_A_DIAG11": {
+      "noise_SHA256": "3ff45e9e1d8da8f24dc5b19a57e6ce9f2b0ff6478109832ae87a4ac4249e6c11",
+      "G7": {
+        "first_seam_speed_m_s": 0.16513677062666182,
+        "maximum_speed_m_s": 0.16513677062666182,
+        "training_margin_exceeded": true,
+        "original_execution_speed_exceeded": true,
+        "labels_not_retimed": true,
+        "representation": "DENSE_REFERENCE_G7_V6"
+      },
+      "metrics": {
+        "original_envelope": {
+          "original_full_H40_pass": false,
+          "paths": {
+            "nominal": {
+              "channels": {
+                "linear_velocity": {
+                  "peak_value": 0.009103057348582118,
+                  "threshold": 0.05,
+                  "peak_threshold_ratio": 0.18206114697164233,
+                  "margin": 0.040896942651417884,
+                  "peak_k": 34,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.003699823905725727,
+                  "suffix_peak": 0.009103057348582118,
+                  "zero_velocity_endpoint_padding": false
+                },
+                "angular_velocity": {
+                  "peak_value": 0.007749809033970883,
+                  "threshold": 0.25,
+                  "peak_threshold_ratio": 0.030999236135883533,
+                  "margin": 0.24225019096602912,
+                  "peak_k": 30,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.003332700743943956,
+                  "suffix_peak": 0.007749809033970883,
+                  "zero_velocity_endpoint_padding": false
+                },
+                "finger_velocity": {
+                  "peak_value": 0.05475435949470333,
+                  "threshold": 0.04,
+                  "peak_threshold_ratio": 1.3688589873675832,
+                  "margin": -0.014754359494703329,
+                  "peak_k": 14,
+                  "first_exceedance_k": 7,
+                  "exceedance_indices": [
+                    7,
+                    8,
+                    11,
+                    13,
+                    14
+                  ],
+                  "prefix_peak": 0.05170113062457557,
+                  "suffix_peak": 0.05475435949470333,
+                  "zero_velocity_endpoint_padding": false
+                },
+                "linear_acceleration": {
+                  "peak_value": 0.13544003658813283,
+                  "threshold": 0.25,
+                  "peak_threshold_ratio": 0.5417601463525313,
+                  "margin": 0.11455996341186717,
+                  "peak_k": 1,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.13544003658813283,
+                  "suffix_peak": 0.0952100185000521,
+                  "zero_velocity_endpoint_padding": true
+                },
+                "angular_acceleration": {
+                  "peak_value": 0.09821687574300768,
+                  "threshold": 1.0,
+                  "peak_threshold_ratio": 0.09821687574300768,
+                  "margin": 0.9017831242569924,
+                  "peak_k": 22,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.05727952311852403,
+                  "suffix_peak": 0.09821687574300768,
+                  "zero_velocity_endpoint_padding": true
+                }
+              },
+              "full_H40_pass": false,
+              "first_point_anchor_gap_m": 0.00022318532699525744,
+              "path_length_m": 0.00920187283780528,
+              "endpoint_progress_m": 0.008326282029232615
+            },
+            "reference": {
+              "channels": {
+                "linear_velocity": {
+                  "peak_value": 0.009103057348582118,
+                  "threshold": 0.05,
+                  "peak_threshold_ratio": 0.18206114697164233,
+                  "margin": 0.040896942651417884,
+                  "peak_k": 34,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.003699823905725727,
+                  "suffix_peak": 0.009103057348582118,
+                  "zero_velocity_endpoint_padding": false
+                },
+                "angular_velocity": {
+                  "peak_value": 0.007749809033970242,
+                  "threshold": 0.25,
+                  "peak_threshold_ratio": 0.03099923613588097,
+                  "margin": 0.24225019096602976,
+                  "peak_k": 30,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.0033327007439432487,
+                  "suffix_peak": 0.007749809033970242,
+                  "zero_velocity_endpoint_padding": false
+                },
+                "finger_velocity": {
+                  "peak_value": 0.05475435949470333,
+                  "threshold": 0.04,
+                  "peak_threshold_ratio": 1.3688589873675832,
+                  "margin": -0.014754359494703329,
+                  "peak_k": 14,
+                  "first_exceedance_k": 7,
+                  "exceedance_indices": [
+                    7,
+                    8,
+                    11,
+                    13,
+                    14
+                  ],
+                  "prefix_peak": 0.05170113062457557,
+                  "suffix_peak": 0.05475435949470333,
+                  "zero_velocity_endpoint_padding": false
+                },
+                "linear_acceleration": {
+                  "peak_value": 0.13544003658813283,
+                  "threshold": 0.25,
+                  "peak_threshold_ratio": 0.5417601463525313,
+                  "margin": 0.11455996341186717,
+                  "peak_k": 1,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.13544003658813283,
+                  "suffix_peak": 0.09521001850009632,
+                  "zero_velocity_endpoint_padding": true
+                },
+                "angular_acceleration": {
+                  "peak_value": 0.0982168757430029,
+                  "threshold": 1.0,
+                  "peak_threshold_ratio": 0.0982168757430029,
+                  "margin": 0.9017831242569971,
+                  "peak_k": 22,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.05727952311854016,
+                  "suffix_peak": 0.0982168757430029,
+                  "zero_velocity_endpoint_padding": true
+                }
+              },
+              "full_H40_pass": false,
+              "first_point_anchor_gap_m": 0.00022318532699524795,
+              "path_length_m": 0.009201872837805308,
+              "endpoint_progress_m": 0.008326282029232837
+            }
+          },
+          "first_temporal_exceedance": {
+            "path": "nominal",
+            "channel": "finger_velocity",
+            "k": 7,
+            "time_s": 0.35000000000000003,
+            "region": "P10",
+            "first_ratio": 1.0896711531974637,
+            "peak_ratio": 1.3688589873675832,
+            "order": 2
+          },
+          "original_short_circuit_component": {
+            "path": "nominal",
+            "channel": "finger_velocity",
+            "k": 7,
+            "time_s": 0.35000000000000003,
+            "region": "P10",
+            "first_ratio": 1.0896711531974637,
+            "peak_ratio": 1.3688589873675832,
+            "order": 2
+          },
+          "rotation_derivative": "RELATIVE_SO3_LOG_NOT_EULER",
+          "dt_s": 0.05,
+          "prefix_suffix_index_definition": "k<10 prefix; k=10 replan join; acceleration39 is last-segment-to-rest; velocity k is segment k to k+1",
+          "full_suffix_gate_retained": true
+        },
+        "jaw": {
+          "first_seam_speed_m_s": 0.16513677062666182,
+          "maximum_speed_m_s": 0.16513677062666182,
+          "training_margin_exceeded": true,
+          "original_execution_speed_exceeded": true,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        },
+        "p10_displacement_world_mm": [
+          -0.28748092027053307,
+          0.6033091497416807,
+          0.15358964378864304
+        ],
+        "h40_displacement_world_mm": [
+          -0.5985622548315694,
+          0.8179962172001932,
+          8.30668060313644
+        ],
+        "p10_highest_z_mm": 0.15991358734901429,
+        "h40_highest_z_mm": 8.30668060313644,
+        "jaw_width_mm_at_1_10_40": [
+          32.12871587508309,
+          20.654410583074217,
+          2.0039730449351043
+        ],
+        "p10_tightest_width_mm": 20.654410583074217,
+        "h40_tightest_width_mm": 2.003688973983142,
+        "supported_teacher_knots": 40,
+        "teacher_supported_translation_RMS_mm": 1.8015077770655596,
+        "teacher_supported_SO3_mean_deg": 0.275427207112594,
+        "teacher_supported_jaw_MAE_mm": 5.364130350335955,
+        "p10_teacher_direction_dot_m2": -1.0416994824924507e-06,
+        "p10_teacher_displacement_world_mm": [
+          0.7445671516576047,
+          -1.0410089073551592,
+          -1.2995696118380806
+        ],
+        "p10_candidate_jaw_change_mm": -3.620227463969724,
+        "p10_teacher_jaw_change_mm": -17.009909357924908,
+        "jaw_delta_definition": "WORKING_COMMAND_WIDTH_MINUS_REAL_MECHANICAL_MEASURED_WIDTH",
+        "actual_measured_width_mm": 24.274638047043936,
+        "original_H40_G7_scoring_unchanged": true
+      }
+    },
+    "DEFAULT_B_DIAG11": {
+      "noise_SHA256": "3ff45e9e1d8da8f24dc5b19a57e6ce9f2b0ff6478109832ae87a4ac4249e6c11",
+      "G7": {
+        "first_seam_speed_m_s": 0.16513677062666182,
+        "maximum_speed_m_s": 0.16513677062666182,
+        "training_margin_exceeded": true,
+        "original_execution_speed_exceeded": true,
+        "labels_not_retimed": true,
+        "representation": "DENSE_REFERENCE_G7_V6"
+      },
+      "metrics": {
+        "original_envelope": {
+          "original_full_H40_pass": false,
+          "paths": {
+            "nominal": {
+              "channels": {
+                "linear_velocity": {
+                  "peak_value": 0.009103057348582118,
+                  "threshold": 0.05,
+                  "peak_threshold_ratio": 0.18206114697164233,
+                  "margin": 0.040896942651417884,
+                  "peak_k": 34,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.003699823905725727,
+                  "suffix_peak": 0.009103057348582118,
+                  "zero_velocity_endpoint_padding": false
+                },
+                "angular_velocity": {
+                  "peak_value": 0.007749809033970883,
+                  "threshold": 0.25,
+                  "peak_threshold_ratio": 0.030999236135883533,
+                  "margin": 0.24225019096602912,
+                  "peak_k": 30,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.003332700743943956,
+                  "suffix_peak": 0.007749809033970883,
+                  "zero_velocity_endpoint_padding": false
+                },
+                "finger_velocity": {
+                  "peak_value": 0.05475435949470333,
+                  "threshold": 0.04,
+                  "peak_threshold_ratio": 1.3688589873675832,
+                  "margin": -0.014754359494703329,
+                  "peak_k": 14,
+                  "first_exceedance_k": 7,
+                  "exceedance_indices": [
+                    7,
+                    8,
+                    11,
+                    13,
+                    14
+                  ],
+                  "prefix_peak": 0.05170113062457557,
+                  "suffix_peak": 0.05475435949470333,
+                  "zero_velocity_endpoint_padding": false
+                },
+                "linear_acceleration": {
+                  "peak_value": 0.13544003658813283,
+                  "threshold": 0.25,
+                  "peak_threshold_ratio": 0.5417601463525313,
+                  "margin": 0.11455996341186717,
+                  "peak_k": 1,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.13544003658813283,
+                  "suffix_peak": 0.0952100185000521,
+                  "zero_velocity_endpoint_padding": true
+                },
+                "angular_acceleration": {
+                  "peak_value": 0.09821687574300768,
+                  "threshold": 1.0,
+                  "peak_threshold_ratio": 0.09821687574300768,
+                  "margin": 0.9017831242569924,
+                  "peak_k": 22,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.05727952311852403,
+                  "suffix_peak": 0.09821687574300768,
+                  "zero_velocity_endpoint_padding": true
+                }
+              },
+              "full_H40_pass": false,
+              "first_point_anchor_gap_m": 0.00022318532699525744,
+              "path_length_m": 0.00920187283780528,
+              "endpoint_progress_m": 0.008326282029232615
+            },
+            "reference": {
+              "channels": {
+                "linear_velocity": {
+                  "peak_value": 0.009103057348582118,
+                  "threshold": 0.05,
+                  "peak_threshold_ratio": 0.18206114697164233,
+                  "margin": 0.040896942651417884,
+                  "peak_k": 34,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.003699823905725727,
+                  "suffix_peak": 0.009103057348582118,
+                  "zero_velocity_endpoint_padding": false
+                },
+                "angular_velocity": {
+                  "peak_value": 0.007749809033970242,
+                  "threshold": 0.25,
+                  "peak_threshold_ratio": 0.03099923613588097,
+                  "margin": 0.24225019096602976,
+                  "peak_k": 30,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.0033327007439432487,
+                  "suffix_peak": 0.007749809033970242,
+                  "zero_velocity_endpoint_padding": false
+                },
+                "finger_velocity": {
+                  "peak_value": 0.05475435949470333,
+                  "threshold": 0.04,
+                  "peak_threshold_ratio": 1.3688589873675832,
+                  "margin": -0.014754359494703329,
+                  "peak_k": 14,
+                  "first_exceedance_k": 7,
+                  "exceedance_indices": [
+                    7,
+                    8,
+                    11,
+                    13,
+                    14
+                  ],
+                  "prefix_peak": 0.05170113062457557,
+                  "suffix_peak": 0.05475435949470333,
+                  "zero_velocity_endpoint_padding": false
+                },
+                "linear_acceleration": {
+                  "peak_value": 0.13544003658813283,
+                  "threshold": 0.25,
+                  "peak_threshold_ratio": 0.5417601463525313,
+                  "margin": 0.11455996341186717,
+                  "peak_k": 1,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.13544003658813283,
+                  "suffix_peak": 0.09521001850009632,
+                  "zero_velocity_endpoint_padding": true
+                },
+                "angular_acceleration": {
+                  "peak_value": 0.0982168757430029,
+                  "threshold": 1.0,
+                  "peak_threshold_ratio": 0.0982168757430029,
+                  "margin": 0.9017831242569971,
+                  "peak_k": 22,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.05727952311854016,
+                  "suffix_peak": 0.0982168757430029,
+                  "zero_velocity_endpoint_padding": true
+                }
+              },
+              "full_H40_pass": false,
+              "first_point_anchor_gap_m": 0.00022318532699524795,
+              "path_length_m": 0.009201872837805308,
+              "endpoint_progress_m": 0.008326282029232837
+            }
+          },
+          "first_temporal_exceedance": {
+            "path": "nominal",
+            "channel": "finger_velocity",
+            "k": 7,
+            "time_s": 0.35000000000000003,
+            "region": "P10",
+            "first_ratio": 1.0896711531974637,
+            "peak_ratio": 1.3688589873675832,
+            "order": 2
+          },
+          "original_short_circuit_component": {
+            "path": "nominal",
+            "channel": "finger_velocity",
+            "k": 7,
+            "time_s": 0.35000000000000003,
+            "region": "P10",
+            "first_ratio": 1.0896711531974637,
+            "peak_ratio": 1.3688589873675832,
+            "order": 2
+          },
+          "rotation_derivative": "RELATIVE_SO3_LOG_NOT_EULER",
+          "dt_s": 0.05,
+          "prefix_suffix_index_definition": "k<10 prefix; k=10 replan join; acceleration39 is last-segment-to-rest; velocity k is segment k to k+1",
+          "full_suffix_gate_retained": true
+        },
+        "jaw": {
+          "first_seam_speed_m_s": 0.16513677062666182,
+          "maximum_speed_m_s": 0.16513677062666182,
+          "training_margin_exceeded": true,
+          "original_execution_speed_exceeded": true,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        },
+        "p10_displacement_world_mm": [
+          -0.28748092027053307,
+          0.6033091497416807,
+          0.15358964378864304
+        ],
+        "h40_displacement_world_mm": [
+          -0.5985622548315694,
+          0.8179962172001932,
+          8.30668060313644
+        ],
+        "p10_highest_z_mm": 0.15991358734901429,
+        "h40_highest_z_mm": 8.30668060313644,
+        "jaw_width_mm_at_1_10_40": [
+          32.12871587508309,
+          20.654410583074217,
+          2.0039730449351043
+        ],
+        "p10_tightest_width_mm": 20.654410583074217,
+        "h40_tightest_width_mm": 2.003688973983142,
+        "supported_teacher_knots": 40,
+        "teacher_supported_translation_RMS_mm": 1.8015077770655596,
+        "teacher_supported_SO3_mean_deg": 0.275427207112594,
+        "teacher_supported_jaw_MAE_mm": 5.364130350335955,
+        "p10_teacher_direction_dot_m2": -1.0416994824924507e-06,
+        "p10_teacher_displacement_world_mm": [
+          0.7445671516576047,
+          -1.0410089073551592,
+          -1.2995696118380806
+        ],
+        "p10_candidate_jaw_change_mm": -3.620227463969724,
+        "p10_teacher_jaw_change_mm": -17.009909357924908,
+        "jaw_delta_definition": "WORKING_COMMAND_WIDTH_MINUS_REAL_MECHANICAL_MEASURED_WIDTH",
+        "actual_measured_width_mm": 24.274638047043936,
+        "original_H40_G7_scoring_unchanged": true
+      }
+    },
+    "HIGHEST_A_DIAG11": {
+      "noise_SHA256": "3ff45e9e1d8da8f24dc5b19a57e6ce9f2b0ff6478109832ae87a4ac4249e6c11",
+      "G7": {
+        "first_seam_speed_m_s": 0.16943195370402134,
+        "maximum_speed_m_s": 0.16943195370402134,
+        "training_margin_exceeded": true,
+        "original_execution_speed_exceeded": true,
+        "labels_not_retimed": true,
+        "representation": "DENSE_REFERENCE_G7_V6"
+      },
+      "metrics": {
+        "original_envelope": {
+          "original_full_H40_pass": false,
+          "paths": {
+            "nominal": {
+              "channels": {
+                "linear_velocity": {
+                  "peak_value": 0.008845945867053952,
+                  "threshold": 0.05,
+                  "peak_threshold_ratio": 0.17691891734107903,
+                  "margin": 0.04115405413294605,
+                  "peak_k": 34,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.0038190962512298704,
+                  "suffix_peak": 0.008845945867053952,
+                  "zero_velocity_endpoint_padding": false
+                },
+                "angular_velocity": {
+                  "peak_value": 0.007825681317336982,
+                  "threshold": 0.25,
+                  "peak_threshold_ratio": 0.03130272526934793,
+                  "margin": 0.242174318682663,
+                  "peak_k": 30,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.0032448224801312447,
+                  "suffix_peak": 0.007825681317336982,
+                  "zero_velocity_endpoint_padding": false
+                },
+                "finger_velocity": {
+                  "peak_value": 0.05634705857153404,
+                  "threshold": 0.04,
+                  "peak_threshold_ratio": 1.408676464288351,
+                  "margin": -0.01634705857153404,
+                  "peak_k": 14,
+                  "first_exceedance_k": 7,
+                  "exceedance_indices": [
+                    7,
+                    8,
+                    11,
+                    13,
+                    14
+                  ],
+                  "prefix_peak": 0.05043554047752599,
+                  "suffix_peak": 0.05634705857153404,
+                  "zero_velocity_endpoint_padding": false
+                },
+                "linear_acceleration": {
+                  "peak_value": 0.1384430594592104,
+                  "threshold": 0.25,
+                  "peak_threshold_ratio": 0.5537722378368416,
+                  "margin": 0.1115569405407896,
+                  "peak_k": 1,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.1384430594592104,
+                  "suffix_peak": 0.09966501476561082,
+                  "zero_velocity_endpoint_padding": true
+                },
+                "angular_acceleration": {
+                  "peak_value": 0.09763282184916498,
+                  "threshold": 1.0,
+                  "peak_threshold_ratio": 0.09763282184916498,
+                  "margin": 0.902367178150835,
+                  "peak_k": 22,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.05597450362987822,
+                  "suffix_peak": 0.09763282184916498,
+                  "zero_velocity_endpoint_padding": true
+                }
+              },
+              "full_H40_pass": false,
+              "first_point_anchor_gap_m": 0.00022445411683658006,
+              "path_length_m": 0.00923152271719684,
+              "endpoint_progress_m": 0.00835573879581556
+            },
+            "reference": {
+              "channels": {
+                "linear_velocity": {
+                  "peak_value": 0.008845945867051732,
+                  "threshold": 0.05,
+                  "peak_threshold_ratio": 0.17691891734103463,
+                  "margin": 0.04115405413294827,
+                  "peak_k": 34,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.0038190962512301275,
+                  "suffix_peak": 0.008845945867051732,
+                  "zero_velocity_endpoint_padding": false
+                },
+                "angular_velocity": {
+                  "peak_value": 0.00782568131733648,
+                  "threshold": 0.25,
+                  "peak_threshold_ratio": 0.03130272526934592,
+                  "margin": 0.2421743186826635,
+                  "peak_k": 30,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.0032448224801315878,
+                  "suffix_peak": 0.00782568131733648,
+                  "zero_velocity_endpoint_padding": false
+                },
+                "finger_velocity": {
+                  "peak_value": 0.05634705857153404,
+                  "threshold": 0.04,
+                  "peak_threshold_ratio": 1.408676464288351,
+                  "margin": -0.01634705857153404,
+                  "peak_k": 14,
+                  "first_exceedance_k": 7,
+                  "exceedance_indices": [
+                    7,
+                    8,
+                    11,
+                    13,
+                    14
+                  ],
+                  "prefix_peak": 0.05043554047752599,
+                  "suffix_peak": 0.05634705857153404,
+                  "zero_velocity_endpoint_padding": false
+                },
+                "linear_acceleration": {
+                  "peak_value": 0.13844305945918872,
+                  "threshold": 0.25,
+                  "peak_threshold_ratio": 0.5537722378367549,
+                  "margin": 0.11155694054081128,
+                  "peak_k": 1,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.13844305945918872,
+                  "suffix_peak": 0.09966501476561082,
+                  "zero_velocity_endpoint_padding": true
+                },
+                "angular_acceleration": {
+                  "peak_value": 0.09763282184915796,
+                  "threshold": 1.0,
+                  "peak_threshold_ratio": 0.09763282184915796,
+                  "margin": 0.902367178150842,
+                  "peak_k": 22,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.05597450362987871,
+                  "suffix_peak": 0.09763282184915796,
+                  "zero_velocity_endpoint_padding": true
+                }
+              },
+              "full_H40_pass": false,
+              "first_point_anchor_gap_m": 0.00022445411683659123,
+              "path_length_m": 0.009231522717196846,
+              "endpoint_progress_m": 0.008355738795815339
+            }
+          },
+          "first_temporal_exceedance": {
+            "path": "nominal",
+            "channel": "finger_velocity",
+            "k": 7,
+            "time_s": 0.35000000000000003,
+            "region": "P10",
+            "first_ratio": 1.0838757428940915,
+            "peak_ratio": 1.408676464288351,
+            "order": 2
+          },
+          "original_short_circuit_component": {
+            "path": "nominal",
+            "channel": "finger_velocity",
+            "k": 7,
+            "time_s": 0.35000000000000003,
+            "region": "P10",
+            "first_ratio": 1.0838757428940915,
+            "peak_ratio": 1.408676464288351,
+            "order": 2
+          },
+          "rotation_derivative": "RELATIVE_SO3_LOG_NOT_EULER",
+          "dt_s": 0.05,
+          "prefix_suffix_index_definition": "k<10 prefix; k=10 replan join; acceleration39 is last-segment-to-rest; velocity k is segment k to k+1",
+          "full_suffix_gate_retained": true
+        },
+        "jaw": {
+          "first_seam_speed_m_s": 0.16943195370402134,
+          "maximum_speed_m_s": 0.16943195370402134,
+          "training_margin_exceeded": true,
+          "original_execution_speed_exceeded": true,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        },
+        "p10_displacement_world_mm": [
+          -0.2863992626734868,
+          0.597499262231408,
+          0.14002586314632026
+        ],
+        "h40_displacement_world_mm": [
+          -0.5751676643237502,
+          0.7968514716117197,
+          8.342872914655075
+        ],
+        "p10_highest_z_mm": 0.16560582187596928,
+        "h40_highest_z_mm": 8.342872914655075,
+        "jaw_width_mm_at_1_10_40": [
+          32.34347502895107,
+          20.881268798872924,
+          2.003993058931065
+        ],
+        "p10_tightest_width_mm": 20.881268798872924,
+        "h40_tightest_width_mm": 2.003681408397486,
+        "supported_teacher_knots": 40,
+        "teacher_supported_translation_RMS_mm": 1.799303699755051,
+        "teacher_supported_SO3_mean_deg": 0.27478634509748695,
+        "teacher_supported_jaw_MAE_mm": 5.439757389979929,
+        "p10_teacher_direction_dot_m2": -1.0172188939830237e-06,
+        "p10_teacher_displacement_world_mm": [
+          0.7445671516576047,
+          -1.0410089073551592,
+          -1.2995696118380806
+        ],
+        "p10_candidate_jaw_change_mm": -3.393369248171015,
+        "p10_teacher_jaw_change_mm": -17.009909357924908,
+        "jaw_delta_definition": "WORKING_COMMAND_WIDTH_MINUS_REAL_MECHANICAL_MEASURED_WIDTH",
+        "actual_measured_width_mm": 24.274638047043936,
+        "original_H40_G7_scoring_unchanged": true
+      }
+    },
+    "HIGHEST_B_DIAG11": {
+      "noise_SHA256": "3ff45e9e1d8da8f24dc5b19a57e6ce9f2b0ff6478109832ae87a4ac4249e6c11",
+      "G7": {
+        "first_seam_speed_m_s": 0.16943195370402134,
+        "maximum_speed_m_s": 0.16943195370402134,
+        "training_margin_exceeded": true,
+        "original_execution_speed_exceeded": true,
+        "labels_not_retimed": true,
+        "representation": "DENSE_REFERENCE_G7_V6"
+      },
+      "metrics": {
+        "original_envelope": {
+          "original_full_H40_pass": false,
+          "paths": {
+            "nominal": {
+              "channels": {
+                "linear_velocity": {
+                  "peak_value": 0.008845945867053952,
+                  "threshold": 0.05,
+                  "peak_threshold_ratio": 0.17691891734107903,
+                  "margin": 0.04115405413294605,
+                  "peak_k": 34,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.0038190962512298704,
+                  "suffix_peak": 0.008845945867053952,
+                  "zero_velocity_endpoint_padding": false
+                },
+                "angular_velocity": {
+                  "peak_value": 0.007825681317336982,
+                  "threshold": 0.25,
+                  "peak_threshold_ratio": 0.03130272526934793,
+                  "margin": 0.242174318682663,
+                  "peak_k": 30,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.0032448224801312447,
+                  "suffix_peak": 0.007825681317336982,
+                  "zero_velocity_endpoint_padding": false
+                },
+                "finger_velocity": {
+                  "peak_value": 0.05634705857153404,
+                  "threshold": 0.04,
+                  "peak_threshold_ratio": 1.408676464288351,
+                  "margin": -0.01634705857153404,
+                  "peak_k": 14,
+                  "first_exceedance_k": 7,
+                  "exceedance_indices": [
+                    7,
+                    8,
+                    11,
+                    13,
+                    14
+                  ],
+                  "prefix_peak": 0.05043554047752599,
+                  "suffix_peak": 0.05634705857153404,
+                  "zero_velocity_endpoint_padding": false
+                },
+                "linear_acceleration": {
+                  "peak_value": 0.1384430594592104,
+                  "threshold": 0.25,
+                  "peak_threshold_ratio": 0.5537722378368416,
+                  "margin": 0.1115569405407896,
+                  "peak_k": 1,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.1384430594592104,
+                  "suffix_peak": 0.09966501476561082,
+                  "zero_velocity_endpoint_padding": true
+                },
+                "angular_acceleration": {
+                  "peak_value": 0.09763282184916498,
+                  "threshold": 1.0,
+                  "peak_threshold_ratio": 0.09763282184916498,
+                  "margin": 0.902367178150835,
+                  "peak_k": 22,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.05597450362987822,
+                  "suffix_peak": 0.09763282184916498,
+                  "zero_velocity_endpoint_padding": true
+                }
+              },
+              "full_H40_pass": false,
+              "first_point_anchor_gap_m": 0.00022445411683658006,
+              "path_length_m": 0.00923152271719684,
+              "endpoint_progress_m": 0.00835573879581556
+            },
+            "reference": {
+              "channels": {
+                "linear_velocity": {
+                  "peak_value": 0.008845945867051732,
+                  "threshold": 0.05,
+                  "peak_threshold_ratio": 0.17691891734103463,
+                  "margin": 0.04115405413294827,
+                  "peak_k": 34,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.0038190962512301275,
+                  "suffix_peak": 0.008845945867051732,
+                  "zero_velocity_endpoint_padding": false
+                },
+                "angular_velocity": {
+                  "peak_value": 0.00782568131733648,
+                  "threshold": 0.25,
+                  "peak_threshold_ratio": 0.03130272526934592,
+                  "margin": 0.2421743186826635,
+                  "peak_k": 30,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.0032448224801315878,
+                  "suffix_peak": 0.00782568131733648,
+                  "zero_velocity_endpoint_padding": false
+                },
+                "finger_velocity": {
+                  "peak_value": 0.05634705857153404,
+                  "threshold": 0.04,
+                  "peak_threshold_ratio": 1.408676464288351,
+                  "margin": -0.01634705857153404,
+                  "peak_k": 14,
+                  "first_exceedance_k": 7,
+                  "exceedance_indices": [
+                    7,
+                    8,
+                    11,
+                    13,
+                    14
+                  ],
+                  "prefix_peak": 0.05043554047752599,
+                  "suffix_peak": 0.05634705857153404,
+                  "zero_velocity_endpoint_padding": false
+                },
+                "linear_acceleration": {
+                  "peak_value": 0.13844305945918872,
+                  "threshold": 0.25,
+                  "peak_threshold_ratio": 0.5537722378367549,
+                  "margin": 0.11155694054081128,
+                  "peak_k": 1,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.13844305945918872,
+                  "suffix_peak": 0.09966501476561082,
+                  "zero_velocity_endpoint_padding": true
+                },
+                "angular_acceleration": {
+                  "peak_value": 0.09763282184915796,
+                  "threshold": 1.0,
+                  "peak_threshold_ratio": 0.09763282184915796,
+                  "margin": 0.902367178150842,
+                  "peak_k": 22,
+                  "first_exceedance_k": null,
+                  "exceedance_indices": [],
+                  "prefix_peak": 0.05597450362987871,
+                  "suffix_peak": 0.09763282184915796,
+                  "zero_velocity_endpoint_padding": true
+                }
+              },
+              "full_H40_pass": false,
+              "first_point_anchor_gap_m": 0.00022445411683659123,
+              "path_length_m": 0.009231522717196846,
+              "endpoint_progress_m": 0.008355738795815339
+            }
+          },
+          "first_temporal_exceedance": {
+            "path": "nominal",
+            "channel": "finger_velocity",
+            "k": 7,
+            "time_s": 0.35000000000000003,
+            "region": "P10",
+            "first_ratio": 1.0838757428940915,
+            "peak_ratio": 1.408676464288351,
+            "order": 2
+          },
+          "original_short_circuit_component": {
+            "path": "nominal",
+            "channel": "finger_velocity",
+            "k": 7,
+            "time_s": 0.35000000000000003,
+            "region": "P10",
+            "first_ratio": 1.0838757428940915,
+            "peak_ratio": 1.408676464288351,
+            "order": 2
+          },
+          "rotation_derivative": "RELATIVE_SO3_LOG_NOT_EULER",
+          "dt_s": 0.05,
+          "prefix_suffix_index_definition": "k<10 prefix; k=10 replan join; acceleration39 is last-segment-to-rest; velocity k is segment k to k+1",
+          "full_suffix_gate_retained": true
+        },
+        "jaw": {
+          "first_seam_speed_m_s": 0.16943195370402134,
+          "maximum_speed_m_s": 0.16943195370402134,
+          "training_margin_exceeded": true,
+          "original_execution_speed_exceeded": true,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        },
+        "p10_displacement_world_mm": [
+          -0.2863992626734868,
+          0.597499262231408,
+          0.14002586314632026
+        ],
+        "h40_displacement_world_mm": [
+          -0.5751676643237502,
+          0.7968514716117197,
+          8.342872914655075
+        ],
+        "p10_highest_z_mm": 0.16560582187596928,
+        "h40_highest_z_mm": 8.342872914655075,
+        "jaw_width_mm_at_1_10_40": [
+          32.34347502895107,
+          20.881268798872924,
+          2.003993058931065
+        ],
+        "p10_tightest_width_mm": 20.881268798872924,
+        "h40_tightest_width_mm": 2.003681408397486,
+        "supported_teacher_knots": 40,
+        "teacher_supported_translation_RMS_mm": 1.799303699755051,
+        "teacher_supported_SO3_mean_deg": 0.27478634509748695,
+        "teacher_supported_jaw_MAE_mm": 5.439757389979929,
+        "p10_teacher_direction_dot_m2": -1.0172188939830237e-06,
+        "p10_teacher_displacement_world_mm": [
+          0.7445671516576047,
+          -1.0410089073551592,
+          -1.2995696118380806
+        ],
+        "p10_candidate_jaw_change_mm": -3.393369248171015,
+        "p10_teacher_jaw_change_mm": -17.009909357924908,
+        "jaw_delta_definition": "WORKING_COMMAND_WIDTH_MINUS_REAL_MECHANICAL_MEASURED_WIDTH",
+        "actual_measured_width_mm": 24.274638047043936,
+        "original_H40_G7_scoring_unchanged": true
+      }
+    }
+  },
+  "same_actual_noise_all_processes": true,
+  "no_model_or_noise_or_output_repair": true,
+  "previous_negatives_and_raw250_results_preserved": true,
+  "source_SHA256": "9b07f2ccee8c15f226d381709fb7ea9b25e5f58bbb948507dbf9ba1153cff745"
+}

@@ -1,0 +1,114 @@
+{
+  "status": "NEW_COMMON_RESOURCE_PROFILE_FIXED_BEFORE_F5_OUTPUTS_HISTORICAL_PARITY_NOT_CLAIMED",
+  "plan": "89e03b01fc761acbb27999cf3aa83a591a1c7909",
+  "user_permission": "GPU\u5141\u8bb8\u5171\u4eab\u4f7f\u7528",
+  "original_profile_and_negative_replay_checks_preserved": true,
+  "new_resource_profile": "F5_60_CURRENT_MATCHED",
+  "pool_fraction": 0.6,
+  "preallocate": false,
+  "process_MemoryMax_bytes": 25769803776,
+  "host_admission_bytes": 34359738368,
+  "resource_only_admission_basis": "Actual Control inference peak7.48GBRSS/14.01GBGPU plus original GPU headroom, own24GiB memory cgroup; no system/global or physical changes",
+  "numerical_replay_qualification": "NOT_PASSED; three cold known-input differences preserved; not relabeled equivalent",
+  "numeric_baseline_policy": "Generate current same-profile Control100,Control250,R4 fixed24 and extra24 before causal promotion; retain old panels separately",
+  "conditions": [
+    {
+      "role": "CONTROL",
+      "panel": "FIXED",
+      "step": 100,
+      "calls": 24
+    },
+    {
+      "role": "F5",
+      "panel": "FIXED",
+      "step": 100,
+      "calls": 24
+    },
+    {
+      "role": "CONTROL",
+      "panel": "FIXED",
+      "step": 250,
+      "calls": 24
+    },
+    {
+      "role": "F5",
+      "panel": "FIXED",
+      "step": 250,
+      "calls": 24
+    },
+    {
+      "role": "R4",
+      "panel": "FIXED",
+      "step": 250,
+      "calls": 24
+    },
+    {
+      "role": "CONTROL",
+      "panel": "EXTRA",
+      "step": 100,
+      "calls": 24
+    },
+    {
+      "role": "F5",
+      "panel": "EXTRA",
+      "step": 100,
+      "calls": 24
+    },
+    {
+      "role": "CONTROL",
+      "panel": "EXTRA",
+      "step": 250,
+      "calls": 24
+    },
+    {
+      "role": "F5",
+      "panel": "EXTRA",
+      "step": 250,
+      "calls": 24
+    },
+    {
+      "role": "R4",
+      "panel": "EXTRA",
+      "step": 250,
+      "calls": 24
+    }
+  ],
+  "maximum_new_panel_calls": 240,
+  "extra_known_probe_calls_after_original184": 4,
+  "extra_known_R4_probe_max": 1,
+  "offline_before_panels_if_all4probes_complete": 188,
+  "offline_cap": 1800,
+  "maximum_after_panels": 428,
+  "optional_cold_repeats_max": 4,
+  "R4_resource_probe": "ORIGINAL_PROVIDER_LOADER_ONE_KNOWN_DIAG06; MemoryOnly qualification and historical parity separately reported",
+  "model_weights_sampler_precision_codecs_actual_noise_original_safety_unchanged": true,
+  "strict_training_Control250_reuse_still_proven_not_retrained": true,
+  "loss_lambda1_frozen": true,
+  "original_absolute_progress_and_safety_gates_not_widened": true,
+  "same_exposure_matched_relative25percent_gate": true,
+  "uncertainty": "Cold process drift remains; known0.05-0.26mm jaw differences must be disclosed and cannot be task improvement",
+  "no_new_native_or_GPU_training_or_dataset_grant": true,
+  "source_members": [
+    {
+      "file": "v92_progress_eval.py",
+      "SHA256": "f395d2e6da2a978954705862f889758e70c76135604fbf544ae8e546381d6a78"
+    },
+    {
+      "file": "v92_progress_r4_extra.py",
+      "SHA256": "494ac3954ade73aa3eb7b63686077650d9836522a3017f1371778cb562c3b2ca"
+    },
+    {
+      "file": "v92_shared_resource.py",
+      "SHA256": "b3433f2dae7193478a9bc66318976d6b088ec3e2395df8f63c9daa51edd31734"
+    },
+    {
+      "file": "v92_progress_compare.py",
+      "SHA256": "9e3a039ce14418a063207f1631e5bb9ebbc8eb84f81acae0cbc2030dcbd73dce"
+    },
+    {
+      "file": "v92_progress_r4_shared_probe.py",
+      "SHA256": "8dc3c16fa6161c2512ae05e50a1ad0100096f7d010cf40582b8714dd5accc23d"
+    }
+  ],
+  "time_sgt": "2026-11-30T02:07:47.515030+08:00"
+}

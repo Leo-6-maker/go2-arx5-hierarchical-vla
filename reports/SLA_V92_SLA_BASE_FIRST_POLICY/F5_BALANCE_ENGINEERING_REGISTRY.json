@@ -1,0 +1,84 @@
+{
+  "status": "NEW_PROBLEM_FINITE_GRADIENT_BALANCE_ENGINEERING_REGISTERED_NO_FORMAL",
+  "plan": "89e03b01fc761acbb27999cf3aa83a591a1c7909",
+  "authority": "F5_section13_uncapped_engineering_each_job_finite_new_technical_problem; section14_formal_remaining_not_reallocated",
+  "prior_scientific_negative_commit": "cd69201ea2913bc8c21a7e9a05cfecc06676a1eb",
+  "scope": "F5_BALANCE_ENGINEERING_ONLY6_APPLIES_NO_FORMAL_AUTHORITY",
+  "technical_question": "Does the qualified full graph enforce one batch-global gradient ratio cap during consecutive Adam updates and exact full cold recovery?",
+  "only_new_factor": "auxiliary_gradient_coefficient=min(1,stop_gradient(.25*norm(FM)/max(norm(aux),1e-30))); original FM and auxiliary derivatives unchanged",
+  "target_ratio": 0.25,
+  "target_origin": "original_F5_prelocked_gradient_balance_target_not_selected_from_task_results",
+  "engineering_updates_max": 6,
+  "consecutive_steps": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "save_step": 4,
+  "reference_next_step": 4,
+  "cold_next_step": 4,
+  "engineering_model_forward_backward_calls_max": 30,
+  "forward_backward_per_apply": {
+    "FM64": 1,
+    "aux16_group4": 4
+  },
+  "formal_updates": 0,
+  "offline_inference_calls_added": 0,
+  "formal_or_native_dispatch_permitted": false,
+  "engineering_weights_must_not_be_formal_or_native_parent": true,
+  "fresh_official_parent": {
+    "repo": "haofuly/SLA_base",
+    "revision": "5bbdf3012ab643554aa2eb83ddeae9ace3dce476",
+    "Adam_EMA": "NEW"
+  },
+  "preserved": [
+    "same20/1419 data",
+    "original BANK2000/RNG",
+    "FM64 and CLOSE16",
+    "original10step sampler",
+    "codec/mask/labels",
+    "micro64 BF16/FP32",
+    "original2K LR",
+    "one global clip1/Adam/EMA",
+    "frozen nonLoRA VLM/SigLIP/WBC/L1/PD"
+  ],
+  "technical_gates": [
+    "unchanged source hashes for existing derivative/data/state functions",
+    "CPU observed geometry and zero/nonfinite cases",
+    "actual finite consecutive gradient ratio<=.25+5e-6",
+    "all16 aux supported and active gradients nonzero",
+    "actual Adam projections recorded but not substituted for task results",
+    "full parameters/Adam/EMA/RNG cursor/frozen cold next match",
+    "no scientific endpoint or formal continuation"
+  ],
+  "no_repeated_ordinary_sampler_parity_or_initial4_calibration": true,
+  "prior_actual": {
+    "engineering_new": 30,
+    "historical_engineering": 26,
+    "formal_new": 1000,
+    "offline_attempts": 458,
+    "offline_complete": 457
+  },
+  "job": {
+    "owner": "e1192548",
+    "site": "Hopper",
+    "GPU": "H200",
+    "ngpus": 1,
+    "ncpus": 12,
+    "RAM_GB": 225,
+    "wall_seconds_max": 3600,
+    "existing_owner_admission_Journal_only": true
+  },
+  "physics_ticks": 0,
+  "training_episodes_added": 0,
+  "Recovery_added": 0,
+  "new_source_SHA256": {
+    "v92_progress_balance.py": "f8093fd8e123601e2d0fab48a462971d67aefc6ded6f1d1a761af4ecb794c1ca",
+    "v92_progress_balance_cpu.py": "6fc7e87c4517797a9b980ff5eaa6151b2358ebe6554abbc59d35eb5e90db2837",
+    "v92_progress_balance_qualification.py": "ff0b06ed402f84c45ad248ef8063da75c232810a8e48d1872cde7cad77d3d0bc",
+    "v92_progress_balance_submit.py": "7cdc554b95e1aba4273f81c267b0b55f0548866ec4145542b86fc64c57f36714"
+  },
+  "CPU_receipt_SHA256": "e933066aa9334654c3b8c419b02cbe18b66cd30c26dca6ccf64e447a3ad7bdeb",
+  "time_sgt": "2026-11-30T03:06:07.279658+08:00"
+}

@@ -1,0 +1,73 @@
+{
+  "status": "CURRENT_POOL_DIAGNOSTIC_UNRESOLVED_NO_ADMISSION",
+  "pairs": {
+    "FIRST60_vs_NEW60": {
+      "TCP_max_m": 1.861448200974586e-05,
+      "SO3_max_deg": 0.0008517671072819404,
+      "jaw_max_m": 5.1732277813074654e-05,
+      "normalized_max_abs": 0.0017555952072143555,
+      "normalized_bitwise_equal": false,
+      "original_physical_parity": false
+    },
+    "NEW75_vs_NEW60": {
+      "TCP_max_m": 6.008790999140423e-05,
+      "SO3_max_deg": 0.0025034390070415072,
+      "jaw_max_m": 0.0002492625163585993,
+      "normalized_max_abs": 0.004266917705535889,
+      "normalized_bitwise_equal": false,
+      "original_physical_parity": false
+    },
+    "NEW75_vs_HISTORICAL": {
+      "TCP_max_m": 2.000665327471233e-05,
+      "SO3_max_deg": 0.0009160455860228587,
+      "jaw_max_m": 0.0001067598111675716,
+      "normalized_max_abs": 0.001891791820526123,
+      "normalized_bitwise_equal": false,
+      "original_physical_parity": false
+    },
+    "NEW60_vs_HISTORICAL": {
+      "TCP_max_m": 5.071860543480332e-05,
+      "SO3_max_deg": 0.002312717623039301,
+      "jaw_max_m": 0.0002606603990522993,
+      "normalized_max_abs": 0.005108475685119629,
+      "normalized_bitwise_equal": false,
+      "original_physical_parity": false
+    }
+  },
+  "checks": {
+    "dot60_repeat_matches": false,
+    "dot75_and_dot60_match": false
+  },
+  "measured_GPU_peak_bytes": 14007569408,
+  "measured_RSS_peak_bytes": 7414206464,
+  "shared_resource_profile_qualified": false,
+  "historical_reference_physical_parity": false,
+  "original_historical_failure_preserved": true,
+  "controlled_implication": "REFER_TO_PAIR_VALUES",
+  "historical_panel_reuse_for_strict_new_comparison_allowed": false,
+  "required_if_history_not_equal": "RERUN_OLD_CONTROL_AND_R4_WITH_SAME_CURRENT_PROFILE_IN_SEPARATE_PREDECLARED_BASELINE_PANEL; NO_RETRAIN",
+  "single_known_observation_not_all_inputs_numeric_equivalence": true,
+  "actual_new_calls_in_this_comparison": 0,
+  "total_three_known_probe_calls": 3,
+  "optimizer_updates": 0,
+  "physics_ticks": 0,
+  "source_SHA256": "e206e9f5462bb03e3ab677b78e3a3564edc3f5859a226e34cee254919135fc20",
+  "output_members": {
+    "FIRST60": {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/F5_SHARED_RESOURCE_PROBE_01/OUTPUT.npz",
+      "SHA256": "5518a9585344cba463725518dd8c75c46bca4f5d37dcbc57891dd2d5276b13a5"
+    },
+    "NEW75": {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/F5_POOL_DIAGNOSTIC_75_01/OUTPUT.npz",
+      "SHA256": "028c699925a5a582b4b45945d1323d3d45ca48f81c67506fc53cc5404efe416d"
+    },
+    "NEW60": {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/F5_POOL_DIAGNOSTIC_60_01/OUTPUT.npz",
+      "SHA256": "a7dad538d51918eb52643105f372cb10f35ccd2ee1649cf50d575a5577a88865"
+    },
+    "HISTORICAL": {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/F4_CONTROL_DIAG_STEP0250_03/DIAG06.npz",
+      "SHA256": "ef6f06e2d982cf3df0617050d7e20e57459dda20279d203d42436abc73b344a4"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schema": "V91_CURRENT_USER_OVERRIDE_SLA_BASE_FIRST",
+  "time_sgt": "2026-11-29T15:37:27.089685+08:00",
+  "base_plan_sha": "4f8d815afabaf3d410cea78176c5cdb53d4a11c7",
+  "execution_PR": 531,
+  "user_instruction": "可以先不做pi05对照，直接用sla-base",
+  "effective_priority": "A_SLA_TARGET_ONLY_SINGLE_TASK_FIRST",
+  "A_PI05": "DEFERRED_NO_NEW_READER_FORWARD_QUALIFICATION_OR_TRAINING",
+  "pi05_verified_assets": "RETAIN_WITH_SHARED_R1_FILE_DEPENDENCIES; ALL29_FINAL_GCS_OBJECTS_ALREADY_VERIFIED_BEFORE_OVERRIDE",
+  "A_SLA": {
+    "parent_repo": "haofuly/SLA_base",
+    "parent_revision": "5bbdf3012ab643554aa2eb83ddeae9ace3dce476",
+    "upstream": "OpenHelix-Team/Spatial-Forcing@db09d6141f58b113261aaba840a835df5883c2cc",
+    "formal_steps_cap": 1000,
+    "effective_batch": 64,
+    "microbatch_candidate": 8,
+    "seed": 529910,
+    "FM_channels": 32,
+    "mask": "VALID_TIME_ONLY; ORIGINAL_ALL32_CHANNEL_MEAN",
+    "teacher_alignment": false,
+    "public_source_replay": false,
+    "added_auxiliary": false,
+    "trainable": [
+      "ActionExpert",
+      "target_IO",
+      "VLM_LoRA"
+    ],
+    "frozen": [
+      "SigLIP",
+      "VLM_nonLoRA"
+    ],
+    "parent_Adam_or_EMA": false,
+    "qualification_starts_from_official": true,
+    "formal_also_starts_fresh_from_official": true
+  },
+  "unused_pi05_formal_steps_not_transferred": 1000,
+  "old_grants_not_reset": true,
+  "ASLA_formal_dependencies_unchanged": [
+    "A0_CONTROL_OBSERVABILITY",
+    "A3_ADMITTED_SAME_MODE_TRAIN_AND_INDEPENDENT_EVAL_LOCK",
+    "A4_REAL_GPU_BACKWARD_UPDATE_RESTORE",
+    "A2_RELEVANT_TEACHER_FEASIBILITY"
+  ],
+  "B_new_multisource_GPU_requires": "ACTUAL_A_GATE_PASS",
+  "controller_RL_scope_not_implicitly_approved": true,
+  "task_RL_scope_not_implicitly_approved": true,
+  "WBC_L1_safety": "FROZEN",
+  "Vanda": "PAUSED",
+  "new_optimizer_updates": 0,
+  "new_SLA_model_calls": 0,
+  "new_physics_ticks": 0
+}

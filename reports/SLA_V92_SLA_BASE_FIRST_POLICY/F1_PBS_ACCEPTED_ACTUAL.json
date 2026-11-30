@@ -1,0 +1,27 @@
+{
+  "job": "739984.hopper-m-02",
+  "state_at_acceptance": "R",
+  "owner": "e1192548",
+  "project": "CFP04-CF-007",
+  "code_commit": "736163e8628c9ba29629a34d3487b4e218f61e28",
+  "binding_sha256": "c2683dfaf6e66b9d6be1b4869289972a79f4eddf3342841562603842991457bb",
+  "expected_end": "4_ENGINEERING_INVOCATIONS_COLD_RESTORE_H40; NO_FORMAL_AUTO_START",
+  "exec_host": "hopper-20/2*12",
+  "resources": {
+    "am_job_cache": "{\"job.ngpus\": 1.0, \"job.walltime\": 3600, \"job.ncpus\": 12.0, \"job.queue_charge_rate\": 1.0, \"am_cloud_enabled\": false}",
+    "mem": "225gb",
+    "ncpus": 12,
+    "ngpus": 1,
+    "nodect": 1,
+    "nodes": 1,
+    "place": "free",
+    "queue_charge_rate": 1,
+    "select": "1:ngpus=1:gpu_model=H200:ncpus=12:mem=225GB",
+    "walltime": "01:00:00"
+  },
+  "job_name": "slav92sftqual",
+  "reserved_wall_seconds": 3600,
+  "engineering_updates_max": 4,
+  "formal_updates": 0,
+  "original_ACCEPTED_sha256": "b8384e96a35529baa803df70e0b606bda242054a975de43fbd7b810d9637ed62"
+}
