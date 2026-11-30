@@ -1,5 +1,11 @@
 # V9.2 SLA-base first — actual execution
 
+## G40 Governor首张真实无接触卡PASS · 2026-11-30
+
+原单owner/新租约执行已批1卡：6203积分、20真实查询/安装ACK/25tick消费、12408同线程API记录，内部slew参考逐步误差≤3.47e-18m；双指实测峰行程19.48mm，故障前速度约40mm/s。原43mm坏包STOP后0积分/0ctrl写入/0新增安装；所有进程退出0、父子租约CLOSED。未提高任何原物理门限，WBC/L1/driver保持。
+
+[完整结果](GQ/GQ_GOVERNOR_FIRST_NATIVE_RESULT_20261130.md)。本轮无模型/更新/Teacher/Student/TRAIN；旧5/27315保留，GQ累计6启动33518tick。只通过实际API驱动的无接触参考生成与坏包STOP，不等于whole-reference TTL、接触、臂底盘或任务能力通过。F6-A保持阴性，不因Governor结果续训或晋级。下一步推进TTL同步停止保护的独立工程资格与范围，再接触/Teacher回归；以下历史申请状态已由后来的用户明确分配及本次终态替代。
+
 ## 首张Governor卡已获明确分配，完整冷入口准备通过 · 2026-11-30
 
 用户批准061e178d登记单卡。新增参考生成body在未注册的冷overlay经过完整bootstrap/501快照/20波形及整段execute_episode CPU边界夹具复演；严格native validator仍拒绝缺科学分配。CPU复演发现旧N1的终点净位移判据不适用于回到开放端点的反向波形，现按登记“实际运动”要求保留>=0.5mm阈值检查全段每指最大位移，故障前真实速度仍须>=1mm/s。consume真实返回测量状态，消费边界从observe及真实ledger验证。未修改driver/观察器/物理保护。将新授权绑定新runtime/独占租约后仅启动登记1卡/6204tick；当前此快照新增积分0。

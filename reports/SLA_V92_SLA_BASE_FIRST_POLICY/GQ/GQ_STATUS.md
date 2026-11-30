@@ -1,5 +1,11 @@
 # GQ actual progress; G40 unchanged and G60 not deployed
 
+## G40 Governor首张真实无接触卡PASS · 2026-11-30
+
+原单owner/新租约执行已批1卡：6203积分、20真实查询/安装ACK/25tick消费、12408同线程API记录，内部slew参考逐步误差≤3.47e-18m；双指实测峰行程19.48mm，故障前速度约40mm/s。原43mm坏包STOP后0积分/0ctrl写入/0新增安装；所有进程退出0、父子租约CLOSED。未提高任何原物理门限，WBC/L1/driver保持。
+
+[完整结果](GQ_GOVERNOR_FIRST_NATIVE_RESULT_20261130.md)。本轮无模型/更新/Teacher/Student/TRAIN；旧5/27315保留，GQ累计6启动33518tick。只通过实际API驱动的无接触参考生成与坏包STOP，不等于whole-reference TTL、接触、臂底盘或任务能力通过。F6-A保持阴性，不因Governor结果续训或晋级。下一步推进TTL同步停止保护的独立工程资格与范围，再接触/Teacher回归；以下历史申请状态已由后来的用户明确分配及本次终态替代。
+
 ## N1 actual read API and invalid-packet STOP qualified · 2026-11-30
 
 One allocated card, 6203 real integrations, 12408 API pre/post records joined to same-thread actual step clock. Internal reference23mm is independently distinct from measured22.916/23.022mm. At bad43mm packet boundary, previous sequence147 and q/v/ctrl/time remain unchanged; zero after-fault integrations/writes/installs. Processes exited and leases CLOSED. Two cold service entry failures had0native starts and remain preserved. Cumulative old4/21112 plus N1 =5starts/27315ticks. See F6_N1_INDEPENDENT_READBACK_ACTUAL.json and ../F6_A250_AND_GQ_N1_RESULT_20261130.md. Only isolated G40 read API and invalid-packet STOP: no TTL, Governor, contact, wholebody capacity or WBC selected-reference claim. Historical sections follow.
