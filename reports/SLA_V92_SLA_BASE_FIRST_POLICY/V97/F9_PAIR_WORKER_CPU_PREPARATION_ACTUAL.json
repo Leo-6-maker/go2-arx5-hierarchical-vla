@@ -1,0 +1,113 @@
+{
+  "schema": "V97_F9_MATCHED_WORKER_PREPARATION_CPU_ACTUAL",
+  "client_date_sgt": "2026-12-01",
+  "real_D9_admission": {
+    "schema": "SLA_V97_F9_NATIVE_DATA_ADMISSION_CPU_V1",
+    "passed": false,
+    "reasons": [
+      "TWO_TRAIN_ONE_CORRECTION_HELDOUT_REQUIRED",
+      "TRAIN_F1_AND_F2_REQUIRED",
+      "TOTAL30_TO72_REAL_PREFIXES_REQUIRED"
+    ],
+    "episodes": [
+      {
+        "card": "V97_D9_F1_FIT_01",
+        "passed": false,
+        "reasons": [
+          "ACTUAL_SAFE_CLEAN_NATIVE_TERMINAL_REQUIRED",
+          "REAL_S_T_S_T_QUALIFICATION_MISSING",
+          "REAL_D9_SELECTED_DATA_MISSING"
+        ],
+        "family": "F1",
+        "head_split": "TRAIN",
+        "scene_SHA256": "30ddc30db168df862036b38e72dc0ec1af8188a47d26aa4e0757679a0f1e2e13",
+        "selected": 0,
+        "selected_genuine_accepted": 0,
+        "actual_genuine_seen_in_progress": 1,
+        "actual_roles": [
+          "STUDENT",
+          "TEACHER",
+          "STUDENT"
+        ],
+        "real_result_SHA256": "5b89458465fa7004dada2a103af1ac712d130b75cdd427ff755f7ba754043f0b",
+        "spec_SHA256": "a091faa38b7e725aa82dffb27701038b3cedfcffcbce89f82e46929bcd05f905"
+      },
+      {
+        "card": "V97_D9_F2_FIT_01",
+        "passed": false,
+        "reasons": [
+          "ACTUAL_SPEC_OR_RESULT_MISSING"
+        ]
+      },
+      {
+        "card": "V97_D9_F2_HEAD_HELD_01",
+        "passed": false,
+        "reasons": [
+          "ACTUAL_SPEC_OR_RESULT_MISSING"
+        ]
+      }
+    ],
+    "new_model_calls": 0,
+    "optimizer_updates": 0,
+    "physics_ticks": 0,
+    "real_result_and_consumption_not_planned_flags": true
+  },
+  "old360_only_denied": "TWO_GENUINE_TRAIN_EPISODES_WITH8_ELIGIBLE_ROWS_REQUIRED",
+  "actual_worker_entry_denied_before_JAX_GPU_or_optimizer_import": "REAL_THREE_D9_ADMISSION_REQUIRED_BEFORE_GPU",
+  "no_training_output_directory_created": true,
+  "paired_worker_syntax_only_not_real_training_qualification": true,
+  "fixture_unknown_START_after_reader_reload_rejected": "KNOWN_OR_UNKNOWN_UPDATE_START_NEVER_REPLAYED",
+  "duplicate_qJ_or_foreign_job_directory_not_modified": true,
+  "invalid_real_array_derivatives_rejected": [
+    {
+      "fixture": "neutral_previous_slot",
+      "rejected": "ACTOR_RESERVED_SLOT_MUST_MATCH_ACTUAL_PREVIOUS_COMMAND"
+    },
+    {
+      "fixture": "unobserved_mask",
+      "rejected": "COMMON_MASK_NOT_SUBSET_OF_REAL_CONSUMPTION"
+    },
+    {
+      "fixture": "NaN_supported_target",
+      "rejected": "NONFINITE_ACTUAL_SUPPORTED_LABEL:target_width"
+    },
+    {
+      "fixture": "undeclared_Control_array",
+      "rejected": "ONLY_CANONICAL_FEATURES_AND_PHYSICAL_LABEL_ARRAYS_ALLOWED"
+    }
+  ],
+  "scalar_scale_dtype_with_x64": {
+    "previous_numpy_scalar": "float64",
+    "explicit_float32": "float32"
+  },
+  "matched_worker_prepared": {
+    "roles": [
+      "J",
+      "M"
+    ],
+    "formal_each": 250,
+    "engineering_each": 2,
+    "qualification_full_cold_restore_after_step1_then_step2": true,
+    "qualification_never_inherited_by_formal": true,
+    "checkpoints": [
+      0,
+      100,
+      250
+    ],
+    "common_sealed_250x64_visits": true,
+    "no_scheduler_submission_code": true,
+    "optimizer_START_keys_not_replayed": true,
+    "actual_fresh_head_parameters": 736024
+  },
+  "actual_real_head_initializations": 0,
+  "actual_real_head_network_calls": 0,
+  "actual_optimizer_updates": 0,
+  "new_physics_ticks": 0,
+  "new_PBS": 0,
+  "actual_hardware_qualification": false,
+  "future_data_builder_Binding_and_actual_PBS_resource_admission_still_required": true,
+  "source_SHA256": "2379c20f0f1a1ce6e1248287e7ad756b837dd91ce37bddcbbb878f544752b9ae",
+  "worker_SHA256": "82beb5b1e2d91a0338cf7db690730a918b542426b8374b444d1defbb126d780c",
+  "dataset_contract_SHA256": "0822e9ea4ccc496dff78d0cdb6b7d149628482988628a0756ef64131e6df340b",
+  "math_SHA256": "1c46a293e5441e3bff0df394f019a886bb8ea57f14b55c5f3a20d9433cc3935c"
+}

@@ -1,0 +1,51 @@
+{
+  "schema": "SLA_V97_F9_NATIVE_DATA_ADMISSION_CPU_V1",
+  "passed": false,
+  "reasons": [
+    "TWO_TRAIN_ONE_CORRECTION_HELDOUT_REQUIRED",
+    "TRAIN_F1_AND_F2_REQUIRED",
+    "TOTAL30_TO72_REAL_PREFIXES_REQUIRED"
+  ],
+  "episodes": [
+    {
+      "card": "V97_D9_F1_FIT_01",
+      "passed": false,
+      "reasons": [
+        "ACTUAL_SAFE_CLEAN_NATIVE_TERMINAL_REQUIRED",
+        "REAL_S_T_S_T_QUALIFICATION_MISSING",
+        "REAL_D9_SELECTED_DATA_MISSING"
+      ],
+      "family": "F1",
+      "head_split": "TRAIN",
+      "scene_SHA256": "30ddc30db168df862036b38e72dc0ec1af8188a47d26aa4e0757679a0f1e2e13",
+      "selected": 0,
+      "selected_genuine_accepted": 0,
+      "actual_genuine_seen_in_progress": 1,
+      "actual_roles": [
+        "STUDENT",
+        "TEACHER",
+        "STUDENT"
+      ],
+      "real_result_SHA256": "5b89458465fa7004dada2a103af1ac712d130b75cdd427ff755f7ba754043f0b",
+      "spec_SHA256": "a091faa38b7e725aa82dffb27701038b3cedfcffcbce89f82e46929bcd05f905"
+    },
+    {
+      "card": "V97_D9_F2_FIT_01",
+      "passed": false,
+      "reasons": [
+        "ACTUAL_SPEC_OR_RESULT_MISSING"
+      ]
+    },
+    {
+      "card": "V97_D9_F2_HEAD_HELD_01",
+      "passed": false,
+      "reasons": [
+        "ACTUAL_SPEC_OR_RESULT_MISSING"
+      ]
+    }
+  ],
+  "new_model_calls": 0,
+  "optimizer_updates": 0,
+  "physics_ticks": 0,
+  "real_result_and_consumption_not_planned_flags": true
+}

@@ -71,7 +71,7 @@ def initialize_head(key):
     import jax
     import jax.numpy as j
     a,b=jax.random.split(key)
-    return dict(w1=jax.random.normal(a,(2336,256),dtype=j.float32)/np.sqrt(2336),b1=j.zeros(256,j.float32),
+    return dict(w1=jax.random.normal(a,(2336,256),dtype=j.float32)/j.asarray(np.sqrt(2336),j.float32),b1=j.zeros(256,j.float32),
                 w2=jax.random.normal(b,(256,256),dtype=j.float32)/16,b2=j.zeros(256,j.float32),
                 w3=j.zeros((256,280),j.float32),b3=j.zeros(280,j.float32))
 
