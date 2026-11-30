@@ -10,9 +10,10 @@ from v94_r4_experience_native import validate_registration
 from v94_r4_experience_entry_repair import entry_repaired, role_guard, historical_ref
 
 
-def prepare(root):
+def prepare(root, attempt=1):
     old = root/'V93/REC_R4_ROUND01'
-    out = root/'V93/REC_R4_ROUND01_TECH01'
+    assert attempt in [1, 2]
+    out = root/f'V93/REC_R4_ROUND01_TECH{attempt:02d}'
     assert not out.exists()
     closed = read(old/'ROUND_CLOSE.private.json')
     assert closed['started_cards'] == closed['ticks'] == 0
@@ -20,6 +21,12 @@ def prepare(root):
     failure = read(old/'worker/RESULT.private.json')
     assert 'FINITE_ALLOCATED_WINDOW_AND_SAVE_EXIT_REQUIRED' in failure['failure']
     assert not (old/'COMPONENT_CALLS.jsonl').exists()
+    if attempt == 2:
+        extra = root/'V93/REC_R4_ROUND01_TECH01'
+        assert read(extra/'ROUND_CLOSE.private.json')['started_cards'] == read(extra/'ROUND_CLOSE.private.json')['ticks'] == 0
+        assert read(extra/'control/LEASE.json')['status'] == read(extra/'worker/control/LEASE.json')['status'] == 'CLOSED'
+        assert not (extra/'COMPONENT_CALLS.jsonl').exists()
+        assert "ModuleNotFoundError: No module named 'v94_r4_experience_prepare'" in (extra/'worker/logs/worker.log').read_text()
     reg = read(old/'COMPARISON.json')
     validate_registration(reg)
     m = entry_repaired()
@@ -40,6 +47,8 @@ def prepare(root):
     prior = read(old/'PREPARED_ENTRY_REPAIR.json')
     reg['known_zero_card_technical_predecessor'] = ref(old/'ROUND_CLOSE.private.json')
     reg['site_window_repair_source'] = ref(Path(__file__))
+    if attempt == 2:
+        reg['known_missing_helper_technical_predecessor'] = ref(extra/'ROUND_CLOSE.private.json')
     write(out/'COMPARISON.json', reg)
     authority = read(old/'NATIVE_AUTHORITY_ABI_COMPAT.json')
     authority['known_zero_card_technical_predecessor'] = ref(old/'ROUND_CLOSE.private.json')
@@ -113,8 +122,8 @@ def prepare(root):
     print('SITE_WINDOW_REPAIR12_PREPARED_SAME_SCIENCE_DEADLINE')
 
 
-def preflight(root):
-    out = root/'V93/REC_R4_ROUND01_TECH01'
+def preflight(root, attempt=1):
+    out = root/f'V93/REC_R4_ROUND01_TECH{attempt:02d}'
     prepared = read(out/'PREPARED_ENTRY_REPAIR.json')
     m = entry_repaired()
     for row in prepared['cases']:
@@ -132,5 +141,6 @@ if __name__ == '__main__':
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('mode', choices=['prepare', 'preflight'])
     p.add_argument('root', type=Path)
+    p.add_argument('--attempt', type=int, choices=[1, 2], default=1)
     a = p.parse_args()
-    globals()[a.mode](a.root)
+    globals()[a.mode](a.root, a.attempt)
