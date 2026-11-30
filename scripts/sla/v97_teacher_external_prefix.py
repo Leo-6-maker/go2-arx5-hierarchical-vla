@@ -26,9 +26,11 @@ def synchronize(teacher,metadata,consumed):
     velocity=velocities[1];acceleration=(velocities[1]-velocities[0])/.050
     omega=angular[1];alpha=(angular[1]-angular[0])/.050
     from go2arx5_vla.world_model.mobile_continuous_teacher_v2 import TRANSLATION_TAU,ANGULAR_TAU
-    teacher.velocity=velocity.copy();teacher.inner_velocity=velocity+TRANSLATION_TAU*acceleration
-    teacher.angular_velocity=omega.copy();teacher.inner_angular_velocity=omega+ANGULAR_TAU*alpha
-    assert all(np.isfinite(x).all()for x in [teacher.velocity,teacher.inner_velocity,teacher.angular_velocity,teacher.inner_angular_velocity])
+    inner_velocity=velocity+TRANSLATION_TAU*acceleration;inner_angular_velocity=omega+ANGULAR_TAU*alpha
+    if not all(np.isfinite(x).all()for x in [velocity,inner_velocity,omega,inner_angular_velocity]):
+        raise ValueError('FINITE_EXTERNAL_CONSUMPTION_KINEMATICS_REQUIRED')
+    teacher.velocity=velocity.copy();teacher.inner_velocity=inner_velocity
+    teacher.angular_velocity=omega.copy();teacher.inner_angular_velocity=inner_angular_velocity
     teacher.last_committed_step=end
     assert teacher.stage==old_stage and teacher.handoff_step==old_handoff and teacher.close_start==old_close
     return dict(external_source='ACTUAL_STUDENT_P10_ACK_KNOTS_NOT_UNCONSUMED_TEACHER',native_start_step=start,native_end_step=end,

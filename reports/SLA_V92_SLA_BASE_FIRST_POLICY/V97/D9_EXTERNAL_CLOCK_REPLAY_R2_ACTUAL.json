@@ -1,0 +1,56 @@
+{
+  "schema": "V97_D9_TEACHER_EXTERNAL_CLOCK_CPU_REPLAY_ACTUAL",
+  "client_date_sgt": "2026-12-01",
+  "replayed_executed_Teacher_program_max_abs_error": 1.1102230246251565e-15,
+  "replay_tolerance": 1e-10,
+  "original_rejection_reproduced": "CONTINUOUS_TEACHER_REQUIRES_EXACT_CONSUMED_P10_CLOCK",
+  "candidate_original_full_H40_pass": true,
+  "candidate_rejection": null,
+  "state_synchronization": {
+    "external_source": "ACTUAL_STUDENT_P10_ACK_KNOTS_NOT_UNCONSUMED_TEACHER",
+    "native_start_step": 6203,
+    "native_end_step": 6453,
+    "estimated_velocity_m_s": [
+      0.007709860801696777,
+      0.0006475020200014114,
+      -0.00019073486328125
+    ],
+    "estimated_acceleration_m_s2": [
+      -0.019598007202148438,
+      -0.025688856840133667,
+      -0.005030632019042969
+    ],
+    "estimated_angular_velocity_rad_s": [
+      0.00013421816968859788,
+      -0.0031212853435515706,
+      -5.554601712116317e-05
+    ],
+    "estimated_angular_acceleration_rad_s2": [
+      0.0032287813833811814,
+      0.0326074748749243,
+      -0.0032607661068613635
+    ],
+    "Teacher_phase_and_grip_clock_preserved": true,
+    "Teacher_commit_not_called": true,
+    "true_internal_filter_during_Student_not_observed": true,
+    "filter_state_is_new_explicit_endpoint_estimate": true,
+    "no_velocity_clamp_or_physical_guard_change": true,
+    "not_native_qualification": true
+  },
+  "original_margin": {
+    "first_seam_speed_m_s": 2.7755575615628914e-16,
+    "maximum_speed_m_s": 2.7755575615628914e-16,
+    "training_margin_exceeded": false,
+    "original_execution_speed_exceeded": false,
+    "labels_not_retimed": true,
+    "representation": "DENSE_REFERENCE_G7_V6"
+  },
+  "native_requalification": false,
+  "new_model_calls": 0,
+  "physics_ticks": 0,
+  "optimizer_updates": 0,
+  "first_D9_scientific_failure_not_rewritten": true,
+  "remaining_D9_and_F9_stay_paused": true,
+  "source_SHA256": "2ee58c137ef6ef51f9a5ec7ff73acef33f7a17bbce3b91cd6c8b94ca35bad1b8",
+  "synchronizer_SHA256": "ca89eb72b5518a8a568fad78460e93cd13b633f88afc104cf74f1b1cdfe5c908"
+}

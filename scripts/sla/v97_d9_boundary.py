@@ -1,5 +1,6 @@
 """Proposed D9 single-owner role state machine. No simulator, model or control API."""
 from dataclasses import dataclass,field
+import math
 
 
 def complete_boundary(meta,consumed):
@@ -18,7 +19,10 @@ def complete_boundary(meta,consumed):
         if not a['accepted_boundary']['exact_receiver_knot']:
             raise ValueError('REAL_CONSUMER_KNOT_REQUIRED')
         cursor+=25
-    if cursor!=step or abs(atoms[-1]['emitted_gripper_width_m']-meta['previous_reference']['width_m'])>1e-10:
+    emitted=atoms[-1]['emitted_gripper_width_m'];previous=meta['previous_reference']['width_m']
+    if not math.isfinite(emitted)or not math.isfinite(previous):
+        raise ValueError('FINITE_ACTUAL_PREVIOUS_COMMAND_REQUIRED')
+    if cursor!=step or abs(emitted-previous)>1e-10:
         raise ValueError('ACTUAL_PREVIOUS_COMMAND_JOIN_REQUIRED')
     return dict(native_step=step,structural_boundary_pass=True,not_a_live_lease_or_scope_grant=True)
 

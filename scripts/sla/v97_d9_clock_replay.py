@@ -12,7 +12,7 @@ from go2arx5_vla.world_model.native_replay import forbid_integration
 
 
 def run(root):
-    case=root/'V97/D9_ENTRY_02/V97_D9_F1_FIT_01';native=case/'native-01';out=root/'V97/D9_CLOCK_CPU_02'
+    case=root/'V97/D9_ENTRY_02/V97_D9_F1_FIT_01';native=case/'native-01';out=root/'V97/D9_CLOCK_CPU_03'
     assert not out.exists()and read(case/'control/LEASE.json')['status']=='CLOSED'
     s=read(case/'EXECUTION_SPEC.json');queries={i:native/'g7-queries'/f'{i:04d}'for i in [0,1,3]}
     metas={i:read(p/'INPUT_META.private.json')for i,p in queries.items()}

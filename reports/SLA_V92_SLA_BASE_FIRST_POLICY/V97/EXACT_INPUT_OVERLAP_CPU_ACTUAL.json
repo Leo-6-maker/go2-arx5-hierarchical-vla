@@ -1,0 +1,84 @@
+{
+  "schema": "SLA_V97_EXACT_OBSERVATION_OVERLAP_CPU_ACTUAL",
+  "client_date_sgt": "2026-12-01",
+  "old_rows": 360,
+  "old_TRAIN": 282,
+  "old_protected_OTHER": 78,
+  "all_packet_SHA256_and_actor_ID_verified": true,
+  "old_TRAIN_cross_protected_exact_overlap_counts": {
+    "state": 0,
+    "RGB_pair": 0,
+    "complete_actor": 0,
+    "complete_actor_with_previous": 0
+  },
+  "conservative_state_OR_RGB_pair_TRAIN_exclusions": 0,
+  "prospective_post_exclusion_group_counts": [
+    {
+      "group": "APPROACH_DESCEND",
+      "family": "F1",
+      "TRAIN_rows": 44,
+      "remaining_if_exact_state_OR_RGB_pair_excluded": 44
+    },
+    {
+      "group": "APPROACH_DESCEND",
+      "family": "F2",
+      "TRAIN_rows": 43,
+      "remaining_if_exact_state_OR_RGB_pair_excluded": 43
+    },
+    {
+      "group": "CLOSE",
+      "family": "F1",
+      "TRAIN_rows": 19,
+      "remaining_if_exact_state_OR_RGB_pair_excluded": 19
+    },
+    {
+      "group": "CLOSE",
+      "family": "F2",
+      "TRAIN_rows": 18,
+      "remaining_if_exact_state_OR_RGB_pair_excluded": 18
+    },
+    {
+      "group": "HOLD",
+      "family": "F1",
+      "TRAIN_rows": 11,
+      "remaining_if_exact_state_OR_RGB_pair_excluded": 11
+    },
+    {
+      "group": "HOLD",
+      "family": "F2",
+      "TRAIN_rows": 11,
+      "remaining_if_exact_state_OR_RGB_pair_excluded": 11
+    },
+    {
+      "group": "LIFT",
+      "family": "F1",
+      "TRAIN_rows": 68,
+      "remaining_if_exact_state_OR_RGB_pair_excluded": 68
+    },
+    {
+      "group": "LIFT",
+      "family": "F2",
+      "TRAIN_rows": 68,
+      "remaining_if_exact_state_OR_RGB_pair_excluded": 68
+    }
+  ],
+  "original_six_old_samples_per_group_still_possible": true,
+  "one_real_D9_correction_matches_protected_counts": {
+    "state": 0,
+    "RGB_pair": 0,
+    "complete_actor": 0,
+    "complete_actor_with_previous": 0
+  },
+  "digest_definition": "PROMPT_PLUS_ARRAY_NAME_DTYPE_SHAPE_EXACT_BYTES; RGB_PAIR=BODY_AND_WRIST_TOGETHER",
+  "RGB_pair_not_individual_camera_alone": true,
+  "whole_actor_previous_includes_real_width_not_wall_or_noise_ID": true,
+  "original_roles_not_relabelled": true,
+  "no_data_fitting_or_training_admission": true,
+  "hash_match_is_exact_input_identity_not_whole_scene_independence": true,
+  "first_D9_failure_not_retried": true,
+  "remaining_D9_and_F9_paused": true,
+  "new_model_calls": 0,
+  "physics_ticks": 0,
+  "optimizer_updates": 0,
+  "source_SHA256": "2755fd7a30aea133752bf48c8833de1c51b37f38e597b731f65fe3c83b00c681"
+}
