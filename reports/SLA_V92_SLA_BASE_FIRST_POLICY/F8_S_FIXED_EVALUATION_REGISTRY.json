@@ -1,0 +1,36 @@
+{
+  "status": "FIXED_BEFORE_FIRST_NEW_F8_HEAD_PREDICTION",
+  "role": "SLA_V95_F8_S_SMOOTH_REPRESENTATION_HEAD250",
+  "steps": [
+    100,
+    250
+  ],
+  "original_cache_rows": 360,
+  "original_head_eval_rows_per_step": 78,
+  "new_candidate_head_predictions": 156,
+  "original78_same_as_F7": true,
+  "new_free_predictions": 0,
+  "live_requests": 8,
+  "live_components": 24,
+  "total_role_components": 180,
+  "live_actors": [
+    "DIAG00",
+    "DIAG06",
+    "DIAG12",
+    "DIAG18"
+  ],
+  "cold_processes": 2,
+  "live_step_rule": "FIRST_ORIGINAL_ALL_GATES_PASS_AMONG100_250_ELSE250_DIAGNOSTIC",
+  "all_original_F7_tests_unchanged": true,
+  "additional_gate": "EXTRA_CLOSE_mean_P10_endpoint_error_strictly_less_than_matched_B",
+  "matched_B_saved100_250_reuse": true,
+  "report_by_panel_phase_family_episode": true,
+  "report_P10_supported_endpoint_and_supported_suffix": true,
+  "zero_smooth_decoder_separate_from_raw_and_old_zero": true,
+  "no_new_input_cache": true,
+  "no_automatic_continuation": true,
+  "no_automatic_native_from_legality": true,
+  "CPU_method_SHA256": "c277f7ac1f66b343d869d0ca7418215b2023fafd9e37080c85b3294dd80c5d08",
+  "live_method_SHA256": "397b5cd72e9b1d0bb0f91fd0e490c963e0f4c009500a25a39132e96caaee5610",
+  "allocation_SHA256": "eb0b5b1e7e629325917fcaa450684b77b81bf911092f8e466573c691a0ab1239"
+}
