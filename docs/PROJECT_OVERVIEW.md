@@ -1,3 +1,5 @@
+> **历史结果展示。** 本页保留原 GR00T／SHIFT7 演示、数字与证据。当前 V9.6 研究与实际执行状态请看 [当前状态](../CURRENT_SCIENCE_STATUS.md) 和 [研究索引](RESEARCH_INDEX.md)；本页不是实时路线或新策略资格。
+
 # Vision-language control for a Go2 quadruped with an ARX5 arm
 
 Can a learned policy guide a quadruped-mounted arm to a block, grasp it and lift it? These MuJoCo experiments connect vision-language-action policies to the lab’s existing whole-body controller (WBC). GR00T was tested with the base standing. A separate SLA policy, SHIFT7, was tested with the base free to move.

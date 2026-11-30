@@ -1,44 +1,40 @@
-# Repository workflow · main promotion, 2026-10-28
+# 仓库工作流 · 2026-11-30
 
-## One integration branch; pinned execution sources
+`main` 是整合与发布入口。当前计划和执行栈通过独立分支及 PR 保持来源清晰；日常维护使用普通分支与 PR，保留并发提交及原实验身份。
 
-The user explicitly requested consolidation and merge to main. PRs #81–#85 preserve the full experimental ancestry, main's independent changes, and unique legacy protocol/evidence commits. **`main` is now the integration and publication entry**, not just an older navigation snapshot. This supersedes older branch-routing restrictions for repository management only.
+## 一次改动怎样完成
 
-An experiment still consumes the full source SHA/seal in its own manifest. Main is not automatically deployed, and its merged historical modules are not automatically qualified. Keep the existing `~/Projects/GR00T-WBC` entry, owner, profiles, immutable capsules, private registry and current permissions. Do not pull/checkout an in-use source or force-reset a divergent checkout.
+1. 读取 [START_HERE](../START_HERE.md)、[当前状态](../CURRENT_SCIENCE_STATUS.md) 和 [AGENTS](../AGENTS.md)，确认改的是导航、科学定义还是运行实现。
+2. 记录当前 base SHA，在独立管理 checkout／worktree 或 Git tree 上准备有限改动。
+3. 选择直接覆盖所改内容的验证。文档修改核对路径、链接和来源时点；代码修改验证具体接口风险。无需为导航改动启动整个训练或仿真栈。
+4. 发布前复核 base／head 和并发变化，通过普通提交和 PR 交付；远端结果回读，未知写入结果先查实际状态再重试。
+5. 合并与运行端采用分别处理。实验执行继续使用其完整固定 source SHA／bundle 与原角色回执。
 
-Read [START_HERE](../START_HERE.md), [status](../CURRENT_SCIENCE_STATUS.md), [route](EXPERIMENT_ROADMAP.md), [code map](CODE_MAP.md), and the [integration ref change](../infrastructure/workspace/INTEGRATION_REF_CHANGE_20261028.json).
+## 当前分支关系
 
-## Branch lifecycle
+- `main`：整合基线；本次导航整理从 `a718abb5` 开始。
+- `docs/sla-v9-base-multisource-goal-20261129`：[PR #530](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/pull/530)，V9.6 固定计划为 `1b8072ae`；其 base 是 V7 执行分支。
+- `experiment/sla-v9-base-multisource`：[PR #531](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/pull/531)，当前执行审计入口；其 base 是计划分支。
+- 本次独立文档 PR 以 `main` 为 base；不把上述实验栈合入 main，也不重定向正在运行的 checkout。
 
-New bounded changes use short-lived feature/ops branches from current main and ordinary merge PRs. The owner fetches and reconciles concurrent commits before publication. Do not re-create a separate permanent branch for every checkpoint or report.
+各分支的文件可能不同；固定文件引用使用 commit URL，实时进展用 PR／分支 URL 并标明会变化。不要仅凭较大的版本号或文件名中的 `CURRENT` 推断最新状态。
 
-`pi0267/executor-decoupled-recovery` is temporarily retained for the prior publisher/branch-bound tooling migration. Its reviewed head is merged. Future publication targets main; if this old ref advances, compare and merge the new commits normally before any retirement. No archival tag or main merge authorizes active server changes.
+## 科学记录和运行边界
 
-Six exact obsolete heads are candidates in [BRANCH_RETIREMENT.json](maintenance/2026-10-28/BRANCH_RETIREMENT.json). **No branch refs were deleted in this connector session.** Existing GitHub tools do not expose ref deletion; the guarded helper is supplied for the authorized management owner, with default dry-run.
+原成功、失败、STOP、UNKNOWN、缺完成调用和全部消耗保持可追溯。新的批准记录可以允许后继角色，但不能把旧阴性、旧关闭角色或已发生的失败改写成通过。当前科学与安全合同从具体固定协议和实际授权读取，导航页不另造规则。
 
-```bash
-# From the consolidated management checkout, with Git and gh already authenticated:
-python scripts/maintenance/retire_merged_branches_20261028.py
-# Only after inspecting the dry-run; this applies only the six frozen candidates:
-python scripts/maintenance/retire_merged_branches_20261028.py --apply
-```
+保持原 #531 单一执行 owner、封存 source bundle、既有 Journal／租约与运行路径。维护分支不在活跃胶囊内拉取、切换、热修改或接管作业。对现有已批准工作的读取不需要因整理再次申请逐卡批准。
 
-The helper uses a temporary bare Git repository, checks the exact repository and candidate HEADs, current main ancestry, branch protection and open PR dependencies, creates/readbacks same-name lightweight recovery tags, and deletes only the approved refs in an atomic expected-SHA transaction. It never checks out or deletes the user's worktree, main, pi0267, raw data, models, server leases or credentials. A moved/protected/dependent candidate aborts the apply rather than widening scope. Failed writes are not automatically repeated.
+## 分支和制品的保存
 
-The lease option in the helper guards **deletion of exact old refs only**; it never force-updates any surviving branch or tag. Tags are archival identities, not a scientific release. The helper has not been executed or validated by local tests in this session; inspect it and run its dry-run before apply, then publish its actual JSON result to #47. Do not replay the October1 consolidation script, whose authority and candidate set were different.
+采用普通 feature／docs PR；不强推、不改写历史，不因“过期”字样批量删除分支、权重、数据或报告。原文件位置可能是封存 manifest 和外部回执的引用。
 
-## Migration of a management checkout
+2026-10-28 的六分支退役 helper、其 `--apply` 示例和候选集合属于 [当时的工作流记录](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/blob/a718abb5a18a299e116326af59ead3ccb1db4e9a/docs/REPOSITORY_WORKFLOW.md)。它们不是今天的分支删除指令；新的具体退役范围需根据当前依赖单独判断。本次整理仅建索引，未执行该 helper。
 
-Save local dirty/untracked/stash and local-only history first. Fetch origin and verify that the former integration HEAD is an ancestor of origin/main. At a verified no-active-consumer boundary, switch the management worktree to the main integration line using normal Git operations; resolve any local divergence rather than reset/force. Do not change immutable running capsules, scientific sources, datasets/statistics, registered paths or clocks as a side effect.
+## 验证如何报告
 
-The existing ENTRY_POLICY_V1 remains a historical deployment contract. The separate October28 ref-change record supersedes its publication branch only; actual host registry/entry adoption still requires a real receipt. The current publisher remains the existing root owner; no new subagent or paused automation is started by this migration.
+区分本地静态核验、GitHub 文件回读、CI 运行与科学资格。`.github/workflows/cpu.yml` 配置在 push／PR 时触发 CPU 检查；具体结果读取对应新 commit 的 run，未完成则写 pending／not run，不能以 PR 可合并替代测试。
 
-## Evidence and validation
+科学和操作历史继续分别从 [Issue #11](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/issues/11) 与 [Issue #47](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/issues/47) 追溯；新报告保持简明，引用固定原件，避免把长日志重复写入首页。
 
-Keep Issue #11 for scientific decisions/results and #47 for operations. Write concise current status plus links to immutable dated evidence; do not repeatedly append full logs to the root entry. Historical contracts, negative results and archived issue bodies remain unchanged.
-
-No large model/raw/video/vendor/private asset is newly added. Only already-authorized fixed-revision artifact routes are used for future execution; public HF model delivery does not make private assets public.
-
-CPU workflow is the original richer experimental version, including PI0292/PI0294 checks. No new Actions run was obtained for this consolidation and local execution tools were unavailable. Report this as **NOT_RUN**, not CI PASS. GitHub mergeability, history and file readbacks validate repository integration only. Deploying any new runtime source needs the existing CPU/native gates.
-
-See the [consolidation report](maintenance/2026-10-28/CONSOLIDATION_REPORT.md). Original October1/12/13 navigation remains under [the byte-preserved archive](archive/2026-10-28/pre-consolidation/).
+[仓库指南](REPOSITORY_GUIDE.md) · [整理记录](maintenance/2026-11-30/REPOSITORY_NAVIGATION.md) · [旧工作流全文](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/blob/a718abb5a18a299e116326af59ead3ccb1db4e9a/docs/REPOSITORY_WORKFLOW.md)

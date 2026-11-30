@@ -1,3 +1,5 @@
+> **历史基线说明。** 下文保留各早期阶段的原接受范围与限制。当前 SLA V9.6 的状态、模型身份和研究门请看 [当前状态](../CURRENT_SCIENCE_STATUS.md) 与 [研究索引](RESEARCH_INDEX.md)，不把历史基线自动当作当前策略资格。
+
 # Accepted baselines and claim boundaries
 
 This page separates engineering acceptance from scientific task claims. A

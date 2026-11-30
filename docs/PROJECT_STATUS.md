@@ -1,7 +1,7 @@
-# Project status
+# 项目状态入口
 
-The current maintained status is [CURRENT_SCIENCE_STATUS.md](../CURRENT_SCIENCE_STATUS.md), and the current route is [EXPERIMENT_ROADMAP.md](EXPERIMENT_ROADMAP.md).
+维护中的状态摘要在 [CURRENT_SCIENCE_STATUS.md](../CURRENT_SCIENCE_STATUS.md)，当前工作顺序在 [START_HERE.md](../START_HERE.md)。本页保持稳定跳转，不复制运行数字。
 
-As of the 2026-10-28 consolidation, `main` includes the experimental history through `b6b5a28a7e75be889c898f7f116cabce174f7785` and the independent legacy maintenance commits. It is the integration source, not an automatic server deployment or scientific PASS.
+[实验路线](EXPERIMENT_ROADMAP.md) · [研究证据](RESEARCH_INDEX.md) · [代码地图](CODE_MAP.md) · [最新执行 PR #531](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/pull/531)
 
-Start with [START_HERE](../START_HERE.md) and [AGENTS](../AGENTS.md). Historical native results, source SHAs and permissions remain immutable. The prior 2026-10-12 status is preserved [byte-for-byte](archive/2026-10-28/pre-consolidation/PROJECT_STATUS.md); it is not the current runtime state.
+历史状态保留在原提交：[整理前本页](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/blob/a718abb5a18a299e116326af59ead3ccb1db4e9a/docs/PROJECT_STATUS.md) · [早期归档](archive/2026-10-28/pre-consolidation/PROJECT_STATUS.md)。

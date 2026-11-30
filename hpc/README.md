@@ -1,47 +1,25 @@
-# HPC launcher index
+# HPC 包装器索引
 
-The files in `hpc/` are historical, gate-bound launch surfaces. They are kept
-in place for reproducibility and are not submitted by the repository
-consolidation PR.
+`hpc/` 保存历史、阶段绑定的 PBS 与远端运行包装器。当前 SLA 的作业入口还包括执行分支中的 `scripts/sla/*submit.py`，不能把本目录当作当前全部作业清单。
 
-## Contents
+## 当前范围在哪里
 
-- `pbs/` contains stage-specific PBS templates for the historical Stage22,
-  Stage28–Stage40 campaigns.
-- `stage30_p0_import_origin.sh` is the Stage30 import/provenance wrapper.
-- `stage40_corelab_ct3_runtime.sh` is the Corelab RTX runtime-preparation and
-  hold wrapper. It records explicit paths and GPU UUIDs but is not executed by
-  this cleanup.
+[实际 V9.6 授权](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/blob/04ca26332828760d484fe406162338fd8267236e/reports/SLA_V92_SLA_BASE_FIRST_POLICY/V96_USER_ALLOCATION_ACTUAL.json) 定义当前允许的角色与预算，[PR #531](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/pull/531) 和实际回执记录执行。这里不复制 GPU 占用、队列或资源开关，避免把旧机器状态当今天的事实。
 
-Each launcher binds its own stage SHA, gate marker, artifact root, and runtime
-inputs. Do not generalize a variable or copy a scheduler/cache assumption from
-Vanda A40 into Corelab RTX. Do not edit a wrapper solely to make historical
-reports look uniform.
+已有授权范围内的执行继续由原 owner 管理；仓库整理不提交 PBS、不启动模型／仿真，也不接管已存在任务。
 
-## Current resource boundary
+## 历史目录
 
-Under `PI_GATE_STATE_0071`:
+- [pbs/](pbs/)：Stage22、Stage28–40 等历史 PBS 模板。
+- [stage30_p0_import_origin.sh](stage30_p0_import_origin.sh)：Stage30 导入和来源包装器。
+- [stage40_corelab_ct3_runtime.sh](stage40_corelab_ct3_runtime.sh)：当时 Corelab runtime 准备与 hold 包装器。
 
-```text
-repository maintenance: allowed
-GR00T forward: 0
-WBC rollout: 0
-reference update: 0
-training/backward/optimizer: 0
-new data generation: 0
-Vanda A40: HOLD
-Hopper H200: HOLD
-hardware/ROS/ZMQ/P1M: LOCKED
-```
+各入口绑定自己的阶段 SHA、gate、制品根和实际运行输入。站点路径、GPU、缓存与调度约定不能在 Vanda／Hopper／Core 之间直接互换。
 
-No PBS submission, GPU inspection, model construction, simulator/WBC launch,
-or hardware action is part of this branch. Future execution must use a new PI
-gate and the exact source/evidence identities named by that gate.
+## 历史资源门
 
-## Private runtime inputs
+整理前本页的 `PI_GATE_STATE_0071`、Hopper／Vanda HOLD 和全部实验计数为 0，属于 [原阶段历史快照](https://github.com/Leo-6-maker/go2-arx5-hierarchical-vla/blob/a718abb5a18a299e116326af59ead3ccb1db4e9a/hpc/README.md)，不是当前 V9.6 的实时状态或新增执行要求。
 
-Launcher environment variables point to node-local model, WBC, dataset, cache,
-and output roots. Keep those values out of committed configuration and logs;
-use the public manifests/reports to record identity hashes only. Never commit
-tokens, credentials, checkpoints, videos, datasets, USD assets, or scheduler
-output.
+原包装器和历史 gate 不改写。机器本地输入按原交付身份使用，凭据、权重、私有数据、WBC 资产和原始大日志不因导航整理新增到仓库。
+
+[代码地图](../docs/CODE_MAP.md) · [仓库工作流](../docs/REPOSITORY_WORKFLOW.md) · [当前状态](../CURRENT_SCIENCE_STATUS.md)
