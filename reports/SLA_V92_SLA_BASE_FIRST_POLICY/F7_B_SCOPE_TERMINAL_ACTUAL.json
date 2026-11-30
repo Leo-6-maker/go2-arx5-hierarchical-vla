@@ -1,0 +1,65 @@
+{
+  "status": "F7_B_SCIENTIFIC_NEGATIVE_ROLE_CLOSED_179_COMPONENTS_ONE_TECHNICAL_REQUEST_RETAINED",
+  "job": "742166.hopper-m-02",
+  "formal_updates": 250,
+  "engineering_updates": 4,
+  "component_START": 179,
+  "component_COMPLETE": 179,
+  "ledger_counts": {
+    "HEAD_EVAL_01": {
+      "START": 156,
+      "COMPLETE": 156
+    },
+    "END_TO_END_01": {
+      "START": 2,
+      "COMPLETE": 2
+    },
+    "END_TO_END_REPAIR_01": {
+      "START": 9,
+      "COMPLETE": 9
+    },
+    "END_TO_END_REPAIR_02": {
+      "START": 12,
+      "COMPLETE": 12
+    }
+  },
+  "cold_process_comparison": [
+    {
+      "id": "DIAG06",
+      "base_xyz_peak_difference_mm": 0.035784992218873546,
+      "candidate_jaw_peak_difference_mm": 0.010194540023806264,
+      "actual_command_slot_equal": true,
+      "both_own_base_nonjaw_exact": true
+    },
+    {
+      "id": "DIAG12",
+      "base_xyz_peak_difference_mm": 0.029800531915924466,
+      "candidate_jaw_peak_difference_mm": 0.000699452506634432,
+      "actual_command_slot_equal": true,
+      "both_own_base_nonjaw_exact": true
+    },
+    {
+      "id": "DIAG18",
+      "base_xyz_peak_difference_mm": 0.05397390579464645,
+      "candidate_jaw_peak_difference_mm": 0.0,
+      "actual_command_slot_equal": true,
+      "both_own_base_nonjaw_exact": true
+    }
+  ],
+  "live_request_attempts": 8,
+  "live_requests_completed": 7,
+  "technical_requests": 1,
+  "DIAG00_missing_first_cold_output_not_fabricated": true,
+  "unused_role_components": 1,
+  "not_available_for_unregistered_retries": true,
+  "neither100_nor250_passes_all_original_intent_gates": true,
+  "native_admitted": false,
+  "new_native_starts": 0,
+  "new_physics_ticks": 0,
+  "global_new_formal": 2000,
+  "global_new_engineering": 48,
+  "historical_engineering": 26,
+  "global_fixed_offline_attempts_before_D8": 1766,
+  "global_fixed_offline_COMPLETE_before_D8": 1765,
+  "old_missing_completion_retained": true
+}

@@ -1,0 +1,55 @@
+{
+  "status": "D8_FIRST_BASE_PREVALIDATION_REJECTED_BEFORE_INFER_RECONCILED_NOT_UNKNOWN_NEURAL_FORWARD",
+  "component_attempts": 1,
+  "component_COMPLETE": 0,
+  "actual_neural_forwards": 0,
+  "exact_provider_CPU_sentinel_never_called": true,
+  "source_provider_SHA256": "877f7ee12223159878f8d1b885e2d21c0f743bbf655d18d405f25e8ab7949eb6",
+  "ledger_SHA256": "40054e8d657bc6cc09b82f6f1aba866dd4e40f4fdb38786bf2762e512fc720e5",
+  "input_packet_SHA256": "a050610e14091b816c106f90fe60c01dfaf11a0446a2d7eee28db2738f670a36",
+  "failure": "Original raw256 uint8 guard; dataset actor supplied real canonical224",
+  "old_ledger_and_packet_retained": true,
+  "new_packet_fix": "Read original256 from pinned reader.raw, prove its224 preprocessing equals original locked pixels; no upsampling and no Provider guard change",
+  "revised_D8_component_bound": {
+    "technical_attempt": 1,
+    "cache": 192,
+    "candidate_heads": 180,
+    "matched_old_heads": 24,
+    "live_7x3": 21,
+    "total": 418,
+    "cap": 420
+  },
+  "live_roster": [
+    [
+      1,
+      "DIAG00"
+    ],
+    [
+      1,
+      "DIAG06"
+    ],
+    [
+      1,
+      "DIAG12"
+    ],
+    [
+      1,
+      "DIAG18"
+    ],
+    [
+      2,
+      "DIAG00"
+    ],
+    [
+      2,
+      "DIAG06"
+    ],
+    [
+      2,
+      "DIAG12"
+    ]
+  ],
+  "live_roster_revised_before_any_D8_neural_outputs": true,
+  "new_optimizer_updates": 0,
+  "new_physics_ticks": 0
+}
