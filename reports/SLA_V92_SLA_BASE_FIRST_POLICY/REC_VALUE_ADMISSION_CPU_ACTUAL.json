@@ -1,0 +1,48 @@
+{
+  "status": "VALUE_DATA_AND_SCENE_GATE_CPU_FIXTURES_ONLY_NO_VALUE_MODEL",
+  "roster_SHA256": "3a3e6e07971e60989f421e6800df5aa28548ec5ff193404e9f224531446c780d",
+  "fixtures": {
+    "empty_actual_data_not_ready": true,
+    "synthetic_only_balanced_fixture_admits": true,
+    "censoring_does_not_manufacture_failure": true,
+    "DEV_excluded": true,
+    "scene_tamper_rejected": true,
+    "fixture_rows_never_counted_as_real_experience": true,
+    "budget": {
+      "qualification_applies": 4,
+      "crossfit_folds": 4,
+      "applies_per_fold": 199,
+      "final_fresh_applies": 200,
+      "optimizer_applies_total": 1000,
+      "batch": 8,
+      "max_unique_state_predictions": 2904,
+      "restore_diagnostic_state_forwards": 16,
+      "conservative_state_forward_bound": 10920,
+      "role_forward_cap": 12000,
+      "role_GPUh_cap": 2,
+      "actual_new_applies": 0,
+      "actual_new_forwards": 0
+    }
+  },
+  "current_actual_adequacy": {
+    "data_adequacy": false,
+    "all_four_crossfit_train_sets_have_both_classes": false,
+    "ready": false,
+    "counts": {
+      "TRAIN": {},
+      "HELDOUT": {}
+    },
+    "fold_support": {
+      "30ddc30db168df862036b38e72dc0ec1af8188a47d26aa4e0757679a0f1e2e13": false,
+      "9bf333de0c825720de884e965781f525bb431bf24ee222341a9af3c58e84ca07": false,
+      "ba55a65ce2d5a57917ec4f1d49ee38af15c4e495d10a5b8781d06ce6e787f723": false,
+      "ccd1854c196ff477692f0dc585324293ca512d88d6e81974fdbbb213f7a0e85c": false
+    },
+    "excluded": [],
+    "R4_behavior_not_new_SLA_autonomous": true,
+    "Teacher_or_DEV_never_reclassified": true
+  },
+  "actual_value_updates": 0,
+  "actual_value_forwards": 0,
+  "actual_autonomous_terminals_in_this_check": 0
+}

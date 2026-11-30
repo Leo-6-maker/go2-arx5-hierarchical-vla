@@ -1,0 +1,258 @@
+{
+  "status": "R4_R1_CLOSED_AFTER_TWO_SUCCESSES_AND_ONE_PHYSICAL_CONTACT_STOP_REMAINDER_NOT_STARTED",
+  "epoch": 1796038993.083296,
+  "round_close": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V93/REC_R4_ROUND01_TECH02/ROUND_CLOSE.private.json",
+    "sha256": "560d29d78c32b663d9dee1f5909ef1daa6f6cc3722c837fd08676ef1dcef33e5"
+  },
+  "unit_state": "MainPID=0\nResult=exit-code\nControlGroup=\n",
+  "started": 3,
+  "success": 2,
+  "physical_safety_failures": 1,
+  "safe_task_failures": 0,
+  "technical_native_results": 0,
+  "unstarted": 9,
+  "cards": [
+    {
+      "id": "V94_R4_DIAG_R1_01",
+      "result": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V93/REC_R4_ROUND01_TECH02/V94_R4_DIAG_R1_01/RESULT.private.json",
+        "sha256": "1153a264a395b8d7d428dcbb47d33619be8b5148691acae0f88d51b17d988866"
+      },
+      "spec": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V93/REC_R4_ROUND01_TECH02/V94_R4_DIAG_R1_01/EXECUTION_SPEC.json",
+        "sha256": "b8901a51e2f5b1d0802207410ea8c4bbbbe702aee67ce0115f0a2cda199e74e2"
+      },
+      "native_ticks": 24453,
+      "model_requests": 75,
+      "completed": true,
+      "unsafe": false,
+      "technical_failure": false,
+      "outcome": "SUCCESS",
+      "score": {
+        "schema": "SLA_V6_MULTITASK_NATIVE_SCORE",
+        "instruction": "HOLD-blue",
+        "task_success": true,
+        "native_step": 24453,
+        "base_directional_motion_m": 0.09803844011704826,
+        "lift_m": 0.02511316915379813,
+        "inside_selected_region": null,
+        "target_grasp": true,
+        "wrong_object_grasp_ever": false,
+        "wrong_object_contact_ever": false,
+        "released": false,
+        "gripper_open_fraction": 0.4337295465934926,
+        "TCP_retreat_m": 0.022110169571818588,
+        "stable_release_condition": false,
+        "states": 18751,
+        "missing_native_intervals": 0,
+        "unsafe_states": 0,
+        "ever_target_grasp": true,
+        "ever_target_lift20mm": true,
+        "maximum_lift_m": 0.02511316915379813,
+        "longest_grasp_lift_hold_s": 1.022000000001249,
+        "longest_stable_released_retreat_s": 0.0,
+        "events": {
+          "base80mm": {
+            "native_step": 10992,
+            "native_time_s": 21.983999999998694
+          },
+          "target_grasp": {
+            "native_step": 21514,
+            "native_time_s": 43.02800000000662
+          },
+          "target_lift20mm": {
+            "native_step": 23942,
+            "native_time_s": 47.884000000012556
+          }
+        },
+        "task_privileged_truth_in_student_input": false,
+        "clock": "ACTUAL_2MS_NATIVE_STREAM"
+      },
+      "shutdown_clean": true,
+      "original_R4_diagnostic_behavior": true,
+      "new_SLA_autonomous_claim": false,
+      "real_command_atoms": 750,
+      "task_privileged_truth_in_model_input": false,
+      "controller_selected_reference": "NOT_EXPORTED_DERIVED_ONLY"
+    },
+    {
+      "id": "V94_R4_DIAG_R1_02",
+      "result": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V93/REC_R4_ROUND01_TECH02/V94_R4_DIAG_R1_02/RESULT.private.json",
+        "sha256": "15766e0b2b24f4fc345e9701424ca88c2ffa90ff1ca08fca3f1ddff969f114ed"
+      },
+      "spec": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V93/REC_R4_ROUND01_TECH02/V94_R4_DIAG_R1_02/EXECUTION_SPEC.json",
+        "sha256": "4afc92d3cc328332fffce47aa33a83ffd62e4c4828611fc2eeb3edb27acd194b"
+      },
+      "native_ticks": 24703,
+      "model_requests": 76,
+      "completed": true,
+      "unsafe": false,
+      "technical_failure": false,
+      "outcome": "SUCCESS",
+      "score": {
+        "schema": "SLA_V6_MULTITASK_NATIVE_SCORE",
+        "instruction": "HOLD-blue",
+        "task_success": true,
+        "native_step": 24703,
+        "base_directional_motion_m": 0.11291859101817617,
+        "lift_m": 0.024578564335780206,
+        "inside_selected_region": null,
+        "target_grasp": true,
+        "wrong_object_grasp_ever": false,
+        "wrong_object_contact_ever": false,
+        "released": false,
+        "gripper_open_fraction": 0.4336332972381748,
+        "TCP_retreat_m": 0.02100066664681785,
+        "stable_release_condition": false,
+        "states": 19001,
+        "missing_native_intervals": 0,
+        "unsafe_states": 0,
+        "ever_target_grasp": true,
+        "ever_target_lift20mm": true,
+        "maximum_lift_m": 0.024578564335780206,
+        "longest_grasp_lift_hold_s": 1.2320000000015057,
+        "longest_stable_released_retreat_s": 0.0,
+        "events": {
+          "base80mm": {
+            "native_step": 10995,
+            "native_time_s": 21.98999999999869
+          },
+          "target_grasp": {
+            "native_step": 21749,
+            "native_time_s": 43.498000000007195
+          },
+          "target_lift20mm": {
+            "native_step": 24087,
+            "native_time_s": 48.17400000001291
+          }
+        },
+        "task_privileged_truth_in_student_input": false,
+        "clock": "ACTUAL_2MS_NATIVE_STREAM"
+      },
+      "shutdown_clean": true,
+      "original_R4_diagnostic_behavior": true,
+      "new_SLA_autonomous_claim": false,
+      "real_command_atoms": 760,
+      "task_privileged_truth_in_model_input": false,
+      "controller_selected_reference": "NOT_EXPORTED_DERIVED_ONLY"
+    },
+    {
+      "id": "V94_R4_DIAG_R1_03",
+      "result": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V93/REC_R4_ROUND01_TECH02/V94_R4_DIAG_R1_03/RESULT.private.json",
+        "sha256": "a97486fd8d031ff7861bf11f5c2a0db3ee6619fb5031d4b5f75b8e29507abd1b"
+      },
+      "spec": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V93/REC_R4_ROUND01_TECH02/V94_R4_DIAG_R1_03/EXECUTION_SPEC.json",
+        "sha256": "c84813166392aec73a2856976ab33234a95330065055814153dde8a4cb28d96f"
+      },
+      "native_ticks": 16647,
+      "model_requests": 44,
+      "completed": false,
+      "unsafe": true,
+      "technical_failure": false,
+      "outcome": "FAILURE_PHYSICAL_ILLEGAL_CONTACT",
+      "score": null,
+      "shutdown_clean": true,
+      "original_R4_diagnostic_behavior": true,
+      "new_SLA_autonomous_claim": false,
+      "real_command_atoms": 437,
+      "task_privileged_truth_in_model_input": false,
+      "controller_selected_reference": "NOT_EXPORTED_DERIVED_ONLY"
+    }
+  ],
+  "ticks": 65803,
+  "base_requests": 195,
+  "components_START": 195,
+  "components_COMPLETE": 195,
+  "component_ledger": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V93/REC_R4_ROUND01_TECH02/COMPONENT_CALLS.jsonl",
+    "sha256": "bc3d21bfe95f8b479b58af9969564fa6d1e24e007160021d40f1647175a7ea1c"
+  },
+  "no_unknown_neural_components": true,
+  "all_leases_closed": true,
+  "original_R2_not_started": true,
+  "optimizer_updates": 0,
+  "GPU_process_seconds_including_two_zero_card_attempts": 1293.012933731079,
+  "noise_gpu_seconds_counted_once": 0.6892465306445956,
+  "experience_GPU_seconds_conservative": 1293.7021802617237,
+  "original_experience_remaining": {
+    "starts_global": 21,
+    "ticks": 791069,
+    "base_requests": 2685,
+    "components": 8505,
+    "GPU_seconds": 41906.297819738276
+  },
+  "R1_nine_unstarted_not_extra_SE_authority": true,
+  "stop": {
+    "reason": "ILLEGAL_CONTACT",
+    "tick": 16647,
+    "integrations_after_first_STOP": 0,
+    "physics": {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V93/REC_R4_ROUND01_TECH02/V94_R4_DIAG_R1_03/native-01/physics.jsonl",
+      "sha256": "02297eef2345491ecac54b3e7c9565125aecec9ffbc26cc13fb75d2c8f893600"
+    },
+    "exact_record": {
+      "kind": "stop",
+      "reason": "ILLEGAL_CONTACT",
+      "steps": 16647
+    },
+    "contact": {
+      "geom1": 73,
+      "geom2": 79,
+      "dist": -5.6942267519753675e-06,
+      "force": [
+        5.969389743008335,
+        2.86460340257358,
+        -1.2015796240413723,
+        0.10194874723504077,
+        0,
+        0
+      ]
+    },
+    "contact_names": {
+      "geom73_body": "x5_link6",
+      "geom79": "task_blue_cube_geom",
+      "geom79_body": "task_blue_cube"
+    },
+    "penetration_m": -5.6942267519753675e-06,
+    "local_force_N": [
+      5.969389743008335,
+      2.86460340257358,
+      -1.2015796240413723
+    ],
+    "last_query": {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V93/REC_R4_ROUND01_TECH02/V94_R4_DIAG_R1_03/native-01/g7-queries/0043/QUERY_ACTUAL.private.json",
+      "sha256": "9c7ef18d2e2559b9577c6d94ea261d4235235ca0cbe7160876c9869859688245"
+    },
+    "last_query_confirmed_atoms": 7,
+    "last_query_partial_reported_ticks": 18,
+    "physics_final_tick_ahead_of_last_query_observer_by": 1,
+    "final_unconfirmed_native_ticks": 19,
+    "final_post_RGB_missing": true,
+    "no_partial_atom_or_final_RGB_fabricated": true,
+    "original_trace_STOP_evidence": {
+      "init.trace": "bc8424e913793be5cad3d50d9fcc48a51c7fe9b82cf33b129d31569bc277e1db",
+      "init.trace.snapshots": "9a5b9725b01d0c325e2f57e5d05b79ed2c371c1b377281603d422787b66ecee7",
+      "init.trace.summary": "ee3733d79aa0a1391ed2460866a145ceb812abebe120c404005649e04251e333"
+    }
+  },
+  "supervisor_reporting_error": {
+    "reason": "detail is None on physical STOP; .get raised after third result persisted",
+    "evidence": {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V93/REC_R4_ROUND01_TECH02/FAILURE.json",
+      "sha256": "b27a6cdb72f952c3523f4f377b348a9684899b49e04d000b4df322a94555c7d9"
+    },
+    "does_not_reclassify_safety_as_technical": true,
+    "original_guard_stopped_before_reporting_error": true,
+    "no_unstarted_card_retried": true
+  },
+  "value_adequacy": false,
+  "RECAP_Head_ready": false,
+  "SE_needs_independent_original_safety_and_two_qualification_cards": true,
+  "R4_success_not_F7_A_FAST_or_A_GATE": true,
+  "no_new_network_optimizer_or_physics_in_settlement": true
+}

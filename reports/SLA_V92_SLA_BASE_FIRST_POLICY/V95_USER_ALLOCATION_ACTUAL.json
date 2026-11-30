@@ -1,0 +1,70 @@
+{
+  "status": "USER_APPROVED_FIXED_V95_CONDITIONAL_REBIND_AND_ONE_F8_ROLE",
+  "actual_grant": true,
+  "plan_SHA": "648da95d57e44935e4237184b5e0ba9884037b6d",
+  "source": "CURRENT_USER_EXPLICIT_APPROVAL_AFTER_GOAL_PAUSE",
+  "time_sgt": "2026-11-30T19:39:39.339184+08:00",
+  "execution_PR": 531,
+  "single_owner": true,
+  "previous_V94_grants_preserved": true,
+  "base_formal_cap": 7000,
+  "fixed_offline_cap": 5700,
+  "F8": {
+    "max_formal": 250,
+    "max_components": 180,
+    "one_factor_only": [
+      "P10_WEIGHTED_SUPERVISION",
+      "SMOOTH_BOUNDED_DECODER"
+    ],
+    "choose_only_after_CPU_mechanism_evidence": true,
+    "no_automatic_second_course": true
+  },
+  "safe_exploration": {
+    "conditional_R4_R1_reconciled": true,
+    "conditional_original_R2_not_started": true,
+    "conditional_real_data_or_action_credit_need": true,
+    "conditional_original_actual_native_safety_qualification": true,
+    "rebind_only_unspent_round2": true,
+    "max_starts": 12,
+    "max_ticks": 428436,
+    "max_requests": 1440,
+    "max_components": 4350,
+    "max_Core_GPUh": 6,
+    "first_two_qualification_starts_included": true,
+    "no_A_FAST_or_A_GATE_promotion": true
+  },
+  "unchanged": {
+    "experience_starts": 24,
+    "experience_ticks": 856872,
+    "experience_base_requests": 2880,
+    "experience_components": 8700,
+    "experience_Core_GPUh": 12,
+    "value_applies": 1000,
+    "value_forwards": 12000,
+    "value_Core_GPUh": 2,
+    "REC_HEAD_formal": 500,
+    "REC_HEAD_components": 3300,
+    "B_formal_locked": 4000,
+    "conditional_formal": 2000,
+    "total_GPUh": 320,
+    "deadline_sgt": "2026-12-05T12:41:52+08:00"
+  },
+  "frozen": [
+    "WBC",
+    "MPC",
+    "L1",
+    "PD",
+    "driver",
+    "G40",
+    "H40",
+    "P10",
+    "all_original_physical_clock_contact_and_STOP_protections"
+  ],
+  "no_per_task_reapproval_inside_granted_scope": true,
+  "not_authorized": [
+    "REC_FULL",
+    "new_SAC_RLPD",
+    "new_low_level_research",
+    "second_F8_factor"
+  ]
+}

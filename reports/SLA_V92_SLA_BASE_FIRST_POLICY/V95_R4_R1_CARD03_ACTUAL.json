@@ -1,0 +1,195 @@
+{
+  "schema": "MOBILE_L1_ACTUAL_NATIVE_RESULT_V1",
+  "condition": {
+    "family": "F2",
+    "level": "L1",
+    "mode": "M_FREE",
+    "method": "DENSE_REFERENCE_G7_V6",
+    "axis": "+y",
+    "reset": 1114246411,
+    "layout": "CHV1-TRAIN-F2-G00",
+    "scene_lineage": "MFREE_C20-F2-TRAIN-T0",
+    "collection_episode": "V94_R4_DIAG_R1_03",
+    "seed": 1114246411,
+    "source_reference_episode": "72H-F2-T3-A003"
+  },
+  "completed": false,
+  "technical_failure": false,
+  "unsafe": true,
+  "failure": "Traceback (most recent call last):\n  File \"/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-main3800-core-matched-native-dev6-20261122-01/source/scripts/wm02/mobile_boundary_runner_v1.py\", line 236, in run_case\n    except BaseException:failure=traceback.format_exc()\n                   ^^^^^^^^^^^^^^^^^^^\n  File \"/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-main3800-core-matched-native-dev6-20261122-01/source/src/go2arx5_vla/world_model/multitask_scope_v6.py\", line 179, in episode\n  File \"/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-main3800-core-matched-native-dev6-20261122-01/source/src/go2arx5_vla/world_model/multitask_student_episode_v6.py\", line 124, in episode\n    result = score_through(stream,reader,score,adapter.observe()['step'])\n                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-main3800-core-matched-native-dev6-20261122-01/source/src/go2arx5_vla/world_model/multitask_student_episode_v6.py\", line 52, in consume_prefix\n    sample,_ = consume(adapter,preview,sequence=128+query*10+atom)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-main3800-core-matched-native-dev6-20261122-01/source/src/go2arx5_vla/world_model/native_collection_performance_v1.py\", line 113, in call\n    return function(owner, *args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-main3800-core-matched-native-dev6-20261122-01/source/scripts/wm02/mobile_boundary_runner_v1.py\", line 80, in consume\n    after=adapter.advance_to(step+25)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-main3800-core-matched-native-dev6-20261122-01/source/src/go2arx5_vla/world_model/native_collection_performance_v1.py\", line 113, in call\n    return function(owner, *args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-main3800-core-matched-native-dev6-20261122-01/source/src/go2arx5_vla/world_model/target_sequential.py\", line 303, in advance_to\n    if not self.spin(pause_wait,paused):\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-main3800-core-matched-native-dev6-20261122-01/source/src/go2arx5_vla/world_model/native_collection_performance_v1.py\", line 113, in call\n    return function(owner, *args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-main3800-core-matched-native-dev6-20261122-01/source/src/go2arx5_vla/world_model/target_sequential.py\", line 143, in spin\n    self.guard();self.rclpy.spin_once(self.node,timeout_sec=.002)\n    ^^^^^^^^^^^^\n  File \"/var/tmp/sla-interface-v1-e0.zR0vKd/v61-corrected-retention-20261126-01/HOLD-OVERLAY-02/scripts/sla_transfer_v14/native_terminal_gate.py\", line 137, in guard\n    raise NativeStop(\"NATIVE_SIMULATOR_TERMINAL\")\nscripts.sla_transfer_v14.native_terminal_gate.NativeStop: NATIVE_SIMULATOR_TERMINAL\n",
+  "mobile_safety_stop": null,
+  "physics_stops": [
+    {
+      "kind": "stop",
+      "reason": "ILLEGAL_CONTACT",
+      "steps": 16647
+    }
+  ],
+  "actual_native_integrations": 16647,
+  "detail": null,
+  "shutdown_clean": true,
+  "owned_process_exits": [
+    {
+      "name": "planner",
+      "pid": 2883242,
+      "exit_code": 0,
+      "signals": [
+        "SIGINT"
+      ],
+      "display_child_lookup_error": null
+    },
+    {
+      "name": "controller",
+      "pid": 2883239,
+      "exit_code": 0,
+      "signals": [
+        "SIGINT"
+      ],
+      "display_child_lookup_error": null
+    },
+    {
+      "name": "solver",
+      "pid": 2883221,
+      "exit_code": 0,
+      "signals": [
+        "SIGINT"
+      ],
+      "display_child_lookup_error": null
+    },
+    {
+      "name": "sim",
+      "pid": 2883210,
+      "exit_code": 0,
+      "signals": [],
+      "display_child_lookup_error": null
+    }
+  ],
+  "trace_audit": {
+    "schema": "WM02_INIT_TRACE_EVIDENCE_AUDIT_V1",
+    "status": "RECORDED_TRACE_CHECKS_PASS",
+    "errors": [],
+    "missing": [],
+    "records": 126706,
+    "writer": {
+      "events": 126706,
+      "written": 126706,
+      "dropped": 0,
+      "stop_latched": true,
+      "sealed_at_explicit_pause": false
+    },
+    "full_payload_records": 1665,
+    "full_payloads_not_retained": 0,
+    "first_two_policy_evidence": [
+      {
+        "policy": 1,
+        "output_count": 12,
+        "input": [
+          {
+            "status": "INLINE_COMPLETE",
+            "count": 88,
+            "encoding": "f32 promoted to raw f64",
+            "sha256": "98fcd6fa5c37c7c384e52c8fb5d10201d5fd2dd97fed0cd22898047939366c6c"
+          }
+        ],
+        "history": [
+          {
+            "status": "SNAPSHOT_COMPLETE",
+            "count": 2640,
+            "original_count": 2640,
+            "sha256": "64d31e9df5581820678f500d0815b7f640125d20e6da2339ae4d1663f70c60db",
+            "encoding": "f32"
+          }
+        ]
+      },
+      {
+        "policy": 2,
+        "output_count": 12,
+        "input": [
+          {
+            "status": "INLINE_COMPLETE",
+            "count": 88,
+            "encoding": "f32 promoted to raw f64",
+            "sha256": "361d4ca8947bc4a74e73997768c3b2723cc66baf8fd851705ead042f883c820a"
+          }
+        ],
+        "history": [
+          {
+            "status": "SNAPSHOT_COMPLETE",
+            "count": 2640,
+            "original_count": 2640,
+            "sha256": "07ec2e4fc3826cdcc80eaeffa46a2cd8734b548cf8edd5effdc1a9ec9b111257",
+            "encoding": "f32"
+          }
+        ]
+      }
+    ],
+    "legacy_publish_channels_unknown": 0,
+    "applied_mixed_versions": 0,
+    "unmatched_apply_versions": 0,
+    "native_step_records": 16647,
+    "PD_callbacks_recorded": 11758,
+    "integrations_after_first_STOP": 0,
+    "STOP_observed": true,
+    "STOP_check": "ZERO_FOLLOWING_RECORDED_STEPS",
+    "source_clock_note": "PUBLISH/CONSUME/APPLY sim_time=0 is an instrumentation sentinel; use monotonic_ns and version causality, not physics time for those records.",
+    "input_files_sha256": {
+      "init.trace": "bc8424e913793be5cad3d50d9fcc48a51c7fe9b82cf33b129d31569bc277e1db",
+      "init.trace.snapshots": "9a5b9725b01d0c325e2f57e5d05b79ed2c371c1b377281603d422787b66ecee7",
+      "init.trace.summary": "ee3733d79aa0a1391ed2460866a145ceb812abebe120c404005649e04251e333"
+    },
+    "target_qualification": "NOT_ESTABLISHED: independent owner admission, original safety/contacts and trace overhead still required",
+    "new_effects_of_audit": {
+      "target_integrations": 0,
+      "policy_queries": 0
+    },
+    "state_payload": {
+      "model_abi": [
+        41,
+        38,
+        20
+      ],
+      "inline_values": 96,
+      "trailing_ctrl_values_not_retained": 3,
+      "full_post_step_state_source": "ACTUAL_NATIVE_STATE_JOURNAL"
+    }
+  },
+  "wall_s": 252.0429656226188,
+  "CPU_s": 121.78152733099999,
+  "optimizer_updates": 0,
+  "training_visits": 0,
+  "model_generations": 44,
+  "physical_requests": 1,
+  "source_sha": "a3b376871916d1e0c2a1b933ce7014e30e169625",
+  "WBC_changes": false,
+  "raw_fixed_root_IK_is_shadow": true,
+  "metrics": {
+    "task_atoms": 437,
+    "task_integrations": 10925,
+    "actual_base_translation_m": [
+      0.07394959433035139,
+      0.09632399432725795,
+      -0.006321057056075052
+    ],
+    "actual_base_yaw_rad": 0.030470662940219988,
+    "actual_base_path_m": 0.4162276604110559,
+    "directional_motion": 0.09632399432725795,
+    "movement_demonstrated": true,
+    "movement_observed": true,
+    "EEF_translation_RMS_m": 0.022674376953867332,
+    "EEF_rotation_RMS_rad": 0.060743712112019156,
+    "exact_solver_target_confirmed_atoms": 437,
+    "arm_request_atoms": 437,
+    "base_command_atoms": 437,
+    "all_sampled_contacts_valid": true,
+    "foot_contact_counts": [
+      2,
+      3,
+      4
+    ],
+    "contact_tangent_speed_max_m_s": 2.2062011818936527,
+    "grasped_atoms": 0,
+    "task_success": false,
+    "controller_selected_policy_identity": "NOT_EXPORTED_DERIVED_ONLY",
+    "task_and_required_motion_success": false
+  }
+}

@@ -197,7 +197,8 @@ def run(root, round_index, technical_successor=0):
                                  R4_diagnostic_only=True, critic_role=spec['v94_critic_role'])
                     values.append(value)
                     durable_write(out/'ROUND_PROGRESS.private.json', values)
-                    print('V94_R4_CARD_TERMINAL', row['id'], result['actual_native_integrations'], result['detail'].get('task_success'), flush=True)
+                    print('V94_R4_CARD_TERMINAL', row['id'], result['actual_native_integrations'],
+                          (result.get('detail') or {}).get('task_success'), flush=True)
                     if result['technical_failure'] or result['unsafe']:
                         write(out/'EARLY_STOP_EVENT.json', dict(id=row['id'], reason='TECHNICAL_OR_SAFETY', unstarted=12-len(values)))
                         break
