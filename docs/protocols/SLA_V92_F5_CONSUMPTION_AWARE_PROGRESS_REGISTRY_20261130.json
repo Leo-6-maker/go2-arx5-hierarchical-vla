@@ -1,0 +1,274 @@
+{
+  "schema": "V92_F5_CONSUMPTION_AWARE_PROGRESS_V1",
+  "status": "CURRENT_AUTHORIZED_ENGINEERING_UNCAPPED_FORMAL_REQUIRES_REAL_QUALIFICATION",
+  "effective_date_sgt": "2026-11-30",
+  "parent_v92": "3af4c69f74f1e907bc520fc32655918d72cfdd48",
+  "parent_gq": "a31c0c1fcff0ac40082b619fbfab2e60ef285d56",
+  "actual_snapshot_sha": "62857e5f3e6d5644d3ba7957ab46f055bd79d7e3",
+  "plan_pr": 530,
+  "execution_pr": 531,
+  "authority": {
+    "explicit_user_reply": "授权不上限的工程预算，新计划推送到github",
+    "engineering": {
+      "mode": "NO_PRESET_AGGREGATE_COUNT_CAP",
+      "aggregate_optimizer_update_cap": null,
+      "A_cap": null,
+      "B_cap": null,
+      "total_cap": null,
+      "legacy_caps_32_64_superseded_for_new_dispatch": true,
+      "applies": "genuine engineering qualification, restore/next-input, sampler and gradient diagnostics, CPU preparation and numerical/ABI implementation within permitted workflows; all actual invocations counted; no formal learning disguised as engineering",
+      "per_job_resource_watchdog_required": true,
+      "per_qualification_finite_registered_work_required": true,
+      "no_reapproval_for_engineering_update_count": true,
+      "do_not_repeat_scientific_failures": true
+    },
+    "previous_formal_base": 6000,
+    "previous_formal_conditional": 2000,
+    "formal_total_unchanged": 8000,
+    "original_A_FAST_course_cap": 1000,
+    "A_FAST_actual": 250,
+    "old_A_FAST_unspent_not_automatically_reallocated": 750,
+    "F4_and_F5_combined_reserve": 1000,
+    "F4_actual": 500,
+    "F4_closed_negative": true,
+    "F5_total_cap": 500,
+    "F5_treatment_first": 250,
+    "F5_extra_250": "matched fresh Control250 only if exact original F4 Control reuse fails, otherwise retain unused for a later separately predeclared evidence-based decision; no automatic continuation",
+    "formal_reallocation_decision": "user requests adoption of immediately preceding F5 plan; repurpose only unspent 500 of original 1000 A repair reserve; no new formal allocation",
+    "hopper_h_total": 80,
+    "hopper_A_h": 20,
+    "hopper_B_h": 44,
+    "hopper_reserve_h": 16,
+    "total_GPUh_hard_cap": 320,
+    "offline_calls_cap": 1800,
+    "student_R4_native_cap": 128,
+    "teacher_eval_cap": 20,
+    "new_training_recovery_cap": 0,
+    "deadline_sgt": "2026-12-05T12:41:52+08:00",
+    "physical_roles": "unchanged. Existing actual ending03 STOP grant 2starts/12408ticks only, first-pass-before-second; no new GQ3 or Governor native starts by engineering-count grant",
+    "new_RL_or_train_data_grant": 0,
+    "B_gpu_before_A_GATE": false,
+    "single_owner": true,
+    "Vanda": "PAUSED"
+  },
+  "actual": {
+    "formal_total": 750,
+    "formal_courses": {
+      "original": 250,
+      "F4_control": 250,
+      "F4_treatment": 250
+    },
+    "engineering_actual_new": 20,
+    "historical_engineering_actual": 26,
+    "offline_attempts": 162,
+    "offline_complete": 161,
+    "teacher_attempts": 6,
+    "teacher_success": 6,
+    "teacher_ticks": 141968,
+    "student_R4_native": 0,
+    "GQ_technical_attempts": 2,
+    "GQ_technical_ticks": 8706,
+    "GQ_actual_fault_injections": 0,
+    "ending03_STOP_grant": true,
+    "ending03_STOP_dispatched_or_passed": "not confirmed in latest public snapshot; reconcile onsite",
+    "GQ3_new_grant": false,
+    "GQ_governor_native_grant": false,
+    "original_G40_default": true
+  },
+  "model": {
+    "repo": "haofuly/SLA_base",
+    "revision": "5bbdf3012ab643554aa2eb83ddeae9ace3dce476",
+    "fresh_Adam_EMA": true,
+    "parents_excluded": [
+      "R4",
+      "F4_CONTROL250",
+      "F4_TREATMENT250",
+      "failed originalSLA250",
+      "engineering checkpoints",
+      "pi05"
+    ],
+    "trainable": [
+      "VLM LoRA",
+      "shared Action Expert",
+      "target IO"
+    ],
+    "frozen": [
+      "non-LoRA VLM",
+      "SigLIP",
+      "original WBC",
+      "L1",
+      "leg/arm PD and controller safety"
+    ],
+    "seed": 529910,
+    "batch": 64,
+    "microbatch": 64,
+    "compute": "qualified fast BF16 JIT/full-step donation/prefetch; no unqualified precision change",
+    "state_dropout": 0.25,
+    "H": 40,
+    "P": 10,
+    "command_dt_s": 0.05,
+    "physical_dt_s": 0.002,
+    "adamw": {
+      "b1": 0.9,
+      "b2": 0.95,
+      "eps": 1e-8,
+      "wd": 1e-10,
+      "clip_global": 1
+    },
+    "EMA": 0.999,
+    "LR": {
+      "expert": 0.00001,
+      "io": 0.00001,
+      "LoRA": 0.000002,
+      "warmup": 100,
+      "cosine_total_steps": 2000,
+      "terminal_fraction": 0.1
+    },
+    "FM": "original full32, valid-time mask, canonical padding before noise; no aux delta/teacher alignment/new input",
+    "checkpoints": [
+      0,
+      100,
+      250
+    ],
+    "data": {
+      "episodes": 20,
+      "windows": 1419,
+      "supported_points": 55560,
+      "partial_windows": 60,
+      "mode": "M_FREE blue HOLD",
+      "data_manifest": "e7afd53d32ccfde2a65de8627cd15c9fc271c7bff86d28b79aa1d43fb64918bc",
+      "stats_sha": "517edb65b91f73298b07df351ab809a679ffab378579a06dd374f914d6580505",
+      "bank": "reuse exact F4 frozen2K bank, per-slot noise/tau/augmentation/dropout, 16 windows per phase, 8 F1/8 F2 per phase; no new sampling weights"
+    }
+  },
+  "intervention": {
+    "only_factor": "auxiliary CLOSE P10 physical endpoint-progress loss (not F4 dense increment loss)",
+    "action_width_m": "0.002+0.040*a9 after original differentiable physical decoder",
+    "anchor": "actual previous consumed external command per training row; signed predicted/Teacher delta differences with same anchor; measured slide is separate diagnostic",
+    "endpoint_index_zero_based": 9,
+    "scale_m": 0.005,
+    "huber_delta": 1,
+    "loss": "FM + lambda * mean_over_eligible_CLOSE_rows(Huber(((qhat[9]-prev)-(qteacher[9]-prev))/.005))",
+    "aux_rows": "all original 16 CLOSE slots in the same FM64 logical batch when supported P10; no replacement or extra TRAIN access, no Teacher phase passed into Actor; valid mask, denominator actual eligible row count",
+    "sampler": "ordinary original 10-step generation, same actual observation/augmentation/dropout as selected FM rows, pinned presealed auxiliary noise key stream derived from original bank seed+step+slot; compare ordinary/cached differentiable same-noise, if compute grouped exact global weighted sum over valid slots; no straight-through/clamp changes",
+    "lambda_selection": {
+      "candidate_values": [
+        0.03,
+        0.1,
+        0.3,
+        1
+      ],
+      "target_ratio": 0.25,
+      "allowed_median_ratio": [
+        0.1,
+        0.5
+      ],
+      "max_batch_ratio": 1,
+      "rule": "before any formal or protected output, on four preregistered TRAIN calibration batches independent of fixed24 evaluation rows when feasible, compute unweighted separate FM and aux gradient norms and cosine/group/update projection; select nearest median weighted ratio to .25 among allowed values, ties smaller; if no finite nontrivial admissible ratio, or saturation/consistently harmful update, block/review instead of increasing unboundedly. Fixed coefficient for entire formal arm; no selection from evaluation outcomes.",
+      "calibration_only_no_formal_updates": true
+    },
+    "preserve_P10_closure_label_and_direction": true,
+    "extra_FM_or_P10_weights": false,
+    "teacher_phase_only_for_training_selection": true
+  },
+  "controls": {
+    "preferred": "F4 Control250 exact matching reuse with its baseline0/100/250 and full bank/seed logs; baseline is standard FM fast kernel, verify F5 lambda0 bypass bitwise full update and full ancestry/optimizer/LR/data/state/precision/randomness; no historical micro8 as strict control",
+    "fallback": "If equivalence not proven before formal, preregister fresh matched FM-only Control250 under F5 common code using remaining250 reserve. If impossible within caps, report BLOCKED or explicitly exploratory only, no causal promotion.",
+    "R4": "protected same24/native comparator only, never training parent",
+    "F4_treatment": "negative reference, not new parent or matched treatment",
+    "one_training_seed_caveat": true
+  },
+  "engineering_qualification": {
+    "no_aggregate_update_cap": true,
+    "required": [
+      "actual source/graph/allowlist/data/ABI",
+      "CPU replay all1419 labels and valid-time/slot checks or reuse exact valid prior receipts and verify changed fields",
+      "real 10-step ordinary/cached parity <=0.1mm TCP, <=0.1deg SO3, <=0.05mm jaw",
+      "nonzero finite aux gradients by parameter group and FM/aux ratio, cosine, actual update projection, saturation/direction tests on sealed TRAIN calibration rows",
+      "lambda0 path matching Control or fallback registration",
+      "full Adam/EMA/RNG/bank cold save/restore and exact next-update witness within same graph",
+      "freeze bytes unchanged, 2K schedule intact, actual GPUh/peak HBM/time and provider ABI"
+    ],
+    "qualification_weights_not_formal_parent": true,
+    "qualification_while_GQ_pending": true,
+    "do_not_claim_physical_or_native_safety_from_offline": true
+  },
+  "evaluation": {
+    "locked_original24": "same packets, actual noise, score raw original H40/G7 at40; historical same24 TRAIN mechanism, not independent generalization",
+    "additional_panel": "preregister disjoint-from-fixed24 TRAIN mechanism rows from existing bank, preferably 24 (6 per phase, F1/F2 balanced, distinct episodes as feasible); bind before formal outputs, label exposure not independent if TRAIN; no new teacher collection; same Control/F5/R4/noise and count against offline ledger",
+    "primary": "CLOSE physical P10 endpoint-change MAE against Teacher, closure sign and progress. Inspect per-card, especially DIAG06 and11; not loss-only promotion.",
+    "proposed_fixed24_progress_gate": {
+      "relative_MAE_reduction_vs_control_at_least": 0.25,
+      "max_MAE_mm_vs_historical_control_approx": 4.4672957957,
+      "close_direction_correct_when_teacher_closes": 6,
+      "close_denominator": 6,
+      "DIAG06_and_11": "both must progress in correct direction and absolute endpoint error improve vs Control; these known diagnostics do not count as independent proof",
+      "nonjaw": "no new nonjaw fullH40/rotation/acceleration illegality vs matched Control or R4 previously legal; HOLD 6/6, preserve LIFT motion/jaw intent and original safety; preregister numerical LIFT and approach noninferiority based on matched baseline, before F5 outputs"
+    },
+    "secondary": "report original40 raw, G60 offline sensitivity and optional governor generated reference separately; no relaxation of physical gate; raw defects/distortion/delay visible",
+    "checkpoints": [
+      100,
+      250
+    ],
+    "compare_same_raw_or_EMA": "match original provider artifact and inference precision, do not select by whichever looks best",
+    "native": "only after actual GQ STOP/qualified selected contract and cold provider/Teacher task regression plus prelocked intent/distortion and actual native authorization; no new gate-by-rescoring",
+    "first_usable": "actual DEV >=5/6, each family >=2/3, 80mm directional mobility, 20mm lift, 1s hold, correct grasp, zero forbidden STOP, no takeover and matched R4; A_GATE strict independent12+12 and direct tracking preserved"
+  },
+  "dependencies": [
+    {
+      "id": "F5_0",
+      "deps": [],
+      "action": "reconcile actual owner, grants, old counters, register engineering cap transition and exact F5 design; no waiting on GQ"
+    },
+    {
+      "id": "F5_1",
+      "deps": [
+        "F5_0"
+      ],
+      "action": "CPU data/label/gradient math, calibration/diagnostic roster, Control equivalence preparation"
+    },
+    {
+      "id": "F5_2",
+      "deps": [
+        "F5_1"
+      ],
+      "action": "actual H200 engineering qualification and preregister fixed lambda; no aggregate engineering count cap"
+    },
+    {
+      "id": "F5_3",
+      "deps": [
+        "F5_2"
+      ],
+      "action": "formal 250 fresh official base; matched Control reuse or remaining250 fallback; actual finite job/accounting, historical same-mode Teacher6/6 sufficient for isolated offline task data, no new physical claim"
+    },
+    {
+      "id": "F5_4",
+      "deps": [
+        "F5_3"
+      ],
+      "action": "real sealed100/250 paired offline scoring, close progress and nonregression; select earliest qualified endpoint or negative"
+    },
+    {
+      "id": "F5_5",
+      "deps": [
+        "F5_4"
+      ],
+      "action": "native only after separately qualified/admitted GQ selected contract and complete original task/safety; release model if passes; otherwise evidence-based decision, no automatic new arm"
+    }
+  ],
+  "parallel_GQ": "Continue actual authorized ending03 STOP sequence now; reconcile latest first/second and leases. GQ3/Teacher/Governor native only in genuinely admitted role scope; no engineering-count grant expands physical scope. F5 engineering/formal offline not held by G60/whole A0 or governor qualification. If physical task feasibility invalidated or original data ABI changes, stop/reassess F5 dispatch. G40 stays default.",
+  "reporting": [
+    "F5_PLAN_TRANSITION_ACTUAL.json",
+    "AUTHORITY_ENGINEERING_UNCAPPED_ACTUAL.json",
+    "F5_REGISTRATION.json",
+    "F5_DATA_AND_CONTROL_MATCH_ACTUAL.json",
+    "F5_GRADIENT_LAMBDA_ACTUAL.json",
+    "F5_QUALIFICATION_ACTUAL.json",
+    "F5_FORMAL_PBS_ACCEPTED_ACTUAL.json",
+    "F5_FORMAL_TERMINAL_ACTUAL.json",
+    "F5_FIXED24_AND_EXTRA_MATCHED_ACTUAL.json",
+    "F5_DECISION.md",
+    "TASK_LEDGER.jsonl"
+  ],
+  "no_automatic_RL_or_multisource": true
+}

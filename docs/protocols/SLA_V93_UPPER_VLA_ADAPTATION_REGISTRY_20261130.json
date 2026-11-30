@@ -1,0 +1,370 @@
+{
+  "schema": "SLA_V93_UPPER_VLA_EMBODIMENT_AND_TASK_POSTTRAIN_V1",
+  "status": "CURRENT_DIRECTION_CPU_READY_NEW_SCIENCE_SCOPE_PROPOSED_NOT_ALLOCATED",
+  "effective_date_sgt": "2026-11-30",
+  "user_direction": "下层的WBC我们暂时不用管，我们主要负责上层VLA的后训练以及本体适配，思考后续的实验路线; 详细推进计划推送到github",
+  "plan_PR": 530,
+  "execution_PR": 531,
+  "previous_plan_F5": "89e03b01fc761acbb27999cf3aa83a591a1c7909",
+  "previous_V92": "3af4c69f74f1e907bc520fc32655918d72cfdd48",
+  "previous_GQ": "a31c0c1fcff0ac40082b619fbfab2e60ef285d56",
+  "F6_plan": "39b1b03d612d3d1411c63e0c833afd97f5785a74",
+  "actual_snapshot": "f8a62a206e2d350123277350b5c4332f333c1bb9",
+  "scope": {
+    "in": [
+      "upper VLA representation/embodiment adaptation",
+      "causal deployable state",
+      "SFT and action heads",
+      "data inventory and recovery",
+      "task-level RL in high-level action space",
+      "multi-task retention/transfer"
+    ],
+    "frozen": [
+      "WBC/MPC",
+      "L1 leg policy",
+      "arm/leg PD",
+      "gripper actuator and physical safety limits",
+      "original physical timestep",
+      "original G40 speed"
+    ],
+    "paused": [
+      "new controller RL",
+      "WBC optimization",
+      "G60/G80 capacity program",
+      "low-level torque/force/PD tuning",
+      "new full body tracking factorial",
+      "pi05",
+      "unmotivated full-model SFT"
+    ],
+    "minimum_executor_dependency": "qualified actual fixed interface, actual consumed command, original guards and native scope. Readonly observations permitted only with qualification. G40 Governor optional separate upper-reference adapter, not prerequisite for lawful raw G40 candidate or offline training. Existing authorized single Governor card may finish on original contract; no further scope implied. If fixed executor cannot support task, document BLOCKED_EXTERNAL_DEPENDENCY and escalate once, no controller redesign.",
+    "no_physical_safety_relaxation": true
+  },
+  "actual": {
+    "F6_A_status": "CLOSED_NEGATIVE_WITH_DISCLOSED_WITHOUT_REPLACEMENT_DEVIATION",
+    "F6_A_formal": 250,
+    "formal_new": 1500,
+    "engineering_new": 40,
+    "engineering_historical": 26,
+    "offline_attempts": 1407,
+    "offline_complete": 1406,
+    "offline_missing_historical": 1,
+    "F4_F5_BALANCE_reserve_used": 1000,
+    "F4_F5_BALANCE_reserve_cap": 1000,
+    "A_FAST_initial_course_used": 250,
+    "A_FAST_F6_reallocation_used": 250,
+    "A_FAST_unused": 500,
+    "F6_component_853_of_900": 853,
+    "F6_unused_47_not_new_role": 47,
+    "teacher": 6,
+    "teacher_success": 6,
+    "teacher_ticks": 141968,
+    "student_R4_native_new": 0,
+    "GQ_actual_starts": 5,
+    "GQ_actual_ticks": 27315,
+    "governor_single_card_existing_grant": {
+      "actual_grant_ref": "GQ/GQ_G40_GOVERNOR_FIRST_USER_ALLOCATION_ACTUAL.json",
+      "starts": 1,
+      "tick_cap": 6204,
+      "status": "allocated and cold CPU prepared; new integrations0 at snapshot, reconcile before dispatch; no contact/TTL/Teacher/student authority"
+    }
+  },
+  "authority": {
+    "engineering_aggregate_cap": null,
+    "GPU_sharing": true,
+    "formal_base_cap": 6000,
+    "formal_conditional_cap": 2000,
+    "hopper_A_h": 20,
+    "hopper_B_h": 44,
+    "hopper_reserve_h": 16,
+    "hopper_total_h": 80,
+    "total_GPUh_hard_cap": 320,
+    "offline_cap": 1800,
+    "teacher_eval_cap": 20,
+    "student_R4_eval_cap": 128,
+    "training_Recovery_current_grant": 0,
+    "deadline_sgt": "2026-12-05T12:41:52+08:00",
+    "offline_remaining_snapshot": 393,
+    "F7_A_proposed": {
+      "formal": 250,
+      "offline_components": 180,
+      "from": "unused original A_FAST500",
+      "grant": false
+    },
+    "F7_B_proposed": {
+      "formal": 250,
+      "offline_components": 180,
+      "from": "remaining original A_FAST250 only if F7_A informative and separately authorized",
+      "grant": false
+    },
+    "conditional_both_total": {
+      "formal_new_max": 2000,
+      "A_FAST_unspent_after": 0,
+      "offline_attempts_max": 1767,
+      "offline_remaining": 33
+    },
+    "new_demo_RL_native_extra_grant": false,
+    "retain_B_M0_C0_each_2000_and_conditional_M1_2000": true,
+    "no_B_GPU_before_A_GATE": true,
+    "single_owner": true,
+    "Vanda": "PAUSED",
+    "do_not_reset_ledger": true
+  },
+  "F7": {
+    "data": {
+      "reuse_F6_exact_cache": true,
+      "cache_active": 360,
+      "train": 282,
+      "train_phases": [
+        87,
+        37,
+        136,
+        22
+      ],
+      "mechanism": 48,
+      "head_holdout": 30,
+      "base_saw_all20": true,
+      "holdout_not_independent_system": true,
+      "previous_command": "reuse causal inventory1419 with source/ACK/time; match each cache row including first query and previous actual consumed external command; never use measured width or future target",
+      "no_new_cache_network_calls_planned": true,
+      "all_teacher_supported_labels_invertible_required": true,
+      "if_failed_inverse": "retain exact rows/failures and block science until predeclared new cohort or codec; no fabricated supports"
+    },
+    "base": {
+      "component": "Control250 raw seal 1dee5c67ae7733517464279ba3e0e86cfd281fa49663b0bf0ae5a4cdeda46f48, approved F6 frozen component; rebind F7 scope",
+      "no_Adam_EMA_inherited": true,
+      "nonjaw_bitwise_same_request": true,
+      "features": "same F6 h2048 pooled prefix and normalized base actions/state; input dimension2336, MLP128/128/40, 320808 params",
+      "teacher_phase_in_actor": false
+    },
+    "decoder": {
+      "units": "single finger equivalent slide metres",
+      "closed_m": 0.002,
+      "open_expression": ".044-.002 canonical original",
+      "stroke_m": 0.04,
+      "dt_s": 0.05,
+      "physics_dt_s": 0.002,
+      "H": 40,
+      "P": 10,
+      "reference_speed_m_s": 0.04,
+      "formula": [
+        "q[-1]=actual previous externally consumed command",
+        "lo=max(CLOSED,q[k-1]-.04*.05); hi=min(OPEN,q[k-1]+.04*.05)",
+        "a=project original physical base knot into [lo,hi] before model decoding; preserve raw baseline separately",
+        "q[k]=lo+(hi-lo)*clip((a-lo)/(hi-lo)+tanh(h[k]),0,1), if lo==hi use lo; reject invalid anchor/inputs",
+        "decode before original full evaluator/physical guard; use original canonical float arithmetic, original codec and actual evaluator tolerance; no post-gate modification"
+      ],
+      "zero_head_identity": "identity on already feasible external baseline only; zero-head feasibility projection on illegal raw is new deterministic decoder baseline and explicitly scored. CPU numeric identity and all finite, no claimed universal raw or physical parity.",
+      "training_recurrence": "unroll predicted previous q, not teacher forcing; support masks do not fabricate future labels, original full40 final evaluator includes seam and suffix",
+      "internal_reference": "external command bound does not prove both internal slew references reachable or physical safety; use actual qualified interface/guard, not measured-as-reference. If optional Governor used only separate qualified variant, no hidden correction.",
+      "tests": [
+        "true inverse label replay across full cached supported prefixes, endpoints canonical arithmetic, seam <=G40, no suffix fake labels",
+        "zero head raw feasible identity vs compiled baseline, all H40 and seam finite/domain/rate incl endpoints, previous invalid rejection",
+        "CPU/train/deploy forward parity, masked NaNs, gradients inward from stroke endpoints, first seam recurrence, zero EEF change, no new parameters",
+        "report saturation at both clip bounds, effective gradients, base projection distortion, generated vs raw metrics; if degenerate/inward derivative not viable stop before formal"
+      ]
+    },
+    "A": {
+      "status": "PROPOSED",
+      "control_feature": "constant0, decoder still receives actual previous command",
+      "steps": 250,
+      "checkpoints": [
+        0,
+        25,
+        50,
+        100,
+        250
+      ],
+      "formal_role_allocation_required": true,
+      "offline_component_max": 180,
+      "head_eval": 156,
+      "live_requests": 8,
+      "components_per_live": 3,
+      "B64": true,
+      "sampler": "predeclare exact F6 ACTUAL without replacement per phase/family batch 8 each; match old F6 saved actual visits250; repeated across steps. Not claiming previous intended with-replacement contract. If unable, block comparison/preregister new control before outputs.",
+      "seed": 530610,
+      "loss": "same F6 all supported H40 physical command Huber scale5mm, per row then mean, no new weights; only decoder factor (joint stroke+rate) relative to actual F6-A",
+      "optimizer": "same F6 AdamW .9/.999 eps1e-8 wd0 globalclip1, peak1e-3 warm20 cosine250 to1e-4; fresh zero head, new Adam, no old head parent",
+      "resource": "one existing H200 owner or qualified equivalent GPU, 4CPU16GB30min max per formal job, actual engineering finite work separately",
+      "qualification": "CPU checks then real finite gradient cold restore next-batch; qualification weights never formal parents"
+    },
+    "B": {
+      "status": "CONDITIONAL_SEPARATE_REQUEST",
+      "only_new_information": "Actor reserved feature=(real previous consumed width_m-.022)/.020; decoder also receives actual prev in both A/B",
+      "same_data_cache_arch_seed_sampler_loss_and_optimizer": true,
+      "fresh_zero_head_not_A_parent": true,
+      "steps": 250,
+      "offline_components_max": 180,
+      "trigger": "A qualified decoder and residual evidence specifically remaining CLOSE/LIFT/HOLD context ambiguity with meaningful learnability; do not launch just because unused reserve. If A passes, prioritize native; B optional only when decision value."
+    },
+    "evaluation": {
+      "panels": [
+        "fixed24",
+        "extra24",
+        "head_holdout30"
+      ],
+      "checkpoints": [
+        100,
+        250
+      ],
+      "total_cached_head_calls": 156,
+      "optional_max_end_to_end_requests": 8,
+      "primary_comparators": [
+        "old raw Control250",
+        "same new decoder zero head on same caches, zero deterministic model calls if no head network run",
+        "actual F6-A250 historical same-cache outputs (protocol deviation preserved)"
+      ],
+      "original_F6_mechanism_gate": "both fixed and extra CLOSE MAE decrease >=25% versus same-cache raw zero head Control, all expected CLOSE direction correct, DIAG06/11 improve, head-holdout CLOSE improves, nonjaw identical and original gate, LIFT/HOLD Teacher width nonregression (retain existing rule exactly), all finite and original work domain. New decoded-zero comparison distinguishes learning from deterministic bound. Record raw G40 original vs new representation; original F5/BALANCE decisions immutable; no posthoc retuning.",
+      "supplement": "signed over/under-closure by target magnitude; both old and new anchors, true P10/full H40 supported/suffix; reference distortion, endpoint saturation, first seam, raw legal count; live cold drift explicitly separate from exact same-request EEF",
+      "promotion": "mechanism gates+actual cold provider+original frozen native contract with fullH40/G40 physical checks+same-mode Teacher feasibility+actual allocation. No new controller qualification dependency if original raw contract genuinely supported. If new decoder/optional adapter requires interface verification, minimal compatibility only. Independent A_FAST and A_GATE unchanged."
+    }
+  },
+  "data": {
+    "D0": "read-only audit original B0 98 trajectories/8245 windows/323920 supported points; reuse provenance, no blanket rerender or duplicate scan. Separate same-mode matching, other modes/tasks, foreign embodiment, prior evaluation exposure, duplicates. Report episode counts and unique CLOSE/OPEN/recovery events, not just windows. No role reclassification of DEV/TEST.",
+    "D1": "if existing TRAIN same-task aligned data under existing permission can help, preregister independent expanded-data experiment with fixed new and original episode-disjoint splits, no cherry-pick or use of protected examples, real component cost and budget. If insufficient propose 20–40 new independent events (initial proposed 24 TRAIN starts cap856872 ticks, <=35703/card including init and actual approach, 0 model calls teacher mode, successes not guaranteed; separate grant and numeric scene/geometry safety). No new TRAIN/Recovery authority now.",
+    "D2": "separate DAgger/recovery role only after actual student rollouts/qualified corrections, never Teacher takeover scored autonomous; label exact causal obs/action/next state/ACK and reward. Failures retained not edited, disjoint heldout. New data used only as independently registered factor."
+  },
+  "RL": {
+    "status": "CPU_INTERFACE_AND_LITERATURE_PREP_READY_INTERACTION_NOT_GRANTED",
+    "scope": "upper task action space only; no WBC/PD/leg/torque learning, no new speed contract. Use current2Hz high-level query/0.5s actual P10, H40 full safety, 50ms atoms and2ms physics, no high-frequency residual in this plan.",
+    "RL0": "Gym-like wrapper read-only mock/archived transition reconstruction from actual consumed commands/ACKs/next observations/reward/terminal; distinguish reject vs physical action, STOP no further integration, no learning from fictitious transition. Replay store physical time dt, task, provenance, termination/truncation, masks, raw and decoded/reference/applied, partial execution and VLA noise/feature identity. CPU tests exact chronology, no privileged Actor.",
+    "RL1": "only after a qualified frozen upper-policy plus zero-residual exact same-input output and legitimate reset/episode/physical safety; local pregrasp start via actual independently admitted reset/preparation (assisted vs natural separate), no mid-episode teleport/teacher takeover. Baseline, same head residual BC, demo-seeded online SAC/RLPD; all three same executor/obs/action representation, prereg seed, roster and reward. If only Teacher or R4 usable, separate diagnostic and no claim SLA success.",
+    "RL_G": "1D bounded scalar r in [-1,1] adds fixed scale to gripper-head logits before F7 decoder on full H40, scale/shape bound and feature schema preseal from training-only physical evidence; zero residual equals qualified base exactly; no EEF changes at same request, no phase/GT Actor. If no qualified F7 base, do not bypass with failed checkpoint. Actor/Critic small, frozen SLA/Head, actual state and task; asymmetric critic/reward privileged only. Use 50/50 valid demo/online sampling initial, critic ensemble and target; finite real offline residuals only if inverse base action valid, no invented 1419 independent transitions. Do not reuse old raw absolute Teacher labels as residuals. Reward actual correct object grasp/lift/hold/mobility, terminal success, penalties for slip/time/residual, gamma-consistent potential shaping if used, STOP terminal with zero integration after; no reward for blind closure.",
+    "pilot_proposal": {
+      "new_grant": false,
+      "max_starts": 24,
+      "max_physics_ticks": 500000,
+      "per_episode_ticks_max": 35703,
+      "decisions_max": 2000,
+      "base_composite_requests_max": 2000,
+      "base_component_calls_max": 6000,
+      "optimizer_invocations_max": 4000,
+      "core_GPUh_max": 8,
+      "rule": "all independent hard caps, stop at first; 5703 startup*24=136872 ticks, at most1452 complete P10 decisions after startup alone before approach/reset/failures; actual starts/time may be fewer. All extra RL Actor/Critic forward, optimization and provider components counted separate from fixed1800; no borrowed fixed calls or evaluation/native slots; exact role/cost and code/roster prior approval. Evaluation proposed separate 3x6 matched DEV=18 if actual eligibility/role permission, not included pilot starts.",
+      "no_auto_expansion": true
+    },
+    "RL_R2": "if qualified RL-G gains actual outcomes and not retention loss, independent RLT/action chunk critic on P10 with task-conditioned EEF residual (proper SE3/SO3) and fixed WBC. No raw PPO logprob on deterministic FM. DSRL/PCGrad/GR00T not simultaneous.",
+    "RL_R3": "collect independent successful/recovery trajectories then behavior/advantage-conditioned distillation into official SLA or approved qualified SLA parent; ReinFlow/RECAP research only after real data, new scope and old-task retention. No full-model online RL now.",
+    "references": [
+      "https://github.com/ankile/robust-rearrangement",
+      "https://github.com/RCILab/FIRe",
+      "https://github.com/rail-berkeley/serl",
+      "https://github.com/rail-berkeley/hil-serl",
+      "https://github.com/ikostrikov/rlpd",
+      "https://www.pi.website/research/rlt",
+      "https://github.com/ReinFlow/ReinFlow"
+    ]
+  },
+  "milestones": {
+    "A_FAST": "6 natural DEV, >=5/6 each of F1/F2>=2/3; correct grasp, >=80mm actual directional base movement, >=20mm lift, >=1s hold, zero forbidden contact/STOP, no takeover",
+    "A_GATE": "independent 12 candidate +12 matched R4, 3 layouts x4, >=10/12 and each>=3/4, original direct-selected/physical tracking eligibility remains external dependency, no B if not met",
+    "PLACE": "after HOLD independently qualified, same object full grasp/carry/lower/open/withdraw, old HOLD regression and exact task semantics",
+    "PEG": "after full PLACE, held peg coarse insertion from qualified start, then full task; no low-level RL in our scope",
+    "multitask": "task-conditioned HOLD/PLACE/PEG shared backbone, per-task replay and event-balanced samples, evaluate every old task each increment with predeclared task-specific gates, no pooled metric replacing old-task nonregression; freeze or separate heads and distill by validated action channels. B original multi-source M0/C0 only after A_GATE and new actual allocation; original B comparison and condition M1 remain."
+  },
+  "tasks": [
+    {
+      "id": "V93_RECONCILE",
+      "deps": [],
+      "status": "READY_CPU"
+    },
+    {
+      "id": "F7_0",
+      "deps": [
+        "V93_RECONCILE"
+      ],
+      "status": "READY_CPU",
+      "desc": "F6 cache/actual sampler/causal anchor, inverse and bounded decoder CPU"
+    },
+    {
+      "id": "F7_A",
+      "deps": [
+        "F7_0"
+      ],
+      "status": "AWAIT_EXPLICIT_FORMAL_AND180_OFFLINE_ALLOCATION",
+      "desc": "real engineering, formal250, paired156+24"
+    },
+    {
+      "id": "F7_B",
+      "deps": [
+        "F7_A"
+      ],
+      "status": "CONDITIONAL_NEW_ALLOCATION",
+      "desc": "same decoder, only Actor prev state,250+180"
+    },
+    {
+      "id": "D0",
+      "deps": [
+        "V93_RECONCILE"
+      ],
+      "status": "READY_CPU"
+    },
+    {
+      "id": "D1",
+      "deps": [
+        "D0"
+      ],
+      "status": "CONDITIONAL_SCOPE"
+    },
+    {
+      "id": "RL0",
+      "deps": [
+        "V93_RECONCILE"
+      ],
+      "status": "READY_CPU"
+    },
+    {
+      "id": "NATIVE_FAST",
+      "deps": [
+        "V93_RECONCILE"
+      ],
+      "status": "CONDITIONAL_ON_ACTUAL_QUALIFIED_UPPER_ENDPOINT_FIXED_INTERFACE_AND_ROLE",
+      "desc": "earliest eligible F7 or protected comparison, not automatically require both A and B or full GQ research"
+    },
+    {
+      "id": "RL1_G",
+      "deps": [
+        "RL0"
+      ],
+      "status": "CONDITIONAL_ON_QUALIFIED_LOCAL_BASE_AND_NEW_RL_GRANT"
+    },
+    {
+      "id": "A_GATE",
+      "deps": [
+        "NATIVE_FAST"
+      ],
+      "status": "CONDITIONAL_ON_A_FAST_PASS_AND_ORIGINAL_EXTERNAL_ELIGIBILITY"
+    },
+    {
+      "id": "PLACE",
+      "deps": [
+        "A_GATE"
+      ],
+      "status": "CONDITIONAL_NEW_TASK_SCOPE"
+    },
+    {
+      "id": "PEG",
+      "deps": [
+        "PLACE"
+      ],
+      "status": "CONDITIONAL_NEW_TASK_SCOPE"
+    },
+    {
+      "id": "B_MULTISOURCE",
+      "deps": [
+        "A_GATE"
+      ],
+      "status": "CONDITIONAL_ORIGINAL_B_PERMISSION"
+    }
+  ],
+  "reporting": "append same #531 actual STATUS/TASK_LEDGER and versioned V93_TRANSITION, F7_DATA_DECODER, F7_QUAL, F7_FORMAL, F7_PAIRED, D0_INVENTORY, RL0_TRANSITION_AUDIT, explicit role grants and actual native/closed-loop evidence; separate technical/scientific failure; no fabricated JobIDs, no auto restart unknown work.",
+  "current_long_horizon": {
+    "plan": "SLA_V94_AUTONOMOUS_RECAP_PLAN_20261130.md",
+    "registry": "SLA_V94_AUTONOMOUS_RECAP_REGISTRY_20261130.json",
+    "goal": "SLA_V94_AUTONOMOUS_RECAP_GOAL_20261130.md",
+    "runbook": "SLA_V94_AUTONOMOUS_RECAP_RUNBOOK_20261130.md",
+    "codex_start": "SLA_V94_AUTONOMOUS_RECAP_CODEX_START_20261130.md",
+    "priority": "RECAP_PRIMARY_UPPER_VLA; SAC_RLPD_OPTIONAL",
+    "new_bundle_status": "REQUEST_NOT_GRANTED",
+    "v93_F7_contract_preserved": true
+  }
+}
