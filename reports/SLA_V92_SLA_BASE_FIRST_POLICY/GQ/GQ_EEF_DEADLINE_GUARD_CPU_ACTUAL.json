@@ -1,0 +1,196 @@
+{
+  "status": "ISOLATED_WHOLE_REFERENCE_DEADLINE_WRAPPER14_CPU_STUB_CASES_PASS_NOT_CHAIN_OR_NATIVE",
+  "guard_source_SHA256": "b534699b8c1958aeed542b8866ba3a431988b1bf80262977837f052be9bb6e7b",
+  "guard_library_SHA256": "e909252f457dc28a88e277131c75ce0b2b12aa4af21f31a89381feb48639bf2a",
+  "harness_SHA256": "0e60bf0a0a23ba1ad750eaa79bf71c331393411e7946f6728d752af42a3454d4",
+  "whole_reference_expiry_s": 0.4,
+  "normal_downstream_parity": true,
+  "synchronous_return_before_downstream_at_expiry": true,
+  "fault_latched_even_after_deadline_refresh_or_marker_removal": true,
+  "results": {
+    "unarmed": {
+      "scenario": "unarmed",
+      "attempts": 4,
+      "stub_calls": 4,
+      "signals": 0,
+      "flags": 0,
+      "unchanged_fault_attempts": 0,
+      "final_synthetic_time": 12.008000000000003,
+      "actual_physics_integrations": 0,
+      "errors": []
+    },
+    "normal": {
+      "scenario": "normal",
+      "attempts": 4,
+      "stub_calls": 4,
+      "signals": 0,
+      "flags": 3,
+      "unchanged_fault_attempts": 0,
+      "final_synthetic_time": 12.008000000000003,
+      "actual_physics_integrations": 0,
+      "errors": []
+    },
+    "renew": {
+      "scenario": "renew",
+      "attempts": 4,
+      "stub_calls": 4,
+      "signals": 0,
+      "flags": 3,
+      "unchanged_fault_attempts": 0,
+      "final_synthetic_time": 12.008000000000003,
+      "actual_physics_integrations": 0,
+      "errors": []
+    },
+    "expired": {
+      "scenario": "expired",
+      "attempts": 4,
+      "stub_calls": 0,
+      "signals": 1,
+      "flags": 5,
+      "unchanged_fault_attempts": 4,
+      "final_synthetic_time": 12,
+      "actual_physics_integrations": 0,
+      "errors": [
+        "EEF_WHOLE_REFERENCE_EXPIRED"
+      ]
+    },
+    "natural_expiry": {
+      "scenario": "natural_expiry",
+      "attempts": 204,
+      "stub_calls": 200,
+      "signals": 1,
+      "flags": 7,
+      "unchanged_fault_attempts": 4,
+      "final_synthetic_time": 12.400000000000134,
+      "actual_physics_integrations": 0,
+      "errors": [
+        "EEF_WHOLE_REFERENCE_EXPIRED"
+      ]
+    },
+    "future": {
+      "scenario": "future",
+      "attempts": 4,
+      "stub_calls": 0,
+      "signals": 1,
+      "flags": 5,
+      "unchanged_fault_attempts": 4,
+      "final_synthetic_time": 12,
+      "actual_physics_integrations": 0,
+      "errors": [
+        "EEF_DEADLINE_CLOCK_INVALID"
+      ]
+    },
+    "bad_duration": {
+      "scenario": "bad_duration",
+      "attempts": 4,
+      "stub_calls": 0,
+      "signals": 1,
+      "flags": 5,
+      "unchanged_fault_attempts": 4,
+      "final_synthetic_time": 12,
+      "actual_physics_integrations": 0,
+      "errors": [
+        "EEF_DEADLINE_CLOCK_INVALID"
+      ]
+    },
+    "nan": {
+      "scenario": "nan",
+      "attempts": 4,
+      "stub_calls": 0,
+      "signals": 1,
+      "flags": 5,
+      "unchanged_fault_attempts": 4,
+      "final_synthetic_time": 12,
+      "actual_physics_integrations": 0,
+      "errors": [
+        "EEF_DEADLINE_CLOCK_INVALID"
+      ]
+    },
+    "wrong_token": {
+      "scenario": "wrong_token",
+      "attempts": 4,
+      "stub_calls": 0,
+      "signals": 1,
+      "flags": 5,
+      "unchanged_fault_attempts": 4,
+      "final_synthetic_time": 12,
+      "actual_physics_integrations": 0,
+      "errors": [
+        "EEF_DEADLINE_PACKET_INVALID"
+      ]
+    },
+    "truncated": {
+      "scenario": "truncated",
+      "attempts": 4,
+      "stub_calls": 0,
+      "signals": 1,
+      "flags": 5,
+      "unchanged_fault_attempts": 4,
+      "final_synthetic_time": 12,
+      "actual_physics_integrations": 0,
+      "errors": [
+        "EEF_DEADLINE_PACKET_INVALID"
+      ]
+    },
+    "missing": {
+      "scenario": "missing",
+      "attempts": 4,
+      "stub_calls": 0,
+      "signals": 1,
+      "flags": 5,
+      "unchanged_fault_attempts": 4,
+      "final_synthetic_time": 12,
+      "actual_physics_integrations": 0,
+      "errors": [
+        "EEF_DEADLINE_PACKET_MISSING"
+      ]
+    },
+    "same_sequence_mutation": {
+      "scenario": "same_sequence_mutation",
+      "attempts": 4,
+      "stub_calls": 2,
+      "signals": 1,
+      "flags": 7,
+      "unchanged_fault_attempts": 2,
+      "final_synthetic_time": 12.004000000000001,
+      "actual_physics_integrations": 0,
+      "errors": [
+        "EEF_DEADLINE_REORDERED_OR_MUTATED"
+      ]
+    },
+    "reordered": {
+      "scenario": "reordered",
+      "attempts": 4,
+      "stub_calls": 2,
+      "signals": 1,
+      "flags": 7,
+      "unchanged_fault_attempts": 2,
+      "final_synthetic_time": 12.004000000000001,
+      "actual_physics_integrations": 0,
+      "errors": [
+        "EEF_DEADLINE_REORDERED_OR_MUTATED"
+      ]
+    },
+    "sticky_after_expiry": {
+      "scenario": "sticky_after_expiry",
+      "attempts": 4,
+      "stub_calls": 0,
+      "signals": 1,
+      "flags": 5,
+      "unchanged_fault_attempts": 4,
+      "final_synthetic_time": 12,
+      "actual_physics_integrations": 0,
+      "errors": [
+        "EEF_WHOLE_REFERENCE_EXPIRED"
+      ]
+    }
+  },
+  "existing_driver_observer_WBC_not_modified": true,
+  "not_deployed": true,
+  "real_full_guard_chain_CPU_binding": "PENDING",
+  "typed_native_expiry_fault_clock": "PENDING",
+  "actual_physics_ticks": 0,
+  "new_native_starts": 0,
+  "new_model_calls": 0,
+  "new_optimizer_updates": 0
+}

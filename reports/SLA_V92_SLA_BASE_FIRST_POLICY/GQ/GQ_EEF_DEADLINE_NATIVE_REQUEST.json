@@ -1,0 +1,85 @@
+{
+  "schema": "G40_WHOLE_REFERENCE_DEADLINE_GUARD_TWO_NATIVE_CARDS_V1",
+  "status": "SCIENTIFIC_SAMPLE_REQUEST_NOT_ALLOCATED",
+  "actual_grant": false,
+  "execution_PR": 531,
+  "scope": "SLA_G40_EEF_DEADLINE_NATIVE_V1",
+  "scientific_question": "Does the new synchronous whole-EEF-reference expiry wrapper stop actual integration while the jaw is moving and its own packet remains valid, and does the new chain retain the qualified bad-packet STOP?",
+  "native_starts_max": 2,
+  "total_physics_cap": 12108,
+  "order": ["GQ-G40-EEF-TTL-01", "GQ-G40-EEF-BADPACKET-01"],
+  "second_starts_only_if_first_passes": true,
+  "cards": [
+    {
+      "id": "GQ-G40-EEF-TTL-01",
+      "max_ticks": 5904,
+      "initialization_ticks": 5703,
+      "normal_before_fault_window_ticks": 175,
+      "full_reference_source_tick": 5703,
+      "original_reference_TTL_s": 0.4,
+      "expected_deadline_at_actual_step": 5903,
+      "fault_window_start_actual_step": 5878,
+      "single_fault_window_attempted_ticks": 26,
+      "expected_valid_integrations_in_fault_window": 25,
+      "expected_pre_step_STOP_attempt": 5904,
+      "expected_actual_integrations": 5903,
+      "jaw_motion": "Original canonical20mm/s declining reference, no object contact",
+      "fresh_jaw_packet_sequence": 135,
+      "fresh_jaw_expiry": "Actual paused source at5878 plus0.4; still valid at whole-EEF-reference expiry",
+      "EEF_reference": "One actual fullH40 installed/ACKed at5703; no subsequent plan refresh",
+      "special_clock_contract": "Only this registered fault at5878->5904 may traverse the deliberate expiry boundary. All ordinary25tick freshness and existing6204 bad-packet rules remain unchanged. No second ENTER or replay.",
+      "required_result": "Actual expiry error and signal,5903actual integrations, zero q/v/ctrl/time change on5904attempt, zero subsequent integrator/ctrl/install effects, actual moving fingers, valid jaw packet at fault"
+    },
+    {
+      "id": "GQ-G40-EEF-BADPACKET-01",
+      "max_ticks": 6204,
+      "initialization_ticks": 5703,
+      "normal_motion_ticks": 500,
+      "queries": 20,
+      "reference": "Previously qualified real-API G40 Governor waveform, with actual full-reference ACK publishing the same original0.4s deadline each query",
+      "fault": "Original43mm bad packet at attempted6204 after actual6203, while EEF deadline remains fresh",
+      "expected_actual_integrations": 6203,
+      "required_result": "Retain new-chain bad-packet STOP,0post-fault integrations/ctrl writes/installs, real20query API/ACK/consumption evidence"
+    }
+  ],
+  "new_execution_component": {
+    "kind": "Isolated project-user-space synchronous pre-integrator deadline guard wrapper",
+    "guard_library_SHA256": "e909252f457dc28a88e277131c75ce0b2b12aa4af21f31a89381feb48639bf2a",
+    "guard_source_SHA256": "b534699b8c1958aeed542b8866ba3a431988b1bf80262977837f052be9bb6e7b",
+    "position_in_chain": "After qualified readonly API observer; before original trace/mobile safety/driver/observer and real integrator",
+    "deadline_source": "Only a real installed-reference ACK with same bound source and wire identity; source_native_s+original0.4s",
+    "not_refreshed_by": ["wall clock", "gripper command", "model forward completion", "measured position"],
+    "fault_behavior": "Synchronous return before any downstream control/integration, original SIGINT and shared wrapper latch; fresh files or marker removal cannot clear it",
+    "startup": "Before the first accepted plan, unchanged unarmed cold initialization; arm once after true installation and never disarm within the run",
+    "no_default_runtime_replacement": true
+  },
+  "frozen": {
+    "WBC_L1_PD": true,
+    "driver_SHA256": "e84b50584ded710aa44f4282f2161fd5065d1629cab0d6358ed71207152dc163",
+    "observer_SHA256": "31f49b12cd5746491ba55ea0516a49aacf8db1213c4aad558af3544a9a653e65",
+    "G40_reference_speed_m_s": 0.04,
+    "actual_velocity_STOP_m_s": 0.25,
+    "force_contact_joint_limit_and_body_guards": "All original protections retained; no contact is permitted"
+  },
+  "CPU_evidence": [
+    "GQ_EEF_DEADLINE_GUARD_CPU_ACTUAL.json:14standalone cases incl natural expiry, renewal, malformed/future/reordered packets, sticky latch",
+    "GQ_EEF_DEADLINE_CHAIN_CPU_ACTUAL.json:exact qualified chain before nonintegrating bottom stub; first200armed calls identical, expired next4no downstream/q/v/ctrl/time changes",
+    "GQ_EEF_DEADLINE_ACK_BRIDGE_CPU_ACTUAL.json:20saved real installed ACKs and5invalid refresh cases",
+    "GQ_EEF_EXPIRY_FAULT_WINDOW_CPU_ACTUAL.json:exact26tickgeometry with8negative cases and cold source proposal"
+  ],
+  "before_execution": [
+    "Explicit allocation for this exact two-card physical panel and revised isolated execution contract",
+    "Complete actual advance/source/once-ENTER and service-bootstrap CPU rehearsal, native guard order and full recovery binding",
+    "Deadline arming and every refresh bound to actual installed ACK",
+    "Immutable versioned new runtime; original default and past capsules untouched",
+    "Each card fresh exclusive world lease, live resources, original startup and all native safety checks",
+    "Any first-card technical or scientific failure closes panel; no unallocated retry"
+  ],
+  "prior_GQ_native_starts": 6,
+  "prior_GQ_integrations": 33518,
+  "model_calls": 0,
+  "optimizer_updates": 0,
+  "new_TRAIN_or_Recovery": 0,
+  "no_G60_contact_Teacher_Student_or_training_scope": true,
+  "current_new_physics_ticks": 0
+}

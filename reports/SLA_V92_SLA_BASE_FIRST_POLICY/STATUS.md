@@ -1,5 +1,11 @@
 # V9.2 SLA-base first — actual execution
 
+## 自然EEF期限的同步STOP隔离候选已通过CPU链准备，独立两卡待分配 · 2026-11-30
+
+在不改原WBC/L1/driver/物理门的前提下，候选额外wrapper在整条EEF参考过期时同步锁存并在下游控制/积分前返回，避免将HOLD当STOP。14个CPU场景、原合格ELF链200次到期前逐位控制相同/到期后4次零下游、20份真实ACK期限绑定/5种错误刷新拒绝通过。自然期限专用5878→5904的26tick故障窗口CPU几何9组检查通过，正常25tick路径不变；完整实际advance/once-ENTER和服务入口仍须最终复演。未部署、新积分/模型/更新0。
+
+[具体申请](GQ/GQ_EEF_DEADLINE_NATIVE_REQUEST.json)两张无接触卡：TTL5904上限、首卡通过后新链坏包回归6204，总12108；每卡新租约，零训练/模型，不含接触/Teacher/Student。原Governor单卡已完成，不能自动转为新ELF/TTL物理分配。[准备说明](GQ/GQ_EEF_DEADLINE_PREPARATION_20261130.md)。
+
 ## G40 Governor首张真实无接触卡PASS · 2026-11-30
 
 原单owner/新租约执行已批1卡：6203积分、20真实查询/安装ACK/25tick消费、12408同线程API记录，内部slew参考逐步误差≤3.47e-18m；双指实测峰行程19.48mm，故障前速度约40mm/s。原43mm坏包STOP后0积分/0ctrl写入/0新增安装；所有进程退出0、父子租约CLOSED。未提高任何原物理门限，WBC/L1/driver保持。
