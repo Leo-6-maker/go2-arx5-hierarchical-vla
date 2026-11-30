@@ -1,0 +1,53 @@
+{
+  "status": "USER_APPROVED_FIRST_TWO_INCLUDED_TRAIN_ONLY_QUALIFICATIONS_READY_BEFORE_LIVE_DISPATCH",
+  "plan_SHA": "648da95d57e44935e4237184b5e0ba9884037b6d",
+  "user_allocation_SHA256": "c201c774814211c5b81756639a9b4163daa78e8f6a1936fb5ef1ec94775b9fbb",
+  "full_role_roster_SHA256": "d49239fb007e9f280214621f16ef3a5f7879e1064692dfa2917ffc8db571976c",
+  "cards": [
+    "V95_F7B_SE_R2_01",
+    "V95_F7B_SE_R2_02"
+  ],
+  "qualification_families": [
+    "F1",
+    "F2"
+  ],
+  "maximum_starts": 2,
+  "maximum_ticks": 71406,
+  "maximum_requests": 240,
+  "maximum_components": 720,
+  "maximum_model_wall_seconds": 4800,
+  "remaining10_not_dispatched": true,
+  "first_two_included_in_original_role12": true,
+  "role_full_caps": {
+    "starts": 12,
+    "ticks": 428436,
+    "requests": 1440,
+    "components": 4350,
+    "GPU_seconds": 21600
+  },
+  "freeze": [
+    "Control250",
+    "F7_B250_head",
+    "original_F7_decoder",
+    "WBC",
+    "MPC",
+    "L1",
+    "PD",
+    "driver",
+    "G40",
+    "all_original_physical_clock_contact_and_STOP"
+  ],
+  "first_card_must_close_safely_before_second": true,
+  "task_success_not_required": true,
+  "zero_consumed_actions_does_not_qualify": true,
+  "all_original_trace_ACK_and_contact_receipts_required": true,
+  "any_hardSTOP_or_unsafe_or_unknown_blocks_remainder": true,
+  "no_native_release_A_FAST_A_GATE_claim": true,
+  "no_new_optimizer": true,
+  "no_R4_R1_unused_card_reuse": true,
+  "no_new_scheduler": true,
+  "noise_SHA256": "c871605ae90512143627b82e9be04d5885f418cb7b62bfc1c213cf674632e78a",
+  "worker_bundle_SHA256": "90b86c66472c9b9c0e87a1f45a5debbffa14d647a882a2429341f858888808a8",
+  "native_entry_CPU_SHA256": "d185fe5ece367fb16ce6465339d08a4094f8444666e5f35af5ad0af8235d6d35",
+  "run_code_SHA256": "c5eaa1ae6dcb1c3dcccbc90bb08c8fdb8d6ed6c2af4e953c8b3bfb54849b3fde"
+}
