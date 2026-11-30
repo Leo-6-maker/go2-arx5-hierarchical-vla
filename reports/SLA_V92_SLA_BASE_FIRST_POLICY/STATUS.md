@@ -1,5 +1,12 @@
 # V9.2 SLA-base first — actual execution
 
+## F7-A250真实封存：有界参考通过、意图门阴性，条件B已激活 · 2026-11-30
+
+PBS **742151.hopper-m-02 F/Exit0**，工程4及完整冷恢复通过，fresh零头/新Adam正式250，0/25/50/100/250全部封存。Core22成员SHA验证并独立恢复，100/250固定156头调用完成。250固定CLOSE 5.975→2.649mm，额外2.682→4.127mm，头留出4.085→2.400mm；78窗行程/G40首缝与48原几何门全通过，但额外CLOSE、全闭合方向及LIFT/HOLD非劣失败，两端点均不进原生。当前8次普通SLA冷端到端检查后台执行，最多24组件，不预报通过。
+
+[完整实际报告与B触发](F7_A250_RESULT_AND_B_TRIGGER_20261130.md) · [156配对](F7_A_HEAD100_250_ACTUAL.json) · [真实H200资格](F7_A_H200_QUALIFICATION_ACTUAL.json)。实耗command与机械测量在LIFT/HOLD平均相差16.55/17.08mm；按已批V9.4条件B，仅增加Actor因果previous输入，fresh头、同数据/250实际批/decoder/loss/LR，先4工程再250；不继承A、不扩500。当前formal1750、engineering44/历史26、offline1563/1562＋在途最多24，GQ6/33518不变。旧下层研究不重启，A_GATE与可用自主策略未完成。下文为原历史时点。
+
+
 ## 当前V9.4条件包已获用户明确批准：F7先行、RECAP为长期主线 · 2026-11-30
 
 固定a816f0a3的GOAL/PLAN/REGISTRY/RUNBOOK/CODEX_START已完整读取；用户明确批准I（F7-A及条件B各250/180）、II（新增750/3720）、独立经验和价值角色，按Registry准入自主推进，不逐job重问。新基础正式cap6750、固定offline5520；原条件2000、B4K、GPU小时/截止和安全均不变，旧账formal1500、engineering40/历史26、offline1407/1406不重置。完整SLA RECAP、新SAC/RLPD和其他新物理范围不在批准内。
