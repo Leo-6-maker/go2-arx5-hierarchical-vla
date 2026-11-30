@@ -1,0 +1,132 @@
+{
+  "status": "V93_RL0_STRATIFIED_REAL_TEACHER_TRANSITIONS_AND_UPPER_INTERFACE_CPU_QUALIFIED_NO_RL",
+  "selected_episodes": 10,
+  "complete_real_archived_P10_transitions": 906,
+  "rows": [
+    {
+      "episode": "CHV1-TRAIN-F2-HOLD-blue-14",
+      "task": "HOLD-blue",
+      "split": "TRAIN",
+      "complete_real_transitions": 72,
+      "actual_archived_ticks": 18000,
+      "current_new_physics_ticks": 0,
+      "replay_SHA256": "d72f2a64c7426e6d5be9f968858a2834774e656ac0ef9d94d425245916582583",
+      "missing_native_windows": [],
+      "no_residual_action_invented": true
+    },
+    {
+      "episode": "EF5_T_MOBILE_10",
+      "task": "HOLD-red",
+      "split": "TRAIN",
+      "complete_real_transitions": 68,
+      "actual_archived_ticks": 17000,
+      "current_new_physics_ticks": 0,
+      "replay_SHA256": "b22a9210a2a54cff277835877402cdd93b0d4fd671e21ea3678a3b9bbabfb44c",
+      "missing_native_windows": [],
+      "no_residual_action_invented": true
+    },
+    {
+      "episode": "MEV1-TRAIN-F1-NEAR_POS-00-PLACE-blue-left",
+      "task": "PLACE-blue-left",
+      "split": "TRAIN",
+      "complete_real_transitions": 128,
+      "actual_archived_ticks": 32000,
+      "current_new_physics_ticks": 0,
+      "replay_SHA256": "2f5f78fd897fab124923ea38edd0277fa8b1df8fb80c0f328b4dd13f90de07fb",
+      "missing_native_windows": [],
+      "no_residual_action_invented": true
+    },
+    {
+      "episode": "CHV1-TRAIN-F2-PLACE-blue-right-02",
+      "task": "PLACE-blue-right",
+      "split": "TRAIN",
+      "complete_real_transitions": 169,
+      "actual_archived_ticks": 42250,
+      "current_new_physics_ticks": 0,
+      "replay_SHA256": "8b228af1d5575a3e748c5da20c5a878159fe0fdd02de8755a759ce65eec7c5a7",
+      "missing_native_windows": [],
+      "no_residual_action_invented": true
+    },
+    {
+      "episode": "CHV1-TRAIN-F2-PLACE-red-left-02",
+      "task": "PLACE-red-left",
+      "split": "TRAIN",
+      "complete_real_transitions": 141,
+      "actual_archived_ticks": 35250,
+      "current_new_physics_ticks": 0,
+      "replay_SHA256": "2c095942582a7a7ce4005e86eafa7a4079999487389e7cf7073c5200129a2863",
+      "missing_native_windows": [],
+      "no_residual_action_invented": true
+    },
+    {
+      "episode": "V7_D1_EARLY_TRAIN_19",
+      "task": "PLACE-red-right",
+      "split": "EXISTING_EARLY_RECOVERY_TRAIN",
+      "complete_real_transitions": 113,
+      "actual_archived_ticks": 28250,
+      "current_new_physics_ticks": 0,
+      "replay_SHA256": "bf40ac83b7376fa207859e31b97d28d0b2af3ae481f993cdd3e8c074e771c8ed",
+      "missing_native_windows": [],
+      "no_residual_action_invented": true
+    },
+    {
+      "episode": "CHV1-TRAIN-F1-PLACE-red-right-06",
+      "task": "PLACE-red-right",
+      "split": "TRAIN",
+      "complete_real_transitions": 121,
+      "actual_archived_ticks": 30250,
+      "current_new_physics_ticks": 0,
+      "replay_SHA256": "f1d7a214cca0999feaff74ef782fc8d9af56211329ebe10d3cf4dab9cba9cf3c",
+      "missing_native_windows": [],
+      "no_residual_action_invented": true
+    },
+    {
+      "episode": "V64_RECOVERY_TRAIN_04",
+      "task": "PLACE-red-right",
+      "split": "TRAIN_RECOVERY",
+      "complete_real_transitions": 34,
+      "actual_archived_ticks": 8500,
+      "current_new_physics_ticks": 0,
+      "replay_SHA256": "aa5f52026e13ebf9843ec015545acf60ccb4ffca4c39304829771097b8915aff",
+      "missing_native_windows": [],
+      "no_residual_action_invented": true
+    },
+    {
+      "episode": "EF5_T_REACH_04",
+      "task": "REACH-ORIENT-blue",
+      "split": "TRAIN",
+      "complete_real_transitions": 31,
+      "actual_archived_ticks": 7750,
+      "current_new_physics_ticks": 0,
+      "replay_SHA256": "49dabe06482304e540582f0f13b06e83b7954c2eaf8e47a2b1dcc8ed6a08c6e8",
+      "missing_native_windows": [],
+      "no_residual_action_invented": true
+    },
+    {
+      "episode": "EF5_T_REACH_05",
+      "task": "REACH-ORIENT-red",
+      "split": "TRAIN",
+      "complete_real_transitions": 29,
+      "actual_archived_ticks": 7250,
+      "current_new_physics_ticks": 0,
+      "replay_SHA256": "136595f3535f5989b2ff2edabbfe5999cb1aef4bd9e7571b85b6dd3641347b21",
+      "missing_native_windows": [],
+      "no_residual_action_invented": true
+    }
+  ],
+  "physical_step_contract_250ticks_10atoms_all_actual_ACK": true,
+  "chronological_nonoverlap_within_episode": true,
+  "exclusions": {
+    "LAST_QUERY_WITHOUT_CAPTURED_CAUSAL_NEXT_RGB": 10
+  },
+  "no_overlap_window_count_claim": true,
+  "Actor_fields_exclude_phase_object_truth_and_Teacher": true,
+  "reject_has_no_fictitious_next_state": true,
+  "CPU_mock_STOP_prevents_further_backend_calls": true,
+  "no_live_backend_or_reset_implemented_or_dispatched": true,
+  "reward_scalar_and_residual_demo_action": "NOT_ASSIGNED_REQUIRES_REGISTERED_REWARD_AND_BASE_INVERSE",
+  "SAC_RLPD_training_replay_eligibility": false,
+  "new_model_calls": 0,
+  "new_optimizer_updates": 0,
+  "new_physics_ticks": 0
+}

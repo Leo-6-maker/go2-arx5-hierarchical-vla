@@ -1,5 +1,21 @@
 # V9.2 SLA-base first — actual execution
 
+## V9.3三个CPU工作包完成首轮真实证据 · 2026-11-30
+
+F7复用360窗：13230支持Teacher点逆编码最大误差4.34e-19m，原F6实际250个无放回batch逐批匹配，实际previous命令/时钟来源匹配；原48完整评分和前九通道逐位保持。纯decoder NumPy/JAX数学误差1.39e-17m、端点向内梯度/完整JIT/float32头参数与梯度/屏蔽NaN通过；前两次局部dtype CPU技术错误保留，独立head进程启用x64解码，普通SLA配置不改。尚无H200资格或新正式分配。
+
+D0原98/8245/323920物理复演不重跑；重用96份metadata，只补两份早期标签219926字节和旧C1因果字段。98均M_FREE，蓝HOLD28（当前20＋额外8）、红HOLD26、PLACE36、REACH8；62 scene hash、condition仅2条source-reference血统。87个连续CLOSE事件而非261个独立窗口。数据新增因素不混入F7。
+
+RL0按输出前task/split身份锁定10条归档，得到906个真实非重叠10atom/250tick Transition；ACK/消费/前后因果query匹配，最后10个缺下一RGBquery的窗口排除。拒绝不造post、STOP mock阻断后续，未启动真实交互；没有残差逆动作/奖励合同，不能直接给Residual RLPD训练。
+
+[完整CPU报告](V93_CPU_PROGRESS_20261130.md) · [F7-A250/180待分配请求](F7_A_FORMAL250_OFFLINE180_REQUEST.json)。新科学前向/更新/积分0，formal1500、engineering40/历史26、offline1407/1406保持；底层新专项不推进。
+
+## 当前主线V9.3：上层F7、D0、RL0，冻结底层 · 2026-11-30
+
+按用户最新要求完整读取PR530固定00e59ac5的GOAL/PLAN/REGISTRY/RUNBOOK/CODEX_START，继续#531单owner。已批Governor卡1/6203已安全结项，累计GQ6/33518，未重复。新TTL候选仅CPU归档，后继两卡未分配/未派发；不再主动开展下层扩展。WBC/MPC/L1/PD/夹爪驱动/原G40与物理保护冻结。
+
+现场PBS无现役作业、Core两张GPU无计算占用、MemAvailable约56.38GB；真实formal1500、engineering40/历史26、offline1407/1406保留。立即F7有界表示/Teacher逆编码/cache复用、98/8245数据库存审查、RL0真实transition接口准备。F7-A250/180仍是新用途候选，CPU与工程准备不伪造正式分配，F7-B/RL/新数据/物理均不自动启动。以下旧研究/申请状态作为历史保留。
+
 ## 自然EEF期限的同步STOP隔离候选已通过CPU链准备，独立两卡待分配 · 2026-11-30
 
 在不改原WBC/L1/driver/物理门的前提下，候选额外wrapper在整条EEF参考过期时同步锁存并在下游控制/积分前返回，避免将HOLD当STOP。14个CPU场景、原合格ELF链200次到期前逐位控制相同/到期后4次零下游、20份真实ACK期限绑定/5种错误刷新拒绝通过。自然期限专用5878→5904的26tick故障窗口CPU几何9组检查通过，正常25tick路径不变；完整实际advance/once-ENTER和服务入口仍须最终复演。未部署、新积分/模型/更新0。

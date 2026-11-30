@@ -1,0 +1,82 @@
+{
+  "schema": "V93_F7_A_REGISTERED_SINGLE_DECODER_FACTOR_REQUEST_V1",
+  "status": "SCIENTIFIC_RESOURCE_REALLOCATION_REQUEST_NOT_GRANTED",
+  "actual_grant": false,
+  "plan_SHA": "00e59ac565d75b79f5e74899619540e61a30ee5f",
+  "execution_PR": 531,
+  "scope": "SLA_V93_F7_A_BOUNDED_DECODER_HEAD250",
+  "formal_updates_max": 250,
+  "offline_component_calls_max": 180,
+  "allocation": {
+    "from": "Original A_FAST first1K unused500",
+    "to": "F7-A new head250",
+    "unused_A_FAST_after_if_approved": 250,
+    "formal_new_before": 1500,
+    "formal_new_after_max": 1750,
+    "offline_attempts_before": 1407,
+    "offline_attempts_after_max": 1587,
+    "offline_missing_historical": 1,
+    "old_F6_remaining47_not_reallocated": true,
+    "original_total_formal_GPU_hours_and_deadline_not_expanded": true
+  },
+  "only_scientific_factor_vs_actual_F6_A": "Upper recurrent joint working-stroke and40mm/s reference parameterization before original safety gate",
+  "frozen_component": {
+    "Control250_raw": true,
+    "complete_seal_SHA256": "1dee5c67ae7733517464279ba3e0e86cfd281fa49663b0bf0ae5a4cdeda46f48",
+    "no_SLA_Adam_EMA_or_phi_parent_inheritance": true,
+    "only_phi_trainable": true,
+    "parameters": 320808,
+    "WBC_MPC_L1_PD_driver_G40_and_all_physical_guards": "FROZEN"
+  },
+  "data": {
+    "reuse_exact_F6_cache360": true,
+    "cache_SHA256": "9f3880e9dd34724f339be232d3d3c18954c319e8aacb8f1e7a4ebef0c8426bbb",
+    "rows_SHA256": "653b0f73feec867fcc05571afa34fce159fbc476a1d5d76a5454166c410be9c1",
+    "train": 282,
+    "fixed_mechanism": 48,
+    "head_holdout": 30,
+    "old_F6_all250_actual_VISITS_matched": true,
+    "sampler": "Seed530610+step, per phase/family8 without replacement within batch,64 total; repeated across steps",
+    "phase_not_Actor_input": true,
+    "Actor_control_slot": 0.0,
+    "decoder_uses_real_previous_consumed_command": true,
+    "previous_actual64_SHA256": "1a8cfd16cd1ebcf671754070c68e4e8ae7d94cc69d1e051eff36d3283a1419fb",
+    "supported_Teacher_inverse_points": 13230,
+    "inverse_max_error_m": 4.336808689942018e-19,
+    "no_new_data_or_frozen_model_cache_calls": true
+  },
+  "training": {
+    "fresh_zero_output_head_new_Adam": true,
+    "loss": "Original F6 row-normalized supported-H40 physical width Huber5mm, no added loss weight or P10 factor",
+    "AdamW": {"b1": 0.9, "b2": 0.999, "eps": 1e-8, "weight_decay": 0.0, "global_clip": 1.0},
+    "LR": {"peak": 0.001, "warmup": 20, "cosine_endpoint_at250": 0.0001},
+    "checkpoints": [0, 25, 50, 100, 250],
+    "head_parameters_and_gradients": "float32",
+    "decoder_arithmetic": "Canonical float64; enable x64 only in isolated head-training process, explicit float32 initialization/loss scalar/optimizer leaves. Ordinary frozen SLA inference untouched.",
+    "real_engineering_and_full_cold_restore_before_formal": true,
+    "formal_does_not_inherit_qualification_weights": true,
+    "no_automatic500_or_F7_B": true
+  },
+  "evaluation": {
+    "100_and250_each78": 156,
+    "end_to_end_max_requests": 8,
+    "components_per_end_to_end": 3,
+    "end_to_end_component_max": 24,
+    "total_component_max": 180,
+    "comparators": ["original raw Control250", "new deterministic zero decoder", "actual F6 same-cache100/250"],
+    "same_phase_width_direction_and_LIFT_HOLD_gates_from_V93": true,
+    "no_post_gate_action_repair_or_historical_result_rewrite": true,
+    "not_native_task_permission": true
+  },
+  "proposed_PBS": {"H200": 1, "CPU": 4, "RAM_GB": 16, "walltime_seconds": 1800, "existing_owner_Journal": true},
+  "before_dispatch": [
+    "Explicit250formal/180component role allocation",
+    "Actual project balance, JobIDs, owner, storage, originalGPUh/deadline admission",
+    "Finite bounded real engineering updates and full fresh-process restore/next-update witness",
+    "Exact old250saved sampler visits, parameter dtypes, cache/anchor binding and no frozen parameter optimization"
+  ],
+  "CPU_receipts": ["F7_CACHE_AND_DECODER_CPU_ACTUAL.json", "F7_JIT_HEAD_GRADIENT_CPU_ACTUAL.json"],
+  "no_new_physics_TRAIN_Recovery_or_RL_scope": true,
+  "new_actual_optimizer_updates": 0,
+  "new_actual_scientific_forward_calls": 0
+}
