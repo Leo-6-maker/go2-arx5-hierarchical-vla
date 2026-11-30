@@ -1,0 +1,59 @@
+{
+  "status": "UNCONSUMED_REJECTION_FAILURE_EVENTS_AND_REAL_DEV_DIAGNOSTICS_CPU_PASS",
+  "fixtures": {
+    "zero_time_failure_event_distinct_from_consumed_action": true,
+    "previous_real_return_includes_once_only_failure_penalty": true,
+    "immediate_failure_return_negative_two_thirds": true,
+    "unknown_technical_installed_or_unclosed_never_invented_terminal": true,
+    "no_rejected_action_or_fabricated_RGB_label": true,
+    "no_model_or_optimizer_calls": true
+  },
+  "diagnostics": [
+    {
+      "id": "V61_R4_DEV_0200_N03_201",
+      "result": {
+        "path": "/var/tmp/sla-interface-v1-e0.zR0vKd/v62-science-first-20261127-01/HOLD-R4_DEV_0200/V61_R4_DEV_0200_N03_201/RESULT.private.json",
+        "sha256": "f673b0859d9e95a22c55593b2c8c4ad2da96b47f6194d92e99f9931c474fdec7"
+      },
+      "event": {
+        "outcome": "FAILURE",
+        "actual_dt_s": 0.0,
+        "native_tick": 19203,
+        "event_reward_raw": -240,
+        "event_reward_normalized": -0.6666666666666666,
+        "consumed_transition": false,
+        "rejected_action_is_Actor_label": false,
+        "fabricated_post_observation": false,
+        "earlier_real_frame_returns_eligible": true,
+        "main_critic_does_not_observe_rejection_or_future": true
+      },
+      "return_250ticks_before": -0.6694444444444444,
+      "DEV_never_TRAIN": true
+    },
+    {
+      "id": "V61_R4_DEV_0200_VAL01_201",
+      "result": {
+        "path": "/var/tmp/sla-interface-v1-e0.zR0vKd/v62-science-first-20261127-01/HOLD-R4_DEV_0200/V61_R4_DEV_0200_VAL01_201/RESULT.private.json",
+        "sha256": "7f41e03f7d4a669dd29d0c0b087243f9fbd8b38b5b48d6eb8062f0bff00b478e"
+      },
+      "event": {
+        "outcome": "FAILURE",
+        "actual_dt_s": 0.0,
+        "native_tick": 20953,
+        "event_reward_raw": -240,
+        "event_reward_normalized": -0.6666666666666666,
+        "consumed_transition": false,
+        "rejected_action_is_Actor_label": false,
+        "fabricated_post_observation": false,
+        "earlier_real_frame_returns_eligible": true,
+        "main_critic_does_not_observe_rejection_or_future": true
+      },
+      "return_250ticks_before": -0.6694444444444444,
+      "DEV_never_TRAIN": true
+    }
+  ],
+  "training_eligible_old_DEV": false,
+  "model_calls": 0,
+  "optimizer_updates": 0,
+  "physics_ticks": 0
+}

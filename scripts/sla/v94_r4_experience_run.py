@@ -60,9 +60,16 @@ def worker_main(path):
         hopper_reference.provider_from_manifest = original
 
 
-def run(root, round_index):
+def run(root, round_index, technical_successor=False):
     assert os.getuid() == 2009 and round_index == 1  # Round2 requires its own sealed entry and accounting.
-    out = root/f'V93/REC_R4_ROUND{round_index:02d}'
+    out = root/(f'V93/REC_R4_ROUND{round_index:02d}'+('_TECH01' if technical_successor else ''))
+    if technical_successor:
+        previous = root/f'V93/REC_R4_ROUND{round_index:02d}'
+        closed = read(previous/'ROUND_CLOSE.private.json')
+        assert closed['started_cards'] == closed['ticks'] == 0
+        assert read(previous/'control/LEASE.json')['status'] == read(previous/'worker/control/LEASE.json')['status'] == 'CLOSED'
+        assert not (previous/'COMPONENT_CALLS.jsonl').exists()
+        assert 'FINITE_ALLOCATED_WINDOW_AND_SAVE_EXIT_REQUIRED' in read(previous/'worker/RESULT.private.json')['failure']
     prepared = read(out/'PREPARED_ENTRY_REPAIR.json')
     proof = read(out/'NATIVE_INTERPRETER_CPU_ACTUAL.json')
     assert proof['status'] == 'ORIGINAL_NATIVE_ENTRY_AND_R4_STOP_IDENTITY12_CPU_PASS'
@@ -213,6 +220,7 @@ if __name__ == '__main__':
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('root', type=Path, nargs='?')
     p.add_argument('--round', type=int, choices=[1], default=1)
+    p.add_argument('--technical-successor', action='store_true')
     p.add_argument('--worker', type=Path)
     p.add_argument('--case', type=Path)
     p.add_argument('fd', type=int, nargs='?')
@@ -224,4 +232,4 @@ if __name__ == '__main__':
         descriptor = a.fd if a.fd is not None else int(str(a.root))
         raise SystemExit(case_main(a.case, descriptor))
     else:
-        run(a.root, a.round)
+        run(a.root, a.round, a.technical_successor)
