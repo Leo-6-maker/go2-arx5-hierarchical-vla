@@ -20,6 +20,14 @@ def worker_main(path):return entry().worker_main(path)
 def case_main(path,fd):return entry().case_main(path,fd)
 
 
+def native_environment(spec,code_directory,root):
+    env=dict(os.environ,**spec['native_environment'])
+    # Match the real native-interpreter CPU preflight, including reused helpers.
+    env['PYTHONPATH']=os.pathsep.join([str(code_directory),str(root/'V95/CODE_SE_RUNTIME_01'),
+                                     str(root/'V95/CODE_CPU_02'),env['PYTHONPATH']])
+    return env
+
+
 def terminal_record(card,result_path,spec_path,code):
     result=read(result_path);detail=result.get('detail')or{};metrics=result.get('metrics')or{}
     assert result['actual_native_integrations']<=35703 and result['model_generations']<=120
@@ -52,7 +60,7 @@ def support(values):
 
 def run(root):
     assert os.getuid()==2009
-    out=root/'V96/ENTRY_01';prepared=read(out/'PREPARED_ENTRY.json');reg=read(out/'COMPARISON.json');roster=role(reg)
+    out=root/'V96/ENTRY_02';prepared=read(out/'PREPARED_ENTRY.json');reg=read(out/'COMPARISON.json');roster=role(reg)
     assert not(out/'EXECUTION_SPEC.json').exists()and not(out/'control/LEASE.json').exists()
     assert read(out/'NATIVE_INTERPRETER_CPU_ACTUAL.json')['status']=='V96_16_ORIGINAL_NATIVE_CPU_ENTRY_PASS_NOT_PHYSICS'
     proof=read(out/'WORKER_BUNDLE_CPU_ACTUAL.json');risk=read(out/'RISK_REVIEW_ACTUAL.json')
@@ -63,11 +71,16 @@ def run(root):
     worker=read(Path(prepared['worker']['path']));parent=read(Path(prepared['parent']['path']))
     assert parent['deadline_epoch']-time.time()>2500 and parent['deadline_epoch']<=1796445712
     prior=read(root/'V95/SE_RECAP_READINESS_ACTUAL.json')
+    technical=read(root/'V96/ENTRY01_ZERO_NATIVE_RECONCILED_ACTUAL.json')
+    assert technical['actual_native_World_starts']==technical['neural_component_START']==0
+    assert technical['all_three_actual_leases_closed']and technical['old_supervisor_and_worker_and_child_PID_absent']
+    old_GPU_seconds=technical['charged_V96_GPU_seconds']
     assert prior['experience_starts']==5 and prior['experience_ticks']==110600 and prior['experience_components']==597
     assert prior['experience_starts']+16<=24 and prior['experience_ticks']+571248<=856872
     assert prior['experience_base_requests']+1920<=2880 and prior['experience_components']+5760<=8700
     noise=read(root/'V96/CUDA_NOISE.json');assert noise['old329_consumed_overlap']==0
-    assert prior['experience_GPU_seconds']+noise['measured_GPU_seconds']+18000<=43200
+    assert prior['experience_GPU_seconds']+old_GPU_seconds+worker['max_walltime_s']<=43200
+    assert old_GPU_seconds+worker['max_walltime_s']<=18000
     origin=datetime.datetime.fromisoformat('2026-11-29T16:04:32.670911+08:00').timestamp()
     conservative_global=572400+66343+math.ceil(2*(time.time()-origin))
     assert conservative_global+18000<=320*3600
@@ -133,10 +146,10 @@ def run(root):
                     possible=sum(max(0,6-(1+s['TRAIN'][k]))for k in ['SUCCESS','FAILURE'])<=remaining
                     if not possible:
                         reason='OWN_POLICY_TRAIN_CLASS_CAPACITY_IMPOSSIBLE_NO_S2';break
-                phase_current=phase;phase_start=gpu_clock if phase=='PILOT_F1'else now
+                phase_current=phase;phase_start=gpu_clock-old_GPU_seconds if phase=='PILOT_F1'else now
             # The existing case lease and finish() enforce the shorter wall
             # allocation. Physics dt/TTL/H40/P10 remain the original values.
-            case_deadline=min(parent['deadline_epoch'],gpu_clock+18000,
+            case_deadline=min(parent['deadline_epoch'],gpu_clock+18000-old_GPU_seconds,
                               phase_start+phases[phase]['max_GPU_seconds'])-240
             if case_deadline-time.time()<240:
                 reason='PHASE_OR_TOTAL_WALL_ALLOCATION_INSUFFICIENT_FOR_NEXT_CARD';break
@@ -149,8 +162,7 @@ def run(root):
                               allocation_deadline_epoch=case_deadline+120)
                     validate_case(spec,reg,schedule[card['id']],base)
                     folder=out/card['id'];register(parent,[(folder,spec)])
-                    native_env=dict(os.environ,**spec['native_environment'])
-                    native_env['PYTHONPATH']=str(Path(__file__).parent)+os.pathsep+native_env['PYTHONPATH']
+                    native_env=native_environment(spec,Path(__file__).parent,root)
                     with(folder/'logs/owner.log').open('xb')as stream:
                         child=subprocess.Popen([spec['python'],'-B',str(Path(__file__)),'--case',str(folder/'EXECUTION_SPEC.json'),
                             str(lock.handle.fileno())],env=native_env,stdout=stream,stderr=subprocess.STDOUT,pass_fds=(lock.handle.fileno(),))
@@ -199,7 +211,9 @@ def run(root):
         write(out/'STAGE_CLOSE_ACTUAL.json',dict(status='V96_DATA16_FINITE_ROLE_TERMINAL',reason=reason,started_cards=started,results=values,
             known_native_ticks=sum(x['native_ticks']for x in values),unknown_native_results=len(started)-len(values),
             component_counts=counts,model_process_seconds=0 if gpu_clock is None else time.time()-gpu_clock,
-            noise_GPU_seconds=noise['measured_GPU_seconds'],phase_process_seconds=phase_times,worker_exit=worker_code,
+            noise_GPU_seconds=noise['measured_GPU_seconds'],previous_V96_technical_GPU_seconds=old_GPU_seconds,
+            noise_GPU_already_in_previous_V96_charge_do_not_add_twice=True,
+            phase_process_seconds=phase_times,worker_exit=worker_code,
             quarantine_not_dispatched=True,value_class_counts=support(values),no_auto_training_or_release=True,source=ref(Path(__file__))))
         close(parent,0 if reason.startswith('ALL_SIXTEEN')else 1,stage_reason=reason)
 

@@ -63,7 +63,7 @@ def run(root):
         first_three_new_native_safe_nonzero_qualifications_still_required=True,
         all_new_forbidden_contact_STOP_unknown_pauses_all_remaining=True,
         network_calls=0,optimizer_updates=0,physics_ticks=0,source=ref(Path(__file__)))
-    write(root/'V96/ENTRY_01/RISK_REVIEW_ACTUAL.json',value)
+    write(root/'V96/ENTRY_02/RISK_REVIEW_ACTUAL.json',value)
     print(json.dumps(dict(scenes=5,rows=[dict(scene=x['scene'],Teacher_success=x['task_and_required_motion_success'],
                     sampled_min_clearance_mm=x['static_post_state_min_link6_blue_clearance_mm'])for x in rows],new_physics=0)))
 

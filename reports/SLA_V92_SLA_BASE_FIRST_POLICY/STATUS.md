@@ -1,5 +1,15 @@
 # V9.2 SLA-base first — actual execution
 
+## V9.6首个后台入口技术失败已独立归零；实际子进程环境16/16修复资格通过 · 2026-11-30
+
+ENTRY_01模型真实冷启动成功，13.529GB实测峰内存，但原生子进程在导入时缺少复用V94依赖目录而退出，未创建任何World/native-01/控制子进程。旧监督记录的1个无结果入口尝试保留；独立查原owner.log、0NN/0物理、已退出PID/空GPU、三租约CLOSED后，归为已知技术入口失败，不是自然策略失败，也未消费16卡科学样本。GPU驻留14.634s＋原noise0.812s共15.446s照计，不重置阶段或总GPU时长。
+
+新CODE_RUNTIME_02/ENTRY_02仅修正真实native PYTHONPATH复用路径，CPU测试调用与实际派发共用同一native_environment函数，原实际解释器16/16、worker/import/site合格；原Teacher风险复演按相同名册和冻控制hash复用，不重复。所有原卡ID/scene/reset/seed/模型/物理参数不变，不重开旧入口或未知任务。保留原5h科研deadline，新worker时长扣除旧15.446s；暂无新原生结果。下一步仅可派发这个已完整修复的新冷版本，首三卡/STOP/隔离条件不改。
+
+AG0规则配置已在修复后原生启动之前预锁，现5条旧轨迹作为回顾分析；新16卡结果未用于改阈值。AG0无实际控制/新前向。formal2500、fixed2364/2362、经验5/110600、value/Head0均不变。
+
+[旧失败及独立归零](V96_ENTRY01_ZERO_NATIVE_RECONCILED_ACTUAL.json) · [真实子进程CPU16](V96_ENTRY02_EXACT_NATIVE_ENV_CPU16_ACTUAL.json) · [新worker资格](V96_ENTRY02_WORKER_BUNDLE_CPU_ACTUAL.json)。历史原件保留。
+
 ## V9.6已获用户明确批准并恢复active：16卡CPU/噪声/冻结入口通过，尚未启动原生 · 2026-11-30
 
 固定1b8072ae五文件已完整读取且远端Git blob一致；actual user grant已封存Core，原19申请未批准规则不沿用。新顺序01,02→11→04,05–10→条件12,13,15,16,17,19；03/14/18 G00隔离，原R4七槽和原SE九槽明确重绑定。任何新非法接触/硬STOP/未知停余批，无已知接触自动继续例外；所有原控制、物理保护、预算及截止不变。Goal服务实际active，旧blocked回执保留历史。

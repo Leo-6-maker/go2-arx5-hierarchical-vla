@@ -48,7 +48,7 @@ def roster(root):
 
 
 def prepare(root):
-    o=root/'V96/ENTRY_01';assert not o.exists();rp=root/'V96/ROSTER.json';roster=read(rp)
+    o=root/'V96/ENTRY_02';assert not o.exists();rp=root/'V96/ROSTER.json';roster=read(rp)
     m=entry();_,base,template=historical_ref();m.bind_native(template)
     from go2arx5_vla.world_model.mfree_unattended_runtime_v1 import dirs
     dirs(o);dirs(o/'worker');(o/'worker/ipc').mkdir()
@@ -68,7 +68,10 @@ def prepare(root):
     identity=component_manifest(reg)['checkpoint_sha256']
     for row in reg['schedule']:row['checkpoint']=identity
     write(o/'COMPARISON.json',reg)
-    deadline=min(time.time()+18000,1796445712)
+    technical=read(root/'V96/ENTRY01_ZERO_NATIVE_RECONCILED_ACTUAL.json')
+    assert technical['actual_native_World_starts']==technical['neural_component_START']==0
+    deadline=min(technical['original_scientific_deadline_epoch'],1796445712)
+    remaining_GPU_seconds=int(18000-technical['charged_V96_GPU_seconds'])
     authority=dict(read(ORIGINAL/'ORIGINAL_CONTRACT.private.json'),deadline_epoch=deadline,
         actual_V96_user_allocation=roster['actual_grant'],V96_roster=ref(rp),
         new_scientific_role='V96_GUARDED_NATURAL_TRAIN_NO_RELEASE_PROMOTION',compatibility_only_original_native_ABI=True,
@@ -79,7 +82,7 @@ def prepare(root):
         comparison_registration=ref(o/'COMPARISON.json'),sim_only_project_authorization=ref(o/'AUTHORITY_ABI_COMPAT.json'),
         comparison_model=model,v96_roster=ref(rp),v96_root=str(root))
     worker=dict(read(ORIGINAL/'worker/EXECUTION_SPEC.json'),**changes,registered_root=str(o/'worker'),live_root=str(o/'worker'),
-        ipc_root=str(o/'worker/ipc'),max_walltime_s=18000,max_gpu_hours=5,unified_requests_budget=1920,
+        ipc_root=str(o/'worker/ipc'),max_walltime_s=remaining_GPU_seconds,max_gpu_hours=remaining_GPU_seconds/3600,unified_requests_budget=1920,
         new_complete_generations_budget=1920,comparison_noise_cardinality=1920,compilation_cache_dir=str(o/'worker/cache'))
     site=read(ORIGINAL/'worker/SITE.json');site.update(allocation=dict(site['allocation'],campaign_root=str(o)),
         allocation_deadline_epoch=deadline+120,paths=dict(site['paths'],compilation_cache_dir=str(o/'worker/cache')))
@@ -111,7 +114,7 @@ def prepare(root):
 
 
 def native_preflight(root):
-    o=root/'V96/ENTRY_01';prepared=read(o/'STATIC_PREPARED.json');m=entry()
+    o=root/'V96/ENTRY_02';prepared=read(o/'STATIC_PREPARED.json');m=entry()
     for row in prepared['cases']:
         p=Path(row['spec']['path']);assert sha(p)==row['spec']['sha256'];assert m.case_main(p,None,preflight=True)==0
     write(o/'NATIVE_INTERPRETER_CPU_ACTUAL.json',dict(status='V96_16_ORIGINAL_NATIVE_CPU_ENTRY_PASS_NOT_PHYSICS',
@@ -152,7 +155,7 @@ def noise(root):
 
 
 def seal(root):
-    o=root/'V96/ENTRY_01';w=read(o/'WORKER_CANDIDATE.json');w['sample_noise']=ref(root/'V96/CUDA_NOISE.json')
+    o=root/'V96/ENTRY_02';w=read(o/'WORKER_CANDIDATE.json');w['sample_noise']=ref(root/'V96/CUDA_NOISE.json')
     write(o/'WORKER_PREPARED.json',w);p=read(o/'PARENT_CANDIDATE.json');p['resident_server_spec']=ref(o/'WORKER_PREPARED.json')
     write(o/'PARENT_PREPARED.json',p)
     rows=[]

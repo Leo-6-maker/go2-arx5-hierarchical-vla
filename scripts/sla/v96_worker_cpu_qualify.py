@@ -14,7 +14,7 @@ def method(code):
 
 
 def run(root):
-    out=root/'V96/ENTRY_01';worker=read(out/'WORKER_PREPARED.json');m=entry();m.bind_imports(worker)
+    out=root/'V96/ENTRY_02';worker=read(out/'WORKER_PREPARED.json');m=entry();m.bind_imports(worker)
     from scripts.sla.core_hopper_native_scope import accepted
     assert len(accepted(worker))==3
     from go2arx5_vla.sla_adapter.site_v2 import contract
