@@ -1,0 +1,166 @@
+{
+  "status": "D8_PRELOCKED_NEW12_AND_MATCHED_B48_HEAD_PREDICTIONS_COMPLETE_NOT_NATIVE",
+  "results": {
+    "100": {
+      "summary": {
+        "APPROACH_DESCEND": {
+          "n": 2,
+          "candidate": {
+            "P10_error_mm": 0.004001528024669132,
+            "H40_supported_MAE_mm": 0.011840548912816443
+          },
+          "matched_B": {
+            "P10_error_mm": 0.004001528024669132,
+            "H40_supported_MAE_mm": 0.005576801220206866
+          }
+        },
+        "CLOSE": {
+          "n": 4,
+          "candidate": {
+            "P10_error_mm": 1.9079939247771334,
+            "H40_supported_MAE_mm": 2.7820232524668715
+          },
+          "matched_B": {
+            "P10_error_mm": 1.8919827761956656,
+            "H40_supported_MAE_mm": 2.680375775330806
+          }
+        },
+        "LIFT": {
+          "n": 4,
+          "candidate": {
+            "P10_error_mm": 0.35767979778817816,
+            "H40_supported_MAE_mm": 0.02681888965216306
+          },
+          "matched_B": {
+            "P10_error_mm": 0.15502316410190387,
+            "H40_supported_MAE_mm": 0.007919261095948097
+          }
+        },
+        "HOLD": {
+          "n": 2,
+          "candidate": {
+            "P10_error_mm": 0.1903337778183516,
+            "H40_supported_MAE_mm": 0.013316586882038357
+          },
+          "matched_B": {
+            "P10_error_mm": 0.03477566888415045,
+            "H40_supported_MAE_mm": 0.005538681435328298
+          }
+        }
+      },
+      "overall": {
+        "candidate": {
+          "P10_error_mm": 0.7876137918289406,
+          "H40_supported_MAE_mm": 0.9404735700054873
+        },
+        "matched_B": {
+          "P10_error_mm": 0.6887981795839931,
+          "H40_supported_MAE_mm": 0.897950925918174
+        }
+      },
+      "additional_tests": {
+        "new_CLOSE_P10_improves_vs_B": false,
+        "new_overall_P10_and_H40_improve_vs_B": false,
+        "new_LIFT_HOLD_error_nonworse_vs_B": false,
+        "all_new_CLOSE_correct_direction": false,
+        "new_full_original_safety_and_nonjaw": true
+      },
+      "original78_necessary_tests": {
+        "FIXED_CLOSE_atleast25pct_improvement": false,
+        "EXTRA_CLOSE_atleast25pct_improvement": false,
+        "DIAG06_11_improve_and_correct_direction": true,
+        "all_CLOSE_correct_direction": false,
+        "head_validation_CLOSE_improves": true,
+        "LIFT_HOLD_error_nonworse": false,
+        "nonjaw_bitwise_and_finite": true,
+        "all78_original_working_stroke_and_full_G40_first_seam": true,
+        "original48_full_geometry_and_jaw_gates": true
+      },
+      "all_original_and_new_necessary_pass": false
+    },
+    "250": {
+      "summary": {
+        "APPROACH_DESCEND": {
+          "n": 2,
+          "candidate": {
+            "P10_error_mm": 0.004001528024669132,
+            "H40_supported_MAE_mm": 0.004001528024669132
+          },
+          "matched_B": {
+            "P10_error_mm": 0.004001528024669132,
+            "H40_supported_MAE_mm": 0.004001528024669132
+          }
+        },
+        "CLOSE": {
+          "n": 4,
+          "candidate": {
+            "P10_error_mm": 1.7946814145243777,
+            "H40_supported_MAE_mm": 2.1738687225308864
+          },
+          "matched_B": {
+            "P10_error_mm": 1.7065783628448863,
+            "H40_supported_MAE_mm": 2.75796879135137
+          }
+        },
+        "LIFT": {
+          "n": 4,
+          "candidate": {
+            "P10_error_mm": 0.06572008604445097,
+            "H40_supported_MAE_mm": 0.00554289745778786
+          },
+          "matched_B": {
+            "P10_error_mm": 0.017530730052670203,
+            "H40_supported_MAE_mm": 0.004338163557993341
+          }
+        },
+        "HOLD": {
+          "n": 2,
+          "candidate": {
+            "P10_error_mm": 0.0039998926222323955,
+            "H40_supported_MAE_mm": 0.0039998926222323955
+          },
+          "matched_B": {
+            "P10_error_mm": 0.0039998926222323955,
+            "H40_supported_MAE_mm": 0.0039998926222323955
+          }
+        }
+      },
+      "overall": {
+        "candidate": {
+          "P10_error_mm": 0.6214674036307598,
+          "H40_supported_MAE_mm": 0.7278041101040417
+        },
+        "matched_B": {
+          "P10_error_mm": 0.576036601073669,
+          "H40_supported_MAE_mm": 0.9221025550776049
+        }
+      },
+      "additional_tests": {
+        "new_CLOSE_P10_improves_vs_B": false,
+        "new_overall_P10_and_H40_improve_vs_B": false,
+        "new_LIFT_HOLD_error_nonworse_vs_B": false,
+        "all_new_CLOSE_correct_direction": false,
+        "new_full_original_safety_and_nonjaw": true
+      },
+      "original78_necessary_tests": {
+        "FIXED_CLOSE_atleast25pct_improvement": true,
+        "EXTRA_CLOSE_atleast25pct_improvement": false,
+        "DIAG06_11_improve_and_correct_direction": true,
+        "all_CLOSE_correct_direction": false,
+        "head_validation_CLOSE_improves": true,
+        "LIFT_HOLD_error_nonworse": false,
+        "nonjaw_bitwise_and_finite": true,
+        "all78_original_working_stroke_and_full_G40_first_seam": true,
+        "original48_full_geometry_and_jaw_gates": true
+      },
+      "all_original_and_new_necessary_pass": false
+    }
+  },
+  "component_START": 48,
+  "component_COMPLETE": 48,
+  "candidate24": true,
+  "matched_B24": true,
+  "base_or_prefix_calls": 0,
+  "new_optimizer_updates": 0,
+  "new_physics_ticks": 0
+}

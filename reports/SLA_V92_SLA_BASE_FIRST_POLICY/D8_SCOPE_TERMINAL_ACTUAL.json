@@ -1,0 +1,273 @@
+{
+  "status": "D8_NEGATIVE_ROLE_CLOSED_WITH_ALL_PRELOCKED_EVALUATIONS_AND_SEVEN_LIVE_REQUESTS",
+  "job": "742266.hopper-m-02",
+  "formal_updates": 250,
+  "engineering_updates": 4,
+  "component_START": 418,
+  "component_COMPLETE": 417,
+  "component_cap": 420,
+  "ledger_counts": [
+    {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V93/D8_CACHE_01/COMPONENT_CALLS.jsonl",
+      "SHA256": "40054e8d657bc6cc09b82f6f1aba866dd4e40f4fdb38786bf2762e512fc720e5",
+      "START": 1,
+      "COMPLETE": 0
+    },
+    {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V93/D8_CACHE_02/COMPONENT_CALLS.jsonl",
+      "SHA256": "692525dea2cc71fba675d5f673174e4cbd2626569690abcd12830ea0fecb8d21",
+      "START": 192,
+      "COMPLETE": 192
+    },
+    {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V93/D8/HEAD_EVAL_OLD_01/COMPONENT_CALLS.jsonl",
+      "SHA256": "6061fa5e309308ba078d22d6d97ea50ece447f13a7286db44a814dabbcc81b27",
+      "START": 156,
+      "COMPLETE": 156
+    },
+    {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V93/D8/HEAD_EVAL_ADDED_01/COMPONENT_CALLS.jsonl",
+      "SHA256": "ced84fe7956998ec5f8ed712c38a6c9be6d0348cdb93d14559f9365901081f96",
+      "START": 48,
+      "COMPLETE": 48
+    },
+    {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V93/D8/END_TO_END_01/COMPONENT_CALLS.jsonl",
+      "SHA256": "9a7e984025caf7dca9b0c05872bb737ae57bd2dc71cbbb70147a25aae4007579",
+      "START": 12,
+      "COMPLETE": 12
+    },
+    {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V93/D8/END_TO_END_02/COMPONENT_CALLS.jsonl",
+      "SHA256": "24e1c47db656b9cc59322c2c02ffd26ebc660d14223cec4b545458b031c616f9",
+      "START": 9,
+      "COMPLETE": 9
+    }
+  ],
+  "known_prevalidation_rejection": 1,
+  "prevalidation_reconciliation_SHA256": "5665d09881819c9d9db3abf8b2ae3ba412f9cb3bbe6f7f83b7272310abc7755b",
+  "unknown_components_in_this_role": 0,
+  "head_evaluations": 204,
+  "candidate_head_evaluations": 180,
+  "matched_B_head_evaluations": 24,
+  "live_requests": 7,
+  "live_components": 21,
+  "cold_process_comparison": [
+    {
+      "id": "DIAG00",
+      "base_xyz_peak_difference_mm": 0.03381428625226501,
+      "jaw_peak_difference_mm": 0.0037952383911221688,
+      "actual_command_slot_equal": true,
+      "own_base_nonjaw_bitwise_exact": true
+    },
+    {
+      "id": "DIAG06",
+      "base_xyz_peak_difference_mm": 0.039317396156368645,
+      "jaw_peak_difference_mm": 0.04312133789063054,
+      "actual_command_slot_equal": true,
+      "own_base_nonjaw_bitwise_exact": true
+    },
+    {
+      "id": "DIAG12",
+      "base_xyz_peak_difference_mm": 0.03431692482008808,
+      "jaw_peak_difference_mm": 0.006597848921034294,
+      "actual_command_slot_equal": true,
+      "own_base_nonjaw_bitwise_exact": true
+    }
+  ],
+  "old78_tests": {
+    "100": {
+      "FIXED_CLOSE_atleast25pct_improvement": false,
+      "EXTRA_CLOSE_atleast25pct_improvement": false,
+      "DIAG06_11_improve_and_correct_direction": true,
+      "all_CLOSE_correct_direction": false,
+      "head_validation_CLOSE_improves": true,
+      "LIFT_HOLD_error_nonworse": false,
+      "nonjaw_bitwise_and_finite": true,
+      "all78_original_working_stroke_and_full_G40_first_seam": true,
+      "original48_full_geometry_and_jaw_gates": true
+    },
+    "250": {
+      "FIXED_CLOSE_atleast25pct_improvement": true,
+      "EXTRA_CLOSE_atleast25pct_improvement": false,
+      "DIAG06_11_improve_and_correct_direction": true,
+      "all_CLOSE_correct_direction": false,
+      "head_validation_CLOSE_improves": true,
+      "LIFT_HOLD_error_nonworse": false,
+      "nonjaw_bitwise_and_finite": true,
+      "all78_original_working_stroke_and_full_G40_first_seam": true,
+      "original48_full_geometry_and_jaw_gates": true
+    }
+  },
+  "new12_results": {
+    "100": {
+      "summary": {
+        "APPROACH_DESCEND": {
+          "n": 2,
+          "candidate": {
+            "P10_error_mm": 0.004001528024669132,
+            "H40_supported_MAE_mm": 0.011840548912816443
+          },
+          "matched_B": {
+            "P10_error_mm": 0.004001528024669132,
+            "H40_supported_MAE_mm": 0.005576801220206866
+          }
+        },
+        "CLOSE": {
+          "n": 4,
+          "candidate": {
+            "P10_error_mm": 1.9079939247771334,
+            "H40_supported_MAE_mm": 2.7820232524668715
+          },
+          "matched_B": {
+            "P10_error_mm": 1.8919827761956656,
+            "H40_supported_MAE_mm": 2.680375775330806
+          }
+        },
+        "LIFT": {
+          "n": 4,
+          "candidate": {
+            "P10_error_mm": 0.35767979778817816,
+            "H40_supported_MAE_mm": 0.02681888965216306
+          },
+          "matched_B": {
+            "P10_error_mm": 0.15502316410190387,
+            "H40_supported_MAE_mm": 0.007919261095948097
+          }
+        },
+        "HOLD": {
+          "n": 2,
+          "candidate": {
+            "P10_error_mm": 0.1903337778183516,
+            "H40_supported_MAE_mm": 0.013316586882038357
+          },
+          "matched_B": {
+            "P10_error_mm": 0.03477566888415045,
+            "H40_supported_MAE_mm": 0.005538681435328298
+          }
+        }
+      },
+      "overall": {
+        "candidate": {
+          "P10_error_mm": 0.7876137918289406,
+          "H40_supported_MAE_mm": 0.9404735700054873
+        },
+        "matched_B": {
+          "P10_error_mm": 0.6887981795839931,
+          "H40_supported_MAE_mm": 0.897950925918174
+        }
+      },
+      "additional_tests": {
+        "new_CLOSE_P10_improves_vs_B": false,
+        "new_overall_P10_and_H40_improve_vs_B": false,
+        "new_LIFT_HOLD_error_nonworse_vs_B": false,
+        "all_new_CLOSE_correct_direction": false,
+        "new_full_original_safety_and_nonjaw": true
+      },
+      "original78_necessary_tests": {
+        "FIXED_CLOSE_atleast25pct_improvement": false,
+        "EXTRA_CLOSE_atleast25pct_improvement": false,
+        "DIAG06_11_improve_and_correct_direction": true,
+        "all_CLOSE_correct_direction": false,
+        "head_validation_CLOSE_improves": true,
+        "LIFT_HOLD_error_nonworse": false,
+        "nonjaw_bitwise_and_finite": true,
+        "all78_original_working_stroke_and_full_G40_first_seam": true,
+        "original48_full_geometry_and_jaw_gates": true
+      },
+      "all_original_and_new_necessary_pass": false
+    },
+    "250": {
+      "summary": {
+        "APPROACH_DESCEND": {
+          "n": 2,
+          "candidate": {
+            "P10_error_mm": 0.004001528024669132,
+            "H40_supported_MAE_mm": 0.004001528024669132
+          },
+          "matched_B": {
+            "P10_error_mm": 0.004001528024669132,
+            "H40_supported_MAE_mm": 0.004001528024669132
+          }
+        },
+        "CLOSE": {
+          "n": 4,
+          "candidate": {
+            "P10_error_mm": 1.7946814145243777,
+            "H40_supported_MAE_mm": 2.1738687225308864
+          },
+          "matched_B": {
+            "P10_error_mm": 1.7065783628448863,
+            "H40_supported_MAE_mm": 2.75796879135137
+          }
+        },
+        "LIFT": {
+          "n": 4,
+          "candidate": {
+            "P10_error_mm": 0.06572008604445097,
+            "H40_supported_MAE_mm": 0.00554289745778786
+          },
+          "matched_B": {
+            "P10_error_mm": 0.017530730052670203,
+            "H40_supported_MAE_mm": 0.004338163557993341
+          }
+        },
+        "HOLD": {
+          "n": 2,
+          "candidate": {
+            "P10_error_mm": 0.0039998926222323955,
+            "H40_supported_MAE_mm": 0.0039998926222323955
+          },
+          "matched_B": {
+            "P10_error_mm": 0.0039998926222323955,
+            "H40_supported_MAE_mm": 0.0039998926222323955
+          }
+        }
+      },
+      "overall": {
+        "candidate": {
+          "P10_error_mm": 0.6214674036307598,
+          "H40_supported_MAE_mm": 0.7278041101040417
+        },
+        "matched_B": {
+          "P10_error_mm": 0.576036601073669,
+          "H40_supported_MAE_mm": 0.9221025550776049
+        }
+      },
+      "additional_tests": {
+        "new_CLOSE_P10_improves_vs_B": false,
+        "new_overall_P10_and_H40_improve_vs_B": false,
+        "new_LIFT_HOLD_error_nonworse_vs_B": false,
+        "all_new_CLOSE_correct_direction": false,
+        "new_full_original_safety_and_nonjaw": true
+      },
+      "original78_necessary_tests": {
+        "FIXED_CLOSE_atleast25pct_improvement": true,
+        "EXTRA_CLOSE_atleast25pct_improvement": false,
+        "DIAG06_11_improve_and_correct_direction": true,
+        "all_CLOSE_correct_direction": false,
+        "head_validation_CLOSE_improves": true,
+        "LIFT_HOLD_error_nonworse": false,
+        "nonjaw_bitwise_and_finite": true,
+        "all78_original_working_stroke_and_full_G40_first_seam": true,
+        "original48_full_geometry_and_jaw_gates": true
+      },
+      "all_original_and_new_necessary_pass": false
+    }
+  },
+  "native_admitted": false,
+  "no_automatic_continuation": true,
+  "global_new_formal": 2250,
+  "global_new_engineering": 52,
+  "historical_engineering": 26,
+  "global_fixed_offline_attempts": 2184,
+  "global_fixed_offline_COMPLETE": 2182,
+  "missing_complete_reasons": {
+    "legacy_unknown": 1,
+    "known_prevalidation_before_network": 1
+  },
+  "new_native_starts": 0,
+  "new_physics_ticks": 0,
+  "new_value_updates": 0,
+  "no_new_network_or_optimizer_in_this_closeout": true
+}

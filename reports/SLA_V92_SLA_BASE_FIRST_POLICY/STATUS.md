@@ -1,5 +1,11 @@
 # V9.2 SLA-base first — actual execution
 
+## D8固定评价与冷检查全部完成：阴性结项，无原生/续训 · 2026-11-30
+
+742266.hopper-m-02 F/Exit0。原78窗100/250、新12窗与匹配B共204头评价及7次冷端到端21组件全部闭合。新CLOSE H40误差改善21.18%，但P10变差5.16%，LIFT/HOLD及全闭合方向未通过；两端点均不准入原生、不续训。D8共418尝试/417完整，已解释网络前预检1保留；全局formal2250/6750、engineering52/历史26、fixed2184/2182 of5520，GQ6/33518不变，经验/value仍0。Hopper当前无在途作业。
+
+[完整D8负结果及后继](D8_DATA_ONLY_NEGATIVE_CLOSEOUT_20261130.md) · [机器终态](D8_SCOPE_TERMINAL_ACTUAL.json)。RECAP经验转入原R4独立诊断合同的CPU资格核验，旧DEV不转TRAIN、不冒充新SLA成功。下文保留历史时点。
+
 ## D8真实250与跨站封存完成，100/250固定评价入口已锁 · 2026-11-30
 
 **742266.hopper-m-02 F/Exit0**，真实4工程/冷恢复后fresh头/Adam250，PBS44s、小头缓存训练10.91s，不是整SLA吞吐。250实际batch逐一等于封存名册，12000旧+4000新、每phase4000/每family8000，250+4实际START/COMPLETE全部闭合；无旧失败参数/Adam继承，原SLA/Control/WBC未训练。完整0/25/50/100/250与22成员19.43MB SHA已回Core。全状态恢复一致、next loss差0、next-state指纹不逐位同作为诊断保留。
