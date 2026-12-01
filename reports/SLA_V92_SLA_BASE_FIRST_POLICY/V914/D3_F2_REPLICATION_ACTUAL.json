@@ -1,0 +1,251 @@
+{
+  "schema": "V914_FIXED_NONCONTACT_RESPONSE_SETTLEMENT",
+  "rows": [
+    {
+      "id": "V914_D3_F2_REPL_ZERO",
+      "scientific_role": "D3",
+      "family": "F2",
+      "d_m": 0.0,
+      "actual_ticks": 6203,
+      "passed": true,
+      "unsafe": false,
+      "technical_failure": false,
+      "result": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/D3_F2_REPLICATION_01/V914_D3_F2_REPL_ZERO/RESULT.private.json",
+        "sha256": "a76092763b08befa464fb70e4b7ffa4bf07bc9cf41ad24d76223ecea7ce1b5b0"
+      },
+      "initial": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/D3_F2_REPLICATION_01/V914_D3_F2_REPL_ZERO/native-01/D1_PREINSTALL.private.json",
+        "sha256": "4bccefa0463986465b743e5cf876cdd30f311fe5cb2f6414fb6ddafde15a9a7e"
+      },
+      "task_success_not_claimed": true,
+      "observed_delta_TCP_world_m": {
+        "150": [
+          0.0005969832903233718,
+          0.0036664713643516696,
+          -0.010230497814735728
+        ],
+        "500": [
+          0.006556670307422963,
+          0.003160063782333229,
+          -0.002524317691641964
+        ],
+        "1000": [
+          0.005094571842285678,
+          0.0006121307061315202,
+          0.0019670855517194274
+        ]
+      },
+      "predictions": {
+        "P0": {
+          "150": {
+            "predicted_delta_TCP_world_m": [
+              0.001164613838624339,
+              0.002486949367986307,
+              -0.0019471406324475323
+            ],
+            "NN_distance": 1.159320118808447,
+            "in_support": true
+          },
+          "500": {
+            "predicted_delta_TCP_world_m": [
+              0.0006437777523345025,
+              0.004604293629674845,
+              0.0011514193530235122
+            ],
+            "NN_distance": 1.0338832010897883,
+            "in_support": true
+          }
+        },
+        "P6": {
+          "150": {
+            "predicted_delta_TCP_world_m": [
+              7.397925506555066e-05,
+              0.0019932599942511908,
+              -0.0038603890878412318
+            ],
+            "NN_distance": 1.6667429389878041,
+            "in_support": true
+          },
+          "500": {
+            "predicted_delta_TCP_world_m": [
+              -0.0003501894613461115,
+              0.003083488437930873,
+              -0.001958857799022926
+            ],
+            "NN_distance": 1.661893829902965,
+            "in_support": true
+          }
+        }
+      },
+      "confirmed_atoms": 20
+    },
+    {
+      "id": "V914_D3_F2_REPL_UP25",
+      "scientific_role": "D3",
+      "family": "F2",
+      "d_m": 0.0025,
+      "actual_ticks": 6203,
+      "passed": true,
+      "unsafe": false,
+      "technical_failure": false,
+      "result": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/D3_F2_REPLICATION_01/V914_D3_F2_REPL_UP25/RESULT.private.json",
+        "sha256": "5e7b1cbe1e5bb98a595355a2a3be62a5875eaacdbd7a1b4836aec51de66af96d"
+      },
+      "initial": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/D3_F2_REPLICATION_01/V914_D3_F2_REPL_UP25/native-01/D1_PREINSTALL.private.json",
+        "sha256": "d302ff9e27e754e01c1393a9178ac47531b7595d429bee2137b47e0f397dd98e"
+      },
+      "task_success_not_claimed": true,
+      "observed_delta_TCP_world_m": {
+        "150": [
+          4.133013247548112e-05,
+          0.003140620061886026,
+          -0.014234657148357255
+        ],
+        "500": [
+          0.002544393494203656,
+          0.004045336924109903,
+          -0.0013474802952007092
+        ],
+        "1000": [
+          0.0029915871655909476,
+          0.00169227054971096,
+          0.0010002539174722713
+        ]
+      },
+      "predictions": {
+        "P0": {
+          "150": {
+            "predicted_delta_TCP_world_m": [
+              0.001045060095572271,
+              0.0021618994441763477,
+              -0.0020565063120083003
+            ],
+            "NN_distance": 1.2801218665906593,
+            "in_support": true
+          },
+          "500": {
+            "predicted_delta_TCP_world_m": [
+              4.731052142383825e-05,
+              0.004832986726137208,
+              0.001718918207001071
+            ],
+            "NN_distance": 1.2389878533239267,
+            "in_support": true
+          }
+        },
+        "P6": {
+          "150": {
+            "predicted_delta_TCP_world_m": [
+              0.0004288486745652555,
+              0.00021957728611719966,
+              -0.0040534023995699945
+            ],
+            "NN_distance": 1.596405033599351,
+            "in_support": true
+          },
+          "500": {
+            "predicted_delta_TCP_world_m": [
+              -0.0005684894848311001,
+              0.0024357977711823207,
+              -0.000795240376462828
+            ],
+            "NN_distance": 1.4727366396999853,
+            "in_support": true
+          }
+        }
+      },
+      "confirmed_atoms": 20
+    }
+  ],
+  "pairs": [
+    {
+      "family": "F1",
+      "pair_complete": false,
+      "D2_admitted": false,
+      "reason": "INCOMPLETE"
+    },
+    {
+      "pair_complete": true,
+      "family": "F2",
+      "initial_position_difference_m": 0.0008659433381808899,
+      "initial_angle_difference_rad": 0.0030665411638542317,
+      "initial_reference_position_difference_m": 2.3461196877555946e-07,
+      "initial_reference_angle_difference_rad": 1.727620646632078e-07,
+      "initial_match": false,
+      "actual_paired_z_effect_m": {
+        "150": -0.004004159333621526,
+        "500": 0.0011768373964412548
+      },
+      "tracking_RMS_m": {
+        "ZERO": 0.029310514438268688,
+        "UP25": 0.02963418961607021
+      },
+      "tracking_worsening_m": 0.00032367517780152247,
+      "arm_gates": {
+        "P0": {
+          "checks": {
+            "initial_match": false,
+            "all_original_native_and_ACK_pass": true,
+            "local_support": true,
+            "positive_identifiable_500ms": true,
+            "no_opposite_response": false,
+            "predicted_sign_matches_both_horizons": true,
+            "tracking_not_clearly_worse": true
+          },
+          "passed": false,
+          "predicted_paired_z_effect_m": {
+            "150": -0.00010936567956076806,
+            "500": 0.0005674988539775589
+          }
+        },
+        "P6": {
+          "checks": {
+            "initial_match": false,
+            "all_original_native_and_ACK_pass": true,
+            "local_support": true,
+            "positive_identifiable_500ms": true,
+            "no_opposite_response": false,
+            "predicted_sign_matches_both_horizons": true,
+            "tracking_not_clearly_worse": true
+          },
+          "passed": false,
+          "predicted_paired_z_effect_m": {
+            "150": -0.00019301331172876272,
+            "500": 0.001163617422560098
+          }
+        }
+      },
+      "D2_admitted": false
+    }
+  ],
+  "D2_arm_admitted": {
+    "P0": false,
+    "P6": false
+  },
+  "D1_prior_technical_starts": 1,
+  "D1_prior_technical_ticks": 5753,
+  "new_stage_starts": 2,
+  "D1_cumulative_starts": 4,
+  "D3_cumulative_starts": 3,
+  "stage_ticks": 12406,
+  "all_probe_ticks": 42971,
+  "all_task_first_starts": 9,
+  "all_task_first_ticks": 87227,
+  "model_calls": 0,
+  "optimizer_updates": 0,
+  "no_old_World_resumed": true,
+  "no_model_refit_or_parameter_retune": true,
+  "original_technical_failure_kept": true,
+  "prelocked_registry": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/D3_F2_REPLICATION_01/ROSTER.json",
+    "sha256": "fc5eeec41fc9538124455df0d715361122cb451202d2c3bb8ce15aec1405c349"
+  },
+  "source": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/CODE_PROBE_REPLICATION_01/v914_probe_score.py",
+    "sha256": "3e7341a9d15ad398985118863c8d9718f8bf88b5b0a77e8223d51b312e98acd3"
+  },
+  "positive_probe_is_local_not_task_or_broad_safety_proof": true
+}

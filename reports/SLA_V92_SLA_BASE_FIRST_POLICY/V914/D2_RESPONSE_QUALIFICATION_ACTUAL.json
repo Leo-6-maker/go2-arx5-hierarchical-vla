@@ -1,0 +1,131 @@
+{
+  "response_arms": {
+    "P0": false,
+    "P6": false
+  },
+  "qualified_pairs": [
+    {
+      "pair_complete": true,
+      "family": "F1",
+      "initial_position_difference_m": 1.1492989033602085e-05,
+      "initial_angle_difference_rad": 3.707787234275594e-05,
+      "initial_reference_position_difference_m": 1.419312381570057e-07,
+      "initial_reference_angle_difference_rad": 2.9022520521367433e-07,
+      "initial_match": true,
+      "actual_paired_z_effect_m": {
+        "150": 0.0002921612655907291,
+        "500": 0.0015408690361858879
+      },
+      "tracking_RMS_m": {
+        "ZERO": 0.029232824523619715,
+        "UP25": 0.029610290338319793
+      },
+      "tracking_worsening_m": 0.00037746581470007867,
+      "arm_gates": {
+        "P0": {
+          "checks": {
+            "initial_match": true,
+            "all_original_native_and_ACK_pass": true,
+            "local_support": true,
+            "positive_identifiable_500ms": true,
+            "no_opposite_response": true,
+            "predicted_sign_matches_both_horizons": true,
+            "tracking_not_clearly_worse": true
+          },
+          "passed": true,
+          "predicted_paired_z_effect_m": {
+            "150": 0.0002599649100792963,
+            "500": 0.0011843430893146564
+          }
+        },
+        "P6": {
+          "checks": {
+            "initial_match": true,
+            "all_original_native_and_ACK_pass": true,
+            "local_support": true,
+            "positive_identifiable_500ms": true,
+            "no_opposite_response": true,
+            "predicted_sign_matches_both_horizons": true,
+            "tracking_not_clearly_worse": true
+          },
+          "passed": true,
+          "predicted_paired_z_effect_m": {
+            "150": 0.00024222952285277762,
+            "500": 0.0014290217976875362
+          }
+        }
+      },
+      "D2_admitted": true
+    },
+    {
+      "pair_complete": true,
+      "family": "F2",
+      "initial_position_difference_m": 0.0008659433381808899,
+      "initial_angle_difference_rad": 0.0030665411638542317,
+      "initial_reference_position_difference_m": 2.3461196877555946e-07,
+      "initial_reference_angle_difference_rad": 1.727620646632078e-07,
+      "initial_match": false,
+      "actual_paired_z_effect_m": {
+        "150": -0.004004159333621526,
+        "500": 0.0011768373964412548
+      },
+      "tracking_RMS_m": {
+        "ZERO": 0.029310514438268688,
+        "UP25": 0.02963418961607021
+      },
+      "tracking_worsening_m": 0.00032367517780152247,
+      "arm_gates": {
+        "P0": {
+          "checks": {
+            "initial_match": false,
+            "all_original_native_and_ACK_pass": true,
+            "local_support": true,
+            "positive_identifiable_500ms": true,
+            "no_opposite_response": false,
+            "predicted_sign_matches_both_horizons": true,
+            "tracking_not_clearly_worse": true
+          },
+          "passed": false,
+          "predicted_paired_z_effect_m": {
+            "150": -0.00010936567956076806,
+            "500": 0.0005674988539775589
+          }
+        },
+        "P6": {
+          "checks": {
+            "initial_match": false,
+            "all_original_native_and_ACK_pass": true,
+            "local_support": true,
+            "positive_identifiable_500ms": true,
+            "no_opposite_response": false,
+            "predicted_sign_matches_both_horizons": true,
+            "tracking_not_clearly_worse": true
+          },
+          "passed": false,
+          "predicted_paired_z_effect_m": {
+            "150": -0.00019301331172876272,
+            "500": 0.001163617422560098
+          }
+        }
+      },
+      "D2_admitted": false
+    }
+  ],
+  "first_pair": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/D1_D3_01/RESPONSE_PROBE_ACTUAL.json",
+    "sha256": "f4200fb2fe613ce6055eebd82ec0e4d08ccec366f8e588caf93da46a0faa541a"
+  },
+  "independent_replication": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/D3_F2_REPLICATION_01/RESPONSE_PROBE_ACTUAL.json",
+    "sha256": "c3fd90243d17e33c134d7de3bbd4f291850f0f68b7d5a0f0a463fde92ac2b9a9"
+  },
+  "original_F2_matching_failure_not_reclassified": true,
+  "D3_actual_starts": 3,
+  "D3_original_cap": 4,
+  "D1_actual_starts": 4,
+  "D1_original_cap": 4,
+  "original_all60_pool_not_added": true,
+  "no_retuned_model_or_threshold": true,
+  "full_task_still_requires_current_port_and_entry_and_shared_risk_review": true,
+  "not_a_task_success": true
+}

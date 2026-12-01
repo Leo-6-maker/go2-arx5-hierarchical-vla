@@ -1,0 +1,31 @@
+{
+  "scope": "ONLY_ORIGINAL_UNSTARTED_F2_TEACHER_ARM",
+  "known_risk": "Student near-field wrist-target contact while P10 stays open",
+  "student_shared_risk_tasks_stay_paused": true,
+  "independent_basis": [
+    "same full Teacher source as fresh safe F1 success",
+    "same F2 scene/reset has complete safe historical Teacher trace; history not counted as new run",
+    "Teacher has its own measured CLOSE/LIFT/HOLD decisions; no Student handoff, fallback or VLA output"
+  ],
+  "historical_F2": {
+    "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F2-HOLD-blue-01/RESULT.private.json",
+    "sha256": "558d61beeabc68aea2c98e66ec412ed6eb2239ec1fa4620d8a5a4bef4bfc1232"
+  },
+  "current_F1": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/D0_03/V914_D0_00_TEACHER/RESULT.private.json",
+    "sha256": "23620bd3dee1b2d1f0ae3526bd507d725cb4e779d164d87e0ebcfa10f25ea64c"
+  },
+  "actual_trial_still_required": true,
+  "no_claim_historical_STOP_version_matches": true,
+  "no_controller_or_safety_change": true,
+  "no_old_World_resumed": true,
+  "actual_task_first_starts_before": 9,
+  "actual_D0_starts_before": 2,
+  "actual_D0_starts_after_max": 3,
+  "D0_original_cap": 8,
+  "new_starts": 1,
+  "new_ticks_max": 35703,
+  "neural_calls_max": 0,
+  "original_total60_pool_unchanged": true,
+  "epoch": 1796148636.412424
+}
