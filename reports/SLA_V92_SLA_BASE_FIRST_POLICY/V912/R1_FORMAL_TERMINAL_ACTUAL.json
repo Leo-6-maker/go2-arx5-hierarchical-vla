@@ -1,0 +1,45 @@
+{
+  "schema": "V912_R1_FORMAL_TERMINAL_ACTUAL",
+  "status": "CLOSED_AT100_REQUIRED_RETENTION_FAILED",
+  "job": "744122.hopper-m-02",
+  "job_state": "F",
+  "Exit_status": 0,
+  "resources_used": {
+    "cpupercent": 216,
+    "cput": "00:02:17",
+    "mem": "1090548kb",
+    "ncpus": 4,
+    "vmem": "16150308kb",
+    "walltime": "00:00:55"
+  },
+  "execution_host": "hopper-15/2*4",
+  "authorized_formal_max": 250,
+  "actual_formal_updates": 100,
+  "actual_engineering_updates": 2,
+  "engineering_zero_probes": 1,
+  "formal_START": 100,
+  "formal_COMPLETE": 100,
+  "formal_visits": 6400,
+  "old_visits": 4800,
+  "new_genuine_visits": 1600,
+  "all_visits_match_original_first100_of250": true,
+  "all_finite": true,
+  "all_jaw_output_gradients_and_parameters_zero": true,
+  "fresh_head_seed": 539700,
+  "fresh_Adam": true,
+  "parameters": 736024,
+  "full_checkpoints": [
+    0,
+    100
+  ],
+  "STEP250": "NOT_STARTED",
+  "conditional150_unspent_and_not_reallocated": true,
+  "no100_model_release_or_native_admission": true,
+  "first_and_last_recorded_batch_loss": [
+    0.08992394332804729,
+    0.05384060529110751
+  ],
+  "different_batches_not_matched_loss_comparison": true,
+  "original250_cosine_LR_curve_not_shortened": true,
+  "checkpoint100_SHA256": "63d386e20da2077ab3a46aa98c54432202d291618a33b0ac733e54b1ba6316b9"
+}

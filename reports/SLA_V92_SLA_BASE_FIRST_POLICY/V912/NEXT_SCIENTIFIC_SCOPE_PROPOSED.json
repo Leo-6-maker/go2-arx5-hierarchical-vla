@@ -1,0 +1,43 @@
+{
+  "schema": "V912_SUCCESSOR_P10_LOCAL_CPU_PROPOSED_ONLY",
+  "status": "REGISTERED_PROPOSAL_NOT_EXECUTED",
+  "parent_plan_SHA": "324fa04ad8cdb434f6bae8b752c94e7b7275fb22",
+  "owner_PR": 531,
+  "role": "P10_LOCAL_CPU",
+  "question": "Can fixed local temporal support preserve original raw stages and compiled jaw timing while retaining useful nonzero correction?",
+  "sole_scientific_factor": "Support of the existing fixed cubic-eight motion basis: full1.95s versus local0..500ms; no simultaneous loss/state/mask/controller/selector change",
+  "frozen_models": ["SLA/Control250", "F7-B250", "R1-100 stored predictions"],
+  "no_new_forward_required": true,
+  "new_model_calls_allocated": 0,
+  "new_optimizer_updates_allocated": 0,
+  "new_formal_training_allocated": 0,
+  "new_physical_cards_allocated": 0,
+  "new_physics_ticks_allocated": 0,
+  "representation": {
+    "degree": 3,
+    "coefficients_per_channel": 8,
+    "channels": 6,
+    "local_support_s": [0, 0.5],
+    "H40_grid_s": 0.05,
+    "outside_support": "Exact zero motion residual relative to B0; structural constraint, never a Teacher suffix label",
+    "boundary_constraints": "Zero residual and first derivative at both ends; not a guarantee of original discrete acceleration legality",
+    "execution": "Original piecewise linear translation and SLERP, no C2 execution claim",
+    "translation_bound_m": 0.02,
+    "rotation_bound_deg": 5,
+    "basis_matrix_and_tolerances": "Must be presealed before any new candidate output; no basis/hyperparameter sweep"
+  },
+  "populations": {
+    "TRAIN": "Existing282 old +42 genuine; retain11 old UNKNOWN execution contexts and do not fabricate history",
+    "available_R1_predictions": "Existing136 at100; no claim that414 R1 predictions exist",
+    "regression": "Original exposed old78 and G01_12; never fit them, not fresh blind",
+    "G02": "Original4 anchors, no actual Teacher target"
+  },
+  "read_only_comparison": "Pointwise / old full-support cubic-eight / proposed local-support cubic-eight; same fixed original alpha grid and original physical gates; raw stage gates reported separately and not silently added to existing runtime selector",
+  "oracle_scope": "Bounded per-state TRAIN numerical witness, actual interval-START labels only; no new executed Teacher labels, no global optimality claim",
+  "must_report": ["Raw H40 and first/last/suffix failure times and original thresholds", "Original full L1 and two actual past intervals", "All11 jaw times0..500ms", "Nonzero and fallback over complete populations", "Both genuine TRAIN episode error and raw-admitted witness improvement", "Unknown execution histories and phase coverage", "No replacement of V912 negative primary or gate"],
+  "not_automatically_reallocated": ["R1 unused150 formal steps", "R1 unused fixed slots", "F9 natural four cards", "F9 unused359", "critic/G00 slots", "other formal reserve"],
+  "if_negative": "Close this specific representation/search; do not infer empty feasibility or WBC impossibility and do not expand training automatically",
+  "formal_or_native_successor": "Requires a separately fixed scientific purpose, actual allocation and all original gates; no PBS/native dispatch in this proposal",
+  "original_deadline_epoch": 1796445712,
+  "same_owner_Journal_no_second_scheduler": true
+}

@@ -52,7 +52,7 @@ def run(root,step):
             baseprogress=baseline['P10_change_mm']/1000
             stages.append(dict(id=ident,actor_id=actorid,family=item['family'],group=item['group'],old_pass=oldpass,selected_raw_pass=newpass,
                 unscaled_raw_pass=mraw['original_envelope']['original_full_H40_pass'],new_rejection=oldpass and not newpass,
-                close_positive_preserved=not(item['group']=='CLOSE'and baseline['P10_change_mm']*baseline['teacher_P10_change_mm']>0)or progress*baseline['teacher_P10_change_mm']>0,
+                close_positive_preserved=bool(not(item['group']=='CLOSE'and baseline['P10_change_mm']*baseline['teacher_P10_change_mm']>0)or progress*baseline['teacher_P10_change_mm']>0),
                 P10_jaw_progress_m=float(progress),baseline_jaw_progress_m=baseprogress,
                 first_temporal_exceedance=m['original_envelope']['first_temporal_exceedance']))
         details.append(d)
@@ -71,20 +71,20 @@ def run(root,step):
         restored_integrity=read(out/'RESTORE_ACTUAL.json')['full_head_Adam_LR_count_restored'])
     if step==0:checks['zero_identity']=all(d['zero_raw_bitwise']and(d['zero_wire_equal']if d['original_baseline_status']=='PASS'else True)for d in details)
     if step in(100,250):
-        prior=read(root/'V912/EVAL_STEP0000/SCORE_ACTUAL.json');checks['zero_endpoint_identity_previously_passed']=prior['all_retention_pass']
+        prior=read(root/'V912/EVAL_STEP0000/SCORE_V02_ACTUAL.json');checks['zero_endpoint_identity_previously_passed']=prior['all_retention_pass']
     full=read(out/'FULL_COMPOSITE_ACTUAL.json');checks['all_registered_full_checks_complete']=len(full['rows'])==sum(x['step']==step for x in roster['full_checks'])
     result=dict(schema='V912_R1_ACTUAL_FIXED_EVALUATION',step=step,rows=details,original48_stage=stages,populations=rms,
         necessary_retention=checks,all_retention_pass=all(checks.values()),
         primary250_pass=(rms['G01_EXPOSED12']['scored_points']==120 and rms['G01_EXPOSED12']['compiled_RMS_mm']<=.75*1.1331536327549896)if step==250 else None,
         no_position_threshold_at100=True,no_training_or_physics_during_scoring=True,exposed_regression_not_blind=True,
         original_scorer_SHA256=b['original_scorer']['sha256'],source_SHA256=sha(Path(__file__)))
-    write(out/'SCORE_ACTUAL.json',result)
+    write(out/'SCORE_V02_ACTUAL.json',result)
     if step==100:
         binding=root/'V912/STATES_01/HOPPER_BINDING.json'
         write(root/'V912/R1_STEP0100_GATE_ACTUAL.json',dict(schema='V912_ACTUAL_CORE_INDEPENDENT_100_GATE',
             actual_gate_passed=all(checks.values()),necessary_gates=checks,binding_SHA256=sha(binding),
             checkpoint100_SHA256=sha(root/'V912/STATES_01/STEP0100/COMPLETE.json'),
-            score_SHA256=sha(out/'SCORE_ACTUAL.json'),no_25percent_early_stop=True,
+            score_SHA256=sha(out/'SCORE_V02_ACTUAL.json'),no_25percent_early_stop=True,
             new_raw_F1_failures=[x['actor_id']for x in F1_motion if x['new_rejection']],
             if_failed='STOP_R1_FORMAL_AT100_NO_CONDITIONAL150_NO_NATIVE',source_SHA256=sha(Path(__file__))))
     print('R1_FINAL_SCORE',step,json.dumps(dict(gates=checks,populations=rms)),flush=True)

@@ -15,16 +15,27 @@ def events(root):
     return [json.loads(x)for x in p.read_text().splitlines()]if p.exists()else[]
 
 
-def call(root,step,ident,component,operation):
+def call(root,step,ident,component,operation,*,attempt=1):
     from scripts.pi0292.durable import OwnerLock
     from v96_f7b_provider import append
-    path=root/'V912/COMPONENT_CALLS.jsonl';key=dict(step=step,id=ident,component=component)
+    path=root/'V912/COMPONENT_CALLS.jsonl';key=dict(step=step,id=ident,component=component,attempt=attempt)
     with closing(OwnerLock(root/'V912/FIXED_COMPONENT_COUNTER.lock')):
-        prior=events(root);same=[x for x in prior if all(x.get(k)==v for k,v in key.items())]
+        prior=events(root);same=[x for x in prior if all((x.get(k,1)if k=='attempt'else x.get(k))==v for k,v in key.items())]
         if same:raise PermissionError('KNOWN_OR_UNKNOWN_COMPONENT_NEVER_REPLAYED:'+str(key))
+        if attempt!=1:
+            proof=read(root/'V912/RGB256_REPAIR_ACTUAL.json')
+            assert attempt==2 and(step,ident,component)==(0,'ROW_061','BASE_CONTROL250')and proof['failed_call_known_before_model_forward']
         if sum(x['kind']=='START'for x in prior)>=432:raise PermissionError('R1_432_COMPONENT_LIMIT')
         append(path,dict(kind='START',**key))
-    result=operation();append(path,dict(kind='COMPLETE',**key));return result
+    result=operation()
+    def settle(value):
+        if hasattr(value,'block_until_ready'):value.block_until_ready()
+        elif isinstance(value,dict):
+            for v in value.values():settle(v)
+        elif isinstance(value,(tuple,list)):
+            for v in value:settle(v)
+    settle(result)
+    append(path,dict(kind='COMPLETE',**key));return result
 
 
 def core_binding(root):return read(root/'V912/PREPARED_01/CORE_BINDING.json')
@@ -94,14 +105,17 @@ def full(root,step):
         binding=pinned(behavior['head_binding']);(jawparams,_),s=restore(binding.parent/'STEP0250',sha(binding));assert s==250
         assert sha(Path(jaw.__file__))==behavior['decoder_SHA256']
         with np.load(pinned(b['evaluation_cache']))as f:old={k:f[k].copy()for k in f.files}
-        results=[]
+        results=[];repair=read(root/'V912/RGB256_REPAIR_ACTUAL.json')if(root/'V912/RGB256_REPAIR_ACTUAL.json').exists()else None
         for spec in roster['full_checks']:
             if spec['step']!=step:continue
             i=next(i for i,r in enumerate(roster['rows'])if r['id']==spec['id']);r=roster['rows'][i]
             p=out/(r['id']+'.npz');assert not p.exists()
-            with np.load(pinned(r['packet']))as f:v={k:f[k].copy()for k in f.files}
+            packet=repair['original_packet_overrides'].get(r['id'],r['packet'])if repair else r['packet']
+            with np.load(pinned(packet))as f:v={k:f[k].copy()for k in f.files}
+            assert all(v[k].shape==(256,256,3)and v[k].dtype==np.uint8 for k in ['body_rgb','wrist_rgb'])
+            base_attempt=2 if repair and step==0 and r['id']=='ROW_061'else 1
             generated=call(root,step,r['id'],'BASE_CONTROL250',lambda:model.predict(v['state_eef10'],[v['body_rgb'],v['wrist_rgb']],r['prompt'],
-                v['T_policy_from_mount'],noise_id=r['actual_noise_key']-2026111200,previous_reference=r['previous_reference']))
+                v['T_policy_from_mount'],noise_id=r['actual_noise_key']-2026111200,previous_reference=r['previous_reference']),attempt=base_attempt)
             obs,_=actor_observation(v['state_eef10'],[v['body_rgb'],v['wrist_rgb']],r['prompt'],v['T_policy_from_mount'],model.statistics,model.tokenizer,model.resize)
             h=np.asarray(call(root,step,r['id'],'PREFIX_CONTROL250',lambda:prefix(model.active,model.frozen,obs)))
             x=np.array(features(h,generated['normalized'],obs.state[...,:7],np.zeros((1,1),np.float32)),copy=True)

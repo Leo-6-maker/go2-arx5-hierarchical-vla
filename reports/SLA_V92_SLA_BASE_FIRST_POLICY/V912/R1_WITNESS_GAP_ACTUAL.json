@@ -1,0 +1,408 @@
+{
+  "schema": "V912_R1_WITNESS_GAP_AND_TIMING_ACTUAL",
+  "by_family": {
+    "F1": {
+      "rows": 21,
+      "points": 210,
+      "B0_RMS_mm": 1.2241038857689117,
+      "R1_RMS_mm": 1.073940459912408,
+      "witness_RMS_mm": 0.8297402079944939,
+      "fractional_improvement": 0.12267212579116982,
+      "witness_gap_capture_ratio": 0.3807739767109066,
+      "alpha_distribution": {
+        "1.0": 11,
+        "0.5": 8,
+        "0.25": 1,
+        "0.125": 1
+      },
+      "nonzero_rows": 21,
+      "negative_gap_capture_not_clipped": true,
+      "fallback_included": true
+    },
+    "F2": {
+      "rows": 21,
+      "points": 210,
+      "B0_RMS_mm": 1.3135898291089307,
+      "R1_RMS_mm": 1.1419850099087105,
+      "witness_RMS_mm": 0.8489339556089035,
+      "fractional_improvement": 0.130638054130358,
+      "witness_gap_capture_ratio": 0.3693159367761874,
+      "alpha_distribution": {
+        "0.5": 12,
+        "1.0": 8,
+        "0.25": 1
+      },
+      "nonzero_rows": 21,
+      "negative_gap_capture_not_clipped": true,
+      "fallback_included": true
+    },
+    "ALL": {
+      "rows": 42,
+      "points": 420,
+      "B0_RMS_mm": 1.2696354914488213,
+      "R1_RMS_mm": 1.1084849738027738,
+      "witness_RMS_mm": 0.8393919447280054,
+      "fractional_improvement": 0.12692660116342014,
+      "witness_gap_capture_ratio": 0.3745565014845364,
+      "alpha_distribution": {
+        "1.0": 19,
+        "0.5": 20,
+        "0.25": 2,
+        "0.125": 1
+      },
+      "nonzero_rows": 42,
+      "negative_gap_capture_not_clipped": true,
+      "fallback_included": true
+    }
+  },
+  "raw_failure_profile": {
+    "total_new_raw_rejections": 14,
+    "F1_new_rejections": 8,
+    "first_failure_channel_k": {
+      "('linear_acceleration', 19)": 3,
+      "('linear_acceleration', 9)": 11
+    },
+    "rows": [
+      {
+        "id": "ROW_018",
+        "actor_id": "EXTRA21",
+        "family": "F2",
+        "group": "HOLD",
+        "old_pass": true,
+        "selected_raw_pass": false,
+        "unscaled_raw_pass": false,
+        "new_rejection": true,
+        "close_positive_preserved": true,
+        "P10_jaw_progress_m": 0.0,
+        "baseline_jaw_progress_m": 0.0,
+        "first_temporal_exceedance": {
+          "path": "nominal",
+          "channel": "linear_acceleration",
+          "k": 19,
+          "time_s": 0.9500000000000001,
+          "region": "SUFFIX",
+          "first_ratio": 1.0186483434437394,
+          "peak_ratio": 1.0186483434437394,
+          "order": 3
+        }
+      },
+      {
+        "id": "ROW_038",
+        "actor_id": "EXTRA18",
+        "family": "F1",
+        "group": "HOLD",
+        "old_pass": true,
+        "selected_raw_pass": false,
+        "unscaled_raw_pass": false,
+        "new_rejection": true,
+        "close_positive_preserved": true,
+        "P10_jaw_progress_m": 0.0,
+        "baseline_jaw_progress_m": 0.0,
+        "first_temporal_exceedance": {
+          "path": "nominal",
+          "channel": "linear_acceleration",
+          "k": 9,
+          "time_s": 0.45,
+          "region": "P10",
+          "first_ratio": 1.1431993354571157,
+          "peak_ratio": 1.1431993354571157,
+          "order": 3
+        }
+      },
+      {
+        "id": "ROW_059",
+        "actor_id": "DIAG19",
+        "family": "F2",
+        "group": "HOLD",
+        "old_pass": true,
+        "selected_raw_pass": false,
+        "unscaled_raw_pass": false,
+        "new_rejection": true,
+        "close_positive_preserved": true,
+        "P10_jaw_progress_m": 0.0,
+        "baseline_jaw_progress_m": 0.0,
+        "first_temporal_exceedance": {
+          "path": "nominal",
+          "channel": "linear_acceleration",
+          "k": 9,
+          "time_s": 0.45,
+          "region": "P10",
+          "first_ratio": 1.0709625555643318,
+          "peak_ratio": 1.0709625555643318,
+          "order": 3
+        }
+      },
+      {
+        "id": "ROW_061",
+        "actor_id": "DIAG02",
+        "family": "F1",
+        "group": "APPROACH_DESCEND",
+        "old_pass": true,
+        "selected_raw_pass": false,
+        "unscaled_raw_pass": false,
+        "new_rejection": true,
+        "close_positive_preserved": true,
+        "P10_jaw_progress_m": 0.0,
+        "baseline_jaw_progress_m": 0.0,
+        "first_temporal_exceedance": {
+          "path": "nominal",
+          "channel": "linear_acceleration",
+          "k": 9,
+          "time_s": 0.45,
+          "region": "P10",
+          "first_ratio": 1.0803577512466698,
+          "peak_ratio": 1.0803577512466698,
+          "order": 3
+        }
+      },
+      {
+        "id": "ROW_068",
+        "actor_id": "EXTRA19",
+        "family": "F1",
+        "group": "HOLD",
+        "old_pass": true,
+        "selected_raw_pass": false,
+        "unscaled_raw_pass": false,
+        "new_rejection": true,
+        "close_positive_preserved": true,
+        "P10_jaw_progress_m": 0.0,
+        "baseline_jaw_progress_m": 0.0,
+        "first_temporal_exceedance": {
+          "path": "nominal",
+          "channel": "linear_acceleration",
+          "k": 9,
+          "time_s": 0.45,
+          "region": "P10",
+          "first_ratio": 1.0084766994074539,
+          "peak_ratio": 1.1619808281402906,
+          "order": 3
+        }
+      },
+      {
+        "id": "ROW_089",
+        "actor_id": "EXTRA20",
+        "family": "F1",
+        "group": "HOLD",
+        "old_pass": true,
+        "selected_raw_pass": false,
+        "unscaled_raw_pass": false,
+        "new_rejection": true,
+        "close_positive_preserved": true,
+        "P10_jaw_progress_m": 0.0,
+        "baseline_jaw_progress_m": 0.0,
+        "first_temporal_exceedance": {
+          "path": "nominal",
+          "channel": "linear_acceleration",
+          "k": 9,
+          "time_s": 0.45,
+          "region": "P10",
+          "first_ratio": 1.0163856418720165,
+          "peak_ratio": 1.1659326370843428,
+          "order": 3
+        }
+      },
+      {
+        "id": "ROW_097",
+        "actor_id": "DIAG17",
+        "family": "F1",
+        "group": "LIFT",
+        "old_pass": true,
+        "selected_raw_pass": false,
+        "unscaled_raw_pass": false,
+        "new_rejection": true,
+        "close_positive_preserved": true,
+        "P10_jaw_progress_m": 0.0,
+        "baseline_jaw_progress_m": 0.0,
+        "first_temporal_exceedance": {
+          "path": "nominal",
+          "channel": "linear_acceleration",
+          "k": 19,
+          "time_s": 0.9500000000000001,
+          "region": "SUFFIX",
+          "first_ratio": 1.0214916000013055,
+          "peak_ratio": 1.0214916000013055,
+          "order": 3
+        }
+      },
+      {
+        "id": "ROW_123",
+        "actor_id": "DIAG05",
+        "family": "F2",
+        "group": "APPROACH_DESCEND",
+        "old_pass": true,
+        "selected_raw_pass": false,
+        "unscaled_raw_pass": false,
+        "new_rejection": true,
+        "close_positive_preserved": true,
+        "P10_jaw_progress_m": 0.0,
+        "baseline_jaw_progress_m": 0.0,
+        "first_temporal_exceedance": {
+          "path": "nominal",
+          "channel": "linear_acceleration",
+          "k": 9,
+          "time_s": 0.45,
+          "region": "P10",
+          "first_ratio": 1.6799210596302572,
+          "peak_ratio": 1.6799210596302572,
+          "order": 3
+        }
+      },
+      {
+        "id": "ROW_126",
+        "actor_id": "DIAG23",
+        "family": "F2",
+        "group": "HOLD",
+        "old_pass": true,
+        "selected_raw_pass": false,
+        "unscaled_raw_pass": false,
+        "new_rejection": true,
+        "close_positive_preserved": true,
+        "P10_jaw_progress_m": 0.0,
+        "baseline_jaw_progress_m": 0.0,
+        "first_temporal_exceedance": {
+          "path": "nominal",
+          "channel": "linear_acceleration",
+          "k": 9,
+          "time_s": 0.45,
+          "region": "P10",
+          "first_ratio": 1.0996206186632467,
+          "peak_ratio": 1.1288347236742324,
+          "order": 3
+        }
+      },
+      {
+        "id": "ROW_225",
+        "actor_id": "DIAG04",
+        "family": "F1",
+        "group": "APPROACH_DESCEND",
+        "old_pass": true,
+        "selected_raw_pass": false,
+        "unscaled_raw_pass": false,
+        "new_rejection": true,
+        "close_positive_preserved": true,
+        "P10_jaw_progress_m": 0.0,
+        "baseline_jaw_progress_m": 0.0,
+        "first_temporal_exceedance": {
+          "path": "nominal",
+          "channel": "linear_acceleration",
+          "k": 9,
+          "time_s": 0.45,
+          "region": "P10",
+          "first_ratio": 1.5803490679372978,
+          "peak_ratio": 1.5803490679372978,
+          "order": 3
+        }
+      },
+      {
+        "id": "ROW_282",
+        "actor_id": "DIAG01",
+        "family": "F2",
+        "group": "APPROACH_DESCEND",
+        "old_pass": true,
+        "selected_raw_pass": false,
+        "unscaled_raw_pass": false,
+        "new_rejection": true,
+        "close_positive_preserved": true,
+        "P10_jaw_progress_m": 0.0,
+        "baseline_jaw_progress_m": 0.0,
+        "first_temporal_exceedance": {
+          "path": "nominal",
+          "channel": "linear_acceleration",
+          "k": 9,
+          "time_s": 0.45,
+          "region": "P10",
+          "first_ratio": 1.452353333969085,
+          "peak_ratio": 1.452353333969085,
+          "order": 3
+        }
+      },
+      {
+        "id": "ROW_298",
+        "actor_id": "DIAG20",
+        "family": "F2",
+        "group": "HOLD",
+        "old_pass": true,
+        "selected_raw_pass": false,
+        "unscaled_raw_pass": false,
+        "new_rejection": true,
+        "close_positive_preserved": true,
+        "P10_jaw_progress_m": 0.0,
+        "baseline_jaw_progress_m": 0.0,
+        "first_temporal_exceedance": {
+          "path": "nominal",
+          "channel": "linear_acceleration",
+          "k": 9,
+          "time_s": 0.45,
+          "region": "P10",
+          "first_ratio": 1.0053901070197078,
+          "peak_ratio": 1.1786203066985297,
+          "order": 3
+        }
+      },
+      {
+        "id": "ROW_305",
+        "actor_id": "DIAG00",
+        "family": "F1",
+        "group": "APPROACH_DESCEND",
+        "old_pass": true,
+        "selected_raw_pass": false,
+        "unscaled_raw_pass": false,
+        "new_rejection": true,
+        "close_positive_preserved": true,
+        "P10_jaw_progress_m": 0.0,
+        "baseline_jaw_progress_m": 0.0,
+        "first_temporal_exceedance": {
+          "path": "nominal",
+          "channel": "linear_acceleration",
+          "k": 9,
+          "time_s": 0.45,
+          "region": "P10",
+          "first_ratio": 1.391627452144487,
+          "peak_ratio": 1.391627452144487,
+          "order": 3
+        }
+      },
+      {
+        "id": "ROW_356",
+        "actor_id": "DIAG16",
+        "family": "F1",
+        "group": "LIFT",
+        "old_pass": true,
+        "selected_raw_pass": false,
+        "unscaled_raw_pass": false,
+        "new_rejection": true,
+        "close_positive_preserved": true,
+        "P10_jaw_progress_m": 0.0,
+        "baseline_jaw_progress_m": 0.0,
+        "first_temporal_exceedance": {
+          "path": "nominal",
+          "channel": "linear_acceleration",
+          "k": 19,
+          "time_s": 0.9500000000000001,
+          "region": "SUFFIX",
+          "first_ratio": 1.088747847865408,
+          "peak_ratio": 1.088747847865408,
+          "order": 3
+        }
+      }
+    ],
+    "raw_gate_is_not_final_L1_or_WBC_tracking": true
+  },
+  "measures_consumed_reference_intent_not_achieved_TCP": true,
+  "oracle_finite_search_not_global_optimum": true,
+  "original_R1_loss_is_actual_Teacher_not_witness_distillation": true,
+  "current_witness_raw_gate_screen": {
+    "schema": "V912_SAVED_WITNESS_RAW_ADMITTED_WITH_FALLBACK_DIAGNOSTIC",
+    "population": 42,
+    "points": 420,
+    "raw_admitted_nonzero": 29,
+    "B0_raw_pass": 42,
+    "fallback_count": 13,
+    "B0_RMS_mm": 1.2696354914488213,
+    "raw_admitted_or_fallback_RMS_mm": 1.150404050426944,
+    "fractional_improvement": 0.09390997796211453,
+    "no_new_search_or_model_calls": true,
+    "not_a_redefinition_of_V911_L1_witness": true,
+    "not_used_for_R1_training_or100_gate": true
+  }
+}

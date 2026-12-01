@@ -1,0 +1,96 @@
+{
+  "schema": "V912_RGB256_ORIGINAL_SOURCE_TECHNICAL_REBIND_ACTUAL",
+  "original_packet_overrides": {
+    "ROW_006": {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/F5_EXTRA24_PACKETS/EXTRA09.npz",
+      "sha256": "66191a955e0377e83ea5c618c6b317a5033340db7bdadb8c590ce4bb94ad8f7e"
+    },
+    "ROW_018": {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/F5_EXTRA24_PACKETS/EXTRA21.npz",
+      "sha256": "e1c97e957b90b873a4019d062a005b1ae780a7870f511cd2b2b7744168598618"
+    },
+    "ROW_029": {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/F5_EXTRA24_PACKETS/EXTRA12.npz",
+      "sha256": "a2c844bedb75beaf4594079dea96be7c15f5cb5e1bd44d99847ecbea87be7319"
+    },
+    "ROW_061": {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/F3_DIAG24_PACKETS/ACTOR02.npz",
+      "sha256": "e46e23219f1fe64348a71c917deabe5969961a8fd5334677a0c725578ae85718"
+    }
+  },
+  "all8_input_checks": [
+    {
+      "id": "ROW_006",
+      "original_packet_SHA256": "66191a955e0377e83ea5c618c6b317a5033340db7bdadb8c590ce4bb94ad8f7e",
+      "raw256_uint8_valid": true,
+      "original_state_and_transform_exact": true,
+      "original_resize_matches_cached224": true,
+      "original_prompt_and_actual_noise_key_unchanged": true
+    },
+    {
+      "id": "ROW_018",
+      "original_packet_SHA256": "e1c97e957b90b873a4019d062a005b1ae780a7870f511cd2b2b7744168598618",
+      "raw256_uint8_valid": true,
+      "original_state_and_transform_exact": true,
+      "original_resize_matches_cached224": true,
+      "original_prompt_and_actual_noise_key_unchanged": true
+    },
+    {
+      "id": "ROW_029",
+      "original_packet_SHA256": "a2c844bedb75beaf4594079dea96be7c15f5cb5e1bd44d99847ecbea87be7319",
+      "raw256_uint8_valid": true,
+      "original_state_and_transform_exact": true,
+      "original_resize_matches_cached224": true,
+      "original_prompt_and_actual_noise_key_unchanged": true
+    },
+    {
+      "id": "ROW_061",
+      "original_packet_SHA256": "e46e23219f1fe64348a71c917deabe5969961a8fd5334677a0c725578ae85718",
+      "raw256_uint8_valid": true,
+      "original_state_and_transform_exact": true,
+      "original_resize_matches_cached224": true,
+      "original_prompt_and_actual_noise_key_unchanged": true
+    },
+    {
+      "id": "ROW_360",
+      "original_packet_SHA256": "fc45a6f58cd3c66022f2ffee3a552cf4d8c4411f251e8070a9464905b52f0e6d",
+      "raw256_uint8_valid": true,
+      "original_state_and_transform_exact": true,
+      "original_resize_matches_cached224": null,
+      "original_prompt_and_actual_noise_key_unchanged": true
+    },
+    {
+      "id": "ROW_381",
+      "original_packet_SHA256": "ff8d4fe3f82d30fba670dd916b4d5d0408e49a40e7537cdc36f0d9a7bb64235f",
+      "raw256_uint8_valid": true,
+      "original_state_and_transform_exact": true,
+      "original_resize_matches_cached224": null,
+      "original_prompt_and_actual_noise_key_unchanged": true
+    },
+    {
+      "id": "ROW_402",
+      "original_packet_SHA256": "f4832579f2488bf056a1aeb26ee211ebf54b849267a80fc96b7c4bbe83833371",
+      "raw256_uint8_valid": true,
+      "original_state_and_transform_exact": true,
+      "original_resize_matches_cached224": null,
+      "original_prompt_and_actual_noise_key_unchanged": true
+    },
+    {
+      "id": "G02_0020",
+      "original_packet_SHA256": "7c8ab0d2bf23f408ff3e8d01f179207e3890369d62ece9dd6643e6f4ac7af9a4",
+      "raw256_uint8_valid": true,
+      "original_state_and_transform_exact": true,
+      "original_resize_matches_cached224": null,
+      "original_prompt_and_actual_noise_key_unchanged": true
+    }
+  ],
+  "failed_call_known_before_model_forward": true,
+  "proof": "Original images224 rejects 224 arrays before Provider.infer/noise/prefix; exact same exception reproduced without model",
+  "failed_START_preserved_and_charged": true,
+  "not_refunded_or_unknown_forward_replayed": true,
+  "only_known_zero_forward_ROW061_step0_BASE_attempt2_permitted": true,
+  "original_fixed_cap_432_unchanged": true,
+  "if250_all432_successes_plus_failed_START_would_exceed_cap": "REQUIRES_SCOPE_RECONCILIATION_BEFORE_EXCESS_NOT_AUTO_ALLOWED",
+  "no_image_upsampling_or_new_scene_or_new_model_weights": true,
+  "source_SHA256": "27ab2a55ca310849138dcf6141fac1e28df90089a1100166f9373c0f7eb977bf"
+}
