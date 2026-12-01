@@ -1,0 +1,68 @@
+{
+  "schema": "V914_VERSIONED_COMPUTE_PROFILE_NOT_PHYSICAL_CHANGE",
+  "epoch": 1796160159.5157542,
+  "profile": "V914_COMPOSITE_DOT50_COLD_RESOURCE_ONLY",
+  "source_SHA256": "f44c530752eca34bf0c9b0b0747b26a25ab978d1d267827a583c170e8fb9a05f",
+  "allocator_limit_bytes": 17175674880,
+  "minimum_host_available_bytes": 34359738368,
+  "JAX_memory_fraction": 0.5,
+  "preallocate": false,
+  "GPU_headroom_bytes": 2147483648,
+  "process_group_MemoryMax_bytes": 25769803776,
+  "dot60_probe": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/SHARED_COMPOSITE_PROBE_01/ACTUAL.json",
+    "sha256": "1ad4729831eb034cfba2777c9d320627977253771db1f7d1b4e0bd27a1e0e29a"
+  },
+  "dot50_probe": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/SHARED_COMPOSITE_PROBE_50_01/ACTUAL.json",
+    "sha256": "b97dd923672777b806085c7bac1b0171c9f001dafa1f9b097c53b9714ae5695f"
+  },
+  "original_negative_plain_Control": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/F5_POOL_CONTROLLED_COMPARISON_ACTUAL.json",
+    "sha256": "35c4a100a17a8e854d1037faf64c708c2a78a977a4d696de32d19c96df4e1a96"
+  },
+  "actual_binding_authority": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V913/NIGHT_AUTHORIZATION_AND_BINDING_ACTUAL.json",
+    "sha256": "5470a8002fa57f4add3f861d71759beacab4cf2eb4c8f2b2a9dde219e740c462"
+  },
+  "actual_card_allocation": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/F1_ONLY_TECH02/ACTUAL_F1_SCIENTIFIC_ALLOCATION.json",
+    "sha256": "cd7bff7ec35798f22467b13f6e04e85022c77a85b36d209f74bc9605e6d00ae5"
+  },
+  "user_authority": "STANDING_UNATTENDED_ENGINEERING_AND_GPU_SHARING; existing approved technical successor C6/C0 unchanged",
+  "original_profile": {
+    "host_bytes": 38654705664,
+    "JAX_memory_fraction": 0.75,
+    "allocator_limit_bytes": 25763516416,
+    "preserved": true
+  },
+  "all_inputs_equivalence_claim": false,
+  "known_q49_output_bitwise_equal_across_historical_dot75_and_both_cold_probes": true,
+  "physical_contract_unchanged": true,
+  "starts_max": 2,
+  "ticks_max": 71406,
+  "requests_max": 240,
+  "components_max": 720,
+  "not_new_physical_or_training_scope": true,
+  "no_automatic_retry_or_SCOPE_expansion": true,
+  "resource_comparison": "FULL_DOT50_ALLOCATOR_CAP_PLUS_ORIGINAL_2GiB_HEADROOM; no double counting identical site/check reserve",
+  "no_changes": [
+    "WBC",
+    "MPC",
+    "leg_RL",
+    "PD",
+    "driver",
+    "L1",
+    "G40",
+    "2ms",
+    "STOP",
+    "collision",
+    "contact",
+    "limits",
+    "task",
+    "policy",
+    "selector",
+    "noise",
+    "data_roles"
+  ]
+}

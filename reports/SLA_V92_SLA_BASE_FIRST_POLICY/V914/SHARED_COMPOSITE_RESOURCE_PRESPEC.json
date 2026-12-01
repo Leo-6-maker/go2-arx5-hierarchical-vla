@@ -1,0 +1,85 @@
+{
+  "schema": "V914_ONE_KNOWN_COMPOSITE_SHARED_RESOURCE_DIAGNOSTIC",
+  "epoch": 1796159569.2716126,
+  "source_SHA256": "d22ff88c9c378364e39c082920f033a37214b7b3e6fac871854488c7754c6b38",
+  "authority": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V913/NIGHT_AUTHORIZATION_AND_BINDING_ACTUAL.json",
+    "sha256": "5470a8002fa57f4add3f861d71759beacab4cf2eb4c8f2b2a9dde219e740c462"
+  },
+  "user_authority": "STANDING_UNATTENDED_ENGINEERING_AND_SHARED_GPU_AUTHORITY",
+  "role": "DIAG_RESOURCE_COMPOSITE_60_01",
+  "components_max": 3,
+  "diagnostic_pool_cap": 512,
+  "resource_profile_only": true,
+  "physics_ticks_max": 0,
+  "optimizer_updates_max": 0,
+  "no_new_scientific_task_or_training_role": true,
+  "no_native_scope_consumed": true,
+  "allocator_fraction": 0.6,
+  "preallocate": false,
+  "host_admission_bytes": 34359738368,
+  "allocator_admission_bytes": 16106127360,
+  "process_cgroup_MemoryMax_bytes": 25769803776,
+  "walltime_s": 900,
+  "original_memory_proof": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/F5_SHARED_RESOURCE_PROBE_01/ACTUAL.json",
+    "sha256": "a3b17ec9e5474f1f16a912bf87c6fcc1e6d2d704da4e55246c8876c17605bbe0"
+  },
+  "old_negative_comparison": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/F5_POOL_CONTROLLED_COMPARISON_ACTUAL.json",
+    "sha256": "35c4a100a17a8e854d1037faf64c708c2a78a977a4d696de32d19c96df4e1a96"
+  },
+  "provider_SHA256": "877f7ee12223159878f8d1b885e2d21c0f743bbf655d18d405f25e8ab7949eb6",
+  "behavior": {
+    "name": "F7_B250_DIAGNOSTIC",
+    "head_binding": {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V93/F7_B/HEAD_STATES_01/BINDING.json",
+      "sha256": "bb1d3cea5c2b19cac42860eae452735a21cf472dd3d555fe3539d27a7cb79b48"
+    },
+    "head_complete": {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V93/F7_B/HEAD_STATES_01/STEP0250/COMPLETE.json",
+      "sha256": "ca80ebecbec86dea894590adbbaaa0bf10c4c21c09089d397871eb590dc829c9"
+    },
+    "Control_complete": {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/F4_CONTROL_STEP0250_STAGING/SOURCE_COMPLETE.json",
+      "sha256": "1dee5c67ae7733517464279ba3e0e86cfd281fa49663b0bf0ae5a4cdeda46f48"
+    },
+    "Control_inference": {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/F4_CONTROL_STEP0250_STAGING/INFERENCE.json",
+      "sha256": "696dde9a3a17c60b05718f8a0ea78dbd8a163b3d7893318c4487efbd0356c9fc"
+    },
+    "decoder_SHA256": "c4e342e4406902c4956a34e48f91043bb88c1729dff495c81e55ac37de6c8002",
+    "old_scientific_gates": "NEGATIVE_NOT_RELABELED",
+    "optimizer_during_collection": 0
+  },
+  "request": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/D0_03/V914_D0_00_B0/native-01/g7-queries/0049/MODEL_REQUEST.private.json",
+    "sha256": "a9fc92cafdca99865b7a9cb6d90dd3d5922e4c36d5794b758751f5f7d876813d"
+  },
+  "input": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/D0_03/V914_D0_00_B0/native-01/g7-queries/0049/INPUT.npz",
+    "sha256": "83e8461bf2a1588dec24e8b28b2797c5e55b249356e1dffa6f47212fb889128a"
+  },
+  "old_output": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/D0_03/V914_D0_00_B0/native-01/g7-queries/0049/model-response/ACTION.npz",
+    "sha256": "bc59152fa1f837a2fa60e2ad4d41be0c332df54446a74e99dcf90b2d8259aee0"
+  },
+  "actual_noise_SHA256": "9001a3da6d876a96268b0c702af713ce7b2415e4b0ebf565d7472e9603c0d2f9",
+  "original_physical_parity_thresholds": {
+    "TCP_m": 0.0001,
+    "SO3_deg": 0.1,
+    "jaw_m": 5e-05
+  },
+  "full_input_numeric_equivalence_claim": false,
+  "no_automatic_physical_admission": true,
+  "original_waiter_pid": 3175011,
+  "original_waiter_guards_unchanged": true,
+  "original_unstarted_prespec": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/SHARED_COMPOSITE_PROBE_01/PRESPEC.json",
+    "sha256": "14ad40b2b8e0d825bd2292dcd9191149f3da668e2f03a23ae1d9221e2dd657a1"
+  },
+  "initial_full_cap_readiness": "NOT_ADMITTED_ZERO_MODEL_OR_WORLD",
+  "admission_basis": "EXISTING_COLD_POOL_MEASURED_PEAK_POLICY; identical base actual14GB plus1GiB prefix/head reserve rounded to15GiB; original2GiB headroom",
+  "no_production_gate_change": true,
+  "original_physical36GiB_and_dot75_retained": true
+}

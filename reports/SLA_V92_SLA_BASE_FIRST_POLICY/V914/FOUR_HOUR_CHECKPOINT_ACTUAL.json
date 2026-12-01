@@ -1,0 +1,123 @@
+{
+  "schema": "V913_V914_ACTUAL_T0_FOUR_HOUR_CHECKPOINT",
+  "observed_epoch": 1796158398.5335066,
+  "written_epoch": 1796159183.6546338,
+  "T0_epoch": 1796143931.7133703,
+  "hours_since_T0_at_observation": 4.018561149040858,
+  "single_existing_owner_Journal": true,
+  "no_new_scheduler": true,
+  "source_snapshot": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/FOUR_HOUR_CHECKPOINT_01/SITE.private.json",
+    "sha256": "255ce64f1d88173fbe6bd391f4efe74e85b8ae83d51f23e1fefbe355faeca42e"
+  },
+  "Goal_achieved": false,
+  "native": {
+    "starts": 11,
+    "ticks": 117383,
+    "Teacher_success": 2,
+    "Teacher_denominator": 2,
+    "valid_B0_success": 0,
+    "valid_B0_denominator": 1,
+    "intended_C6_technical_invalidations": 1,
+    "original_global_D2_gate_passed": false,
+    "D2_pool_starts_used": 1,
+    "D2_pool_cap": 8,
+    "newly_approved_technical_pair_NOT_STARTED": true,
+    "new_native_starts_this_wait_turn": 0,
+    "new_native_ticks_this_wait_turn": 0,
+    "FAST_NOT_STARTED": true,
+    "GATE_NOT_STARTED": true
+  },
+  "training": {
+    "formal_cumulative": 3600,
+    "formal_cap": 9250,
+    "night_formal": 500,
+    "night_formal_cap": 1500,
+    "night_engineering": 10,
+    "necessary_gate_by_role": {
+      "M1": false,
+      "M2": false,
+      "M3": false,
+      "M5": false,
+      "M4": false
+    },
+    "all_five_conditional150_closed": true,
+    "M6_READY": false,
+    "M6_reason": "NO_COMPLETE_OFFLINE_AND_PILOT_PASS",
+    "new_seventh_role": false
+  },
+  "fixed": {
+    "new_START": 1355,
+    "new_COMPLETE": 1355,
+    "global_START": 4551,
+    "global_COMPLETE": 4547,
+    "global_cap": 10136,
+    "historical_missing4_preserved": true
+  },
+  "Hopper": {
+    "live_owner_jobs": [],
+    "finished": {
+      "744326.hopper-m-02": {
+        "job_state": "F",
+        "Exit_status": 0
+      },
+      "744673.hopper-m-02": {
+        "job_state": "F",
+        "Exit_status": 0
+      }
+    },
+    "night_reserved_s": 1800,
+    "night_pool_s": 21600,
+    "old_A_reserved_s": 70843,
+    "old_A_cap_s": 72000,
+    "no_reservation_refund": true
+  },
+  "pending": {
+    "pid": 3175011,
+    "actual_OS_process_alive_verified": true,
+    "root": "V914/F1_ONLY_TECH02_WAIT02",
+    "original_approved_C6_C0_pair": true,
+    "poll_s": 600,
+    "latest_actual_resource_check": {
+      "epoch": 1796158192.634162,
+      "check": 9,
+      "ready": false,
+      "resource": null,
+      "error": "Original resource headroom is unavailable",
+      "physics_ticks": 0,
+      "model_calls": 0,
+      "status": "WAITING_ORIGINAL_RESOURCE_GATE",
+      "conservative_GPU_seconds_upper": 1102283,
+      "source": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/CODE_RESOURCE_WAIT_02/v914_f1_run.py",
+        "sha256": "810816005c100f4fac2a709106ef730fbad9327896d3667170b091ce08da0a35"
+      }
+    },
+    "actual_execution_root": null,
+    "terminal": null,
+    "no_GPU_or_World_lease_while_waiting": true,
+    "effective_wait_until_epoch": 1796180491.170911,
+    "original_project_deadline_epoch": 1796445712,
+    "effective_wait_bound_uses_original_global_GPU_conservative_upper_not_actual_consumption": true,
+    "supervisor_prior_night_reservation900_is_historical": true,
+    "actual_current_night_reservation_s": 1800
+  },
+  "site": {
+    "GPU_query": "0, GPU-fef928e1-b12e-2f20-4b2e-a868e6e0faad, 32760 MiB, 23735 MiB, 89 %\n1, GPU-845348f1-1511-dc19-0877-cc97658e3edd, 16376 MiB, 5874 MiB, 97 %\n",
+    "host": {
+      "MemTotal": 66645958656,
+      "MemAvailable": 37421092864
+    },
+    "HDD_free_bytes": 438628196352,
+    "compute_processes_by_UID": {
+      "1001": 5
+    },
+    "own_compute_GPU_processes": 0,
+    "other_tasks_not_interrupted": true,
+    "resource_profile_in_effect": "ORIGINAL_36GiB_HOST_AND_DOT75_GPU",
+    "no_qualification_bypass": true
+  },
+  "next_action": "KEEP_SAME_FINITE_DISPATCHER; CHECK_ONLY_EXISTING_SHARED_PROFILE_EVIDENCE_BEFORE_ANY_CHANGE",
+  "new_scientific_or_physical_scope": false,
+  "new_optimization_updates_this_wait_turn": 0
+}
