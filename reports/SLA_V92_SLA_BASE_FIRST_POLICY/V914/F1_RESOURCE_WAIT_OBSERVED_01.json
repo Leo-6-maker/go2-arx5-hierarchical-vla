@@ -1,0 +1,53 @@
+{
+  "schema": "V914_EXISTING_FINITE_DISPATCHER_BACKGROUND_WAIT_ACTUAL",
+  "epoch": 1796152275.3850448,
+  "source_commit": "01498c39d5ad04254681af2e6ee4f80d3a7fac35",
+  "PID": 3163762,
+  "process_alive_verified": true,
+  "command": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-pt/venv/bin/python -Bu /mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/CODE_RESOURCE_WAIT_01/v914_f1_run.py /mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01 --wait-resources ",
+  "launch": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/F1_ONLY_TECH02/RESOURCE_WAIT_LAUNCH_ACTUAL.json",
+    "sha256": "51ee2226bf375f4889aca5c342e479f1cea0c4d229034613ac1db1d4589b3df8"
+  },
+  "supervisor": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/F1_ONLY_TECH02/RESOURCE_WAIT_SUPERVISOR.private.json",
+    "sha256": "6217099b154c3a73b6ad2cbb20646041f9f56002f6fb1f6e30cdfd89c806a70f"
+  },
+  "readiness": {
+    "epoch": 1796152242.0208144,
+    "check": 1,
+    "ready": false,
+    "resource": null,
+    "error": "Original resource headroom is unavailable",
+    "physics_ticks": 0,
+    "model_calls": 0,
+    "status": "WAITING_ORIGINAL_RESOURCE_GATE",
+    "conservative_GPU_seconds_upper": 1069682,
+    "source": {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/CODE_RESOURCE_WAIT_01/v914_f1_run.py",
+      "sha256": "4fac10aa05de967210b6ee4eba7afd1ab72d9a0549a427e03764c5ef231d932a"
+    }
+  },
+  "real_resources": {
+    "host": {
+      "MemTotal": 66645958656,
+      "MemAvailable": 22844981248
+    },
+    "GPU_query_csv": "0, GPU-fef928e1-b12e-2f20-4b2e-a868e6e0faad, 32760 MiB, 13761 MiB, 100 %\n1, GPU-845348f1-1511-dc19-0877-cc97658e3edd, 16376 MiB, 3101 MiB, 100 %\n",
+    "HDD_free_bytes": 438772690944
+  },
+  "new_scientific_starts": 0,
+  "new_physics_ticks": 0,
+  "new_model_calls": 0,
+  "new_optimizer_updates": 0,
+  "pending_pair_started": false,
+  "approved_pair_C6_then_C0": true,
+  "first_card_technical_or_unsafe_closes_second": true,
+  "same_existing_dispatcher_owner_Journal": true,
+  "no_GPU_or_World_lease_while_waiting": true,
+  "other_users_untouched": true,
+  "cold_rebind_CPU": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/F1_ONLY_TECH02_RESOURCE_CPU_01/COLD_REBIND_CPU_ACTUAL.json",
+    "sha256": "2cceeb48c322e790f082d8549fd05ef907c09aef4da774c26af2f121ff3e1fd6"
+  }
+}

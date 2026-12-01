@@ -1,5 +1,5 @@
 {
-  "status": "ONGOING; ORIGINAL_F1_SCOPE_CLOSED_TECHNICAL; TECHNICAL_SUCCESSOR_PROPOSED_NOT_ALLOCATED",
+  "status": "ONGOING; APPROVED_F1_TECHNICAL_SUCCESSOR_BACKGROUND_WAIT_ORIGINAL_RESOURCE_GATES",
   "plan": "0d3bc20e6db191fcd80bad64043fe3ad87a4275c",
   "native_starts": 11,
   "Teacher_success": 2,
@@ -34,13 +34,13 @@
   "total_native_cap60_not_added": true,
   "model_training_and_physics_controls_frozen": true,
   "no_second_scheduler": true,
-  "next_priority": "RUN_ORIGINAL_UNSTARTED_TEACHER_WHILE_SLA_GPU_HEADROOM_UNAVAILABLE; TECH02_ON_REAL_RESOURCE_ADMISSION",
+  "next_priority": "ONE_APPROVED_C6_C0_FINITE_STAGE_AUTO_ACTIVATES_AFTER_ORIGINAL_RESOURCE_ADMISSION",
   "original_deadline_epoch": 1796445712,
   "reporting_source": {
     "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/CODE_PROBE_04/v914_progress.py",
     "sha256": "5ca1203a1423e5d0f6c2bccac3dcaf48c1bc7a0b870e49cc9ba2b56b2b881eb9"
   },
-  "snapshot_epoch": 1796150305.66892,
+  "snapshot_epoch": 1796152275.3850448,
   "B0_completed": 1,
   "B0_success": 0,
   "intended_C6_attempts": 1,
@@ -82,5 +82,18 @@
   "no_further_per_card_reapproval_within_original_scope_and_pools": true,
   "technical_successor_cold_root": "V914/F1_ONLY_TECH02",
   "technical_successor_native_entry_CPU_pass": true,
-  "technical_successor_service_admission": "DEFERRED_ACTUAL_SINGLE_GPU_AND_HOST_HEADROOM_REQUIRED"
+  "technical_successor_service_admission": "DEFERRED_ACTUAL_SINGLE_GPU_AND_HOST_HEADROOM_REQUIRED",
+  "background_readiness_wait": {
+    "pid": 3163762,
+    "alive_at_observation": true,
+    "receipt": "F1_RESOURCE_WAIT_OBSERVED_01.json",
+    "starts": 0,
+    "ticks": 0,
+    "components": 0,
+    "training": 0,
+    "poll_seconds": 600,
+    "no_GPU_or_World_lease": true,
+    "no_second_scheduler": true,
+    "source_commit": "01498c39d5ad04254681af2e6ee4f80d3a7fac35"
+  }
 }
