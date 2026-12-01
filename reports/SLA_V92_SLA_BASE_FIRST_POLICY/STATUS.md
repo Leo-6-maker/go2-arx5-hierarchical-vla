@@ -1,5 +1,13 @@
 # V9.2 SLA-base first — actual execution
 
+## Student加速度A2已完成CPU机制与后继登记，未启动新卡 · 2026-12-01
+
+固定29个真实Student边界，原完整L1通过28、A1/A2通过29；28个原合法结果wire完全不变，唯一救回是已知q6。峰值在原内部第37点；A2保留全部40点并局部时间展开，完整schedule4.10s、首P10路径1.798mm/原动作推进4间隔；原完整窗口最大平移/角加速度0.213730/0.909246，原阈值0.25/1不变。CPU结果不代替真实保护或自主成功。
+
+真实旧卡genuine-only核验仅3项，排除68 continuation，原F9仍拒绝。已登记1个新鲜F1资格槽和原两张条件F2共用A2的科学范围；尚未取得该新增样本/执行因素分配，未部署或启动。三卡只能选真实genuine，原选中10–24不填延续，原每卡≥8及完整F9准入保持。所有物理保护、Teacher/T1、数据身份和实际消耗不变，新增模型/积分/优化/Hopper均0。
+
+[机制与后继](V99/STUDENT_ACCELERATION_RESULT_20261201.md) · [PLAN](../../docs/protocols/SLA_V99_STUDENT_ACCEL_D9_SUCCESSOR_PLAN_20261201.md) · [REGISTRY](../../docs/protocols/SLA_V99_STUDENT_ACCEL_D9_SUCCESSOR_REGISTRY_20261201.json)。以下历史原生结果继续保留。
+
 ## V9.9真实T1恢复已完成：辅助成功，genuine 3/8，F2/F9未启动 · 2026-12-01
 
 用户批准后完成唯一新鲜F1-G03卡：24,203 tick、4个Student组合/12组件、0训练。真实S→T→S→T→S→T，q3/q5两次T1返回均完整P10 ACK；Teacher辅助底座+x移动112.569mm、抬升25.072mm、保持1.12s，非自主成功。q6第四次Student提案未通过原完整EEF加速度门、未安装；按原协议Teacher-only后仅3 genuine与7 selected continuation，原8 genuine数据门失败，F2/F9不启动、不补卡。
