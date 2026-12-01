@@ -1,0 +1,57 @@
+{
+  "schema": "V99_T1_QUAL_USER_ALLOCATION_ACTUAL",
+  "actual_grant": true,
+  "V99_actual_scientific_grant": true,
+  "user_approval": "允许启动",
+  "approval_source": "Current user message approving the published single-card V9.9 proposal",
+  "approved_proposal_SHA": "0c9dcca668320a3dfdbc4655c1cbb61d5e934ca5",
+  "approved_proposal": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V99/PUBLIC_FINAL_01/F1_T1_NATIVE_SCIENTIFIC_REQUEST.json",
+    "sha256": "97c4f58a37a58806184e9efab69b3653e7c331cf374b9c97ea0da24d82ab8e87"
+  },
+  "card": {
+    "id": "V99_D9_F1_T1_QUAL_01",
+    "scene": "CHV1-TRAIN-F1-G03",
+    "reset": 1721046573,
+    "policy_seed": 531985000,
+    "max_native_ticks": 35703,
+    "max_Student_combos": 40,
+    "max_experience_components": 120,
+    "split": "TRAIN_AUXILIARY_NOT_AUTONOMOUS",
+    "fresh_World_only": true
+  },
+  "estimator_SHA256": "23e51904c817d3d0be10dc02b7b325eed6b1b411df8ab22bf3004c86833dbb39",
+  "global_experience_caps": {
+    "starts_before": 24,
+    "starts_requested": 25,
+    "ticks_before": 856872,
+    "ticks_requested": 892575,
+    "combos_before": 2880,
+    "combos_requested": 2920,
+    "components_before": 8700,
+    "components_requested": 8820
+  },
+  "new_V99_role": {
+    "starts": 1,
+    "ticks": 35703,
+    "combos": 40,
+    "components": 120
+  },
+  "GPU_request": {
+    "max_resident_GPU_seconds": 1800,
+    "source": "explicitly reallocate unconsumed D9 GPU allowance, not an increase",
+    "D9_previous_used_seconds": 202.70231154374778,
+    "D9_original_cap_seconds": 6000,
+    "D9_unearmarked_remaining_after_requested1800": 3997.297688456252,
+    "global_GPU_hours_unchanged": 320,
+    "Hopper_hours_unchanged": 80,
+    "experience_GPU_seconds_unchanged": 16000
+  },
+  "no_reserved_slot_reassignment": true,
+  "formal_training_delta": 0,
+  "fixed_offline_delta": 0,
+  "frozen_lower_controls_and_original_safety": true,
+  "single_existing_owner": true,
+  "original_project_deadline_epoch": 1796445712,
+  "no_free_replacement": true
+}

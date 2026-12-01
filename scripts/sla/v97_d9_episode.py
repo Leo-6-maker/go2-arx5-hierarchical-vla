@@ -45,8 +45,14 @@ def episode(original,adapter):
     from scripts.sla.m38_native_link_v1 import compile_link
     spec=adapter.spec;allocation=read(Path(spec['v97_allocation']['path']))
     assert sha(Path(spec['v97_allocation']['path']))==spec['v97_allocation']['sha256']
-    assert allocation['actual_grant']and allocation['approved_plan_SHA']=='f4d3d07643cc294998020aa0e42701ccb366f671'
+    assert allocation['actual_grant']and (allocation.get('approved_plan_SHA')=='f4d3d07643cc294998020aa0e42701ccb366f671'
+        or(allocation.get('V99_actual_scientific_grant')and allocation['approved_proposal_SHA']=='0c9dcca668320a3dfdbc4655c1cbb61d5e934ca5'))
     assert spec['v97_role']=='D9_ASSISTED_NOT_NATURAL'and spec['max_ticks']==35703
+    t1_sync=None
+    if allocation.get('V99_actual_scientific_grant'):
+        import v99_handoff_estimator as estimator
+        assert sha(Path(estimator.__file__))==allocation['estimator_SHA256']
+        t1_sync=estimator.apply
     consume,consumer_binding=bind_consumer(original)
     teacher_module=load_teacher();state=ProposedD9();initial,mount,reference,_,frame=original.initialize(adapter)
     adapter.shift7_fixed_task_frame=frame.copy()
@@ -72,8 +78,10 @@ def episode(original,adapter):
                         spec['task_instruction_id'],prepared['previous_reference']['width_m'])
                 if state.last_consumer=='STUDENT'and teacher.last_committed_step is not None:
                     # Cold successor candidate only; no write to the sealed runtime.
-                    from v97_teacher_external_prefix import synchronize
-                    sync=synchronize(teacher,meta,previous_consumed)
+                    if t1_sync is not None:sync=t1_sync(teacher,meta,previous_consumed,'T1')
+                    else:
+                        from v97_teacher_external_prefix import synchronize
+                        sync=synchronize(teacher,meta,previous_consumed)
                     write(folder/'V97_EXTERNAL_CONSUMPTION_SYNC.private.json',sync)
                 trial=copy.deepcopy(teacher)
                 trial,tprogram,tevidence,tmargin=teacher_module.checked_plan(trial,sample,reference,prepared['previous_reference'],adapter.base_pose_hold)
