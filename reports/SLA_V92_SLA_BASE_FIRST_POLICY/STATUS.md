@@ -12,7 +12,7 @@
 
 修复将真实局部import绑定到选择器、记录实际episode变换哈希，并在消费前检查选择器证据；暂停读取仅在原1秒外层等待内处理暂时ENOENT/JSON错误，仍要求新ACK序号、原packet/quota相等和冻结时钟计数。真实native解释器完成8个封存边界的完整episode调用点回放、8次缺选择器拒绝检查及10项ACK读取测试，零模型／积分；其中初始化、请求与消费是明确的CPU回放stub，不冒充物理资格。暂停文件缺失的唯一根因仍未知。新的两卡技术后继仅提案，旧卡和未启动C0不被复用，原全族D2阴性与全部物理门保留。
 
-V913 H200作业744326.hopper-m-02已F/Exit0，216秒完成M1/M2/M3/M5各2工程＋100正式步；总400正式步，累计3500/9250。M5 Core固定0/100共287 START=COMPLETE，TRAIN参考RMS1.269635→1.121302mm、G01 1.133154→1.125471mm，但raw48仅46通过，新增F1/F2接近拒绝各1，原F1保持门失败。未启动101–250或M5原生。其他三头完整0/100状态已独立恢复，各267次CPU缓存头评价完成；合计1088新固定START=COMPLETE，global4284/4280 of10136。其完整SLA组合尚未开始：一次子进程导入拒绝、一次真实显存门拒绝均发生在组件START前；当前其他用户两GPU各占约7.1GiB，保留原资源门等待。没有新PBS或续训。
+V913 H200作业744326.hopper-m-02已F/Exit0，216秒完成M1/M2/M3/M5各2工程＋100正式步；总400正式步，累计3500/9250。M5 Core固定0/100共287 START=COMPLETE，TRAIN参考RMS1.269635→1.121302mm、G01 1.133154→1.125471mm，但raw48仅46通过，新增F1/F2接近拒绝各1，原F1保持门失败。其他三头完整0/100状态及各267次CPU缓存评价已完成，零新增前向的[必要门筛查](V913/OTHER3_CACHED_NECESSARY_SCREEN_ACTUAL.json)发现M1/M2/M3各3/2/2个已知F1接近线加速度拒绝；TRAIN42参考RMS分别1.022374/1.018938/1.061202mm。全部四头不接力150或原生，真实否决回执已交Hopper；其他三头完整SLA组合仍缺测，不冒称完整资格，未用额度不转用。合计1088新固定START=COMPLETE，global4284/4280 of10136。导入/显存拒绝均在组件START前。没有新PBS或续训。
 
 [实际任务配对](V914/TASK_PAIRED_ACTUAL.json) · [F2新Teacher完整终态](V914/F2_TEACHER_TERMINAL_ACTUAL.json) · [闭爪真实消费归因](V914/D0_JAW_TIMING_ACTUAL.json) · [首组探针](V914/RESPONSE_PROBE_ACTUAL.json) · [独立F2复验](V914/D3_F2_REPLICATION_ACTUAL.json) · [保持未通过的D2门](V914/D2_RESPONSE_QUALIFICATION_ACTUAL.json) · [M5原保持门](V914/M5_CORE100_ACTUAL.json)。长期独立自主移动抓持目标仍未完成；冻结WBC/MPC/RL/PD/driver/L1/G40/2ms/STOP，未新增训练课程或第二调度器。
 

@@ -13,19 +13,25 @@ from v914_f1_native import entry,fields,validate,manifest,role,qualified_episode
 
 
 def run(root):
-    out=root/'V914/F1_ONLY_01';m=entry();_,base,template=historical_ref();m.bind_native(template)
+    out=root/'V914/F1_ONLY_TECH02';m=entry();_,base,template=historical_ref();m.bind_native(template)
     from go2arx5_vla.world_model.mfree_unattended_runtime_v1 import dirs
     dirs(out);dirs(out/'worker');(out/'worker/ipc').mkdir()
     approval=dict(actual_grant=True,proposal_commit='24c8d290ed4adfd6622324232868374d3ae8169e',
-        user_question_id='call_0b93b85b767f4c76bf8181727713d96c',user_answer='批准 F1 两卡条件包，按登记执行',
+        technical_successor_proposal_commit='8b62bc18b8fa1e69b4763e9c219f7a99f4b107aa',
+        user_question_id='call_46dd7ca949ec4f418dfd4d56a6ade252',user_answer='批准技术后继两卡，按登记执行',
+        latest_standing_instruction='不用申请，无人值守自主推进',
         native_starts_max=2,native_ticks_total_max=71406,neural_requests_total_max=240,neural_components_total_max=720,
         optimizer_updates=0,original_D2_slots_used=2,original_D2_slot_cap=8,no_additional_sample_pool=True,
         first_card_failure_closes_second=True,original_global_D2_still_failed=True,epoch=time.time())
     write(out/'ACTUAL_F1_SCIENTIFIC_ALLOCATION.json',approval)
     old=read(root/'V914/D0_ROSTER.json');source=next(c for c in old['cards']if c['id']=='V914_D0_00_B0')
-    cards=[dict(source,id='V914_F1_ONLY_'+condition,scientific_condition=condition,condition_role='B0')for condition in ['C6','C0']]
+    assert read(root/'V914/F1_ONLY_01/STAGE_CLOSE_ACTUAL.json')['known_ticks']==6703
+    assert all(read(root/'V914/F1_ONLY_01'/p)['status']=='CLOSED'for p in ['control/LEASE.json','worker/control/LEASE.json'])
+    cards=[dict(source,id='V914_F1_TECH02_'+condition,scientific_condition=condition,condition_role='B0')for condition in ['C6','C0']]
     roster=dict(old,cards=cards,caps=dict(starts=2,ticks=71406,requests=240,components=720),
         F1_only_allocation=ref(out/'ACTUAL_F1_SCIENTIFIC_ALLOCATION.json'),
+        technical_successor=True,prior_closed_technical_result=ref(root/'V914/F1_TECHNICAL_RESULT_01/F1_TECHNICAL_RESULT_ACTUAL.json'),
+        actual_callsite_qualification=ref(root/'V914/F1_REPAIR_CPU_03/ACTUAL.json'),
         original_D2_response_gate=ref(root/'V914/D3_F2_REPLICATION_01/D2_RESPONSE_QUALIFICATION_ACTUAL.json'),
         models=read(root/'V914/RESPONSE_01/RESPONSE_MODEL_ACTUAL.json')['models'],
         selector_source=ref(root/'V914/CODE_LIVE_SELECTOR_02/v914_live_selector.py'),

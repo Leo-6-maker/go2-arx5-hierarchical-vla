@@ -34,7 +34,7 @@
   "total_native_cap60_not_added": true,
   "model_training_and_physics_controls_frozen": true,
   "no_second_scheduler": true,
-  "next_priority": "APPROVE_FRESH_F1_TECHNICAL_SUCCESSOR_THEN_CURRENT_RESOURCE_AND_ENTRY_ADMISSION",
+  "next_priority": "RUN_ORIGINAL_UNSTARTED_TEACHER_WHILE_SLA_GPU_HEADROOM_UNAVAILABLE; TECH02_ON_REAL_RESOURCE_ADMISSION",
   "original_deadline_epoch": 1796445712,
   "reporting_source": {
     "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/CODE_PROBE_04/v914_progress.py",
@@ -52,7 +52,7 @@
   "original_D2_global_gate_passed": false,
   "separately_approved_F1_task_starts": 1,
   "F1_original_scope_closed": true,
-  "new_technical_scope_allocated": false,
+  "new_technical_scope_allocated": true,
   "noncontact_probe_starts": 7,
   "noncontact_probe_successful_completions": 6,
   "noncontact_probe_technical_stops": 1,
@@ -66,8 +66,21 @@
   "global_fixed_cap": 10136,
   "all_new_native_and_model_leases_closed": true,
   "other_users_GPU_jobs_not_displaced": true,
-  "own_pending_full_GPU_evaluation": "M1/M2/M3 full0/100; original GPU headroom not available",
+  "own_pending_full_GPU_evaluation": "None required for failed-head admission; missing full-composite slots remain unexecuted, not reclassified as complete",
   "no_new_training_or_PBS": true,
   "failed_and_missing_scientific_results_retained": true,
-  "not_zero_target_domain_transfer": true
+  "not_zero_target_domain_transfer": true,
+  "other3_necessary_gate_screen": "Known cached F1 rows already falsify original necessary retention; full composite missing slots retained",
+  "other3_failure_counts": {
+    "M1": 3,
+    "M2": 2,
+    "M3": 2
+  },
+  "all_four_heads_conditional150_closed": true,
+  "unused_fixed_or_formal_budget_not_reassigned": true,
+  "unattended_standing_authorization": true,
+  "no_further_per_card_reapproval_within_original_scope_and_pools": true,
+  "technical_successor_cold_root": "V914/F1_ONLY_TECH02",
+  "technical_successor_native_entry_CPU_pass": true,
+  "technical_successor_service_admission": "DEFERRED_ACTUAL_SINGLE_GPU_AND_HOST_HEADROOM_REQUIRED"
 }

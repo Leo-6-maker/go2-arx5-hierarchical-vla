@@ -10,7 +10,7 @@ from v94_r4_experience_prepare import read,ref,write
 
 def bound_run():
     source=inspect.getsource(original.run)
-    changes=[("root/'V914/D0_03'","root/'V914/F1_ONLY_01'"),
+    changes=[("root/'V914/D0_03'","root/'V914/F1_ONLY_TECH02'"),
         ('upper+15600','upper+5000'),("time()>5000","time()>4000"),
         ('reserved_this_stage_GPU_seconds=15600','reserved_this_stage_GPU_seconds=5000'),
         ('physics_start_cap=8,tick_cap=285624','physics_start_cap=2,tick_cap=71406'),
@@ -25,7 +25,7 @@ def bound_run():
 
 
 def run(root):
-    fn,source=bound_run();out=root/'V914/F1_ONLY_01'
+    fn,source=bound_run();out=root/'V914/F1_ONLY_TECH02'
     write(out/'EXISTING_DISPATCHER_BINDING_ACTUAL.json',dict(original_dispatcher=ref(Path(inspect.getsourcefile(original.run))),
         adapter=ref(Path(__file__)),bound_source_SHA256=hashlib.sha256(source.encode()).hexdigest(),
         no_second_dispatcher=True,same_owner_Journal_WorldLock=True,actual_cards=2,physical_and_neural_contracts_unchanged=True))

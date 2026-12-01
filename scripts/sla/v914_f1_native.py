@@ -16,6 +16,9 @@ def role(reg):
     assert g['actual_grant']and g['plan_SHA']==old.PLAN
     assert allocation['actual_grant']and allocation['proposal_commit']=='24c8d290ed4adfd6622324232868374d3ae8169e'
     assert allocation['native_starts_max']==2 and allocation['neural_components_total_max']==720
+    if r.get('technical_successor'):
+        assert allocation['technical_successor_proposal_commit']=='8b62bc18b8fa1e69b4763e9c219f7a99f4b107aa'
+        assert old.pinned(r['actual_callsite_qualification'])['passed']
     assert r['caps']==dict(starts=2,ticks=71406,requests=240,components=720)
     assert [c['scientific_condition']for c in r['cards']]==['C6','C0']
     assert all(c['family']=='F1'and c['scene_name']=='CHV1-TRAIN-F1-G03'and c['reset']==1721046573 and c['policy_seed']==531914000 for c in r['cards'])
