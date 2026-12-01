@@ -1,5 +1,18 @@
 # V9.2 SLA-base first — actual execution
 
+## V9.14 C6/C0完整任务结算：安全完成，抓持0/2；局部修正发生跨P10累积 · 2026-12-02
+
+已批两卡均完整结束：C6/C0各35,703tick、120决策、1,200确认atom，原安全与记录清洁，均无Teacher、无STOP、无技术中断；底座移动169.00/184.23mm，但均未抓持、抬升0、保持0，首个缺口GRASP。两臂120份实际噪声逐份匹配；实际初始TCP差0.1052mm、接受参考差0.0666µm，不声称状态完全相同或独立发布结果。选择器真实到达各120次，C6/C0非零41/52次。C0在74/86/109查询有3次d=0回退的raw阶段诊断否，原L1编译通过；不改判raw，不晋级FAST/GATE。
+
+**新机制证据：** 所有41/52次非零修正只推进10个source atoms，均未消费到第20点的回落。原native解释器、真实两次过去ACK的同状态参考分解中，C6 118/120、C0 119/120可计量；额外垂直参考差累计+175.000/+222.415mm，对应基线垂直增量−162.506/−190.025mm。它是条件于已观测状态的参考分解，不是替代B0物理轨迹。query0缺过去ACK、C6 query10端点复演差39.6µm仍UNKNOWN，1e-7m原比较阈值未放宽。
+
+C6/C0实际TCP最近物体原点仍111.79/111.18mm，原成功Teacher为12.97mm；两组消费jaw始终42mm。接收参考相对TCP全程RMS43.19/36.75mm（不是未导出的MRT实际选中参考），不能以没有旧B0腕碰撞宣称任务进步。旧暴露缓存已有CLOSE/LIFT/HOLD闭爪行为；D9新54段仍全PREGRASP，42 TRAIN/12留出，未填补新近场阶段。下一CPU工作先核对物理意图与重锚控制参考的评分目标，再独立研究累计修正约束，不同时改两因素、不追加SFT或新物理角色。
+
+新增两卡71,406tick、240请求、720/720组件；本夜累计13启动188,789tick：Teacher2/2、原B0 0/1、C6 0/1、C0 0/1、意向C6技术失效1及探针7分开保留。正式仍3600/9250；固定4557 START/4553 COMPLETE of10136，历史缺4保留；五头后150不续、M6未READY。当前四租约CLOSED、已记录全部进程终态、Core无自有GPU计算进程；05:56 Hopper无owner PBS。原控制/物理保护与单owner/Journal不变，Goal未完成。
+
+[完整科学结果和限制](V914/F1_SHARED_PAIR_RESULT.md) · [真实两卡终态](V914/F1_SHARED_PAIR_TERMINAL_ACTUAL.json) · [结算](V914/F1_SHARED_PAIR_SETTLEMENT_ACTUAL.json) · [匹配与合同分项](V914/PAIR_MATCH_AND_CONTRACT_ACTUAL.json) · [夹爪/阶段/跟踪](V914/TASK_JAW_STAGE_PUBLIC_ACTUAL.json) · [原生参考分解](V914/BUMP_REPLANNING_AUDIT_ACTUAL.json) · [评分目标源码契约](V914/SCORE_GOAL_SOURCE_CONTRACT_ACTUAL.json) · [下一CPU-only范围](V914/REFERENCE_CARRY_CPU_SCOPE.json)。以下为此前时点快照；旧在途状态不作为当前状态。
+
+
 ## V9.14 共享显存实测通过；已批F1原生任务启动 · 2026-12-02 05:28快照
 
 原已封存B0 query49在冷态.60/.50完整Control→prefix→F7-B链均完成3/3组件，实际噪声不变、输出与历史.75逐字节一致；不是全部输入数值等价。实测.50活跃峰值14,011,418,368 B、池峰值16,897,179,648 B、RSS峰值7,472,541,696 B。新版本计算配置预留完整.50容量17,175,674,880 B及原2GiB余量、32GiB主存准入，24GiB进程组上限；旧.75/36GiB胶囊和旧plain-Control冷态负结果保留，原物理保护不变。6/512诊断组件独立计账，新固定1361/1361、global4557/4553 of10136；正式仍3600/9250。

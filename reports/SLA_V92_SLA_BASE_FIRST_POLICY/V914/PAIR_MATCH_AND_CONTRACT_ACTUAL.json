@@ -1,0 +1,57 @@
+{
+  "epoch": 1796162284.6788511,
+  "paired_conditions": [
+    "C6",
+    "C0"
+  ],
+  "new_cards": 2,
+  "reset": 1721046573,
+  "policy_seed": 531914000,
+  "actual_noise_queries_equal": 120,
+  "actual_noise_query_denominator": 120,
+  "measured_initial_TCP_policy_xyz_difference_m": 0.00010516677589887942,
+  "measured_initial_accepted_reference_xyz_difference_m": 6.664001874625056e-08,
+  "measured_initial_accepted_reference_angle_difference_deg": 3.3099000653130053e-06,
+  "exact_initial_state_equality_claim": false,
+  "all_cases_same_composite_weights_and_compute_profile": true,
+  "live_selector_arms_and_calls": {
+    "C6": {
+      "arm": "P6",
+      "calls": 120
+    },
+    "C0": {
+      "arm": "P0",
+      "calls": 120
+    }
+  },
+  "C0_baseline_raw_stage_diagnostic_refusals": [
+    {
+      "query": 74,
+      "selected_d_m": 0,
+      "raw_stage_diagnostic_pass": false,
+      "original_compiled_L1_pass": true
+    },
+    {
+      "query": 86,
+      "selected_d_m": 0,
+      "raw_stage_diagnostic_pass": false,
+      "original_compiled_L1_pass": true
+    },
+    {
+      "query": 109,
+      "selected_d_m": 0,
+      "raw_stage_diagnostic_pass": false,
+      "original_compiled_L1_pass": true
+    }
+  ],
+  "C6_all120_raw_stage_diagnostic_pass": true,
+  "all_nonzero_candidate_additional_checks_pass": true,
+  "original_L1_consumed_program_safety_and_G40_unchanged": true,
+  "no_relabeling_of_raw_diagnostic_refusals": true,
+  "no_qualification_or_task_success_promotion": true,
+  "dataset_original_head_train_flag_is_legacy_not_new_F9_membership": true,
+  "D9_actual_F9_TRAIN_rows": 42,
+  "D9_correction_heldout_rows": 12,
+  "D9_all54_PREGRASP": true,
+  "no_new_formal_updates_or_neural_calls": true
+}

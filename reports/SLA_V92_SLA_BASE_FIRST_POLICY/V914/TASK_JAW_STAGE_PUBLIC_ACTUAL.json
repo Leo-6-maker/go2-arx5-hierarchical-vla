@@ -1,0 +1,5439 @@
+{
+  "source": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/CODE_TASK_JAW_AUDIT_05/v914_task_jaw_stage_audit.py",
+    "sha256": "0b4f64bdc632daae866504cf2120037b4382cb32cbc08507f2d0731fb249eb54"
+  },
+  "prespec": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/TASK_JAW_STAGE_AUDIT_03/PRESPEC.json",
+    "sha256": "3691a42c430928b4ee815bd022532a080d0739bedb250c02f1c99bdad9c76cfa"
+  },
+  "inventory": [
+    {
+      "origin": "D9",
+      "phase": "PREGRASP",
+      "head_train": false,
+      "rows": 54
+    },
+    {
+      "origin": "OLD",
+      "phase": "CLOSE",
+      "head_train": false,
+      "rows": 20
+    },
+    {
+      "origin": "OLD",
+      "phase": "CLOSE",
+      "head_train": true,
+      "rows": 37
+    },
+    {
+      "origin": "OLD",
+      "phase": "DESCEND",
+      "head_train": false,
+      "rows": 7
+    },
+    {
+      "origin": "OLD",
+      "phase": "DESCEND",
+      "head_train": true,
+      "rows": 42
+    },
+    {
+      "origin": "OLD",
+      "phase": "HOLD",
+      "head_train": false,
+      "rows": 18
+    },
+    {
+      "origin": "OLD",
+      "phase": "HOLD",
+      "head_train": true,
+      "rows": 22
+    },
+    {
+      "origin": "OLD",
+      "phase": "LIFT",
+      "head_train": false,
+      "rows": 20
+    },
+    {
+      "origin": "OLD",
+      "phase": "LIFT",
+      "head_train": true,
+      "rows": 136
+    },
+    {
+      "origin": "OLD",
+      "phase": "PREGRASP",
+      "head_train": false,
+      "rows": 13
+    },
+    {
+      "origin": "OLD",
+      "phase": "PREGRASP",
+      "head_train": true,
+      "rows": 45
+    }
+  ],
+  "cached_summaries": [
+    {
+      "scope": "OLD_EXPOSED78",
+      "phase": "PREGRASP",
+      "rows": 13,
+      "masked_prefix_points": 130,
+      "baseline_jaw_MAE_mm": 0.004000000011598892,
+      "target_below38mm_rows": 0,
+      "baseline_below38mm_rows": 0,
+      "UNKNOWN_context_rows": 8
+    },
+    {
+      "scope": "OLD_EXPOSED78",
+      "phase": "CLOSE",
+      "rows": 19,
+      "masked_prefix_points": 186,
+      "baseline_jaw_MAE_mm": 1.5436836519165147,
+      "target_below38mm_rows": 9,
+      "baseline_below38mm_rows": 12,
+      "UNKNOWN_context_rows": 0
+    },
+    {
+      "scope": "OLD_EXPOSED78",
+      "phase": "LIFT",
+      "rows": 20,
+      "masked_prefix_points": 198,
+      "baseline_jaw_MAE_mm": 0.32210001245028796,
+      "target_below38mm_rows": 20,
+      "baseline_below38mm_rows": 20,
+      "UNKNOWN_context_rows": 0
+    },
+    {
+      "scope": "OLD_EXPOSED78",
+      "phase": "HOLD",
+      "rows": 18,
+      "masked_prefix_points": 180,
+      "baseline_jaw_MAE_mm": 0.004000000011603229,
+      "target_below38mm_rows": 18,
+      "baseline_below38mm_rows": 18,
+      "UNKNOWN_context_rows": 0
+    },
+    {
+      "scope": "OLD_EXPOSED78",
+      "phase": "DESCEND",
+      "rows": 7,
+      "masked_prefix_points": 70,
+      "baseline_jaw_MAE_mm": 0.050770164313753856,
+      "target_below38mm_rows": 0,
+      "baseline_below38mm_rows": 0,
+      "UNKNOWN_context_rows": 0
+    },
+    {
+      "scope": "TRAIN42",
+      "phase": "PREGRASP",
+      "rows": 42,
+      "masked_prefix_points": 420,
+      "baseline_jaw_MAE_mm": 0.0,
+      "target_below38mm_rows": 0,
+      "baseline_below38mm_rows": 0,
+      "UNKNOWN_context_rows": 0
+    },
+    {
+      "scope": "G01_EXPOSED12",
+      "phase": "PREGRASP",
+      "rows": 12,
+      "masked_prefix_points": 120,
+      "baseline_jaw_MAE_mm": 0.0,
+      "target_below38mm_rows": 0,
+      "baseline_below38mm_rows": 0,
+      "UNKNOWN_context_rows": 0
+    }
+  ],
+  "missing": [
+    {
+      "id": "ROW_078",
+      "reason": "NO_COMMON_MASK_PREFIX"
+    },
+    {
+      "id": "G02_0001",
+      "reason": "NO_EXECUTED_TEACHER_LABEL"
+    },
+    {
+      "id": "G02_0020",
+      "reason": "NO_EXECUTED_TEACHER_LABEL"
+    },
+    {
+      "id": "G02_0040",
+      "reason": "NO_EXECUTED_TEACHER_LABEL"
+    },
+    {
+      "id": "G02_0060",
+      "reason": "NO_EXECUTED_TEACHER_LABEL"
+    }
+  ],
+  "label_metadata_max_difference_m": 4.3717767947426545e-09,
+  "inactive_padding_not_scored_max_difference_m": 0.002004260218305024,
+  "original_masks_labels_and_arrays_unchanged": true,
+  "raw_working_action_jaw_codec": "2mm+40mm*fraction",
+  "compiled_wire_jaw_codec": "44mm*mechanical_fraction",
+  "absolute_Teacher_labels_in_m": true,
+  "native": [
+    {
+      "case": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/D0_03/V914_D0_00_B0/RESULT.private.json",
+        "sha256": "dca0240cfc26552f65d929544a71c94ba26833609c226e082f5d75bd0d6aa390"
+      },
+      "actual_ticks": 20803,
+      "query_denominator": 61,
+      "queries": [
+        {
+          "query": 0,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 1,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 2,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 3,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 4,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 5,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 6,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 7,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 8,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 9,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 10,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 11,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 12,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 13,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 14,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 15,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 16,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 17,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 18,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 19,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 20,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 21,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 22,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 23,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 24,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 25,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 26,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 27,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 28,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041100874031332,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 29,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 30,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 31,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.040700921060628156,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 32,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 33,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 34,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.04052484986804593,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 35,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 36,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.04048869878571546,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 37,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.04098367321444611,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 38,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041573562822520796,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 39,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.04167661004100341,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 40,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.04172975998241497,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 41,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.04092919375587407,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 42,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.04153804422247387,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 43,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.04099357019384492,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 44,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.040128318264633416,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 45,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.03972487644742256,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 46,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041943892314751395,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 47,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.040470696732012805,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 48,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041129392931017215,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 49,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.036709327902135054,
+          "raw_suffix_only_below38mm": true
+        },
+        {
+          "query": 50,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.032401372908844366,
+          "raw_suffix_only_below38mm": true
+        },
+        {
+          "query": 51,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.040841262509258035,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 52,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.04110713705655911,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 53,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.04127784184201588,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 54,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.04087945321021861,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 55,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.04046769340237671,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 56,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.03925046743382171,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 57,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.040671149118020195,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 58,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.031493676828848134,
+          "raw_suffix_only_below38mm": true
+        },
+        {
+          "query": 59,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.04181328423845016,
+          "raw_H40_min_jaw_m": 0.019150056844635,
+          "raw_suffix_only_below38mm": true
+        },
+        {
+          "query": 60,
+          "full_P10": false,
+          "confirmed_atoms": 3,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.030580169997611463,
+          "raw_suffix_only_below38mm": true
+        }
+      ],
+      "full_P10": 60,
+      "confirmed_atoms": 603,
+      "raw_P10_min_jaw_m": 0.04181328423845016,
+      "raw_H40_min_jaw_m": 0.019150056844635,
+      "suffix_only_below38mm_queries": 5,
+      "emitted_min_jaw_m": 0.041813284238450155,
+      "measured_min_jaw_m": 0.04178437255309275,
+      "emitted_measured_max_difference_m": 3.2778232849382805e-05,
+      "selectors": 0,
+      "selection_d_counts": {},
+      "selected_original_compilation_pass": true,
+      "selected_raw_stage_refusal_count": 0,
+      "nonzero_additional_checks_all_pass": true,
+      "selections": [],
+      "solver_selected_policy_ID_still_not_observed": true,
+      "tracking": {
+        "points": 603,
+        "missing": {},
+        "accepted_reference_position_RMS_mm": 25.944056046922256,
+        "accepted_reference_position_mean_error_mm": [
+          -4.6298618120107236,
+          -8.620762155427435,
+          -20.72327771910987
+        ],
+        "minimum_TCP_object_origin_distance_m": 0.03131518567995645,
+        "minimum_accepted_reference_object_origin_distance_m": 0.03865156874122826,
+        "reference_is_ACK_receiver_not_observed_MRT_selected_policy": true,
+        "minimum_distance_is_not_a_new_grasp_or_safety_gate": true
+      }
+    },
+    {
+      "case": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/F1_ONLY_TECH02_RESOURCE_SHARED50_01/V914_F1_TECH02_C6/RESULT.private.json",
+        "sha256": "2588b7f06f437d90196ffb691d0f553b7fa3d5b1d5405c2bde4ba971c060c5bb"
+      },
+      "actual_ticks": 35703,
+      "query_denominator": 120,
+      "queries": [
+        {
+          "query": 0,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 1,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 2,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 3,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 4,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 5,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 6,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 7,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 8,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 9,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 10,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 11,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 12,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 13,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 14,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 15,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 16,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 17,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 18,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 19,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 20,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 21,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 22,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 23,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 24,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 25,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 26,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 27,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 28,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.04180810292806888,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 29,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 30,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 31,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 32,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 33,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 34,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 35,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 36,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.04146397365600587,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 37,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 38,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 39,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 40,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 41,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041556310487007614,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 42,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 43,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.04190819166321352,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 44,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.04132293561901861,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 45,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041141929055057494,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 46,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 47,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041712905937598785,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 48,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 49,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.040535857485549234,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 50,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.04119774179020687,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 51,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 52,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 53,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 54,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 55,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041740151865770715,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 56,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.04164404333251887,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 57,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 58,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 59,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.04199112618236714,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 60,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 61,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 62,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.04174372381909614,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 63,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041227308498662976,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 64,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 65,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 66,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 67,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 68,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041038812510892,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 69,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 70,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 71,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041693147384458146,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 72,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.039680485642629375,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 73,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.04109329286491176,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 74,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.03965361795545724,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 75,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 76,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 77,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041717419575875665,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 78,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 79,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.04138537995048914,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 80,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.040543696603627076,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 81,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.04192833005812299,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 82,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 83,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.04151913788638086,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 84,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 85,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 86,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.040346790012710666,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 87,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 88,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041343358006788164,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 89,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.040322982132538224,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 90,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.04094796474005105,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 91,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.04187894381040399,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 92,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 93,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 94,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.04123028939009838,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 95,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 96,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 97,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 98,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 99,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 100,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 101,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.04082863732439599,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 102,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 103,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.04154809832934707,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 104,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 105,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 106,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.04178686942389008,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 107,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 108,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.04180386214928756,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 109,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.04115907917507814,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 110,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 111,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 112,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 113,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.04162134103440901,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 114,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041227194925621886,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 115,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 116,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 117,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041533758749373935,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 118,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.040973167588331465,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 119,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        }
+      ],
+      "full_P10": 120,
+      "confirmed_atoms": 1200,
+      "raw_P10_min_jaw_m": 0.041999999999999996,
+      "raw_H40_min_jaw_m": 0.03965361795545724,
+      "suffix_only_below38mm_queries": 0,
+      "emitted_min_jaw_m": 0.04199999999999999,
+      "measured_min_jaw_m": 0.041980308374513525,
+      "emitted_measured_max_difference_m": 1.969162548646347e-05,
+      "selectors": 120,
+      "selection_d_counts": {
+        "0.005": 33,
+        "0.0025": 8,
+        "0.0": 79
+      },
+      "selected_original_compilation_pass": true,
+      "selected_raw_stage_refusal_count": 0,
+      "nonzero_additional_checks_all_pass": true,
+      "selections": [
+        {
+          "query": 0,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.2155524635524024
+        },
+        {
+          "query": 1,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.2095975249137076
+        },
+        {
+          "query": 2,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.188847832676732
+        },
+        {
+          "query": 3,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.2468738378415587
+        },
+        {
+          "query": 4,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.2329197039709001
+        },
+        {
+          "query": 5,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.235320262505951
+        },
+        {
+          "query": 6,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.4884827182426648
+        },
+        {
+          "query": 7,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.4307032887538753
+        },
+        {
+          "query": 8,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.3955923464842286
+        },
+        {
+          "query": 9,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.3730642638535926
+        },
+        {
+          "query": 10,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.3522150098718981
+        },
+        {
+          "query": 11,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.5301796624229098
+        },
+        {
+          "query": 12,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.4737238402850892
+        },
+        {
+          "query": 13,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.4547773784294264
+        },
+        {
+          "query": 14,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.4544424969792473
+        },
+        {
+          "query": 15,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.448661439281615
+        },
+        {
+          "query": 16,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0025,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.7247691586221947
+        },
+        {
+          "query": 17,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.487587941492258
+        },
+        {
+          "query": 18,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 19,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 20,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0025,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.7411994856708048
+        },
+        {
+          "query": 21,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 22,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 23,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 24,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 25,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 26,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 27,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 28,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 29,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 30,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 31,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 32,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 33,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 34,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 35,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 36,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 37,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0025,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.7614069600565259
+        },
+        {
+          "query": 38,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 39,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 40,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 41,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 42,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 43,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0025,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.7739646471522406
+        },
+        {
+          "query": 44,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0025,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.7723255695668527
+        },
+        {
+          "query": 45,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 46,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0025,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.7830286650438865
+        },
+        {
+          "query": 47,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 48,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.5568756093573342
+        },
+        {
+          "query": 49,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.5395633099374137
+        },
+        {
+          "query": 50,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0025,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.7776871077139447
+        },
+        {
+          "query": 51,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 52,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 53,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 54,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 55,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 56,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 57,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 58,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 59,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 60,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 61,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 62,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 63,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.5925159331733454
+        },
+        {
+          "query": 64,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 65,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 66,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 67,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 68,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 69,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.5510636831409457
+        },
+        {
+          "query": 70,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 71,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 72,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 73,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 74,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 75,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.592669341029307
+        },
+        {
+          "query": 76,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.5764023436501517
+        },
+        {
+          "query": 77,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 78,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.5726189518320766
+        },
+        {
+          "query": 79,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.551818006867805
+        },
+        {
+          "query": 80,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0025,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.7789191815048042
+        },
+        {
+          "query": 81,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 82,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 83,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 84,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 85,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 86,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 87,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.5716509886714292
+        },
+        {
+          "query": 88,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.5687363878983973
+        },
+        {
+          "query": 89,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.5616175589072654
+        },
+        {
+          "query": 90,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.5713354584008101
+        },
+        {
+          "query": 91,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.5577785171049285
+        },
+        {
+          "query": 92,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.5407480841944619
+        },
+        {
+          "query": 93,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.537904659800411
+        },
+        {
+          "query": 94,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 95,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.5158423202309947
+        },
+        {
+          "query": 96,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 97,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 98,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 99,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 100,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 101,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 102,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 103,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 104,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 105,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 106,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 107,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 108,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 109,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 110,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 111,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 112,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 113,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 114,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 115,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 116,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 117,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 118,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 119,
+          "arm": "P6",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        }
+      ],
+      "solver_selected_policy_ID_still_not_observed": true,
+      "tracking": {
+        "points": 1200,
+        "missing": {},
+        "accepted_reference_position_RMS_mm": 43.19263322105713,
+        "accepted_reference_position_mean_error_mm": [
+          -7.722526315111142,
+          -10.145233440160217,
+          -40.35265444502963
+        ],
+        "minimum_TCP_object_origin_distance_m": 0.11178514604419855,
+        "minimum_accepted_reference_object_origin_distance_m": 0.14792871785693973,
+        "reference_is_ACK_receiver_not_observed_MRT_selected_policy": true,
+        "minimum_distance_is_not_a_new_grasp_or_safety_gate": true
+      }
+    },
+    {
+      "case": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/F1_ONLY_TECH02_RESOURCE_SHARED50_01/V914_F1_TECH02_C0/RESULT.private.json",
+        "sha256": "a794e8d9dd59c9ee76f9ddb959ccaaf808e52e568eaddb2bb398669898d9017e"
+      },
+      "actual_ticks": 35703,
+      "query_denominator": 120,
+      "queries": [
+        {
+          "query": 0,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 1,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 2,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 3,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 4,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 5,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 6,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 7,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 8,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 9,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 10,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 11,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 12,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 13,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 14,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 15,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 16,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 17,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 18,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 19,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 20,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 21,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 22,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 23,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 24,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 25,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 26,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 27,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 28,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041711469945687224,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 29,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 30,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 31,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.04154764527448614,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 32,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 33,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 34,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.04151697373002335,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 35,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 36,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.0407630245787045,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 37,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.0414649282584091,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 38,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 39,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 40,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.0419148228421622,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 41,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.04113717087999123,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 42,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 43,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041538376895251715,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 44,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041522441385000115,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 45,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.04093265434959691,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 46,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 47,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041656343569093326,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 48,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 49,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.04123391021955594,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 50,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.0411018287309166,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 51,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041962775090604504,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 52,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 53,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 54,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 55,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041763579798039886,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 56,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.04191462702587353,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 57,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 58,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 59,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041513717711503764,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 60,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 61,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 62,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 63,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 64,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 65,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 66,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 67,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 68,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.04125795535239475,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 69,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 70,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 71,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041506264292696986,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 72,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.040329268006223926,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 73,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041177200127443574,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 74,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.03993021595714927,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 75,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 76,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 77,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041625456348793916,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 78,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 79,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.04165336908464094,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 80,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041605120600844835,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 81,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 82,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 83,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041571880582258754,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 84,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 85,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 86,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.04061960542358882,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 87,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 88,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.04180285105624351,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 89,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.04092592562006989,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 90,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.04109643812542106,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 91,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.0418744951972784,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 92,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 93,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 94,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.04163643023930322,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 95,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 96,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 97,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 98,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 99,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 100,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 101,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.040422372103841545,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 102,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 103,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.04132116553620027,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 104,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 105,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 106,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.04159545548045421,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 107,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 108,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.04173043742786695,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 109,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.04105689649678716,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 110,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.04196833074061355,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 111,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 112,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 113,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.04177509235712522,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 114,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.0411798596120644,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 115,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 116,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 117,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.04166076396980522,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 118,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.04132319890300587,
+          "raw_suffix_only_below38mm": false
+        },
+        {
+          "query": 119,
+          "full_P10": true,
+          "confirmed_atoms": 10,
+          "raw_P10_min_jaw_m": 0.041999999999999996,
+          "raw_H40_min_jaw_m": 0.041999999999999996,
+          "raw_suffix_only_below38mm": false
+        }
+      ],
+      "full_P10": 120,
+      "confirmed_atoms": 1200,
+      "raw_P10_min_jaw_m": 0.041999999999999996,
+      "raw_H40_min_jaw_m": 0.03993021595714927,
+      "suffix_only_below38mm_queries": 0,
+      "emitted_min_jaw_m": 0.04199999999999999,
+      "measured_min_jaw_m": 0.041984523150065636,
+      "emitted_measured_max_difference_m": 1.7630422190904882e-05,
+      "selectors": 120,
+      "selection_d_counts": {
+        "0.005": 40,
+        "0.0": 68,
+        "0.0025": 12
+      },
+      "selected_original_compilation_pass": true,
+      "selected_raw_stage_refusal_count": 3,
+      "nonzero_additional_checks_all_pass": true,
+      "selections": [
+        {
+          "query": 0,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.0489187204873964
+        },
+        {
+          "query": 1,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.2588100133243785
+        },
+        {
+          "query": 2,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.0649961293911119
+        },
+        {
+          "query": 3,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.090472255771875
+        },
+        {
+          "query": 4,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.0872416292405198
+        },
+        {
+          "query": 5,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.0945165072335783
+        },
+        {
+          "query": 6,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.1159532084554087
+        },
+        {
+          "query": 7,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 8,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.2424600554753908
+        },
+        {
+          "query": 9,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.221673831532577
+        },
+        {
+          "query": 10,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.2282586351387792
+        },
+        {
+          "query": 11,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0025,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.6111043740391864
+        },
+        {
+          "query": 12,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 13,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0025,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.6124287772433092
+        },
+        {
+          "query": 14,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0025,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.6377095168916966
+        },
+        {
+          "query": 15,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.3154732616094265
+        },
+        {
+          "query": 16,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 17,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 18,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 19,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 20,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 21,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 22,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 23,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 24,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 25,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 26,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 27,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 28,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 29,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 30,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 31,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 32,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 33,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0025,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.7263054639529827
+        },
+        {
+          "query": 34,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 35,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 36,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 37,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 38,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0025,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.7300954636770882
+        },
+        {
+          "query": 39,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 40,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 41,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 42,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0025,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.7327893609630252
+        },
+        {
+          "query": 43,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.4496978576245638
+        },
+        {
+          "query": 44,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 45,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 46,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 47,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 48,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 49,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 50,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 51,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0025,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.7537450812309601
+        },
+        {
+          "query": 52,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0025,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.7520638238850879
+        },
+        {
+          "query": 53,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.4924274693711368
+        },
+        {
+          "query": 54,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.491608528007724
+        },
+        {
+          "query": 55,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.4877474089815976
+        },
+        {
+          "query": 56,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.4850081721411783
+        },
+        {
+          "query": 57,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 58,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 59,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.4638530161387067
+        },
+        {
+          "query": 60,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 61,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 62,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 63,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 64,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 65,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 66,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.489889140696242
+        },
+        {
+          "query": 67,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0025,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.7415775635995132
+        },
+        {
+          "query": 68,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.4551004876601752
+        },
+        {
+          "query": 69,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.4536714786932805
+        },
+        {
+          "query": 70,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 71,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.4352398073131383
+        },
+        {
+          "query": 72,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.4453213584613636
+        },
+        {
+          "query": 73,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0025,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.7281163811480553
+        },
+        {
+          "query": 74,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": false,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 75,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.455974568829248
+        },
+        {
+          "query": 76,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 77,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.4315172555354678
+        },
+        {
+          "query": 78,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 79,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 80,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.420464573587438
+        },
+        {
+          "query": 81,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 82,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 83,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.4208764789342538
+        },
+        {
+          "query": 84,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 85,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 86,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": false,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 87,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.7860597267140719
+        },
+        {
+          "query": 88,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.425188767996623
+        },
+        {
+          "query": 89,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0025,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.7109184315818808
+        },
+        {
+          "query": 90,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 91,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 92,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.4063997587960984
+        },
+        {
+          "query": 93,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.4171373831204193
+        },
+        {
+          "query": 94,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0025,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.6994075143199012
+        },
+        {
+          "query": 95,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 96,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 97,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 98,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.4179894378805784
+        },
+        {
+          "query": 99,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 100,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.382841388444625
+        },
+        {
+          "query": 101,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 102,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 103,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.406245099848853
+        },
+        {
+          "query": 104,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 105,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.410348799928542
+        },
+        {
+          "query": 106,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 107,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.4271880783504614
+        },
+        {
+          "query": 108,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.4262694474446675
+        },
+        {
+          "query": 109,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": false,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 110,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.4105639021001863
+        },
+        {
+          "query": 111,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 112,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 113,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.4044091807716796
+        },
+        {
+          "query": 114,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 115,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 116,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 117,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.422354766248347
+        },
+        {
+          "query": 118,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.0,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 0.0
+        },
+        {
+          "query": 119,
+          "arm": "P0",
+          "active": true,
+          "d_m": 0.005,
+          "original_pass": true,
+          "raw_pass": true,
+          "jaw11": true,
+          "source_progress_preserved": true,
+          "gain_mm": 1.5134835916016058
+        }
+      ],
+      "solver_selected_policy_ID_still_not_observed": true,
+      "tracking": {
+        "points": 1200,
+        "missing": {},
+        "accepted_reference_position_RMS_mm": 36.75243003472252,
+        "accepted_reference_position_mean_error_mm": [
+          -6.418453153464158,
+          -9.817761840054462,
+          -34.06350079550544
+        ],
+        "minimum_TCP_object_origin_distance_m": 0.11117772089163377,
+        "minimum_accepted_reference_object_origin_distance_m": 0.14788864165286159,
+        "reference_is_ACK_receiver_not_observed_MRT_selected_policy": true,
+        "minimum_distance_is_not_a_new_grasp_or_safety_gate": true
+      }
+    }
+  ],
+  "Teacher_tracking": {
+    "points": 710,
+    "missing": {},
+    "accepted_reference_position_RMS_mm": 20.688312827708486,
+    "accepted_reference_position_mean_error_mm": [
+      -2.4211829457167267,
+      -7.89164529733939,
+      -10.851034891072105
+    ],
+    "minimum_TCP_object_origin_distance_m": 0.012967867231302459,
+    "minimum_accepted_reference_object_origin_distance_m": 0.02188855534813461,
+    "reference_is_ACK_receiver_not_observed_MRT_selected_policy": true,
+    "minimum_distance_is_not_a_new_grasp_or_safety_gate": true,
+    "result": {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/D0_03/V914_D0_00_TEACHER/RESULT.private.json",
+      "sha256": "23620bd3dee1b2d1f0ae3526bd507d725cb4e779d164d87e0ebcfa10f25ea64c"
+    },
+    "role": "TEACHER_NOT_AUTONOMOUS"
+  },
+  "common_clock_prefix_tracking": [
+    {
+      "case": "V914_D0_00_B0",
+      "points": 603,
+      "accepted_reference_position_RMS_mm": 25.944056046922256,
+      "mean_error_mm": [
+        -4.6298618120107236,
+        -8.620762155427435,
+        -20.72327771910987
+      ]
+    },
+    {
+      "case": "V914_F1_TECH02_C6",
+      "points": 603,
+      "accepted_reference_position_RMS_mm": 46.13089565689003,
+      "mean_error_mm": [
+        -10.158145206767733,
+        -7.334142884003646,
+        -43.51446079497431
+      ]
+    },
+    {
+      "case": "V914_F1_TECH02_C0",
+      "points": 603,
+      "accepted_reference_position_RMS_mm": 37.9090301082182,
+      "mean_error_mm": [
+        -7.55621778415176,
+        -7.285575768094366,
+        -35.38418074242767
+      ]
+    }
+  ],
+  "common_clock_prefix_does_not_match_diverging_states_or_prove_causal_effect": true,
+  "initial_comparisons": [
+    {
+      "comparator": [
+        "HISTORICAL_B0",
+        "V914_F1_TECH02_C6"
+      ],
+      "observed_policy_state_xyz_difference_m": 1.1983097491686221e-05,
+      "accepted_reference_xyz_difference_m": 1.011332270540165e-07,
+      "accepted_reference_rotation_difference_deg": 3.7083311961746123e-06
+    },
+    {
+      "comparator": [
+        "HISTORICAL_B0",
+        "V914_F1_TECH02_C0"
+      ],
+      "observed_policy_state_xyz_difference_m": 0.00010392155698342077,
+      "accepted_reference_xyz_difference_m": 6.50593981019146e-08,
+      "accepted_reference_rotation_difference_deg": 3.845492820835274e-06
+    }
+  ],
+  "no_exact_initial_match_claim": true,
+  "native_episodes_not_independent_release_population": true,
+  "cached_stage_support_not_actual_native_stage_reach": true,
+  "new_neural_calls": 0,
+  "new_optimizer_updates": 0,
+  "new_Worlds": 0,
+  "new_physics_ticks": 0,
+  "private_full_result": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/TASK_JAW_STAGE_AUDIT_03/ACTUAL.json",
+    "sha256": "496c1e1f6f1ac290e0422ff7ddfbd2497901779833ce0b90ecafff87f7d00fea"
+  },
+  "publication_drops_raw_state_and_pose_arrays": true
+}

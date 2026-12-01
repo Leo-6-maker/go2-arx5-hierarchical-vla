@@ -1,0 +1,155 @@
+{
+  "status": "V914_D0_FINITE_STAGE_TERMINAL",
+  "reason": "ALL_EIGHT_D0_COMPLETE_TASK_ARMS_TERMINAL",
+  "started_cards": [
+    "V914_F1_TECH02_C6",
+    "V914_F1_TECH02_C0"
+  ],
+  "results": [
+    {
+      "id": "V914_F1_TECH02_C6",
+      "condition_role": "B0",
+      "scene_name": "CHV1-TRAIN-F1-G03",
+      "family": "F1",
+      "result": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/F1_ONLY_TECH02_RESOURCE_SHARED50_01/V914_F1_TECH02_C6/RESULT.private.json",
+        "sha256": "2588b7f06f437d90196ffb691d0f553b7fa3d5b1d5405c2bde4ba971c060c5bb"
+      },
+      "spec": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/F1_ONLY_TECH02_RESOURCE_SHARED50_01/V914_F1_TECH02_C6/EXECUTION_SPEC.json",
+        "sha256": "4f3965035c31bdea9539a5c99953a6ffd285e3ece9ff0339d32b7f4849743ae2"
+      },
+      "code": 0,
+      "native_ticks": 35703,
+      "model_requests": 120,
+      "safe_clean": true,
+      "ACK_trace_integrity": true,
+      "task_success": false,
+      "autonomous": true,
+      "Teacher_assisted_student": false,
+      "first_unmet_phase": "GRASP",
+      "score": {
+        "schema": "SLA_V6_MULTITASK_NATIVE_SCORE",
+        "instruction": "HOLD-blue",
+        "task_success": false,
+        "native_step": 35703,
+        "base_directional_motion_m": 0.16899679796113065,
+        "lift_m": 0.0,
+        "inside_selected_region": null,
+        "target_grasp": false,
+        "wrong_object_grasp_ever": false,
+        "wrong_object_contact_ever": false,
+        "released": true,
+        "gripper_open_fraction": 0.9544603172788241,
+        "TCP_retreat_m": 0.11874474629598118,
+        "stable_release_condition": false,
+        "states": 30001,
+        "missing_native_intervals": 0,
+        "unsafe_states": 0,
+        "ever_target_grasp": false,
+        "ever_target_lift20mm": false,
+        "maximum_lift_m": 0.0,
+        "longest_grasp_lift_hold_s": 0.0,
+        "longest_stable_released_retreat_s": 0.0,
+        "events": {
+          "base80mm": {
+            "native_step": 8791,
+            "native_time_s": 17.582000000001134
+          }
+        },
+        "task_privileged_truth_in_student_input": false,
+        "clock": "ACTUAL_2MS_NATIVE_STREAM"
+      },
+      "score_is_complete_terminal": true,
+      "last_safe_score_tick": null,
+      "terminal_reason": "FIXED_TASK_BUDGET_EXHAUSTED",
+      "unsafe": false,
+      "technical_failure": false,
+      "shutdown_clean": true,
+      "physics_stops": [],
+      "mobile_safety_stop": null,
+      "task_atoms": 1200,
+      "not_independent_confirmation": true,
+      "scientific_condition": "C6"
+    },
+    {
+      "id": "V914_F1_TECH02_C0",
+      "condition_role": "B0",
+      "scene_name": "CHV1-TRAIN-F1-G03",
+      "family": "F1",
+      "result": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/F1_ONLY_TECH02_RESOURCE_SHARED50_01/V914_F1_TECH02_C0/RESULT.private.json",
+        "sha256": "a794e8d9dd59c9ee76f9ddb959ccaaf808e52e568eaddb2bb398669898d9017e"
+      },
+      "spec": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/F1_ONLY_TECH02_RESOURCE_SHARED50_01/V914_F1_TECH02_C0/EXECUTION_SPEC.json",
+        "sha256": "af3d75a0ebfb6a5faa88037d6b62b9e7f645b9e9810e2e88925ced301822f74b"
+      },
+      "code": 0,
+      "native_ticks": 35703,
+      "model_requests": 120,
+      "safe_clean": true,
+      "ACK_trace_integrity": true,
+      "task_success": false,
+      "autonomous": true,
+      "Teacher_assisted_student": false,
+      "first_unmet_phase": "GRASP",
+      "score": {
+        "schema": "SLA_V6_MULTITASK_NATIVE_SCORE",
+        "instruction": "HOLD-blue",
+        "task_success": false,
+        "native_step": 35703,
+        "base_directional_motion_m": 0.18422552558323854,
+        "lift_m": 0.0,
+        "inside_selected_region": null,
+        "target_grasp": false,
+        "wrong_object_grasp_ever": false,
+        "wrong_object_contact_ever": false,
+        "released": true,
+        "gripper_open_fraction": 0.9545468764072311,
+        "TCP_retreat_m": 0.12983664567878633,
+        "stable_release_condition": false,
+        "states": 30001,
+        "missing_native_intervals": 0,
+        "unsafe_states": 0,
+        "ever_target_grasp": false,
+        "ever_target_lift20mm": false,
+        "maximum_lift_m": 0.0,
+        "longest_grasp_lift_hold_s": 0.0,
+        "longest_stable_released_retreat_s": 0.0,
+        "events": {
+          "base80mm": {
+            "native_step": 9413,
+            "native_time_s": 18.826000000000445
+          }
+        },
+        "task_privileged_truth_in_student_input": false,
+        "clock": "ACTUAL_2MS_NATIVE_STREAM"
+      },
+      "score_is_complete_terminal": true,
+      "last_safe_score_tick": null,
+      "terminal_reason": "FIXED_TASK_BUDGET_EXHAUSTED",
+      "unsafe": false,
+      "technical_failure": false,
+      "shutdown_clean": true,
+      "physics_stops": [],
+      "mobile_safety_stop": null,
+      "task_atoms": 1200,
+      "not_independent_confirmation": true,
+      "scientific_condition": "C0"
+    }
+  ],
+  "known_ticks": 71406,
+  "unknown_results": 0,
+  "component_counts": {
+    "START": 720,
+    "COMPLETE": 720
+  },
+  "model_process_seconds": 1332.167349100113,
+  "worker_exit": 0,
+  "remaining_unstarted": [],
+  "source": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/CODE_SHARED_F1_01/v914_shared_f1.py",
+    "sha256": "f44c530752eca34bf0c9b0b0747b26a25ab978d1d267827a583c170e8fb9a05f"
+  }
+}
