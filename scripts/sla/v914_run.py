@@ -42,7 +42,7 @@ def terminal(card,path,sp,code):
 def run(root):
     import json
     assert os.getuid()==2009
-    out=root/'V914/D0_01';prepared=read(out/'PREPARED_ENTRY.json');reg=read(out/'COMPARISON.json');roster=role(reg)
+    out=root/'V914/D0_03';prepared=read(out/'PREPARED_ENTRY.json');reg=read(out/'COMPARISON.json');roster=role(reg)
     assert read(out/'NATIVE_CPU_QUALIFICATION_ACTUAL.json')['passed']
     assert not(out/'EXECUTION_SPEC.json').exists()and not(out/'control/LEASE.json').exists()
     for r in [prepared['parent'],prepared['worker']]+[c['spec']for c in prepared['cases']]:assert sha(Path(r['path']))==r['sha256']

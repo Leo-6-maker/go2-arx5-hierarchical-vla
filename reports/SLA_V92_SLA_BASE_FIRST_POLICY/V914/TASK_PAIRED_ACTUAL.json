@@ -1,0 +1,129 @@
+{
+  "schema": "V914_D0_TASK_PROGRESS_ACTUAL",
+  "snapshot_epoch": 1796146402.7600338,
+  "stage": "TERMINAL",
+  "cards": [
+    {
+      "id": "V914_D0_00_TEACHER",
+      "condition_role": "TEACHER",
+      "scene_name": "CHV1-TRAIN-F1-G03",
+      "family": "F1",
+      "native_ticks": 23453,
+      "model_requests": 0,
+      "safe_clean": true,
+      "ACK_trace_integrity": true,
+      "task_success": true,
+      "autonomous": false,
+      "Teacher_assisted_student": false,
+      "first_unmet_phase": "COMPLETE",
+      "score": {
+        "schema": "SLA_V6_MULTITASK_NATIVE_SCORE",
+        "instruction": "HOLD-blue",
+        "task_success": true,
+        "native_step": 23453,
+        "base_directional_motion_m": 0.10763849600694375,
+        "lift_m": 0.02496210020062961,
+        "inside_selected_region": null,
+        "target_grasp": true,
+        "wrong_object_grasp_ever": false,
+        "wrong_object_contact_ever": false,
+        "released": false,
+        "gripper_open_fraction": 0.4335684895621225,
+        "TCP_retreat_m": 0.018382639165794672,
+        "stable_release_condition": false,
+        "states": 17751,
+        "missing_native_intervals": 0,
+        "unsafe_states": 0,
+        "ever_target_grasp": true,
+        "ever_target_lift20mm": true,
+        "maximum_lift_m": 0.02496210020062961,
+        "longest_grasp_lift_hold_s": 1.098000000001342,
+        "longest_stable_released_retreat_s": 0.0,
+        "events": {
+          "base80mm": {
+            "native_step": 11003,
+            "native_time_s": 22.005999999998682
+          },
+          "target_grasp": {
+            "native_step": 20521,
+            "native_time_s": 41.042000000004194
+          },
+          "target_lift20mm": {
+            "native_step": 22904,
+            "native_time_s": 45.80800000001002
+          }
+        },
+        "task_privileged_truth_in_student_input": false,
+        "clock": "ACTUAL_2MS_NATIVE_STREAM"
+      },
+      "terminal_reason": "TASK_SUCCESS"
+    },
+    {
+      "id": "V914_D0_00_B0",
+      "condition_role": "B0",
+      "scene_name": "CHV1-TRAIN-F1-G03",
+      "family": "F1",
+      "native_ticks": 20803,
+      "model_requests": 61,
+      "safe_clean": false,
+      "ACK_trace_integrity": true,
+      "task_success": false,
+      "autonomous": true,
+      "Teacher_assisted_student": false,
+      "first_unmet_phase": "BASE80",
+      "score": {},
+      "terminal_reason": null
+    },
+    {
+      "id": "V914_D0_01_TEACHER",
+      "condition_role": "TEACHER",
+      "scene_name": "CHV1-TRAIN-F2-G01",
+      "status": "NOT_STARTED",
+      "recorded_process_confirmed_live": null
+    },
+    {
+      "id": "V914_D0_01_B0",
+      "condition_role": "B0",
+      "scene_name": "CHV1-TRAIN-F2-G01",
+      "status": "NOT_STARTED",
+      "recorded_process_confirmed_live": null
+    },
+    {
+      "id": "V914_D0_02_TEACHER",
+      "condition_role": "TEACHER",
+      "scene_name": "CHV1-TRAIN-F1-G02",
+      "status": "NOT_STARTED",
+      "recorded_process_confirmed_live": null
+    },
+    {
+      "id": "V914_D0_02_B0",
+      "condition_role": "B0",
+      "scene_name": "CHV1-TRAIN-F1-G02",
+      "status": "NOT_STARTED",
+      "recorded_process_confirmed_live": null
+    },
+    {
+      "id": "V914_D0_03_TEACHER",
+      "condition_role": "TEACHER",
+      "scene_name": "CHV1-TRAIN-F2-G02",
+      "status": "NOT_STARTED",
+      "recorded_process_confirmed_live": null
+    },
+    {
+      "id": "V914_D0_03_B0",
+      "condition_role": "B0",
+      "scene_name": "CHV1-TRAIN-F2-G02",
+      "status": "NOT_STARTED",
+      "recorded_process_confirmed_live": null
+    }
+  ],
+  "Teacher_completed": 1,
+  "Teacher_success": 1,
+  "B0_completed": 1,
+  "B0_success": 0,
+  "known_terminal_ticks": 44256,
+  "historical_Teacher_not_counted_as_new": true,
+  "new_science_pool_max60_not_added": true,
+  "old_neural_weights_control_and_safety_unchanged": true,
+  "private_progress_SHA256": "0d7389285ca9d765db5565852d1a780fb77443fc0d61745753ebd435c48b9fa0"
+}
