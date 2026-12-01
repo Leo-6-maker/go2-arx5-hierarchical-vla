@@ -2,7 +2,9 @@
 
 ## V9.14 Task-first：Teacher两族2/2；B0首次自主0/1；F1首卡技术失效、C0未启动 · 2026-12-02
 
-**03:11 SGT更新：** 已批准的C6→C0技术后继由同一有限执行器进入后台资源等待，PID3163762实查存活，每600秒检查一次，不另建队列或调度器，等待中不持GPU/World租约。原36GiB主存及SLA显存/82GiB磁盘门不变；观察时MemAvailable约21.28GiB，GPU0空闲13761MiB、GPU1空闲3101MiB，尚未启动两卡。资源通过后自动建立新鲜不可变时间窗、重验原生入口和真实site，再按原两卡合同执行；首卡技术/安全失败即关闭第二张，不自动重放未知状态。原全局GPU保守上界与截止双重约束等待，未扩预算。两次真实native CPU入口与冷绑定身份检查已通过，但不冒称实际GPU/物理资格。Hopper实查无本用户live PBS。此后台安排新增模型/训练/World/tick均0；原11启动117383tick及Teacher2/2、B0自主0/1不变。[后台实际回执](V914/F1_RESOURCE_WAIT_OBSERVED_01.json) · [原生CPU冷绑定证明](V914/F1_RESOURCE_COLD_REBIND_CPU_ACTUAL.json)。
+**03:30 SGT更新：** 首个后台等待进程3163762已在零GPU/World/积分状态关闭：补查真实运行环境时发现选择器缺v914_probe_math导入路径，原冷绑定检查未覆盖这一运行依赖。已将原合格NumPy数学依赖完整放入新不可变运行目录，用实际native解释器及未来后台环境确认选择器/数学模块导入，并重新通过两卡入口预检。新等待进程3175011实查存活，路径V914/F1_ONLY_TECH02_WAIT02，每600秒检查原资源门，通过后才新建窗口、取得原owner/WorldLock并执行已批C6→C0；首卡技术/安全失败即不启第二张。等待不持GPU/World租约，不增科学样本，不重开旧World。全局GPU保守上界采用原完整夜间池21600秒作为上界，以覆盖后续合法Hopper作业；实际夜间预约仍为900秒，不把上界冒称实耗或新预约。原11启动117383tick、Teacher2/2、有效B0自主0/1不变。[零副作用关闭](V914/WAIT01_ZERO_EFFECT_DEPENDENCY_CLOSE_ACTUAL.json) · [真实运行依赖与两入口资格](V914/WAIT02_NATIVE_RUNTIME_IMPORT_ACTUAL.json) · [新等待进程回执](V914/WAIT02_RESOURCE_OBSERVED_01.json)。
+
+M4仅在两卡等待实际Core资源期间，按原V913已授权次要分支推进：固定复制事前CPU已合格的M3，只加当前base6，不按G01选择前驱、不继承失败参数或Adam。414窗当前测量全部存在；19个历史ACK UNKNOWN仍保留，TRAIN324单独拟合归一化，不将回归人口用于拟合。真实native特征与原定义最大差异2.43e-16、归一化后完全一致。Hopper逐数组重建与Core一致，原训练代码字节保持，无本owner在途PBS、scratch空闲约230.65GiB。现阶段新PBS/更新仍0；原M4独立额度250（先资格2→fresh100，原门通过才150）、固定432、夜间原池均未扩大。[原生特征资格](V914/M4_NATIVE_FEATURE_PORT_ACTUAL.json) · [已登记M4次要用途绑定](V914/M4_SECONDARY_SCOPE_ACTUAL.json)。
 
 执行固定计划`0d3bc20e`，沿用原owner、Journal、WorldLock/PBS。F1-G03 Teacher完成移动107.64mm／抬升24.96mm／保持1.098s；新鲜F2-G01 Teacher完成91.54mm／25.28mm／1.246s，均原保护、安全清洁关闭。两族Teacher为2/2，不是自主策略成绩。B0在F1-G03为0/1，20,803 tick腕部x5_link6与蓝块非法接触STOP，之后零积分；最后安全评分20,703 tick已移动111.35mm、尚未抓持，首次未完成阶段已纠正为GRASP，原始缺终态detail及旧BASE80报告保留。
 

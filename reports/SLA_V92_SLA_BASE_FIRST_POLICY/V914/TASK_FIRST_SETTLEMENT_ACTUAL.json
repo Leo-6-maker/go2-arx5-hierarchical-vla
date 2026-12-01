@@ -40,7 +40,7 @@
     "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/CODE_PROBE_04/v914_progress.py",
     "sha256": "5ca1203a1423e5d0f6c2bccac3dcaf48c1bc7a0b870e49cc9ba2b56b2b881eb9"
   },
-  "snapshot_epoch": 1796152275.3850448,
+  "snapshot_epoch": 1796153485.9151127,
   "B0_completed": 1,
   "B0_success": 0,
   "intended_C6_attempts": 1,
@@ -84,9 +84,9 @@
   "technical_successor_native_entry_CPU_pass": true,
   "technical_successor_service_admission": "DEFERRED_ACTUAL_SINGLE_GPU_AND_HOST_HEADROOM_REQUIRED",
   "background_readiness_wait": {
-    "pid": 3163762,
+    "pid": 3175011,
     "alive_at_observation": true,
-    "receipt": "F1_RESOURCE_WAIT_OBSERVED_01.json",
+    "receipt": "WAIT02_RESOURCE_OBSERVED_01.json",
     "starts": 0,
     "ticks": 0,
     "components": 0,
@@ -94,6 +94,9 @@
     "poll_seconds": 600,
     "no_GPU_or_World_lease": true,
     "no_second_scheduler": true,
-    "source_commit": "01498c39d5ad04254681af2e6ee4f80d3a7fac35"
-  }
+    "source_commit": "973d24a353d36ae00acec97e55208c4d2859f6f9",
+    "prior_wait_pid": 3163762,
+    "prior_wait_closed_known_zero_dependency_repair": true
+  },
+  "M4_secondary_status": "REAL_FEATURE_AND_TRANSFER_CONTRACT_READY_NO_PBS_YET"
 }
