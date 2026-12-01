@@ -20,7 +20,8 @@ def bound_run(stage='F1_ONLY_TECH02'):
         ('upper+15600','upper+5000'),("time()>5000","time()>4000"),
         ('reserved_this_stage_GPU_seconds=15600','reserved_this_stage_GPU_seconds=5000'),
         ('physics_start_cap=8,tick_cap=285624','physics_start_cap=2,tick_cap=71406'),
-        ("+35703<=285624","+35703<=71406")]
+        ("+35703<=285624","+35703<=71406"),
+        ('upper=572400+70843+900+', 'upper=572400+70843+21600+')]
     for before,after in changes:
         assert source.count(before)==1,(before,source.count(before));source=source.replace(before,after)
     def terminal(card,*args):
@@ -43,19 +44,27 @@ def wait_then_run(root):
     from scripts.pi0292.durable import OwnerLock,write as update
     from m38_gpu_preflight_v1 import check_gpu
     from v914_resource_rebind import fresh
-    out=root/'V914/F1_ONLY_TECH02';worker=read(out/'WORKER_PREPARED.json');site=read(Path(worker['site_binding']['path']))
+    prepared_out=root/'V914/F1_ONLY_TECH02';out=root/'V914/F1_ONLY_TECH02_WAIT02'
+    worker=read(prepared_out/'WORKER_PREPARED.json');site=read(Path(worker['site_binding']['path']))
     assert os.getuid()==2009
-    assert ref(out/'WORKER_PREPARED.json')==read(out/'PREPARED_ENTRY.json')['worker']
+    assert read(prepared_out/'ZERO_EFFECT_DEPENDENCY_REPAIR_CLOSE_ACTUAL.json')['process_terminal_verified']
+    assert read(out/'NATIVE_RUNTIME_IMPORT_ACTUAL.json')['passed']
+    assert ref(prepared_out/'WORKER_PREPARED.json')==read(prepared_out/'PREPARED_ENTRY.json')['worker']
     # Retain the original conservative two-GPU elapsed-time upper ledger.
     # Waiting does not reserve GPU time, but cannot outlive that ledger either.
     import datetime
     origin=datetime.datetime.fromisoformat('2026-11-29T16:04:32.670911+08:00').timestamp()
-    until=min(1796445712-5600,origin+(320*3600-572400-70843-900-5000)/2-60)
-    with closing(OwnerLock(out/'PENDING_ACTIVATION.lock')):
-        assert not(out/'RESOURCE_WAIT_TERMINAL.json').exists()and not(out/'EXECUTION_SPEC.json').exists()
+    # The complete authorized night pool upper bound covers later legal Hopper
+    # work. It is not reported as a new PBS reservation or actual GPU usage.
+    until=min(1796445712-5600,origin+(320*3600-572400-70843-21600-5000)/2-60)
+    with closing(OwnerLock(prepared_out/'PENDING_ACTIVATION.lock')):
+        assert not(out/'RESOURCE_WAIT_TERMINAL.json').exists()and not(prepared_out/'EXECUTION_SPEC.json').exists()
         write(out/'RESOURCE_WAIT_SUPERVISOR.private.json',dict(pid=os.getpid(),epoch=time.time(),source=ref(Path(__file__)),
             original_owner='EXISTING_LOCAL_PC',single_approved_stage_only=True,no_queue_or_new_scheduler=True,
-            global_wait_deadline_epoch=until,poll_seconds=600,no_GPU_or_World_lease_while_waiting=True))
+            global_wait_deadline_epoch=until,poll_seconds=600,no_GPU_or_World_lease_while_waiting=True,
+            conservative_night_pool_upper_s=21600,actual_prior_night_reserved_s=900,
+            prepared_original_capsule=ref(prepared_out/'PREPARED_ENTRY.json'),
+            known_zero_effect_predecessor=ref(prepared_out/'ZERO_EFFECT_DEPENDENCY_REPAIR_CLOSE_ACTUAL.json')))
         status='WAITING';attempt=0;actual=None
         try:
             while time.time()<until:
@@ -70,13 +79,13 @@ def wait_then_run(root):
                     error=str(e)
                 update(out/'RESOURCE_WAIT_LAST_ACTUAL.json',dict(epoch=time.time(),check=attempt,ready=ready,
                     resource=resource,error=error,physics_ticks=0,model_calls=0,status='WAITING_ORIGINAL_RESOURCE_GATE'if not ready else'RESOURCE_READY',
-                    conservative_GPU_seconds_upper=572400+70843+900+math.ceil(2*(time.time()-origin)),
+                    conservative_GPU_seconds_upper=572400+70843+21600+math.ceil(2*(time.time()-origin)),
                     source=ref(Path(__file__))))
                 if ready:
                     # Build a fresh immutable window after waiting. No prior
                     # prepared capsule can be adopted if execution has begun.
-                    name='F1_ONLY_TECH02_RESOURCE_'+f'{attempt:03d}'
-                    actual=fresh(root,out,name,Path(__file__),complete_site=True)
+                    name='F1_ONLY_TECH02_RESOURCE_QUALIFIED_'+f'{attempt:03d}'
+                    actual=fresh(root,prepared_out,name,Path(__file__),complete_site=True)
                     write(out/'ACTUAL_EXECUTION_ROOT.json',dict(path=str(actual),prepared=ref(actual/'PREPARED_ENTRY.json'),epoch=time.time()))
                     run(root,name);status='FINITE_STAGE_RETURNED';return
                 wake=min(time.time()+600,until)

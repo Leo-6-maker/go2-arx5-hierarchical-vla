@@ -26,6 +26,11 @@ def fresh(root,original,target_name,run_script,*,complete_site=True):
     from go2arx5_vla.world_model.mfree_unattended_runtime_v1 import dirs
     from v914_f1_native import entry,validate
     m=entry();_,base,template=historical_ref();m.bind_native(template)
+    # Verify the real future actor dependency before any native execution.
+    # Mathematical qualification alone does not prove deployment imports.
+    import v914_live_selector
+    import v914_probe_math
+    assert ref(Path(v914_live_selector.__file__))==read(original/'ROSTER.json')['selector_source']
     dirs(target);dirs(target/'worker');(target/'worker/ipc').mkdir()
     reg=read(original/'COMPARISON.json')
     # Keep the original approved roster/allocation references, not rewritten copies.
@@ -55,7 +60,9 @@ def fresh(root,original,target_name,run_script,*,complete_site=True):
         cases.append(dict(id=row['id'],spec=ref(p)))
     write(target/'PREPARED_ENTRY.json',dict(parent=ref(target/'PARENT_PREPARED.json'),worker=ref(target/'WORKER_PREPARED.json'),cases=cases,
         known_predecessor_execution_zero=True,original_card_allocation_unchanged=True,original_deadline_not_extended=True,
-        new_native_entries_passed=True,physics_ticks=0,model_calls=0,source=ref(Path(__file__))))
+        new_native_entries_passed=True,actual_selector_dependency=ref(Path(v914_live_selector.__file__)),
+        actual_NumPy_dependency=ref(Path(v914_probe_math.__file__)),
+        physics_ticks=0,model_calls=0,source=ref(Path(__file__))))
     if complete_site:
         from go2arx5_vla.sla_adapter.site_v2 import validate as site_validate
         closed=read(target/'worker/SITE.json');closed['allocation']=dict(closed['allocation'],campaign_root=str(root/'V914/F1_ONLY_01'))

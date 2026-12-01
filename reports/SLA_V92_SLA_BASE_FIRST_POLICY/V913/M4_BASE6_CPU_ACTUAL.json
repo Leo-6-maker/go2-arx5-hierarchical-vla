@@ -1,0 +1,93 @@
+{
+  "passed": true,
+  "online_causal_port_qualified": true,
+  "qualification_scope": "Original live boundary writer plus exact archived real current-boundary packet extraction; no fresh World or task qualification",
+  "actual414_current_samples": true,
+  "all414_exact_V98_reordering": true,
+  "archived_boundary_roundtrips": [
+    {
+      "id": "ROW_000",
+      "actual_native_tick": 5703,
+      "same_original_measurement": true,
+      "field_source_hash": "22015d931c4afadf0b93d15b932936a60ba5304acf735eddea728ee2b78c857e"
+    },
+    {
+      "id": "ROW_061",
+      "actual_native_tick": 10203,
+      "same_original_measurement": true,
+      "field_source_hash": "05709a34c8c2a4c88fefde12ee06b6d438e4b0893e8893f1e0bd52cf27a97418"
+    },
+    {
+      "id": "ROW_360",
+      "actual_native_tick": 5953,
+      "same_original_measurement": true,
+      "field_source_hash": "f3dc412d9939e337ca0f106dc9fdc79635fa737a8d24acb67de8b73acd6f5fad"
+    },
+    {
+      "id": "ROW_381",
+      "actual_native_tick": 5953,
+      "same_original_measurement": true,
+      "field_source_hash": "6446c77bda8968cdcb3d3237d0b23adbdfefb4d603a3e453d21523f6e8ddea79"
+    },
+    {
+      "id": "ROW_402",
+      "actual_native_tick": 5953,
+      "same_original_measurement": true,
+      "field_source_hash": "de48efd71b538f32b73b1ed7bfe60146d11b8f7e8a8e740966dd2280576f03cf"
+    }
+  ],
+  "writer_source": {
+    "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-main3800-core-matched-native-dev6-20261122-01/source/scripts/wm02/mobile_boundary_runner_v1.py",
+    "sha256": "f6cc471a45388a72ad67e35ba236b2d5c7d5892edb6a55b8dd331243334c0fde"
+  },
+  "measurement_definition_source": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V98/CODE_CPU_01/v98_execution_replay.py",
+    "sha256": "1d90915bb8269920419b1fb32e6d5befe0ca151909c5865ad7f0795511ba3d0b"
+  },
+  "source_order": [
+    "mount_height",
+    "pitch",
+    "roll",
+    "vx_yaw_world",
+    "vy_yaw_world",
+    "wz_body"
+  ],
+  "units": [
+    "m",
+    "rad",
+    "rad",
+    "m/s",
+    "m/s",
+    "rad/s"
+  ],
+  "IMU_lever_arm_m": [
+    -0.02557,
+    0.0,
+    0.04232
+  ],
+  "current_MPC_observation_can_have_original_ROS_delay": true,
+  "no_future_ACK_or_finite_differenced_velocity": true,
+  "normalizer_fit_TRAIN324_only": true,
+  "normalizer_mean": [
+    0.43716498022830047,
+    0.007804948736430834,
+    0.05085471563650594,
+    0.0008522370342339136,
+    0.00100888185223917,
+    0.00095888202634374
+  ],
+  "normalizer_std": [
+    0.005036203025457376,
+    0.02742864525531693,
+    0.01603949760969256,
+    0.008239300205670765,
+    0.009900371392956863,
+    0.011366121302723117
+  ],
+  "std_floor": 1e-06,
+  "raw_historical_fields_not_new_physically_measured_samples": true,
+  "native_method_cold_qualification_still_required": true,
+  "model_calls": 0,
+  "optimizer_updates": 0,
+  "physics_ticks": 0
+}
