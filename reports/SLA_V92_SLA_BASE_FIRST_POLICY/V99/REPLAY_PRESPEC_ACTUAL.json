@@ -1,0 +1,212 @@
+{
+  "schema": "V99_FIXED_PRE_RESULT_RECOVERABILITY_PROTOCOL",
+  "epoch": 1796093701.6005867,
+  "base_commit": "431671697f90e2c71cb9fa0d22afaca750d854e4",
+  "actual_user_scope": "V9.9 CPU-only recoverability and feasible handoff",
+  "registry": {
+    "path": "V99/CPU_REPLAY_01/REPLAY_REGISTRY.private.json",
+    "sha256": "78db45bfd4616885474063a3eba1977428dc8bba4f17720062573801e0e55a11"
+  },
+  "public_rows": [
+    {
+      "id": "V94_R4_DIAG_R1_01",
+      "kind": "STUDENT",
+      "family": "F1",
+      "scene": "ba55a65ce2d5a57917ec4f1d49ee38af15c4e495d10a5b8781d06ce6e787f723",
+      "split": "AUDIT",
+      "queries": [
+        1,
+        25,
+        49,
+        74
+      ]
+    },
+    {
+      "id": "V94_R4_DIAG_R1_03",
+      "kind": "STUDENT",
+      "family": "F2",
+      "scene": "ccd1854c196ff477692f0dc585324293ca512d88d6e81974fdbbb213f7a0e85c",
+      "split": "DEVELOPMENT",
+      "queries": [
+        1,
+        15,
+        29,
+        43
+      ]
+    },
+    {
+      "id": "V95_F7B_SE_R2_01",
+      "kind": "STUDENT",
+      "family": "F1",
+      "scene": "ba55a65ce2d5a57917ec4f1d49ee38af15c4e495d10a5b8781d06ce6e787f723",
+      "split": "AUDIT",
+      "queries": [
+        1,
+        28,
+        55,
+        83
+      ]
+    },
+    {
+      "id": "V95_F7B_SE_R2_02",
+      "kind": "STUDENT",
+      "family": "F2",
+      "scene": "ccd1854c196ff477692f0dc585324293ca512d88d6e81974fdbbb213f7a0e85c",
+      "split": "DEVELOPMENT",
+      "queries": [
+        1,
+        17,
+        33,
+        49
+      ]
+    },
+    {
+      "id": "V95X_F7B_DATA_02",
+      "kind": "STUDENT",
+      "family": "F1",
+      "scene": "ba55a65ce2d5a57917ec4f1d49ee38af15c4e495d10a5b8781d06ce6e787f723",
+      "split": "AUDIT",
+      "queries": [
+        1,
+        30,
+        59,
+        89
+      ]
+    },
+    {
+      "id": "V95X_F7B_DATA_11",
+      "kind": "STUDENT",
+      "family": "F2",
+      "scene": "9bf333de0c825720de884e965781f525bb431bf24ee222341a9af3c58e84ca07",
+      "split": "AUDIT",
+      "queries": [
+        1,
+        20,
+        40,
+        60
+      ]
+    },
+    {
+      "id": "MEV1-TRAIN-F1-NEAR_NEG-01-HOLD-blue",
+      "kind": "TEACHER_CONTINUOUS",
+      "family": "F1",
+      "scene": "0cb262f32873f66f90869105bbb71b64cd2b44c8de56129a457f31851468fc76",
+      "split": "DEVELOPMENT",
+      "queries": [
+        1,
+        27,
+        52,
+        55,
+        64
+      ]
+    },
+    {
+      "id": "CHV1-TRAIN-F2-HOLD-blue-00",
+      "kind": "TEACHER_CONTINUOUS",
+      "family": "F2",
+      "scene": "ccd1854c196ff477692f0dc585324293ca512d88d6e81974fdbbb213f7a0e85c",
+      "split": "DEVELOPMENT",
+      "queries": [
+        1,
+        33,
+        58,
+        61,
+        70
+      ]
+    },
+    {
+      "id": "CHV1-TRAIN-F1-HOLD-blue-02",
+      "kind": "TEACHER_CONTINUOUS",
+      "family": "F1",
+      "scene": "ba55a65ce2d5a57917ec4f1d49ee38af15c4e495d10a5b8781d06ce6e787f723",
+      "split": "AUDIT",
+      "queries": [
+        1,
+        30,
+        57,
+        60,
+        69
+      ]
+    },
+    {
+      "id": "CHV1-TRAIN-F2-HOLD-blue-02",
+      "kind": "TEACHER_CONTINUOUS",
+      "family": "F2",
+      "scene": "9bf333de0c825720de884e965781f525bb431bf24ee222341a9af3c58e84ca07",
+      "split": "AUDIT",
+      "queries": [
+        1,
+        33,
+        58,
+        61,
+        70
+      ]
+    },
+    {
+      "id": "V97_D9_F1_FIT_01",
+      "kind": "ACTUAL_FAILED_HANDOFF",
+      "family": "F1",
+      "scene": "30ddc30db168df862036b38e72dc0ec1af8188a47d26aa4e0757679a0f1e2e13",
+      "split": "KNOWN_REGRESSION",
+      "queries": [
+        3
+      ]
+    },
+    {
+      "id": "V97_D9_F1_CLOCK_SUCCESSOR_01",
+      "kind": "ACTUAL_FAILED_HANDOFF",
+      "family": "F1",
+      "scene": "30ddc30db168df862036b38e72dc0ec1af8188a47d26aa4e0757679a0f1e2e13",
+      "split": "KNOWN_REGRESSION",
+      "queries": [
+        3
+      ]
+    }
+  ],
+  "fixed_student_selection": "four structurally complete real boundaries at floor([0,1/3,2/3,1]*(N-1))",
+  "fixed_teacher_selection": "first complete noninitial query in each recorded phase",
+  "split": "whole scene; known failures regression only; developer/audit both within prior TRAIN, not formal DEV/TEST",
+  "protected_scenes_excluded_from_development_and_audit": true,
+  "known_D9_regressions_explicitly_requested_not_protected_episode_records": true,
+  "T0": "exact last two interval finite differences, z=v+tau*a; native NumPy rotation backend",
+  "T1": {
+    "window_velocities": 5,
+    "preserve_actual_last_interval_velocity": true,
+    "preserve_actual_last_interval_angular_velocity": true,
+    "acceleration_estimate": "least squares past five interval velocities constrained to current last-interval velocity",
+    "objective": "closest inner state to v+tau*a_LS within original command-radius ball and acceleration-radius ball about preserved velocity",
+    "inner_translation_radius_m_s": 0.0075,
+    "inner_angular_radius_rad_s": 0.02,
+    "original_acceleration_m_s2": 0.25,
+    "original_angular_acceleration_rad_s2": 1.0,
+    "translation_tau_s": 0.15,
+    "angular_tau_s": 0.3,
+    "solver": "Dykstra intersection of two balls, 512 iterations, 1e-12 feasibility tolerance",
+    "no_fit_to_H40_span_or_known_failure": true,
+    "no_window_or_radius_search": true,
+    "constraints_are_explicit_estimator_design_not_true_hidden_Teacher_state": true
+  },
+  "normal_Teacher_true_state_preserved_no_resynchronization": true,
+  "admission": "unchanged Teacher H40 + G7 + exact L1 preview/wire; original static IK/contact remains shadow-only as in native route",
+  "INFEASIBLE_definition": "analytic empty intersection only; other candidate gate failures are REJECTED without global infeasibility claim",
+  "native_proposal_requires": {
+    "both_regression_cases_full_compile": true,
+    "all_audit_Student_boundaries_full_compile": true,
+    "unchanged_original_Teacher_replay": true,
+    "no_new_G7_or_contract_regression": true,
+    "new_scientific_allocation": true
+  },
+  "physics_ticks": 0,
+  "model_calls": 0,
+  "optimizer_updates": 0,
+  "World_restore": false,
+  "max_CPU_cores": 2,
+  "max_memory_bytes": 17179869184,
+  "max_compute_wall_s": 7200,
+  "source": {
+    "path": "V99/CODE_CPU_02/v99_handoff_prepare.py",
+    "sha256": "f6af617c288a66cb61ccbbcfb94ab267eec2fb1147058be90ae56b8542ccfe55"
+  },
+  "public_export_metadata_only": true,
+  "original_private_receipt_SHA256": "1dc2d075a166143913e9f76d9e90db9880bb6905383d7d225c0df479da0d9e82"
+}

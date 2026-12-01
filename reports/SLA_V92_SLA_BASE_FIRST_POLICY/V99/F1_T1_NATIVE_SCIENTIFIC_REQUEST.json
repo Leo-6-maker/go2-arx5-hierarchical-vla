@@ -1,0 +1,68 @@
+{
+  "schema": "V99_T1_F1_FRESH_NATIVE_SCIENCE_REQUEST",
+  "status": "NOT_GRANTED_NOT_STARTED",
+  "actual_grant": false,
+  "scientific_question": "Can T1 preserve real S->T->S->T handoffs and yield >=8 genuine corrections under the unchanged executor?",
+  "card": {
+    "id": "V99_D9_F1_T1_QUAL_01",
+    "scene": "CHV1-TRAIN-F1-G03",
+    "reset": 1721046573,
+    "policy_seed": 531985000,
+    "max_native_ticks": 35703,
+    "max_Student_combos": 40,
+    "max_experience_components": 120,
+    "split": "TRAIN_AUXILIARY_NOT_AUTONOMOUS",
+    "fresh_World_only": true
+  },
+  "only_new_factor": "T1 estimated internal filter state on subsequent Student->Teacher returns; original first Teacher initialization and role selector preserved",
+  "estimator_SHA256": "23e51904c817d3d0be10dc02b7b325eed6b1b411df8ab22bf3004c86833dbb39",
+  "prospective_CPU_conditions_pass": true,
+  "known_D9_both_original_static_shadows_pass": true,
+  "all_live_native_admission_and_original_guard_conditions_still_required": true,
+  "global_experience_caps_request": {
+    "starts_before": 24,
+    "starts_requested": 25,
+    "ticks_before": 856872,
+    "ticks_requested": 892575,
+    "combos_before": 2880,
+    "combos_requested": 2920,
+    "components_before": 8700,
+    "components_requested": 8820
+  },
+  "original_V97_caps_and_used_counters_not_rewritten": true,
+  "new_V99_role": {
+    "starts": 1,
+    "ticks": 35703,
+    "combos": 40,
+    "components": 120
+  },
+  "GPU_request": {
+    "max_resident_GPU_seconds": 1800,
+    "source": "explicitly reallocate unconsumed D9 GPU allowance, not an increase",
+    "D9_previous_used_seconds": 202.70231154374778,
+    "D9_original_cap_seconds": 6000,
+    "D9_unearmarked_remaining_after_requested1800": 3997.297688456252,
+    "global_GPU_hours_unchanged": 320,
+    "Hopper_hours_unchanged": 80,
+    "experience_GPU_seconds_unchanged": 16000
+  },
+  "formal_training_delta": 0,
+  "fixed_offline_delta": 0,
+  "engineering_request": false,
+  "no_critic_DATA06_10_or_G00_or_F2_heldout_slot_reassignment": true,
+  "frozen_control": "WBC/MPC/RL/PD/L1/G40 and all original physical and reference guards",
+  "original_deadline_sgt": "2026-12-05T12:41:52+08:00",
+  "single_existing_owner_Journal_WorldLock_dispatcher_only": true,
+  "pass_rules": {
+    "real_S_T_S_T": true,
+    "full_P10_ACK": true,
+    "genuine_corrections_at_least": 8,
+    "selected_Teacher_P10_min": 10,
+    "selected_Teacher_P10_max": 24,
+    "zero_illegal_contact_or_physical_STOP_or_unknown": true,
+    "all_original_data_admission": true
+  },
+  "on_failure": "Preserve terminal and costs, close qualification, no automatic replacement or remaining F2",
+  "conditional_followups": "Only original approved F2 and F9 eligibility may resume after this real gate and original data admission; no automatic new roles",
+  "CPU_success_not_physical_recovery_or_autonomous_success": true
+}

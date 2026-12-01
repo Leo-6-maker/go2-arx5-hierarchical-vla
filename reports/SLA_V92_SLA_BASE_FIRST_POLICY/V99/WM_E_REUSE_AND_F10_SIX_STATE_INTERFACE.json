@@ -1,0 +1,58 @@
+{
+  "schema": "V99_WME_REUSE_AND_F10_SIX_STATE_INTERFACE",
+  "source_commit": "431671697f90e2c71cb9fa0d22afaca750d854e4",
+  "reused_results": [
+    {
+      "file": "../V98/WM_E_TASK_PRESPEC_ACTUAL.json",
+      "sha256": "969ff47ce45aa3b51a69f655fb9c78519e09e6c19d8565d3d1bb91df40c30062"
+    },
+    {
+      "file": "../V98/WM_E_TASK_PREDICTION_ACTUAL.json",
+      "sha256": "26fefa2a992a590b057fc7e7ad2e0ab14eea1396813549de1744e0e805ea0236"
+    },
+    {
+      "file": "../V98/WM_E_FEATURE_BLOCKS_PRESPEC_ACTUAL.json",
+      "sha256": "6557f5b1167249cface746337cb196b8986c57b97e70868a6195dee49a32fc7c"
+    },
+    {
+      "file": "../V98/WM_E_FEATURE_BLOCKS_ACTUAL.json",
+      "sha256": "916d403c4ae705332c512e3729acbc803118455f6d839358cec9327dd2e42af7"
+    }
+  ],
+  "new_Ridge_fits": 0,
+  "new_SLA_updates": 0,
+  "new_F10_scientific_allocation": false,
+  "candidate_feature_count": 6,
+  "ordered_channels": [
+    "base_mount_height_m",
+    "pitch_rad",
+    "roll_rad",
+    "vx_IMU_yaw_frame_m_s",
+    "vy_IMU_yaw_frame_m_s",
+    "wz_body_rad_s"
+  ],
+  "velocity_frame_and_origin_explicit": true,
+  "current_measurement_only": true,
+  "simulator_qvel_derivation_not_hardware_port_qualification": true,
+  "separate_future_ablations": [
+    "past_state_history",
+    "TCP_tracking_residual"
+  ],
+  "previous_jaw_reference_already_visible": true,
+  "measured_jaw_width_already_visible": true,
+  "matched_future_training": {
+    "Control": "same six slots fixed zero",
+    "Treatment": "six true causal measurements",
+    "same_architecture_parameters_rng_optimizer_data_masks_action_outputs": true,
+    "no_formal_training_now": true
+  },
+  "future_response_model": {
+    "motion_and_jaw_separate": true,
+    "preexecution_jaw_candidate_required": true,
+    "proposed_candidate_source": "immutable compiled program.preview P10 jaw column frozen before install with native timestamp and content hash",
+    "not_acceptable": "future emitted_jaw ACK used as preexecution input",
+    "must_compare_with_actual_ACK_only_for_labels": true,
+    "driver_reference_width_is_per_slide_not_total_gap": true,
+    "deployment": false
+  }
+}

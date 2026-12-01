@@ -1,0 +1,882 @@
+{
+  "summary": [
+    {
+      "split": "KNOWN_REGRESSION",
+      "kind": "ACTUAL_FAILED_HANDOFF",
+      "method": "T0",
+      "n": 2,
+      "compile_pass": 1,
+      "status_distribution": {
+        "COMPILE_PASS": 1,
+        "REJECTED_CANDIDATE_NOT_PROVEN_GLOBALLY_INFEASIBLE": 1
+      },
+      "failure_distribution": {
+        "CONTINUOUS_TEACHER_RETAINS_15MM_H40_SPAN": 1
+      }
+    },
+    {
+      "split": "KNOWN_REGRESSION",
+      "kind": "ACTUAL_FAILED_HANDOFF",
+      "method": "T1",
+      "n": 2,
+      "compile_pass": 2,
+      "status_distribution": {
+        "COMPILE_PASS": 2
+      },
+      "failure_distribution": {}
+    },
+    {
+      "split": "DEVELOPMENT",
+      "kind": "STUDENT",
+      "method": "T0",
+      "n": 8,
+      "compile_pass": 7,
+      "status_distribution": {
+        "REJECTED_CANDIDATE_NOT_PROVEN_GLOBALLY_INFEASIBLE": 1,
+        "COMPILE_PASS": 7
+      },
+      "failure_distribution": {
+        "CONTINUOUS_TEACHER_RETAINS_15MM_H40_SPAN": 1
+      }
+    },
+    {
+      "split": "DEVELOPMENT",
+      "kind": "STUDENT",
+      "method": "T1",
+      "n": 8,
+      "compile_pass": 8,
+      "status_distribution": {
+        "COMPILE_PASS": 8
+      },
+      "failure_distribution": {}
+    },
+    {
+      "split": "DEVELOPMENT",
+      "kind": "TEACHER_CONTINUOUS",
+      "method": "T0",
+      "n": 10,
+      "compile_pass": 10,
+      "status_distribution": {
+        "COMPILE_PASS": 10
+      },
+      "failure_distribution": {}
+    },
+    {
+      "split": "DEVELOPMENT",
+      "kind": "TEACHER_CONTINUOUS",
+      "method": "T1",
+      "n": 10,
+      "compile_pass": 10,
+      "status_distribution": {
+        "COMPILE_PASS": 10
+      },
+      "failure_distribution": {}
+    },
+    {
+      "split": "AUDIT",
+      "kind": "STUDENT",
+      "method": "T0",
+      "n": 16,
+      "compile_pass": 15,
+      "status_distribution": {
+        "COMPILE_PASS": 15,
+        "REJECTED_CANDIDATE_NOT_PROVEN_GLOBALLY_INFEASIBLE": 1
+      },
+      "failure_distribution": {
+        "CONTINUOUS_TEACHER_RETAINS_15MM_H40_SPAN": 1
+      }
+    },
+    {
+      "split": "AUDIT",
+      "kind": "STUDENT",
+      "method": "T1",
+      "n": 16,
+      "compile_pass": 16,
+      "status_distribution": {
+        "COMPILE_PASS": 16
+      },
+      "failure_distribution": {}
+    },
+    {
+      "split": "AUDIT",
+      "kind": "TEACHER_CONTINUOUS",
+      "method": "T0",
+      "n": 10,
+      "compile_pass": 10,
+      "status_distribution": {
+        "COMPILE_PASS": 10
+      },
+      "failure_distribution": {}
+    },
+    {
+      "split": "AUDIT",
+      "kind": "TEACHER_CONTINUOUS",
+      "method": "T1",
+      "n": 10,
+      "compile_pass": 10,
+      "status_distribution": {
+        "COMPILE_PASS": 10
+      },
+      "failure_distribution": {}
+    }
+  ],
+  "matched": {
+    "unique_real_boundaries": 46,
+    "episodes": 12,
+    "scenes_including_known_regression": 5,
+    "T0_compile_pass": 43,
+    "T1_compile_pass": 46,
+    "paired_conditions": 92,
+    "independent_Student_audit": {
+      "episodes": 4,
+      "scenes": 2,
+      "boundaries": 16,
+      "T0_pass": 15,
+      "T1_pass": 16
+    },
+    "no_new_shadow_failure_on_common43": true,
+    "common_G7_jaw_evidence_identical": true,
+    "normal_Teacher_20_wire_documents_identical": true,
+    "maximum_observed_reference_segment_speed_m_s": 0.009869533420393721,
+    "maximum_actual_seam_translation_acceleration_m_s2": 0.011306208119779611,
+    "maximum_actual_seam_angular_acceleration_rad_s2": 0.028449723208953257,
+    "T1_shadow_status_distribution": {
+      "ORIGINAL_SHADOW_PASS": 30,
+      "ORIGINAL_SHADOW_REJECT": 16
+    },
+    "T1_shadow_reasons": {
+      "ORIGINAL_JOINT_ACCELERATION_REJECT": 7,
+      "ORIGINAL_FULL_NATIVE_CONTACT_REJECT:['task_right_pad', 'task_blue_cube_geom']": 5,
+      "ORIGINAL_FULL_NATIVE_CONTACT_REJECT:['task_left_pad', 'task_blue_cube_geom']": 2,
+      "ORIGINAL_FULL_NATIVE_CONTACT_REJECT:[None, 'task_table']": 2
+    }
+  },
+  "known_regression": [
+    {
+      "id": "V97_D9_F1_FIT_01",
+      "query": 3,
+      "kind": "ACTUAL_FAILED_HANDOFF",
+      "split": "KNOWN_REGRESSION",
+      "family": "F1",
+      "scene": "30ddc30db168df862036b38e72dc0ec1af8188a47d26aa4e0757679a0f1e2e13",
+      "native_step": 6453,
+      "actual_reference_velocity_m_s": [
+        0.007709860801696777,
+        0.0006475020200014114,
+        -0.00019073486328125
+      ],
+      "actual_reference_acceleration_m_s2": [
+        -0.019598007202148438,
+        -0.025688856840133667,
+        -0.005030632019042969
+      ],
+      "actual_reference_angular_velocity_rad_s": [
+        0.0001342181696887017,
+        -0.003121285343550931,
+        -5.5546017121225336e-05
+      ],
+      "actual_previous_jaw_reference_m": 0.04199999999999999,
+      "original_H40_span_threshold_m": 0.015000000001,
+      "executed": false,
+      "correction_label": false,
+      "method": "T0",
+      "filter_state": {
+        "method": "T0",
+        "actual_velocity_m_s": [
+          0.007709860801696777,
+          0.0006475020200014114,
+          -0.00019073486328125
+        ],
+        "actual_acceleration_finite_difference_m_s2": [
+          -0.019598007202148438,
+          -0.025688856840133667,
+          -0.005030632019042969
+        ],
+        "actual_angular_velocity_rad_s": [
+          0.0001342181696887017,
+          -0.003121285343550931,
+          -5.5546017121225336e-05
+        ],
+        "actual_angular_acceleration_finite_difference_rad_s2": [
+          0.0032287813833867646,
+          0.03260747487496514,
+          -0.003260766106864732
+        ],
+        "estimated_inner_velocity": [
+          0.004770159721374512,
+          -0.0032058265060186386,
+          -0.0009453296661376953
+        ],
+        "estimated_inner_angular_velocity": [
+          0.0011028525847047311,
+          0.006660957118938611,
+          -0.0010337758491806449
+        ],
+        "phase_and_jaw_clock_preserved": true,
+        "Teacher_commit_not_called": true,
+        "actual_internal_Teacher_state_during_Student_not_observed": true,
+        "explicit_new_filter_estimate_not_historical_fact": true
+      },
+      "status": "COMPILE_PASS",
+      "Teacher_phase": "PREGRASP",
+      "H40_span_m": 0.014043104577821059,
+      "H40_rotation_span_rad": 0.0046433692692687606,
+      "raw_geometry": {
+        "xyz_min_m": [
+          0.26598267950959875,
+          -0.008880761872312303,
+          0.7087219757030492
+        ],
+        "xyz_max_m": [
+          0.27940089157141373,
+          -0.004964736222078306,
+          0.7101652901541126
+        ],
+        "max_anchor_distance_m": 0.014043104577821059,
+        "path_length_m": 0.014152226093039975,
+        "max_anchor_rotation_rad": 0.004643369269182055,
+        "gripper_mechanical_fraction_min": 0.9545454545454544,
+        "gripper_mechanical_fraction_max": 0.9545454545454545,
+        "maximum_translation_speed_m_s": 0.007499859895196433,
+        "maximum_angular_speed_rad_s": 0.004167779770206756,
+        "maximum_finger_speed_m_s": 9.769962616701376e-17,
+        "maximum_discrete_translation_acceleration_m_s2": 0.14999719790392865,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.048174760676896855
+      },
+      "reference_geometry": {
+        "xyz_min_m": [
+          0.27722403407096863,
+          -0.004780817411758913,
+          0.7312325955449693
+        ],
+        "xyz_max_m": [
+          0.29064224613278355,
+          -0.0008647917615249162,
+          0.7326759099960328
+        ],
+        "max_anchor_distance_m": 0.014043104577821005,
+        "path_length_m": 0.014152226093039929,
+        "max_anchor_rotation_rad": 0.004643369269229875,
+        "gripper_mechanical_fraction_min": 0.9545454545454544,
+        "gripper_mechanical_fraction_max": 0.9545454545454545,
+        "maximum_translation_speed_m_s": 0.007499859895196667,
+        "maximum_angular_speed_rad_s": 0.004167779791517345,
+        "maximum_finger_speed_m_s": 9.769962616701376e-17,
+        "maximum_discrete_translation_acceleration_m_s2": 0.14999719790393334,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.048174760676911066
+      },
+      "actual_reference_seam": {
+        "incoming_segment_velocity_m_s": [
+          0.007709860801696777,
+          0.0006475020200014114,
+          -0.00019073486328125
+        ],
+        "outgoing_segment_velocity_m_s": [
+          0.007305460409652298,
+          0.0001611623481910865,
+          -0.0003008781606617106
+        ],
+        "translation_acceleration_m_s2": [
+          -0.008088007840889588,
+          -0.009726793436206499,
+          -0.0022028659476092116
+        ],
+        "angular_acceleration_rad_s2": [
+          0.0016271994906991523,
+          0.014492286889086744,
+          -0.0010350620914793742
+        ],
+        "original_limit_comparison_pass": true,
+        "added_readonly_diagnostic_not_threshold_change": true
+      },
+      "checks": {
+        "H40_original_envelope_pass": true,
+        "G7_original_pass": true,
+        "G7_margin": {
+          "first_seam_speed_m_s": 1.3877787807814457e-16,
+          "maximum_speed_m_s": 1.3877787807814457e-16,
+          "training_margin_exceeded": false,
+          "original_execution_speed_exceeded": false,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        },
+        "L1_preview_and_world_wire_pass": true,
+        "native_41point_documents": [
+          {
+            "cursor": 0,
+            "wire_sha256": "3921d9a0098735146fafa15ee7441a2a2ba84e74360ffa028469cbfc4827a406"
+          },
+          {
+            "cursor": 7,
+            "wire_sha256": "7bb8d39db9870944c97785aad393d6f9fed6984491bf440efc8612e3e8071af5"
+          }
+        ],
+        "static_fixed_root_shadow": {
+          "status": "ORIGINAL_SHADOW_PASS",
+          "evidence": {
+            "status": "PASS_CLONED_NATIVE_REFERENCE_CERTIFICATE_NOT_DYNAMIC_WBC_PROOF",
+            "certifier_revision": "FIVE_UPDATE_FINAL_FK_CHECK_V1",
+            "maximum_IK_updates_per_point": 5,
+            "position_tolerance_m": 1e-05,
+            "rotation_tolerance_rad": 0.0001,
+            "points": 1051,
+            "local_IK_iterations": 2103,
+            "physics_integrations": 0,
+            "actual_state_modified": false,
+            "max_joint_speed_rad_s": 0.034338964800542104,
+            "max_joint_acceleration_rad_s2": 0.6867798915359602,
+            "executed_reference_history_points": 2,
+            "Cartesian_reference_values_changed": false
+          }
+        },
+        "shadow_is_not_native_hard_gate_as_in_original_M_FREE": true,
+        "exact_wire_shadow_reused_from": {
+          "path": "V99/CPU_REPLAY_01/ATTEMPT_02/TEACHER_HANDOFF_FEASIBILITY_ACTUAL.json",
+          "sha256": "8623df46fe76c6b2dea1c4baa5bcd92a4296af9f2d097761e9a66721b0805669"
+        },
+        "live_guard_and_receiver_ACK": "NOT_RUN_NO_ACTIVE_WORLD_OR_AUTHORITY",
+        "all_physical_protections_not_qualified_by_CPU": true
+      }
+    },
+    {
+      "id": "V97_D9_F1_FIT_01",
+      "query": 3,
+      "kind": "ACTUAL_FAILED_HANDOFF",
+      "split": "KNOWN_REGRESSION",
+      "family": "F1",
+      "scene": "30ddc30db168df862036b38e72dc0ec1af8188a47d26aa4e0757679a0f1e2e13",
+      "native_step": 6453,
+      "actual_reference_velocity_m_s": [
+        0.007709860801696777,
+        0.0006475020200014114,
+        -0.00019073486328125
+      ],
+      "actual_reference_acceleration_m_s2": [
+        -0.019598007202148438,
+        -0.025688856840133667,
+        -0.005030632019042969
+      ],
+      "actual_reference_angular_velocity_rad_s": [
+        0.0001342181696887017,
+        -0.003121285343550931,
+        -5.5546017121225336e-05
+      ],
+      "actual_previous_jaw_reference_m": 0.04199999999999999,
+      "original_H40_span_threshold_m": 0.015000000001,
+      "executed": false,
+      "correction_label": false,
+      "method": "T1",
+      "filter_state": {
+        "method": "T1",
+        "actual_velocity_m_s": [
+          0.007709860801696777,
+          0.0006475020200014114,
+          -0.00019073486328125
+        ],
+        "actual_acceleration_finite_difference_m_s2": [
+          -0.019598007202148438,
+          -0.025688856840133667,
+          -0.005030632019042969
+        ],
+        "actual_angular_velocity_rad_s": [
+          0.0001342181696887017,
+          -0.003121285343550931,
+          -5.5546017121225336e-05
+        ],
+        "actual_angular_acceleration_finite_difference_rad_s2": [
+          0.0032287813833867646,
+          0.03260747487496514,
+          -0.003260766106864732
+        ],
+        "estimated_inner_velocity": [
+          0.007337093353271484,
+          -0.001243175938725471,
+          -2.491474151611331e-05
+        ],
+        "estimated_inner_angular_velocity": [
+          -0.00047901693504205346,
+          0.002292424001375516,
+          -0.0005324544064481644
+        ],
+        "phase_and_jaw_clock_preserved": true,
+        "Teacher_commit_not_called": true,
+        "actual_internal_Teacher_state_during_Student_not_observed": true,
+        "explicit_new_filter_estimate_not_historical_fact": true,
+        "acceleration_LS": [
+          -0.002485116322835286,
+          -0.012604519724845884,
+          0.0011054674784342446
+        ],
+        "angular_acceleration_LS": [
+          -0.002044117015769184,
+          0.01804569781642149,
+          -0.001589694631089797
+        ],
+        "translation_constraint": {
+          "unconstrained_inner_state": [
+            0.007337093353271484,
+            -0.001243175938725471,
+            -2.491474151611331e-05
+          ],
+          "constrained_inner_state": [
+            0.007337093353271484,
+            -0.001243175938725471,
+            -2.491474151611331e-05
+          ],
+          "projection_distance": 0.0,
+          "inner_norm": 0.007441709886416654,
+          "implied_acceleration_norm": 0.01289464148310945,
+          "incoming_velocity_not_modified": true
+        },
+        "rotation_constraint": {
+          "unconstrained_inner_state": [
+            -0.00047901693504205346,
+            0.002292424001375516,
+            -0.0005324544064481644
+          ],
+          "constrained_inner_state": [
+            -0.00047901693504205346,
+            0.002292424001375516,
+            -0.0005324544064481644
+          ],
+          "projection_distance": 0.0,
+          "inner_norm": 0.0024017020466922372,
+          "implied_acceleration_norm": 0.018230544508485536,
+          "incoming_velocity_not_modified": true
+        }
+      },
+      "status": "COMPILE_PASS",
+      "Teacher_phase": "PREGRASP",
+      "H40_span_m": 0.01448109041865842,
+      "H40_rotation_span_rad": 0.004583173070872856,
+      "raw_geometry": {
+        "xyz_min_m": [
+          0.26598267950959875,
+          -0.008847675140363437,
+          0.7088409894875152
+        ],
+        "xyz_max_m": [
+          0.2797891639058535,
+          -0.004684840039883923,
+          0.7101652901541126
+        ],
+        "max_anchor_distance_m": 0.01448109041865842,
+        "path_length_m": 0.014556090367169029,
+        "max_anchor_rotation_rad": 0.004599724140968987,
+        "gripper_mechanical_fraction_min": 0.9545454545454544,
+        "gripper_mechanical_fraction_max": 0.9545454545454545,
+        "maximum_translation_speed_m_s": 0.007662905262991226,
+        "maximum_angular_speed_rad_s": 0.00404070792423135,
+        "maximum_finger_speed_m_s": 9.769962616701376e-17,
+        "maximum_discrete_translation_acceleration_m_s2": 0.15325810525982453,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.05450655824629566
+      },
+      "reference_geometry": {
+        "xyz_min_m": [
+          0.27722403407096863,
+          -0.004747730679810047,
+          0.7313516093294353
+        ],
+        "xyz_max_m": [
+          0.2910305184672234,
+          -0.0005848955793305334,
+          0.7326759099960328
+        ],
+        "max_anchor_distance_m": 0.01448109041865842,
+        "path_length_m": 0.014556090367169034,
+        "max_anchor_rotation_rad": 0.004599724141065534,
+        "gripper_mechanical_fraction_min": 0.9545454545454544,
+        "gripper_mechanical_fraction_max": 0.9545454545454545,
+        "maximum_translation_speed_m_s": 0.007662905262992385,
+        "maximum_angular_speed_rad_s": 0.004040707902250587,
+        "maximum_finger_speed_m_s": 9.769962616701376e-17,
+        "maximum_discrete_translation_acceleration_m_s2": 0.15325810525984773,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.05450655824628176
+      },
+      "actual_reference_seam": {
+        "incoming_segment_velocity_m_s": [
+          0.007709860801696777,
+          0.0006475020200014114,
+          -0.00019073486328125
+        ],
+        "outgoing_segment_velocity_m_s": [
+          0.007649108027667495,
+          0.00042391171734670885,
+          -0.00017765783564271942
+        ],
+        "translation_acceleration_m_s2": [
+          -0.0012150554805856473,
+          -0.004471806053094052,
+          0.0002615405527706116
+        ],
+        "angular_acceleration_rad_s2": [
+          -0.0007338333311120395,
+          0.007971995585073213,
+          -0.0002868105032180631
+        ],
+        "original_limit_comparison_pass": true,
+        "added_readonly_diagnostic_not_threshold_change": true
+      },
+      "checks": {
+        "H40_original_envelope_pass": true,
+        "G7_original_pass": true,
+        "G7_margin": {
+          "first_seam_speed_m_s": 1.3877787807814457e-16,
+          "maximum_speed_m_s": 1.3877787807814457e-16,
+          "training_margin_exceeded": false,
+          "original_execution_speed_exceeded": false,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        },
+        "L1_preview_and_world_wire_pass": true,
+        "native_41point_documents": [
+          {
+            "cursor": 0,
+            "wire_sha256": "65d126f0847abaf344964a272fe281875b70a17c4c21537e9c266134aecad724"
+          },
+          {
+            "cursor": 7,
+            "wire_sha256": "bc06ea35f8eeccd88205edd03ef9fa76d0a998d801399958714fb98c1ffdf0ce"
+          }
+        ],
+        "static_fixed_root_shadow": {
+          "status": "ORIGINAL_SHADOW_PASS",
+          "evidence": {
+            "status": "PASS_CLONED_NATIVE_REFERENCE_CERTIFICATE_NOT_DYNAMIC_WBC_PROOF",
+            "certifier_revision": "FIVE_UPDATE_FINAL_FK_CHECK_V1",
+            "maximum_IK_updates_per_point": 5,
+            "position_tolerance_m": 1e-05,
+            "rotation_tolerance_rad": 0.0001,
+            "points": 1051,
+            "local_IK_iterations": 2103,
+            "physics_integrations": 0,
+            "actual_state_modified": false,
+            "max_joint_speed_rad_s": 0.034338964800542104,
+            "max_joint_acceleration_rad_s2": 0.6867798915359602,
+            "executed_reference_history_points": 2,
+            "Cartesian_reference_values_changed": false
+          }
+        },
+        "shadow_is_not_native_hard_gate_as_in_original_M_FREE": true,
+        "exact_wire_shadow_reused_from": {
+          "path": "V99/CPU_REPLAY_01/ATTEMPT_02/TEACHER_HANDOFF_FEASIBILITY_ACTUAL.json",
+          "sha256": "8623df46fe76c6b2dea1c4baa5bcd92a4296af9f2d097761e9a66721b0805669"
+        },
+        "live_guard_and_receiver_ACK": "NOT_RUN_NO_ACTIVE_WORLD_OR_AUTHORITY",
+        "all_physical_protections_not_qualified_by_CPU": true
+      }
+    },
+    {
+      "id": "V97_D9_F1_CLOCK_SUCCESSOR_01",
+      "query": 3,
+      "kind": "ACTUAL_FAILED_HANDOFF",
+      "split": "KNOWN_REGRESSION",
+      "family": "F1",
+      "scene": "30ddc30db168df862036b38e72dc0ec1af8188a47d26aa4e0757679a0f1e2e13",
+      "native_step": 6453,
+      "actual_reference_velocity_m_s": [
+        0.008331537246704102,
+        0.0027908943593502045,
+        -0.0014913082122802734
+      ],
+      "actual_reference_acceleration_m_s2": [
+        0.014603137969970703,
+        0.029192306101322174,
+        -0.013422966003417969
+      ],
+      "actual_reference_angular_velocity_rad_s": [
+        -0.0003116509481710536,
+        -0.005790104752316727,
+        -0.000133760722998423
+      ],
+      "actual_previous_jaw_reference_m": 0.04199999999999999,
+      "original_H40_span_threshold_m": 0.015000000001,
+      "executed": false,
+      "correction_label": false,
+      "method": "T0",
+      "filter_state": {
+        "method": "T0",
+        "actual_velocity_m_s": [
+          0.008331537246704102,
+          0.0027908943593502045,
+          -0.0014913082122802734
+        ],
+        "actual_acceleration_finite_difference_m_s2": [
+          0.014603137969970703,
+          0.029192306101322174,
+          -0.013422966003417969
+        ],
+        "actual_angular_velocity_rad_s": [
+          -0.0003116509481710536,
+          -0.005790104752316727,
+          -0.000133760722998423
+        ],
+        "actual_angular_acceleration_finite_difference_rad_s2": [
+          -0.0071650305621041525,
+          -0.04753696565939074,
+          -0.006806715595835244
+        ],
+        "estimated_inner_velocity": [
+          0.010522007942199707,
+          0.007169740274548531,
+          -0.0035047531127929688
+        ],
+        "estimated_inner_angular_velocity": [
+          -0.002461160116802299,
+          -0.020051194450133945,
+          -0.002175775401748996
+        ],
+        "phase_and_jaw_clock_preserved": true,
+        "Teacher_commit_not_called": true,
+        "actual_internal_Teacher_state_during_Student_not_observed": true,
+        "explicit_new_filter_estimate_not_historical_fact": true
+      },
+      "status": "REJECTED_CANDIDATE_NOT_PROVEN_GLOBALLY_INFEASIBLE",
+      "reason": "CONTINUOUS_TEACHER_RETAINS_15MM_H40_SPAN",
+      "unreached_gates_not_passed": true,
+      "H40_span_m": 0.015619006275588921,
+      "forensic_G7_margin": {
+        "first_seam_speed_m_s": 1.3877787807814457e-16,
+        "maximum_speed_m_s": 1.3877787807814457e-16,
+        "training_margin_exceeded": false,
+        "original_execution_speed_exceeded": false,
+        "labels_not_retimed": true,
+        "representation": "DENSE_REFERENCE_G7_V6"
+      }
+    },
+    {
+      "id": "V97_D9_F1_CLOCK_SUCCESSOR_01",
+      "query": 3,
+      "kind": "ACTUAL_FAILED_HANDOFF",
+      "split": "KNOWN_REGRESSION",
+      "family": "F1",
+      "scene": "30ddc30db168df862036b38e72dc0ec1af8188a47d26aa4e0757679a0f1e2e13",
+      "native_step": 6453,
+      "actual_reference_velocity_m_s": [
+        0.008331537246704102,
+        0.0027908943593502045,
+        -0.0014913082122802734
+      ],
+      "actual_reference_acceleration_m_s2": [
+        0.014603137969970703,
+        0.029192306101322174,
+        -0.013422966003417969
+      ],
+      "actual_reference_angular_velocity_rad_s": [
+        -0.0003116509481710536,
+        -0.005790104752316727,
+        -0.000133760722998423
+      ],
+      "actual_previous_jaw_reference_m": 0.04199999999999999,
+      "original_H40_span_threshold_m": 0.015000000001,
+      "executed": false,
+      "correction_label": false,
+      "method": "T1",
+      "filter_state": {
+        "method": "T1",
+        "actual_velocity_m_s": [
+          0.008331537246704102,
+          0.0027908943593502045,
+          -0.0014913082122802734
+        ],
+        "actual_acceleration_finite_difference_m_s2": [
+          0.014603137969970703,
+          0.029192306101322174,
+          -0.013422966003417969
+        ],
+        "actual_angular_velocity_rad_s": [
+          -0.0003116509481710536,
+          -0.005790104752316727,
+          -0.000133760722998423
+        ],
+        "actual_angular_acceleration_finite_difference_rad_s2": [
+          -0.0071650305621041525,
+          -0.04753696565939074,
+          -0.006806715595835244
+        ],
+        "estimated_inner_velocity": [
+          0.006416582363683069,
+          0.003705180781160295,
+          -0.0011615102879405698
+        ],
+        "estimated_inner_angular_velocity": [
+          -0.0013815427947682646,
+          -0.009663729026591867,
+          -0.0033994927435218973
+        ],
+        "phase_and_jaw_clock_preserved": true,
+        "Teacher_commit_not_called": true,
+        "actual_internal_Teacher_state_during_Student_not_observed": true,
+        "explicit_new_filter_estimate_not_historical_fact": true,
+        "acceleration_LS": [
+          3.1789143880208555e-06,
+          0.013468867788712181,
+          -0.00011285146077473957
+        ],
+        "angular_acceleration_LS": [
+          -0.003566306155324036,
+          -0.012912080914250466,
+          -0.010885773401744915
+        ],
+        "translation_constraint": {
+          "unconstrained_inner_state": [
+            0.008332014083862305,
+            0.004811224527657032,
+            -0.0015082359313964844
+          ],
+          "constrained_inner_state": [
+            0.006416582363683069,
+            0.003705180781160295,
+            -0.0011615102879405698
+          ],
+          "projection_distance": 0.0022388457105533745,
+          "inner_norm": 0.0075,
+          "implied_acceleration_norm": 0.01431663917112016,
+          "incoming_velocity_not_modified": true
+        },
+        "rotation_constraint": {
+          "unconstrained_inner_state": [
+            -0.0013815427947682646,
+            -0.009663729026591867,
+            -0.0033994927435218973
+          ],
+          "constrained_inner_state": [
+            -0.0013815427947682646,
+            -0.009663729026591867,
+            -0.0033994927435218973
+          ],
+          "projection_distance": 0.0,
+          "inner_norm": 0.010336966194509313,
+          "implied_acceleration_norm": 0.01726095118131647,
+          "incoming_velocity_not_modified": true
+        }
+      },
+      "status": "COMPILE_PASS",
+      "Teacher_phase": "PREGRASP",
+      "H40_span_m": 0.01481847322092749,
+      "H40_rotation_span_rad": 0.0058197497942957385,
+      "raw_geometry": {
+        "xyz_min_m": [
+          0.27119029023623376,
+          -0.007255374074670878,
+          0.7096069330824062
+        ],
+        "xyz_max_m": [
+          0.28495415015891673,
+          -0.0021063160245819697,
+          0.7115123227603779
+        ],
+        "max_anchor_distance_m": 0.01481847322092749,
+        "path_length_m": 0.01482166609247763,
+        "max_anchor_rotation_rad": 0.006063689595082082,
+        "gripper_mechanical_fraction_min": 0.9545454545454544,
+        "gripper_mechanical_fraction_max": 0.9545454545454545,
+        "maximum_translation_speed_m_s": 0.008683468785390145,
+        "maximum_angular_speed_rad_s": 0.0069567224766311775,
+        "maximum_finger_speed_m_s": 9.769962616701376e-17,
+        "maximum_discrete_translation_acceleration_m_s2": 0.17366937570780294,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.12198445012385198
+      },
+      "reference_geometry": {
+        "xyz_min_m": [
+          0.28061845898628235,
+          -0.007463962770998479,
+          0.7309532681589423
+        ],
+        "xyz_max_m": [
+          0.2943823189089654,
+          -0.0023149047209095686,
+          0.7328586578369141
+        ],
+        "max_anchor_distance_m": 0.014818473220927542,
+        "path_length_m": 0.014821666092477684,
+        "max_anchor_rotation_rad": 0.00606368959482575,
+        "gripper_mechanical_fraction_min": 0.9545454545454544,
+        "gripper_mechanical_fraction_max": 0.9545454545454545,
+        "maximum_translation_speed_m_s": 0.008683468785391188,
+        "maximum_angular_speed_rad_s": 0.006956722463863981,
+        "maximum_finger_speed_m_s": 9.769962616701376e-17,
+        "maximum_discrete_translation_acceleration_m_s2": 0.17366937570782376,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.12198445012384729
+      },
+      "actual_reference_seam": {
+        "incoming_segment_velocity_m_s": [
+          0.008331537246704102,
+          0.0027908943593502045,
+          -0.0014913082122802734
+        ],
+        "outgoing_segment_velocity_m_s": [
+          0.008054189189863337,
+          0.0029093454541707225,
+          -0.0014381848521827223
+        ],
+        "translation_acceleration_m_s2": [
+          -0.005546961136815298,
+          0.0023690218964103615,
+          0.0010624672019510228
+        ],
+        "angular_acceleration_rad_s2": [
+          -0.0014675285154814807,
+          -0.00574231330781971,
+          -0.004243198535882314
+        ],
+        "original_limit_comparison_pass": true,
+        "added_readonly_diagnostic_not_threshold_change": true
+      },
+      "checks": {
+        "H40_original_envelope_pass": true,
+        "G7_original_pass": true,
+        "G7_margin": {
+          "first_seam_speed_m_s": 1.3877787807814457e-16,
+          "maximum_speed_m_s": 1.3877787807814457e-16,
+          "training_margin_exceeded": false,
+          "original_execution_speed_exceeded": false,
+          "labels_not_retimed": true,
+          "representation": "DENSE_REFERENCE_G7_V6"
+        },
+        "L1_preview_and_world_wire_pass": true,
+        "native_41point_documents": [
+          {
+            "cursor": 0,
+            "wire_sha256": "ae8c3e06fbe09a8b1f75d6bd4c2d07b4b8557813879892cff6e209c06a7020ba"
+          },
+          {
+            "cursor": 7,
+            "wire_sha256": "88941deaf960b0c99ab7e12f556f622b07b7d26d3dd04d03862903c403439d2b"
+          }
+        ],
+        "static_fixed_root_shadow": {
+          "status": "ORIGINAL_SHADOW_PASS",
+          "evidence": {
+            "status": "PASS_CLONED_NATIVE_REFERENCE_CERTIFICATE_NOT_DYNAMIC_WBC_PROOF",
+            "certifier_revision": "FIVE_UPDATE_FINAL_FK_CHECK_V1",
+            "maximum_IK_updates_per_point": 5,
+            "position_tolerance_m": 1e-05,
+            "rotation_tolerance_rad": 0.0001,
+            "points": 1051,
+            "local_IK_iterations": 2103,
+            "physics_integrations": 0,
+            "actual_state_modified": false,
+            "max_joint_speed_rad_s": 0.046032974511112656,
+            "max_joint_acceleration_rad_s2": 0.9206595775148818,
+            "executed_reference_history_points": 2,
+            "Cartesian_reference_values_changed": false
+          }
+        },
+        "shadow_is_not_native_hard_gate_as_in_original_M_FREE": true,
+        "exact_wire_shadow_reused_from": {
+          "path": "V99/CPU_REPLAY_01/ATTEMPT_02/TEACHER_HANDOFF_FEASIBILITY_ACTUAL.json",
+          "sha256": "8623df46fe76c6b2dea1c4baa5bcd92a4296af9f2d097761e9a66721b0805669"
+        },
+        "live_guard_and_receiver_ACK": "NOT_RUN_NO_ACTIVE_WORLD_OR_AUTHORITY",
+        "all_physical_protections_not_qualified_by_CPU": true
+      }
+    }
+  ],
+  "scope": {
+    "known_D9_cases": "Actual previous Teacher commit replayed; external Student P10 clock observed without fake Teacher commit",
+    "other_Student_cases": "Both estimators applied to explicitly fresh hypothetical takeovers; no prior Teacher history is claimed. This extends FD initialization and does not invoke the old helper first-commit early return.",
+    "normal_Teacher_cases": "Actual Teacher history exactly replayed and preserved; external sync is not applied"
+  },
+  "all_rows_file": "TEACHER_HANDOFF_FEASIBILITY_ACTUAL.json"
+}
