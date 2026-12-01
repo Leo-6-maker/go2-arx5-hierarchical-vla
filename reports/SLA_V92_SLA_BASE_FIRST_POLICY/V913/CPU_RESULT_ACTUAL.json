@@ -1,0 +1,353 @@
+{
+  "schema": "V913_ACTUAL_PRETRAIN_CPU_EVIDENCE",
+  "epoch": 1796144462.268084,
+  "plan_SHA": "b4a4e515f5ec1c3333bd1808a47836c5afd5f5da",
+  "original_scorer_unchanged": true,
+  "endpoint_summary": {
+    "cases": 14,
+    "first_k": {
+      "19": 3,
+      "9": 11
+    },
+    "internal_three_point_all14": true,
+    "endpoint_padding_cases": 0,
+    "matching_original_first_result_all14": true,
+    "no_claim_all_causes_explained": true
+  },
+  "W_star": {
+    "all42": {
+      "population": 42,
+      "complete_scored_rows": 42,
+      "unknown_or_baseline_invalid": 0,
+      "scored_points": 420,
+      "selected_RMS_mm": 0.5140638786506955,
+      "baseline_RMS_mm": 1.269635491448825,
+      "fractional_improvement": 0.5951090827934564,
+      "alpha_distribution": {
+        "0.5": 19,
+        "1.0": 23
+      },
+      "fallback_included": true,
+      "nonzero": 42
+    },
+    "candidate_evaluations": 1722,
+    "all_selected_joint_pass": true,
+    "private_raw_sha256": "ea516a9339aa58f49c2d14494c90664503d0d24729e7dc66f3b534d11ae8b4a3",
+    "legal_numerical_reference_not_executed_Teacher": true,
+    "all_methods_share_same_W_star": true
+  },
+  "exact_basis_only_eligibility": {
+    "POINTWISE": {
+      "V97_D9_F2_FIT_01": {
+        "rows": 21,
+        "points": 210,
+        "RMS_mm": 1.061286526363585,
+        "baseline_RMS_mm": 1.3135898291089334,
+        "improvement": 0.19207160192196138,
+        "nonzero": 21
+      },
+      "V99_D9_F1_COLLECT_ONLY_QUAL_01": {
+        "rows": 21,
+        "points": 210,
+        "RMS_mm": 1.0150651402936164,
+        "baseline_RMS_mm": 1.2241038857689173,
+        "improvement": 0.17076879495729536,
+        "nonzero": 21
+      },
+      "ALL42": {
+        "rows": 42,
+        "points": 420,
+        "RMS_mm": 1.0384330334884824,
+        "baseline_RMS_mm": 1.269635491448825,
+        "improvement": 0.18210144527112226,
+        "nonzero": 42
+      }
+    },
+    "LOCAL_CUBIC8": {
+      "V97_D9_F2_FIT_01": {
+        "rows": 21,
+        "points": 210,
+        "RMS_mm": 0.9773213877382393,
+        "baseline_RMS_mm": 1.3135898291089334,
+        "improvement": 0.25599196485770603,
+        "nonzero": 21
+      },
+      "V99_D9_F1_COLLECT_ONLY_QUAL_01": {
+        "rows": 21,
+        "points": 210,
+        "RMS_mm": 0.9263108370739337,
+        "baseline_RMS_mm": 1.2241038857689173,
+        "improvement": 0.24327432676020444,
+        "nonzero": 21
+      },
+      "ALL42": {
+        "rows": 42,
+        "points": 420,
+        "RMS_mm": 0.9521577762669403,
+        "baseline_RMS_mm": 1.269635491448825,
+        "improvement": 0.2500542221134666,
+        "nonzero": 42
+      }
+    }
+  },
+  "class_best_including_projections": {
+    "POINTWISE": {
+      "all42": {
+        "population": 42,
+        "complete_scored_rows": 42,
+        "unknown_or_baseline_invalid": 0,
+        "scored_points": 420,
+        "selected_RMS_mm": 0.5379920047654503,
+        "baseline_RMS_mm": 1.269635491448825,
+        "fractional_improvement": 0.5762626294011921,
+        "alpha_distribution": {
+          "0.5": 24,
+          "1.0": 18
+        },
+        "fallback_included": true,
+        "nonzero": 42
+      },
+      "episodes": {
+        "V97_D9_F2_FIT_01": {
+          "population": 21,
+          "complete_scored_rows": 21,
+          "unknown_or_baseline_invalid": 0,
+          "scored_points": 210,
+          "selected_RMS_mm": 0.5440399191727907,
+          "baseline_RMS_mm": 1.3135898291089334,
+          "fractional_improvement": 0.5858372932577918,
+          "alpha_distribution": {
+            "0.5": 14,
+            "1.0": 7
+          },
+          "fallback_included": true,
+          "nonzero": 21
+        },
+        "V99_D9_F1_COLLECT_ONLY_QUAL_01": {
+          "population": 21,
+          "complete_scored_rows": 21,
+          "unknown_or_baseline_invalid": 0,
+          "scored_points": 210,
+          "selected_RMS_mm": 0.5318753244225191,
+          "baseline_RMS_mm": 1.2241038857689173,
+          "fractional_improvement": 0.5654982141581691,
+          "alpha_distribution": {
+            "0.5": 10,
+            "1.0": 11
+          },
+          "fallback_included": true,
+          "nonzero": 21
+        }
+      },
+      "training_class_eligible": true
+    },
+    "FULL_CUBIC8": {
+      "all42": {
+        "population": 42,
+        "complete_scored_rows": 42,
+        "unknown_or_baseline_invalid": 0,
+        "scored_points": 420,
+        "selected_RMS_mm": 1.2678839027556685,
+        "baseline_RMS_mm": 1.269635491448825,
+        "fractional_improvement": 0.0013795996606535965,
+        "alpha_distribution": {
+          "0": 40,
+          "0.0625": 2
+        },
+        "fallback_included": true,
+        "nonzero": 2
+      },
+      "episodes": {
+        "V97_D9_F2_FIT_01": {
+          "population": 21,
+          "complete_scored_rows": 21,
+          "unknown_or_baseline_invalid": 0,
+          "scored_points": 210,
+          "selected_RMS_mm": 1.3119869412272513,
+          "baseline_RMS_mm": 1.3135898291089334,
+          "fractional_improvement": 0.0012202346928716912,
+          "alpha_distribution": {
+            "0": 20,
+            "0.0625": 1
+          },
+          "fallback_included": true,
+          "nonzero": 1
+        },
+        "V99_D9_F1_COLLECT_ONLY_QUAL_01": {
+          "population": 21,
+          "complete_scored_rows": 21,
+          "unknown_or_baseline_invalid": 0,
+          "scored_points": 210,
+          "selected_RMS_mm": 1.2221904302452424,
+          "baseline_RMS_mm": 1.2241038857689173,
+          "fractional_improvement": 0.0015631479859840036,
+          "alpha_distribution": {
+            "0": 20,
+            "0.0625": 1
+          },
+          "fallback_included": true,
+          "nonzero": 1
+        }
+      },
+      "training_class_eligible": false
+    },
+    "LOCAL_CUBIC8": {
+      "all42": {
+        "population": 42,
+        "complete_scored_rows": 42,
+        "unknown_or_baseline_invalid": 0,
+        "scored_points": 420,
+        "selected_RMS_mm": 0.7688221379470429,
+        "baseline_RMS_mm": 1.269635491448825,
+        "fractional_improvement": 0.3944544374151724,
+        "alpha_distribution": {
+          "0.5": 30,
+          "1.0": 12
+        },
+        "fallback_included": true,
+        "nonzero": 42
+      },
+      "episodes": {
+        "V97_D9_F2_FIT_01": {
+          "population": 21,
+          "complete_scored_rows": 21,
+          "unknown_or_baseline_invalid": 0,
+          "scored_points": 210,
+          "selected_RMS_mm": 0.7500084918775061,
+          "baseline_RMS_mm": 1.3135898291089334,
+          "fractional_improvement": 0.4290390537004459,
+          "alpha_distribution": {
+            "1.0": 6,
+            "0.5": 15
+          },
+          "fallback_included": true,
+          "nonzero": 21
+        },
+        "V99_D9_F1_COLLECT_ONLY_QUAL_01": {
+          "population": 21,
+          "complete_scored_rows": 21,
+          "unknown_or_baseline_invalid": 0,
+          "scored_points": 210,
+          "selected_RMS_mm": 0.7871862687487332,
+          "baseline_RMS_mm": 1.2241038857689173,
+          "fractional_improvement": 0.35692854348365666,
+          "alpha_distribution": {
+            "0.5": 15,
+            "1.0": 6
+          },
+          "fallback_included": true,
+          "nonzero": 21
+        }
+      },
+      "training_class_eligible": true
+    }
+  },
+  "common_W_star_reconstruction": {
+    "POINTWISE": {
+      "joint_pass": 42,
+      "improvement": 0.5951090827934565
+    },
+    "FULL_CUBIC8": {
+      "joint_pass": 42,
+      "improvement": 0.4738296591425396
+    },
+    "LOCAL_CUBIC8": {
+      "joint_pass": 12,
+      "improvement": 0.036916772192916
+    }
+  },
+  "frozen_cached_comparison": {
+    "B0": {
+      "rows": 136,
+      "selected_joint_pass": 128,
+      "zero_or_unknown": 8
+    },
+    "POINTWISE": {
+      "rows": 136,
+      "selected_joint_pass": 55,
+      "zero_or_unknown": 8
+    },
+    "FULL_CUBIC8": {
+      "rows": 136,
+      "selected_joint_pass": 128,
+      "zero_or_unknown": 8
+    },
+    "LOCAL_CUBIC8": {
+      "rows": 136,
+      "selected_joint_pass": 71,
+      "zero_or_unknown": 8
+    }
+  },
+  "actual_ABA_and_independent_cases": [
+    {
+      "id": "ROW_000",
+      "ABA_and_independent_B0_wire_equal": true
+    },
+    {
+      "id": "ROW_372",
+      "ABA_and_independent_B0_wire_equal": true
+    },
+    {
+      "id": "ROW_393",
+      "ABA_and_independent_B0_wire_equal": true
+    }
+  ],
+  "CPU_qualification": {
+    "passed": true,
+    "qualified_roles": [
+      "M1",
+      "M2",
+      "M3",
+      "M5"
+    ],
+    "checks": [
+      {
+        "role": "M1",
+        "finite_loss": 0.08992394332804729,
+        "finite_motion_gradient": true,
+        "jaw_gradient_exact_zero": true,
+        "unsupported_nan_safe": true,
+        "retention_lambda": 0
+      },
+      {
+        "role": "M2",
+        "finite_loss": 0.08402660240548408,
+        "finite_motion_gradient": true,
+        "jaw_gradient_exact_zero": true,
+        "unsupported_nan_safe": true,
+        "retention_lambda": 0
+      },
+      {
+        "role": "M3",
+        "finite_loss": 0.0840266024054932,
+        "finite_motion_gradient": true,
+        "jaw_gradient_exact_zero": true,
+        "unsupported_nan_safe": true,
+        "retention_lambda": 1
+      },
+      {
+        "role": "M5",
+        "finite_loss": 0.0840266024054932,
+        "finite_motion_gradient": true,
+        "jaw_gradient_exact_zero": true,
+        "unsupported_nan_safe": true,
+        "retention_lambda": 1
+      }
+    ],
+    "actual136_zero_byte_identity": true,
+    "local_numpy_JAX_max_difference": 3.567842462443016e-11,
+    "local_suffix_exact_zero": true,
+    "original_support_rejection_retained": true,
+    "head_calls": 0,
+    "optimizer_updates": 0,
+    "physics_ticks": 0,
+    "engineering_H200_qual2_and_restore_still_required": true
+  },
+  "prelock_SHA256": "d6218ffde5a6e0a54b27c78bb1429d0fe7396739acd7083248c3a9282ef3305e",
+  "private_cpu_evidence_SHA256": "c7b347ede77b6eab7f5f4efed6ef93f3e410afd5a6e7f5f14567999adfb01385",
+  "numerical_repetition_after_summary_name_fix_identical": true,
+  "new_model_calls": 0,
+  "new_optimizer_updates": 0,
+  "new_physics_ticks": 0,
+  "formal_or_native_capability_not_established": true
+}

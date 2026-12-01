@@ -1,0 +1,31 @@
+{
+  "schema": "V913_TECHNICAL_INCIDENT_PROGRESS",
+  "phase": "BEFORE_GPU",
+  "incidents": [
+    {
+      "id": "CPU01",
+      "error": "solver status keyword collision",
+      "effect": "cached136 comparison completed; no final W*; process terminal",
+      "repair": "solver_status field",
+      "scientific_change": false
+    },
+    {
+      "id": "CPU02",
+      "error": "final witness variable typo",
+      "effect": "all42 raw W* stored; missing summary",
+      "repair": "same finite CPU search, row persistence; W* exact matching",
+      "scientific_change": false
+    },
+    {
+      "id": "PREP01",
+      "error": "inverse returns dict instead of tuple",
+      "effect": "no training; empty prepared01 retained",
+      "repair": "original API dict fields, new prepared02",
+      "scientific_change": false
+    }
+  ],
+  "model_calls": 0,
+  "optimizer_updates": 0,
+  "physics_ticks": 0,
+  "old_failures_preserved": true
+}
