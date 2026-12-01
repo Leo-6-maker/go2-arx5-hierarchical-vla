@@ -1,0 +1,220 @@
+{
+  "role": "M5",
+  "formal100_complete": true,
+  "formal101_to250": "NOT_STARTED_CLOSED_BY_ORIGINAL_RETENTION",
+  "independent_Core_restore": true,
+  "zero_identity": true,
+  "necessary_retention": {
+    "F1_original_motion_pass_vector_retained": false,
+    "F1_CLOSE_positive_progress_retained": true,
+    "B0_legal_no_added_final_L1_rejection": true,
+    "raw_jaw_exact": true,
+    "full_11_point_jaw_retained": true,
+    "restored_integrity": true,
+    "zero_endpoint_identity_previously_passed": true,
+    "all_registered_full_checks_complete": true
+  },
+  "all_retention_pass": false,
+  "populations": {
+    "TRAIN42": {
+      "population": 42,
+      "scored_rows": 42,
+      "scored_points": 420,
+      "compiled_RMS_mm": 1.121301960101115,
+      "B0_RMS_mm": 1.269635491448825,
+      "alpha_distribution": {
+        "1.0": 36,
+        "0.5": 5,
+        "0.25": 1
+      },
+      "fallback_included": true
+    },
+    "G01_EXPOSED12": {
+      "population": 12,
+      "scored_rows": 12,
+      "scored_points": 120,
+      "compiled_RMS_mm": 1.1254711494578815,
+      "B0_RMS_mm": 1.1331536327549923,
+      "alpha_distribution": {
+        "1.0": 11,
+        "0.5": 1
+      },
+      "fallback_included": true
+    },
+    "OLD_EXPOSED78": {
+      "population": 78,
+      "scored_rows": 70,
+      "scored_points": 700,
+      "compiled_RMS_mm": 0.8804621492150132,
+      "B0_RMS_mm": 0.8028294541382204,
+      "alpha_distribution": {
+        "None": 8,
+        "1.0": 68,
+        "0.5": 2
+      },
+      "fallback_included": true
+    }
+  },
+  "raw48_pass": 46,
+  "new_raw_refusals": [
+    {
+      "id": "ROW_123",
+      "actor_id": "DIAG05",
+      "family": "F2",
+      "group": "APPROACH_DESCEND",
+      "old_pass": true,
+      "selected_raw_pass": false,
+      "unscaled_raw_pass": false,
+      "new_rejection": true,
+      "close_positive_preserved": true,
+      "P10_jaw_progress_m": 0.0,
+      "baseline_jaw_progress_m": 0.0,
+      "first_temporal_exceedance": {
+        "path": "nominal",
+        "channel": "linear_acceleration",
+        "k": 9,
+        "time_s": 0.45,
+        "region": "P10",
+        "first_ratio": 1.1520727189092073,
+        "peak_ratio": 1.1520727189092073,
+        "order": 3
+      }
+    },
+    {
+      "id": "ROW_305",
+      "actor_id": "DIAG00",
+      "family": "F1",
+      "group": "APPROACH_DESCEND",
+      "old_pass": true,
+      "selected_raw_pass": false,
+      "unscaled_raw_pass": false,
+      "new_rejection": true,
+      "close_positive_preserved": true,
+      "P10_jaw_progress_m": 0.0,
+      "baseline_jaw_progress_m": 0.0,
+      "first_temporal_exceedance": {
+        "path": "nominal",
+        "channel": "linear_acceleration",
+        "k": 9,
+        "time_s": 0.45,
+        "region": "P10",
+        "first_ratio": 1.2454042680686686,
+        "peak_ratio": 1.2454042680686686,
+        "order": 3
+      }
+    }
+  ],
+  "fixed_components": {
+    "START": 287,
+    "COMPLETE": 287
+  },
+  "original_scorer_SHA256": "6bf014ca9f13337943075fe33f37a5bb97014df06860b0b6be05b47fd0a48da3",
+  "score": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V913/EVAL/M5/STEP0100/SCORE_V02_ACTUAL.json",
+    "sha256": "ffdd05ce913ae8694fd0dc12c954fabc2746a2afdf3a3e63f99a904fd3ec8064"
+  },
+  "gate": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V913/GATES/M5_CORE100_ACTUAL.json",
+    "sha256": "60a7a5ad5aea2874b02486450930d0c68cf09b3d09d26b48db9ca31abf36cea3"
+  },
+  "no_native_M5": true,
+  "no_automatic_other_head_continuation": true,
+  "full_regeneration_float_differences_disclosed": true,
+  "full_checks": [
+    {
+      "step": 0,
+      "rows": [
+        {
+          "id": "ROW_061",
+          "components": 4,
+          "R1_call_replaces_ordinary_slot": true,
+          "actual_noise_key": 3696031951,
+          "actual_noise_SHA256": "29359418d216b9fa6be4ca862dd7c06527c0d993c5c353208a62277eff87ba05",
+          "raw_jaw_bitwise": true,
+          "zero_R1_bitwise": true,
+          "regenerated_features_exact_cached": false,
+          "regenerated_features_max_abs_difference": 0.005216002464294434,
+          "regenerated_B0_exact_cached": false,
+          "output_SHA256": "3e4d6acf7e9ed6577728aad02fcd6717d83601f1bd4dafe638be6f583e82b383"
+        },
+        {
+          "id": "ROW_006",
+          "components": 4,
+          "R1_call_replaces_ordinary_slot": true,
+          "actual_noise_key": 2026121209,
+          "actual_noise_SHA256": "d91ee8fd5f430be04ac754e51d731d59abc6a902521dd19cb5b55f49d1335366",
+          "raw_jaw_bitwise": true,
+          "zero_R1_bitwise": true,
+          "regenerated_features_exact_cached": false,
+          "regenerated_features_max_abs_difference": 0.003284454345703125,
+          "regenerated_B0_exact_cached": false,
+          "output_SHA256": "2d52222df3743fbd13913e71d9b620e35459d37bc6fedbe111f64ec6acc2ef02"
+        }
+      ],
+      "full_requests": 2,
+      "extra_frozen_components": 6,
+      "R1_calls_in136": true,
+      "resource": {
+        "total": 34351349760,
+        "free": 33388756992,
+        "host_available": 55868010496
+      },
+      "no_independent_second_R1_recompute": true,
+      "no_optimizer_or_physics": true
+    },
+    {
+      "step": 100,
+      "rows": [
+        {
+          "id": "ROW_029",
+          "components": 4,
+          "R1_call_replaces_ordinary_slot": true,
+          "actual_noise_key": 2026121212,
+          "actual_noise_SHA256": "6bac7417b990f8e203de3a79100e5727b0f2462b0e34acbacca30f56ca02393c",
+          "raw_jaw_bitwise": true,
+          "zero_R1_bitwise": null,
+          "regenerated_features_exact_cached": false,
+          "regenerated_features_max_abs_difference": 0.011161714792251587,
+          "regenerated_B0_exact_cached": false,
+          "output_SHA256": "d8741ad60f3c55050e332f29860ad463d196685a597b645961e17306d7fe6de1"
+        },
+        {
+          "id": "ROW_402",
+          "components": 4,
+          "R1_call_replaces_ordinary_slot": true,
+          "actual_noise_key": 531982001,
+          "actual_noise_SHA256": "63ffd9c313d28cc97957be7046d4b2684f78b17604cb302d36fc9fbcda5f8d9c",
+          "raw_jaw_bitwise": true,
+          "zero_R1_bitwise": null,
+          "regenerated_features_exact_cached": true,
+          "regenerated_features_max_abs_difference": 0.0,
+          "regenerated_B0_exact_cached": true,
+          "output_SHA256": "aad12679ff8f0a38e24f4b37d4899caf4beb73699dbf2272c765f90597fc2691"
+        },
+        {
+          "id": "G02_0020",
+          "components": 4,
+          "R1_call_replaces_ordinary_slot": true,
+          "actual_noise_key": 531970020,
+          "actual_noise_SHA256": "981db6fb1b1280742265206a960c1f8a55df27923aa1be819c0a4c7fbaf15516",
+          "raw_jaw_bitwise": true,
+          "zero_R1_bitwise": null,
+          "regenerated_features_exact_cached": true,
+          "regenerated_features_max_abs_difference": 0.0,
+          "regenerated_B0_exact_cached": true,
+          "output_SHA256": "69a6240272f72156338d479106f75ef4dcf11eb1e9b6a983e6a12d34a4fb9b73"
+        }
+      ],
+      "full_requests": 3,
+      "extra_frozen_components": 9,
+      "R1_calls_in136": true,
+      "resource": {
+        "total": 34351349760,
+        "free": 33388756992,
+        "host_available": 55700652032
+      },
+      "no_independent_second_R1_recompute": true,
+      "no_optimizer_or_physics": true
+    }
+  ]
+}

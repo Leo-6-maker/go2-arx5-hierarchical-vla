@@ -22,19 +22,23 @@ def case_main(path,fd):return entry().case_main(path,fd)
 
 def terminal(card,path,sp,code):
     r=read(path);d=r.get('detail')or{};s=d.get('score')or{};metrics=r.get('metrics')or{};a=r.get('trace_audit')or{}
+    score_is_terminal=bool(s)
+    last_safe=path.parent/'native-01/MULTITASK_SCORE_PROGRESS.private.json'
+    if not s and last_safe.exists():s=read(last_safe)
     assert r['actual_native_integrations']<=35703 and r['model_generations']<=(120 if card['condition_role']=='B0'else 0)
     safe=not(r['unsafe']or r['technical_failure']or not r['shutdown_clean']or r['physics_stops']or r['mobile_safety_stop'])
     integrity=bool(a.get('status')=='RECORDED_TRACE_CHECKS_PASS'and not a.get('errors')and not a.get('missing')
         and(a.get('writer')or{}).get('dropped')==0 and a.get('applied_mixed_versions')==a.get('unmatched_apply_versions')==0
         and metrics.get('task_atoms',-1)==metrics.get('exact_solver_target_confirmed_atoms')==metrics.get('arm_request_atoms')==metrics.get('base_command_atoms')
         and metrics.get('all_sampled_contacts_valid'))
-    phase=('BASE80'if s.get('base_directional_motion_m',0)<.080 else'GRASP'if not s.get('ever_target_grasp',False)
+    phase=('UNKNOWN'if not s else'BASE80'if s.get('base_directional_motion_m',0)<.080 else'GRASP'if not s.get('ever_target_grasp',False)
         else'LIFT20'if s.get('maximum_lift_m',0)<.020 else'HOLD1'if s.get('longest_grasp_lift_hold_s',0)<1 else'COMPLETE')
     return dict(id=card['id'],condition_role=card['condition_role'],scene_name=card['scene_name'],family=card['family'],
         result=ref(path),spec=ref(sp),code=code,native_ticks=r['actual_native_integrations'],model_requests=r['model_generations'],
         safe_clean=bool(safe),ACK_trace_integrity=integrity,task_success=bool(d.get('task_success',False)),
         autonomous=card['condition_role']=='B0',Teacher_assisted_student=False,first_unmet_phase=phase,
-        score=s,terminal_reason=d.get('terminal_reason'),unsafe=r['unsafe'],technical_failure=r['technical_failure'],
+        score=s,score_is_complete_terminal=score_is_terminal,last_safe_score_tick=s.get('native_step')if not score_is_terminal else None,
+        terminal_reason=d.get('terminal_reason'),unsafe=r['unsafe'],technical_failure=r['technical_failure'],
         shutdown_clean=r['shutdown_clean'],physics_stops=r['physics_stops'],mobile_safety_stop=r['mobile_safety_stop'],
         task_atoms=metrics.get('task_atoms'),not_independent_confirmation=True)
 

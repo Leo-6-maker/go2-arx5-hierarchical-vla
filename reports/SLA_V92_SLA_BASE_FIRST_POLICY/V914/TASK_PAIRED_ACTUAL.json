@@ -1,6 +1,6 @@
 {
   "schema": "V914_D0_TASK_PROGRESS_ACTUAL",
-  "snapshot_epoch": 1796146402.7600338,
+  "snapshot_epoch": 1796147552.837304,
   "stage": "TERMINAL",
   "cards": [
     {
@@ -56,7 +56,8 @@
         "task_privileged_truth_in_student_input": false,
         "clock": "ACTUAL_2MS_NATIVE_STREAM"
       },
-      "terminal_reason": "TASK_SUCCESS"
+      "terminal_reason": "TASK_SUCCESS",
+      "score_is_complete_terminal": true
     },
     {
       "id": "V914_D0_00_B0",
@@ -70,9 +71,44 @@
       "task_success": false,
       "autonomous": true,
       "Teacher_assisted_student": false,
-      "first_unmet_phase": "BASE80",
-      "score": {},
-      "terminal_reason": null
+      "first_unmet_phase": "GRASP",
+      "score": {
+        "schema": "SLA_V6_MULTITASK_NATIVE_SCORE",
+        "instruction": "HOLD-blue",
+        "task_success": false,
+        "native_step": 20703,
+        "base_directional_motion_m": 0.1113529624462123,
+        "lift_m": 0.0,
+        "inside_selected_region": null,
+        "target_grasp": false,
+        "wrong_object_grasp_ever": false,
+        "wrong_object_contact_ever": false,
+        "released": true,
+        "gripper_open_fraction": 0.9552904143829403,
+        "TCP_retreat_m": 0.03273316605144657,
+        "stable_release_condition": false,
+        "states": 15001,
+        "missing_native_intervals": 0,
+        "unsafe_states": 0,
+        "ever_target_grasp": false,
+        "ever_target_lift20mm": false,
+        "maximum_lift_m": 0.0,
+        "longest_grasp_lift_hold_s": 0.0,
+        "longest_stable_released_retreat_s": 0.0,
+        "events": {
+          "base80mm": {
+            "native_step": 10979,
+            "native_time_s": 21.95799999999871
+          }
+        },
+        "task_privileged_truth_in_student_input": false,
+        "clock": "ACTUAL_2MS_NATIVE_STREAM"
+      },
+      "terminal_reason": null,
+      "score_is_complete_terminal": false,
+      "last_safe_score_tick": 20703,
+      "final_complete_score_missing": true,
+      "correction": "Earlier missing final detail was incorrectly defaulted to BASE80; raw result unchanged"
     },
     {
       "id": "V914_D0_01_TEACHER",
@@ -125,5 +161,8 @@
   "historical_Teacher_not_counted_as_new": true,
   "new_science_pool_max60_not_added": true,
   "old_neural_weights_control_and_safety_unchanged": true,
-  "private_progress_SHA256": "0d7389285ca9d765db5565852d1a780fb77443fc0d61745753ebd435c48b9fa0"
+  "private_progress_SHA256": "0d7389285ca9d765db5565852d1a780fb77443fc0d61745753ebd435c48b9fa0",
+  "reporting_version": 2,
+  "original_native_results_unchanged": true,
+  "B0_score_is_last_safe_progress_not_final_STOP_score": true
 }

@@ -201,6 +201,43 @@
   "online_port_and_finite_selector_and_probe_still_required": true,
   "CPU_seconds": 7.716123508289456,
   "models_private_SHA256": "7a5e884ad8199fe22b7fa95f5207d9869ea9a425f2f4366691735a8d1f5a73ad",
-  "port_status": "ORIGINAL_CURRENT_RECORD_EXTRACTION; SELECTOR_CPU_CHECK_IN_PROGRESS",
-  "no_D0_D2_or_confirmation_fit": true
+  "port_status": "ORIGINAL136_FIXED_SELECTOR_CPU_PASS_BOTH_ARMS; NATIVE_NUMPY_PORT_AND_D1_PENDING",
+  "no_D0_D2_or_confirmation_fit": true,
+  "selector_checks": {
+    "P0": {
+      "real_F2_nonzero_boundaries": 38,
+      "minimum_two_F2_nonzero": true,
+      "original48_no_added_raw_refusal": true,
+      "known128_fullL1_retained": true,
+      "jaw11_retained": true,
+      "raw_jaw_exact": true,
+      "unknown8_retained": true,
+      "selected_d_counts": {
+        "None": 8,
+        "0.0": 64,
+        "0.005": 64
+      },
+      "CPU_admitted": true
+    },
+    "P6": {
+      "real_F2_nonzero_boundaries": 38,
+      "minimum_two_F2_nonzero": true,
+      "original48_no_added_raw_refusal": true,
+      "known128_fullL1_retained": true,
+      "jaw11_retained": true,
+      "raw_jaw_exact": true,
+      "unknown8_retained": true,
+      "selected_d_counts": {
+        "None": 8,
+        "0.0": 65,
+        "0.005": 63
+      },
+      "CPU_admitted": true
+    }
+  },
+  "same_38_F2_nonzero_boundaries_each_is_not_task_improvement": true,
+  "selector_CPU_receipt": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/SELECTOR_CPU_02/SELECTOR_ACTUAL.private.json",
+    "sha256": "89aa5d5e1ad3afe1a2e1555b79a344d16e932bcbd3b2354cfa5e798d5e5314ff"
+  }
 }

@@ -12,7 +12,7 @@ from v914_selector import Models,ResponseCase,select_response,shape
 
 def run(root):
     result=read(root/'V914/RESPONSE_01/RESPONSE_MODEL_ACTUAL.json');assert result['predeclared_prediction_gate_pass']
-    out=root/'V914/SELECTOR_CPU_01';out.mkdir(mode=0o700)
+    out=root/'V914/SELECTOR_CPU_02';out.mkdir(mode=0o700)
     write(out/'PRELOCK.json',dict(source=ref(Path(__file__)),models=result['models'],d_m=[0,.0025,.005],
          activation='TCP z<=accepted z-2mm; original P11 jaw all>=38mm and range<=1mm',
          benefit_min_mm=.5,source_progress_not_slower=True,NN_support_percentile=.95,
@@ -23,11 +23,14 @@ def run(root):
         i=row['dataset_row']if row['dataset_row']is not None else row['id'];B,n,c=db.values(i)
         for arm in ['P0','P6']:
             case=ResponseCase(copy.deepcopy(c),n,out/(arm+'_'+row['id']));value,r=select_response(case,B,n,c,models,arm)
+            r['raw_B0_pass']=envelope(B,c)['original_full_H40_pass']
+            r['selected_raw_pass']=envelope(value if value is not None else B,c)['original_full_H40_pass']
+            r['UNKNOWN_raw_B0_audit_is_not_L1_PASS']=value is None
             if value is not None:
-                r['selected_raw_pass']=envelope(value,c)['original_full_H40_pass']
-                r['raw_B0_pass']=envelope(B,c)['original_full_H40_pass'];r['jaw_raw_bitwise']=bool(np.array_equal(value[:,9],B[:,9]))
+                r['jaw_raw_bitwise']=bool(np.array_equal(value[:,9],B[:,9]))
                 if row['family']=='F2'and r['selected_d_m']>0:nonzero[arm].add((c['case'],c['native_step']))
-            rows.append(dict(id=row['id'],actor_id=row['actor_id'],family=row['family'],group=row['group'],scope=row['scope'],arm=arm,**r))
+            item=dict(id=row['id'],actor_id=row['actor_id'],family=row['family'],group=row['group'],scope=row['scope'],arm=arm,**r)
+            rows.append(item);write(out/(arm+'_'+row['id']+'_ACTUAL.private.json'),item)
     checks={}
     for arm in ['P0','P6']:
         rr=[r for r in rows if r['arm']==arm];known=[r for r in rr if r['base']['original_pass']]
