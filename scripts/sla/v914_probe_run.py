@@ -14,8 +14,9 @@ from v94_r4_experience_entry_repair import historical_ref
 from v914_probe_entry import entry,validate
 
 
-def run(root):
-    out=root/'V914/D1_D3_01';prepared=read(out/'PREPARED_ENTRY.json');assert read(out/'PORT_CPU_ACTUAL.json')['passed']
+def run(root,stage='V914/D1_D3_01'):
+    assert stage in('V914/D1_D3_01','V914/D3_F2_REPLICATION_01')
+    out=root/stage;prepared=read(out/'PREPARED_ENTRY.json');assert read(out/'PORT_CPU_ACTUAL.json')['passed']
     assert prepared['CPU_membership_passed']and not(out/'EXECUTION_SPEC.json').exists()
     m=entry();_,base,template=historical_ref();m.bind_native(template)
     from scripts.pi0292.durable import OwnerLock,write as update
@@ -29,7 +30,7 @@ def run(root):
     assert available>=36*1024**3 and shutil.disk_usage(out).free>82*1024**3
     parent=read(Path(prepared['parent']['path']));assert parent['deadline_epoch']-time.time()>6000
     write(out/'LIVE_ADMISSION_ACTUAL.json',dict(MemAvailable=available,HDD_free=shutil.disk_usage(out).free,
-        same_owner_WorldLock=True,zero_neural_service=True,new_starts_cap=4,new_tick_cap=24812,
+        same_owner_WorldLock=True,zero_neural_service=True,new_starts_cap=len(prepared['cases']),new_tick_cap=6203*len(prepared['cases']),
         source=ref(Path(__file__)),fresh_initialization_only=True,epoch=time.time()))
     register(parent,[(out,parent)]);write(out/'SUPERVISOR.private.json',dict(pid=os.getpid(),epoch=time.time(),source=ref(Path(__file__))))
     records=[];started=[];child=None;reason='D1_RUNNING';reg=read(out/'COMPARISON.json');schedule={x['id']:x for x in reg['schedule']}
@@ -61,7 +62,7 @@ def run(root):
                         no_model_calls=True,not_task_success=True,detail=result['detail'])
                     records.append(r);update(out/'PROGRESS_ACTUAL.json',records);print('V914_D1_PROBE_TERMINAL',row['id'],passed,flush=True)
                     if not passed:reason='PROBE_NOT_PASSED_NO_OTHER_WORLD';break
-        else:reason='FOUR_FIXED_D1_PROBES_TERMINAL'
+        else:reason='ALL_REGISTERED_FIXED_PROBES_TERMINAL'
     except BaseException:
         reason='TECHNICAL_EXCEPTION_RECONCILE_NO_REPLAY';write(out/'FAILURE.json',dict(traceback=traceback.format_exc(),started=started));raise
     finally:
@@ -69,10 +70,10 @@ def run(root):
         write(out/'STAGE_CLOSE_ACTUAL.json',dict(reason=reason,started=started,results=records,
             known_ticks=sum(r['actual_ticks']for r in records),unknown_results=len(started)-len(records),
             unstarted=[r['id']for r in prepared['cases']if r['id']not in started],source=ref(Path(__file__))))
-        close(parent,0 if reason=='FOUR_FIXED_D1_PROBES_TERMINAL'else 1,stage_reason=reason)
+        close(parent,0 if reason=='ALL_REGISTERED_FIXED_PROBES_TERMINAL'else 1,stage_reason=reason)
 
 
 if __name__=='__main__':
-    p=argparse.ArgumentParser();p.add_argument('root',type=Path,nargs='?');p.add_argument('--case',type=Path);p.add_argument('--fd',type=int);a=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument('root',type=Path,nargs='?');p.add_argument('--stage',default='V914/D1_D3_01');p.add_argument('--case',type=Path);p.add_argument('--fd',type=int);a=p.parse_args()
     if a.case:raise SystemExit(entry().case_main(a.case,a.fd))
-    run(a.root)
+    run(a.root,a.stage)

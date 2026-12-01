@@ -1,0 +1,53 @@
+{
+  "completed": false,
+  "unsafe": false,
+  "technical_failure": true,
+  "failure": "Traceback (most recent call last):\n  File \"/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-main3800-core-matched-native-dev6-20261122-01/source/scripts/wm02/mobile_boundary_runner_v1.py\", line 236, in run_case\n    except BaseException:failure=traceback.format_exc()\n                   ^^^^^^^^^^^^^^^^^^^\n  File \"/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-main3800-core-matched-native-dev6-20261122-01/source/src/go2arx5_vla/world_model/multitask_scope_v6.py\", line 179, in episode\n  File \"/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/CODE_PROBE_04/v914_probe_episode.py\", line 72, in episode\n    write(adapter.output/'D1_CONSUMED_PROGRESS.private.json',dict(atoms=atoms,states=states))\n  File \"/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V93/CODE_V94_PREP_01/v94_r4_experience_prepare.py\", line 29, in write\n    with p.open('xb') as f:\n         ^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/pathlib.py\", line 1015, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileExistsError: [Errno 17] File exists: '/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/D1_04/V914_D1_F1_ZERO/native-01/D1_CONSUMED_PROGRESS.private.json'\n",
+  "actual_native_integrations": 5753,
+  "shutdown_clean": true,
+  "model_generations": 0,
+  "metrics": {
+    "task_atoms": 2,
+    "task_integrations": 50,
+    "actual_base_translation_m": [
+      0.002089066321445912,
+      0.00076529203233517,
+      -0.00827695365515324
+    ],
+    "actual_base_yaw_rad": 0.0007943913557396749,
+    "actual_base_path_m": 0.007825156185768739,
+    "directional_motion": 0.002089066321445912,
+    "movement_demonstrated": false,
+    "movement_observed": false,
+    "EEF_translation_RMS_m": 0.03093650674944088,
+    "EEF_rotation_RMS_rad": 0.04772027083963846,
+    "exact_solver_target_confirmed_atoms": 2,
+    "arm_request_atoms": 2,
+    "base_command_atoms": 2,
+    "all_sampled_contacts_valid": true,
+    "foot_contact_counts": [
+      2,
+      4
+    ],
+    "contact_tangent_speed_max_m_s": 0.23250770452965314,
+    "grasped_atoms": 0,
+    "task_success": false,
+    "controller_selected_policy_identity": "NOT_EXPORTED_DERIVED_ONLY",
+    "task_and_required_motion_success": false
+  },
+  "known_original_result": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/D1_04/V914_D1_F1_ZERO/RESULT.private.json",
+    "sha256": "5184e1afb91e8ce98e69c1b3d9bd83afa12b00dd87ccb24203471bea83eb6ff8"
+  },
+  "all_original_ACKs_confirmed": true,
+  "original_trace_status": "RECORDED_TRACE_CHECKS_PASS",
+  "dropped_trace_events": 0,
+  "original_stage_closed": true,
+  "remaining_three_NOT_STARTED": true,
+  "no_old_World_resumed": true,
+  "correction": "Per-atom immutable receipt filename; original exclusive-create write helper and physical controls unchanged",
+  "actual_successor_registry": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/D1_D3_01/ROSTER.json",
+    "sha256": "56169a544f3a53c4ff0ad70962d32b9ddfeabaf95f1e852fb433fffb1ad7804c"
+  }
+}

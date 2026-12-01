@@ -1,0 +1,102 @@
+{
+  "plan_SHA": "0d3bc20e6db191fcd80bad64043fe3ad87a4275c",
+  "actual_grant": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/TASK_FIRST_BINDING_ACTUAL.json",
+    "sha256": "3c938350471fc1192aa5d74f8fd253f25121955086e493cc3073e5034495b38d"
+  },
+  "risk_review": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/D1_D3_01/RISK_REVIEW_BEFORE_NEW_WORLD.json",
+    "sha256": "3887a2d01ad946205cb6eff7c3b4851469d9a0668cf28ee3639396c698c74567"
+  },
+  "models": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/RESPONSE_01/MODELS_AND_INPUTS.private.npz",
+    "sha256": "7a5e884ad8199fe22b7fa95f5207d9869ea9a425f2f4366691735a8d1f5a73ad"
+  },
+  "cards": [
+    {
+      "id": "V914_D3_F2_REPL_ZERO",
+      "family": "F2",
+      "d_m": 0.0,
+      "scientific_role": "D3",
+      "source_teacher_spec": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F2-HOLD-blue-01/EXECUTION_SPEC.json",
+        "sha256": "8cc8aef73cdcb6836e8e74d9bf2e2266a06aac87c0a0eab0294ac21a08fbd7a4"
+      },
+      "source_scene": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-geometries-20261121-01/population/CHV1-TRAIN-F2-G01/SCENE.private.mjb",
+        "sha256": "0b493698c6d5dd4ce4b585f8f35bc3a8077b24a45a36c9556cb7523401dcf908"
+      },
+      "reset": 2627487594,
+      "scene_name": "CHV1-TRAIN-F2-G01",
+      "upper_tick_cap": 6203,
+      "task_atoms": 20
+    },
+    {
+      "id": "V914_D3_F2_REPL_UP25",
+      "family": "F2",
+      "d_m": 0.0025,
+      "scientific_role": "D3",
+      "source_teacher_spec": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-expert-chain-20261121-02/cases/CHV1-TRAIN-F2-HOLD-blue-01/EXECUTION_SPEC.json",
+        "sha256": "8cc8aef73cdcb6836e8e74d9bf2e2266a06aac87c0a0eab0294ac21a08fbd7a4"
+      },
+      "source_scene": {
+        "path": "/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-core-hopper-v1-geometries-20261121-01/population/CHV1-TRAIN-F2-G01/SCENE.private.mjb",
+        "sha256": "0b493698c6d5dd4ce4b585f8f35bc3a8077b24a45a36c9556cb7523401dcf908"
+      },
+      "reset": 2627487594,
+      "scene_name": "CHV1-TRAIN-F2-G01",
+      "upper_tick_cap": 6203,
+      "task_atoms": 20
+    }
+  ],
+  "caps": {
+    "starts": 2,
+    "ticks": 12406,
+    "requests": 0,
+    "components": 0
+  },
+  "prior_native_starts": 2,
+  "new_pool60_not_added": true,
+  "paired_same_scene_reset_initial_reference_required": true,
+  "accounting": {
+    "D1_prior_technical_starts": 1,
+    "D1_prior_ticks": 5753,
+    "D1_total_starts_max": 4,
+    "D3_starts_max": 1,
+    "no_D0_slot_reopened": true,
+    "total_new_task_first_starts_max_after_stage": 7
+  },
+  "D3_single_purpose": "Far-field vertical-response control for the observed wrist descent failure; M5 not qualified; no training or collection admission",
+  "D3_basis": "V914 section5 permits prelocked TRAIN short noncontact diagnosis after M5 fails; uses1 of original4 D3 slots, not fifth D1",
+  "prior_technical_result": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/D1_04/V914_D1_F1_ZERO/RESULT.private.json",
+    "sha256": "5184e1afb91e8ce98e69c1b3d9bd83afa12b00dd87ccb24203471bea83eb6ff8"
+  },
+  "preregistered_decision": {
+    "initial_TCP_position_match_m": 0.0005,
+    "initial_TCP_angle_match_rad": 0.005,
+    "initial_reference_match_m": 2e-07,
+    "initial_jaw_match_m": 1e-06,
+    "minimum_identifiable_pair_z_effect_m": 0.0005,
+    "reject_opposite_z_effect": true,
+    "maximum_paired_tracking_RMS_worsening_m": 0.002,
+    "require_predictor_support": true,
+    "require_predicted_effect_sign_match": true,
+    "if_unmatched_or_unidentified": "NO_D2_NO_MODEL_OR_GAIN_RETUNING"
+  },
+  "no_training_admission": true,
+  "actual_D1_starts_before_stage": 4,
+  "actual_D3_starts_before_stage": 1,
+  "D3_starts_max_after_stage": 3,
+  "actual_task_first_starts_before_stage": 7,
+  "actual_task_first_ticks_before_stage": 74821,
+  "actual_probe_ticks_before_stage": 30565,
+  "old_unmatched_pair_kept": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/D1_D3_01/RESPONSE_PROBE_ACTUAL.json",
+    "sha256": "f4200fb2fe613ce6055eebd82ec0e4d08ccec366f8e588caf93da46a0faa541a"
+  },
+  "replication": "Exactly one prelocked F2 ZERO/UP25 pair; original scene/reset/reference algorithm/tolerances/amplitude/predictors unchanged; no repeat-until-pass",
+  "new_optimizer_or_model_budget": 0,
+  "prior_D3_condition_still_met": "M5 failed; observed wrist descent motivates single-purpose far-field vertical response diagnosis"
+}
