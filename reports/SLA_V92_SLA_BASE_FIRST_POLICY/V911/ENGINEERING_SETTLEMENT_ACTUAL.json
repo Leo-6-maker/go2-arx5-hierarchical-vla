@@ -1,0 +1,76 @@
+{
+  "schema": "V911_CPU_RESEARCH_SETTLED_ACTUAL",
+  "epoch": 1796134365.6719265,
+  "goal_created_epoch": 1796132666,
+  "plan_SHA": "a24e65f09805862b2e2c25700cc660563f6a50e9",
+  "authorization_SHA256": "c0bfc4fcf4dba35afa45242e4182a65169f420f492ba12d157ef95db093bd50a",
+  "new_engineering_frozen_CPU_head_START": 324,
+  "new_engineering_frozen_CPU_head_COMPLETE": 324,
+  "B0_reconstruction_calls": 282,
+  "M250_reconstruction_calls": 42,
+  "new_SLA_or_Control_calls": 0,
+  "actual_optimizer_updates": 0,
+  "new_PBS_jobs": 0,
+  "new_physical_starts": 0,
+  "new_physics_ticks": 0,
+  "prior_formal_updates": 3000,
+  "formal_cap": 7500,
+  "prior_fixed_scientific_START": 2905,
+  "prior_fixed_scientific_COMPLETE": 2902,
+  "prior_fixed_cap": 6600,
+  "no_scientific_balance_reallocated": true,
+  "new_formal_allocation": 0,
+  "new_physical_allocation": 0,
+  "original_deadline_epoch": 1796445712,
+  "original_unknown_START_and_negative_results_preserved": true,
+  "state_fits": {
+    "pointwise_mask_maps": 648,
+    "cubic_linear_solves": 648,
+    "endpoint_refit_same_pointwise_two_recipes": 2,
+    "per_state_search_not_model_optimizer": true
+  },
+  "CPU_candidate_npz_files_by_attempt": {
+    "BASELINE_AND_P0_01": 1,
+    "BASELINE_AND_P0_02": 1142,
+    "LOCKED_STUDY_01": 6508,
+    "RIGHT_ENDPOINT_CORRECTION_01": 24,
+    "TERMINAL_NATIVE_CPU_01": 1432
+  },
+  "technical_failures": {
+    "initial_reconstruct_import_before_INTENT": true,
+    "initial_incorrect_all_TRAIN_context_assert_before_INTENT": true,
+    "first_native_trace_wrong_alias_before_original_compile": true,
+    "omitted_500ms_endpoint_three_selections_fixed": true
+  },
+  "old_and_initial_negative_artifacts_not_overwritten": true,
+  "read_only_MuJoCo_integration_guard_passed": true,
+  "WBC_MPC_RL_PD_L1_G40_and_physical_thresholds_changed": false,
+  "no_second_scheduler_or_quota_ledger": true,
+  "no_World_restored": true,
+  "no_assets_deleted": true,
+  "original_scorer_SHA256": "6bf014ca9f13337943075fe33f37a5bb97014df06860b0b6be05b47fd0a48da3",
+  "source_bindings": {
+    "v911_publish_cpu.py": {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V911/CODE_PUBLICATION_02/v911_publish_cpu.py",
+      "sha256": "e97957c0939bb5739e5d16734b0159dead2d0626fc41ca9382d32769478b2204"
+    }
+  },
+  "files": {
+    "CAPABILITY_RETENTION_REGRESSION_ACTUAL.json": "cb8456f6c9266fe5c11facc24cb1ce62ed6a1c10e31890958092bfb0e41c6513",
+    "F7B_ZERO_IDENTITY_AND_JAW_RETENTION_ACTUAL.json": "dc9aeb80eb3789a6cae4aab1dfe927e33a4409c62099ba11506fec1bcb200db0",
+    "FEASIBLE_TARGET_WITNESS_ACTUAL.json": "0bc2e38350b0ce5d499500125e0eb3de6f63c1dd74a9e4cdcc888e81d8216817",
+    "INPUT_AND_SPLIT_AUDIT_ACTUAL.json": "8447a52240dd5a4dc3793adf2ba0b4149cfb9997b25e96fbaf30b6cc4ec6efc4",
+    "METHOD_PRELOCK.json": "40f3ccd0d817d7bfce29a6cd82e950f80ca4347df57847878282750d83c6d555",
+    "REFERENCE_REJECTION_LOCALIZATION_ACTUAL.json": "7cdc380dc1373f3cdadef83bd193f9ae78735967714a538ecff0682150dd3d82",
+    "RESIDUAL_SCALE_FRONTIER_ACTUAL.json": "7287b82857aaef08f8f94e00ae7152f0448a6e9df537d549724ddc100a9d1000",
+    "RIGHT_ENDPOINT_CORRECTION_ACTUAL.json": "45bea1fb222b067c37d749b976e0acc9f185900f82521c17ebde5ba534455015"
+  },
+  "CPU_walltime_scope": "archive start epoch to final file mtime, not hardware profiling",
+  "CPU_phase_archive_spans_s": {
+    "frozen_head324": 15.86119031906128,
+    "baseline_and_P0": 5.615199565887451,
+    "locked_study": 35.06758737564087
+  },
+  "scientific_branch": "CPU_STUDY_COMPLETE_WITH_MIXED_AND_NEGATIVE_RESULTS_NO_TRAINING_PROMOTION",
+  "final_process_and_resource_receipt": "SEPARATE_AFTER_PUBLISH_WORKER_EXIT"
+}

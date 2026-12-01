@@ -1,0 +1,29 @@
+{
+  "schema": "V911_FULL_P10_ISOLATION_TECHNICAL_CORRECTION",
+  "corrections": [
+    {
+      "id": "ROW_380",
+      "population": "M250_FRONTIER",
+      "old_alpha": 0.25,
+      "new_alpha": 0.125
+    },
+    {
+      "id": "ROW_380",
+      "population": "ORACLE_POINTWISE",
+      "old_alpha": 0.25,
+      "new_alpha": 0.125
+    },
+    {
+      "id": "ROW_094",
+      "population": "M250_FRONTIER",
+      "old_alpha": 1.0,
+      "new_alpha": 0.5
+    }
+  ],
+  "all_other_selected_candidates_passed_independent_11_point_audit": true,
+  "no_new_model_or_physical_calls": true,
+  "no_new_solve_recipe": true,
+  "original_two_regression_passes_are_not_independent_samples": true,
+  "final_frontier_SHA256": "85918e50c3be5d3a745377f09cb510d79af010c9faea3357bcb9d58d6fbba321",
+  "final_witness_SHA256": "c809e0f379b8974e85e1efa3716cc1bd6aeaaf873d41cdcb34c2b7da116e7e1b"
+}

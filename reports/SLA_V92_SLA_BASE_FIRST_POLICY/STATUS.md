@@ -1,5 +1,17 @@
 # V9.2 SLA-base first — actual execution
 
+## V9.11 CPU研究已结算：逐点目标见证阳性；现有M和固定平滑候选不晋级 · 2026-12-01
+
+执行固定a24e65f0，复用54段真实安全纠正和414行数据。395行有完整过去两条消费ACK，19行UNKNOWN（TRAIN11、回归8）；另4个G02锚点。单列工程登记后完成282份B0＋42份M250冻结CPU小头重建，324 START/COMPLETE，0新SLA/Control、0优化、0PBS、0物理。418个raw零残差逐字节恒等，399个完整上下文原L1/P10/wire恒等；UNKNOWN未补历史。
+
+原M250的16拒绝明确为15项工作夹爪行程越界（首次P10 8、后缀7）及1项运动加速度/接续；冻jaw后仍有7项全幅运动拒绝。固定六档、真实首缝和完整0–500ms jaw检查后，已有M250回缩在G01误差1.133154→1.198625mm，原48窗raw H40从48通过降为27，含F1新增12个拒绝，不能晋级。
+
+真实TRAIN42逐点oracle见证全部非零、P10参考RMS1.269635→0.839392mm（改善33.89%；F1/F2各32.22%/35.37%）。固定cubic-eight仅改善0.14%、40/42回退；不能拿旧数据平均收益证明新纠正收益。313/324 TRAIN可完整编译，缺测11留在总人口；参考误差不冒充实际TCP跟踪或自主成功。
+
+独立复核发现并修复初版遗漏500ms右端点的3个jaw隔离错误，原结果保留。原阶段评分器初始显式索引null的偏差也已披露，实际源码与固定计划SHA一致；G01/78是已暴露回归，非新盲测。唯一后继仅登记新鲜、冻结jaw的R1-WITNESS250提案（250步/432组件，当前分配0），不自动训练R2、不续F9或新采集。原formal3000/7500、科学固定2905/2902 of6600及全部历史消耗不变。
+
+Core本轮CPU/GPU worker退出，9原租约CLOSED；Hopper本用户无live PBS。WBC/MPC/RL/PD/L1/G40/物理门保持。原F7-B自然TRAIN成功、V9.10及更早失败全部保留，长期独立A_FAST/A_GATE仍未取得。[完整决定](V911/NEXT_SCIENTIFIC_DECISION.md) · [拒绝定位](V911/REFERENCE_REJECTION_LOCALIZATION_ACTUAL.json) · [目标见证](V911/FEASIBLE_TARGET_WITNESS_ACTUAL.json) · [工程结算](V911/ENGINEERING_SETTLEMENT_ACTUAL.json) · [后继仅提案](V911/NEXT_SCIENTIFIC_SCOPE_PROPOSED.json)。以下保留历史时点。
+
 ## V9.10已结算：54段安全纠正准入；F9匹配实验阴性，不晋级原生 · 2026-12-01
 
 按固定c74b489d和原单一owner执行三张新鲜采集卡：3/3安全清洁，44,109tick、54个Student组合、162/162组件；取得21+21条TRAIN及12条纠正留出genuine，0延续凑数。真实末次RGB/ACK与原准入通过，540新消费点全部有公共表示支持；原360条缓存复用，合并414行。54段全部PREGRASP，不能称完整抓持数据或54个独立试验；A2实际触发仍为0，旧unsafe23不准入。
