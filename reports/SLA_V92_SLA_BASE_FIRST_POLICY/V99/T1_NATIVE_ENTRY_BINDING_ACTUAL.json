@@ -1,0 +1,38 @@
+{
+  "schema": "V99_T1_ONE_CARD_ENTRY_ACTUAL",
+  "actual_scientific_allocation_file": "USER_START_ALLOCATION_ACTUAL.json",
+  "actual_scientific_card_id": "V99_D9_F1_T1_QUAL_01",
+  "physical_sample_not_started_by_preworker_failure": true,
+  "preworker_closed_entry": {
+    "path": "V99/NATIVE_ENTRY_02/STAGE_CLOSE_ACTUAL.json",
+    "sha256": "3ec591c4b47de1315b8324ac938013e02c54fc152d7e4fe3eb583de98b0215a4",
+    "reason": "TECHNICAL_EXCEPTION_NO_UNKNOWN_RETRY",
+    "native_starts": 0,
+    "ticks": 0,
+    "neural_components": 0,
+    "resident_model_GPU_seconds": 0,
+    "noise_GPU_seconds_charged_once": 0.2253804998472333
+  },
+  "original_site_failure": "FINITE_ALLOCATED_WINDOW_AND_SAVE_EXIT_REQUIRED",
+  "repair": "Deadline within actual1799-second service window; GPU cap1800s includes previous noise charge; exact same120 noise tensors reused; physical protections unchanged",
+  "new_CPU_binding": {
+    "path": "V99/NATIVE_ENTRY_03/WORKER_BUNDLE_CPU_03_ACTUAL.json",
+    "sha256": "46d7198634e800a2bf0978c0d52c1c9175b5906a5bad8747d4e535b314929532",
+    "native_T1_H40_G7_L1_pass": true,
+    "actual_site_window_resources_paths_checked_in_supervisor_interpreter": true,
+    "closed_owner_still_correctly_denied": true,
+    "frozen_prediction_same_function_object": true,
+    "runtime_files": {
+      "v97_d9_episode.py": "18c108b3f94e75c3f57f879628b199cd57d1af941efbb03f7ab914702d05d180",
+      "v97_d9_native_entry.py": "87293cdb8aeb3e47ee584096383fe069809e4162b73886827fef9768151f2bba",
+      "v97_d9_prepare.py": "edcf3e606d81fb222b63ae1a2d274aaeefec5d96b2aec37da37a6fdef2a6ec24",
+      "v97_d9_provider.py": "9e85da490bd73818f37a83d796c2d442d05f015b901d3d85c7776312901c3bbf",
+      "v97_d9_run.py": "5c8fd5cfe563346f6f7964cdfcc1183c1a5c0b544db873179253ce5b0839b6a7",
+      "v99_handoff_estimator.py": "23e51904c817d3d0be10dc02b7b325eed6b1b411df8ab22bf3004c86833dbb39",
+      "v99_native_execute.py": "52b69903868d9f6b2b7be6e5a4a50c8ea5b39b9db49a819d013b46270bed6d60"
+    }
+  },
+  "no_scientific_card_replacement_or_counter_reset": true,
+  "no_old_World_restore": true,
+  "single_original_dispatcher_owner_and_Journal": true
+}
