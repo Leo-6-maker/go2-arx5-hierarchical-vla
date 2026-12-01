@@ -1,0 +1,643 @@
+{
+  "schema": "SLA_V913_OVERNIGHT_AUTHORIZED_PLAN_V1",
+  "date_sgt": "2026-12-02",
+  "timezone": "Asia/Singapore",
+  "repository": "Leo-6-maker/go2-arx5-hierarchical-vla",
+  "execution_PR": 531,
+  "execution_branch": "experiment/sla-v9-base-multisource",
+  "evidence_base_SHA": "6b511d7628009ea0f5d2d3130ea8d422a1a838b7",
+  "status": "USER_AUTHORIZED_PLAN_NOT_STARTED",
+  "authorization": {
+    "user_authorized": true,
+    "user_quote": "制定一下夜间无人长程推进计划，授权进行多次尝试不要中断",
+    "inherited_engineering_authority": "制定长程自主推进任务，授权不设上限的工程预算，详细计划推送到github",
+    "scope": "Registered CPU studies, six conditional formal roles, up to three matched discovery blocks, one conditional FAST/GATE confirmation line, and necessary project-owned engineering.",
+    "no_repeat_GO_for_registered_successors": true,
+    "preserve_old_proposals_and_actual_results": true,
+    "actual_remote_binding_required": true,
+    "actual_binding_is_not_a_request_for_repeated_permission": true,
+    "site_permissions_quotas_and_safety_not_overridden": true
+  },
+  "publication": {
+    "execution_started": false,
+    "directly_dispatchable": false,
+    "implementation": "Existing executor implements and qualifies new methods in cold capsules; this JSON is a plan, not another scheduler.",
+    "required_files": [
+      "docs/protocols/SLA_V913_OVERNIGHT_PLAN_20261202.md",
+      "docs/protocols/SLA_V913_OVERNIGHT_REGISTRY_20261202.json",
+      "docs/protocols/SLA_V913_OVERNIGHT_RUNBOOK_20261202.md",
+      "docs/protocols/SLA_V913_OVERNIGHT_CODEX_START_20261202.md"
+    ],
+    "require_all_members_at_one_readback_head_before_execution": true,
+    "actual_effects": {
+      "remote_starts": 0,
+      "PBS_submissions": 0,
+      "model_forwards": 0,
+      "optimizer_updates": 0,
+      "World_starts": 0,
+      "physics_ticks": 0,
+      "automations_created": 0
+    },
+    "no_fabricated_ACTUAL_receipts": true
+  },
+  "timing": {
+    "origin": "Actual executor T0, not publication time",
+    "progress_hours": [
+      2,
+      4,
+      8
+    ],
+    "eight_hours_is_checkpoint_not_forced_stop": true,
+    "continue_while_useful_registered_work_ready": true,
+    "original_deadline_sgt": "2026-12-05T12:41:52+08:00",
+    "original_deadline_epoch": 1796445712,
+    "no_extension_of_formal_deadline": true
+  },
+  "baseline_actual": {
+    "formal_updates": 3100,
+    "formal_base_cap": 7750,
+    "unallocated_reserve": 1250,
+    "total_formal_with_reserve_cap": 9000,
+    "fixed_START": 3196,
+    "fixed_COMPLETE": 3192,
+    "fixed_cap": 7032,
+    "Hopper_A_reserved_seconds": 70843,
+    "Hopper_A_cap_seconds": 72000,
+    "Hopper_A_unused_reservation_seconds": 1157,
+    "R1_closed_conditional_steps": 150,
+    "R1_closed_unused_fixed": 141,
+    "prior_missing_completions_preserved": 4,
+    "prior_known_pre_network_rejection_in_missing_completions": 1
+  },
+  "allocation": {
+    "formal": {
+      "roles": 6,
+      "max_updates_per_role": 250,
+      "first_updates": 100,
+      "conditional_updates": 150,
+      "new_max_updates": 1500,
+      "transfer_from_unallocated_reserve": 1250,
+      "new_total_capacity_added": 250,
+      "new_base_cap": 9250,
+      "remaining_reserve": 0,
+      "new_total_cap": 9250,
+      "maximum_cumulative_actual_if_all_new_steps_complete": 4600,
+      "allocation_map": {
+        "M1": 250,
+        "M2": 250,
+        "M3": 250,
+        "M5": 250,
+        "M4": 250,
+        "M6": 250
+      },
+      "historical_closed_roles_not_reopened": true,
+      "unspent_role_steps_not_transferable_to_seventh_method": true
+    },
+    "fixed": {
+      "per_role": 432,
+      "roles": 6,
+      "head_calls_per_role": 408,
+      "extra_frozen_components_per_role": 24,
+      "method_components_new": 2592,
+      "DIAG_COMPONENTS": 512,
+      "total_new": 3104,
+      "new_global_cap": 10136,
+      "maximum_global_START_if_new_scope_exhausted": 6300,
+      "maximum_global_COMPLETE_if_all_new_complete": 6296,
+      "diagonal_recompute_not_hidden": true,
+      "native_calls_separate": true
+    },
+    "Hopper": {
+      "initial_night_reserved_seconds": 21600,
+      "per_PBS_max_seconds": 900,
+      "original_A_ledger_unchanged": true,
+      "no_reservation_refund_from_actual_walltime": true,
+      "finite_extra_engineering_reservation_batches_authorized": true,
+      "additional_batches_do_not_expand_formal_roles": true,
+      "real_site_quota_required": true,
+      "concurrent_owner_jobs_preflight": true
+    },
+    "engineering": {
+      "aggregate_attempt_cap": null,
+      "aggregate_CPU_hour_cap": null,
+      "aggregate_GPU_hour_cap": null,
+      "null_means_existing_unbounded_engineering_authority": true,
+      "per_job_and_World_finite_specs_required": true,
+      "repeat_identical_failure_without_new_evidence": false,
+      "no_second_scheduler_or_duplicate_ledger": true
+    }
+  },
+  "invariants": {
+    "frozen": [
+      "WBC weights",
+      "MPC solver and cost",
+      "RL legs",
+      "PD gains",
+      "driver",
+      "original L1",
+      "G40",
+      "physics model",
+      "2ms safety",
+      "STOP"
+    ],
+    "upper_model_frozen": [
+      "SLA/Control250",
+      "prefix",
+      "complete F7-B250 jaw"
+    ],
+    "no_real_hardware": true,
+    "no_stopped_World_resume": true,
+    "post_STOP_physics_ticks": 0,
+    "no_Teacher_in_autonomous_evaluation": true,
+    "no_privileged_Teacher_phase_in_student_or_selector": true,
+    "no_relabeling_unexecuted_suffix_or_future_achieved_TCP": true,
+    "no_deletion_or_privileged_infrastructure_changes": true,
+    "unchanged_runtime_selector": "Maximum alpha passing original full L1 and all11 jaw samples; raw remains separate gate.",
+    "alpha_grid": [
+      1,
+      0.5,
+      0.25,
+      0.125,
+      0.0625,
+      0
+    ],
+    "zero_alpha_bitwise_B0": true,
+    "jaw_samples_ms": [
+      0,
+      50,
+      100,
+      150,
+      200,
+      250,
+      300,
+      350,
+      400,
+      450,
+      500
+    ],
+    "jaw_atol_m": 1e-12,
+    "translation_bound_m": 0.02,
+    "rotation_bound_deg": 5,
+    "original_interpolation": "linear translation and SLERP, no C2 claim"
+  },
+  "data": {
+    "all_rows": 414,
+    "old_TRAIN": 282,
+    "new_TRAIN": 42,
+    "new_TRAIN_points": 420,
+    "new_TRAIN_independent_episodes": 2,
+    "new_TRAIN_phase": "PREGRASP only",
+    "exposed_regression": {
+      "old": 78,
+      "G01": 12,
+      "blind": false,
+      "fit_allowed": false
+    },
+    "G02_geometry_only_anchors": 4,
+    "unknown_history": {
+      "all": 19,
+      "TRAIN": 11,
+      "evaluation": 8,
+      "fabrication_forbidden": true
+    },
+    "stored_R1_100_prediction_rows": 136,
+    "unavailable_R1_rows_not_claimed": true,
+    "labels": "Original real interval-START Teacher reference and original consumption mask.",
+    "W_star_class": "TRAIN-derived numerical feasible reference, not newly executed Teacher label",
+    "shared_W_star_across": [
+      "M2",
+      "M3",
+      "M4",
+      "M5"
+    ],
+    "original_common_fit_mask_and250_visits_unchanged": true,
+    "excluded": [
+      "old unsafe23 as fit",
+      "offline Teacher32 as executed labels",
+      "Teacher continuation filler",
+      "critic-heldout",
+      "G00 quarantine",
+      "B reserved roles"
+    ]
+  },
+  "CPU": {
+    "P0": {
+      "scorer_source": "Original v92_diag_eval plus actual runtime v4_long_watch.score and limits; resolve on Core.",
+      "location_claim": "450/950ms clustering observed; derivative/padding/end-stop cause unproven.",
+      "deliver": [
+        "original points/time/derivative",
+        "prefix/padding/end-stop provenance",
+        "raw vs compiled clock",
+        "original thresholds and failure vector"
+      ],
+      "original_results_and_gates_unchanged": true
+    },
+    "P10_local": {
+      "degree": 3,
+      "coefficients_per_channel": 8,
+      "free_coefficients": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "motion_channels": 6,
+      "H40_step_s": 0.05,
+      "full_support_s": [
+        0,
+        1.95
+      ],
+      "local_support_s": [
+        0,
+        0.5
+      ],
+      "knots": [
+        0,
+        0,
+        0,
+        0,
+        0.2,
+        0.4,
+        0.6,
+        0.8,
+        1,
+        1,
+        1,
+        1
+      ],
+      "endpoint_value_and_first_derivative_zero": true,
+      "outside_local_support_residual_exact_zero": true,
+      "svd_rcond": 1e-12,
+      "ridge": 1e-8,
+      "matrix_sealed_before_candidate_outputs": true,
+      "zero_new_model_calls_by_default": true
+    },
+    "W_star": {
+      "fit_population": "new TRAIN42 only",
+      "original_recipes": [
+        "NOMINAL_INTERVAL_START_TARGET",
+        "ONE_COMPILED_BASELINE_ERROR_CORRECTION"
+      ],
+      "original_representations": [
+        "POINTWISE",
+        "FULL_CUBIC8",
+        "LOCAL_CUBIC8"
+      ],
+      "original_candidate_count": 30,
+      "projected_translation_subspaces": [
+        "LOCAL_SUPPORT",
+        "FREE_H40"
+      ],
+      "projected_candidate_count": 10,
+      "B0_candidates": 1,
+      "max_candidates_per_row": 41,
+      "max_candidates_all_new_TRAIN": 1722,
+      "projection_rotation_and_jaw": "B0 frozen",
+      "projection_objective": "Actual supported P10 target error plus1e-8 full-H40 residual-square regularizer; no suffix Teacher label.",
+      "projection_constraints": "Original actual raw speed/acceleration and seam conventions, support20mm, original compiled gates finally checked.",
+      "solver_max_iterations": 500,
+      "solver_absolute_tolerance": 1e-9,
+      "solver_version_and_order_presealed": true,
+      "no_global_optimality_or_whole_problem_convexity_claim": true,
+      "admission": [
+        "raw H40",
+        "known-history original full L1",
+        "original G40",
+        "all11 jaw isolation",
+        "20mm/5deg support"
+      ],
+      "selection": "Minimum original TRAIN interval-START position RMS; ties by presealed candidate ID; B0 included.",
+      "complete_population_denominator": true,
+      "runtime_never_reads_W_star_or_Teacher_error": true,
+      "input_to_methods": "Same immutable raw physical H40 W* for all witness methods; only true original P10 mask used as supervised target.",
+      "class_training_entry_min_improvement_fraction": 0.05,
+      "class_training_entry_each_TRAIN_episode_positive": true,
+      "threshold_is_resource_decision_not_success_or_feasibility_limit": true,
+      "local_negative_does_not_block_qualified_pointwise": true,
+      "local_negative_fallback": "Skip M1/M2/M3; M5 and its M4 base6 successor remain eligible if pointwise qualified."
+    }
+  },
+  "methods": [
+    {
+      "id": "M1",
+      "name": "LOCAL_TEACHER",
+      "priority": 1,
+      "representation": "LOCAL_CUBIC8",
+      "input_dim": 2336,
+      "target": "original Teacher",
+      "retention_lambda": 0,
+      "init_seed": 539700,
+      "prerequisite": "CPU local class qualified"
+    },
+    {
+      "id": "M2",
+      "name": "LOCAL_WITNESS",
+      "priority": 2,
+      "representation": "LOCAL_CUBIC8",
+      "input_dim": 2336,
+      "target": "W* on new42; original Teacher on old282",
+      "retention_lambda": 0,
+      "init_seed": 539700,
+      "prerequisite": "CPU local class qualified; sealed W*"
+    },
+    {
+      "id": "M3",
+      "name": "LOCAL_RETENTION",
+      "priority": 3,
+      "representation": "LOCAL_CUBIC8",
+      "input_dim": 2336,
+      "target": "same W* and Teacher as M2",
+      "retention_lambda": 1,
+      "init_seed": 539700,
+      "prerequisite": "CPU local class qualified; sealed W*"
+    },
+    {
+      "id": "M5",
+      "name": "POINTWISE_RETENTION",
+      "priority": 4,
+      "representation": "POINTWISE",
+      "input_dim": 2336,
+      "target": "identical W* and Teacher as M3",
+      "retention_lambda": 1,
+      "init_seed": 539700,
+      "prerequisite": "CPU pointwise class qualified; sealed W*",
+      "inherits_base6": false
+    },
+    {
+      "id": "M4",
+      "name": "CAUSAL_BASE6",
+      "priority": 5,
+      "representation": "Copy M3 if local CPU-qualified, else M5 if pointwise CPU-qualified",
+      "input_dim": 2342,
+      "target": "Same immutable W* and loss as selected precursor; no other factor change",
+      "retention_lambda": 1,
+      "init_seed": 539700,
+      "prerequisite": "CPU-qualified representation and qualified current-observation online base6 port",
+      "missing_feature_action": "SKIP",
+      "new_input_columns_initialization": "zero; preserve matching original2336 initialization",
+      "parent_selection": "CPU class eligibility, before model/regression results; never choose by G01 score",
+      "base6_order": [
+        "mount_height",
+        "pitch",
+        "roll",
+        "vx_yaw_world",
+        "vy_yaw_world",
+        "wz_body"
+      ],
+      "base6_units": [
+        "m",
+        "rad",
+        "rad",
+        "m/s",
+        "m/s",
+        "rad/s"
+      ],
+      "base6_sources": [
+        "scripts/sla/v98_execution_replay.py",
+        "scripts/sla/v98_wme_task_predict.py"
+      ],
+      "archived_definition_does_not_qualify_online_port": true
+    },
+    {
+      "id": "M6",
+      "name": "INDEPENDENT_INITIALIZATION_REPLICATION",
+      "priority": 6,
+      "representation": "copy locked pilot method",
+      "input_dim": "copy locked pilot method",
+      "target": "copy locked pilot method",
+      "retention_lambda": "copy locked pilot method",
+      "init_seed": 539713,
+      "prerequisite": "first method in fixed priority order with offline PASS and complete PILOT_PASS",
+      "sampler_seed_changes": false,
+      "diagnostic_not_new_confirmation_gate": true,
+      "deployed_checkpoint_switch_allowed": false
+    }
+  ],
+  "training": {
+    "fresh_Adam_per_role": true,
+    "engineering_weights_not_inherited": true,
+    "batch_size": 64,
+    "old_per_batch": 48,
+    "new_per_batch": 16,
+    "sampler_seed": 539701,
+    "original_phase_balancing": true,
+    "original_adam_huber_clip_warmup_cosine": true,
+    "original_cosine_total_steps": 250,
+    "motion_only": true,
+    "jaw_outputs_and_gradients_zero": true,
+    "local_operator_order": "Original radial bounded six-motion map -> presealed local projection -> same local SE3 composition; original support checked by apply/alpha.",
+    "zero_function_exact_B0": true,
+    "retention": "lambda1; old TRAIN only; original normalized Huber motion vs B0 over40 points per row, then mean48 old rows; function regularizer, not executed suffix labels.",
+    "endpoints": [
+      0,
+      100,
+      250
+    ],
+    "first100_gate": "V912 F1 raw retention, known-B0 fullL1 no-new-rejection, jaw11, identity, finite values, complete restore and provenance.",
+    "full48_F2_report_at100": true,
+    "no_new_25percent_accuracy_stop_at100": true,
+    "fail100_action": "Close that role's101..250; preserve negative; continue eligible other roles.",
+    "continuation": "Restore exact100 full state, no LR reset or duplicate updates.",
+    "step250_only_deployable": true,
+    "matched_old_R1_comparison_only_at100": true,
+    "batches_in_one_PBS_allowed": "Only already-qualified independent roles; separate states/ledgers; never bypass100 gate for continuation.",
+    "support_exceedance_in_alpha_grid": "Record REJECT_SUPPORT for that alpha and continue all others; alpha0 exact B0; do not swallow unrelated exceptions.",
+    "init_seed_reuse_intentional_for_matching": true,
+    "run_and_role_identity_unique": true
+  },
+  "fixed_evaluation": {
+    "population_per_endpoint": {
+      "old_exposed": 78,
+      "G01_exposed": 12,
+      "new_TRAIN": 42,
+      "G02_geometry": 4,
+      "total": 136
+    },
+    "full_check_counts": {
+      "step0": 2,
+      "step100": 3,
+      "step250": 3
+    },
+    "full_check_roster_source": "V912 R1_BINDING_ACTUAL full_check_roster",
+    "component_count": "408 head slots +24 extra frozen components =432; full checks reuse exact matching head slot.",
+    "extra_recompute_role": "DIAG_COMPONENTS",
+    "missing_ACK_kept_UNKNOWN": true,
+    "cached_primary_not_replaced_by_better_recomputation": true
+  },
+  "offline_promotion": {
+    "endpoint": 250,
+    "G01_RMS_ratio_to_B0_max": 0.75,
+    "approximate_B0_mm": 1.133154,
+    "decisions_use_saved_full_precision": true,
+    "original_F1_retention": true,
+    "original48_no_new_raw_refusal": true,
+    "original_G02_and_full_H40_G7_L1": true,
+    "jaw11_and_original_CLOSE_progress": true,
+    "both_new_TRAIN_episodes_positive": true,
+    "nonzero_correction_required": true,
+    "exposed_regression_not_blind": true,
+    "native_implementation_qualification_required": true
+  },
+  "native": {
+    "all_simulation": true,
+    "old_F9_and_other_reserved_cards_not_used": true,
+    "max_scientific_cards": 60,
+    "single_WorldLock": true,
+    "candidate_components_per_combo": 4,
+    "B0_components_per_combo": 3,
+    "PILOT": {
+      "max_method_blocks": 3,
+      "eligible_method_priority": [
+        "M1",
+        "M2",
+        "M3",
+        "M5",
+        "M4"
+      ],
+      "scenes": [
+        "F1-G02",
+        "F2-G02",
+        "F2-G01",
+        "F1-G03"
+      ],
+      "methods_per_pair": 2,
+      "cards_per_block": 8,
+      "max_cards": 24,
+      "original_ticks_per_card": 35703,
+      "original_combo_limit_per_card": 120,
+      "max_ticks": 856872,
+      "max_combos": 2880,
+      "max_components": 10080,
+      "seed_formula": "531913000 +100*block_index +scene_index, zero based; collision and source-contract check before any new output.",
+      "paired_order": [
+        "B0-CANDIDATE",
+        "B0-CANDIDATE",
+        "CANDIDATE-B0",
+        "CANDIDATE-B0"
+      ],
+      "same_original_layout_reset_and_presealed_noise": true,
+      "candidate_success_gate": {
+        "all4_clean_safe": true,
+        "min_successes": 3,
+        "both_F2_success": true
+      },
+      "normal_safe_failure_does_not_terminate_fixed_panel": true,
+      "candidate_STOP_ends_that_capsule_block": true,
+      "no_cross_method_denominator_merging": true,
+      "inference_class": "Adaptive discovery on existing TRAIN scenes, not unseen-layout confirmation."
+    },
+    "confirmation": {
+      "locked_candidate": "First complete PILOT_PASS and offline_PASS by predeclared method priority; original250 capsule, never M6-selected weights.",
+      "only_one_confirmation_line": true,
+      "M6_diagnostic_does_not_block_qualified_original_capsule": true,
+      "shared_defects_override_continuation": true,
+      "FAST": {
+        "new_conditions": 6,
+        "candidate_cards": 6,
+        "R4_cards": 6,
+        "min_candidate_successes": 5,
+        "min_per_family_successes": 2,
+        "max_illegal_contact_STOP": 0
+      },
+      "GATE": {
+        "new_layouts": 3,
+        "noises_per_layout": 4,
+        "candidate_cards": 12,
+        "R4_cards": 12,
+        "min_candidate_successes": 10,
+        "min_per_layout_successes": 3,
+        "max_illegal_contact_STOP": 0,
+        "requires_FAST": true,
+        "requires_actual_selected_policy_and_tracking_qualification": true
+      },
+      "horizon_and_query_limits": "Use actual original HOLD spec T_i and Q_i, sealed before new results; no guessed common cap.",
+      "c_R4": "Actual frozen provider component count, to be bound from source/qualification.",
+      "total_native_tick_allocation_formula": "856872 + sum_over_36_confirmation_cards(T_i)",
+      "total_native_component_allocation_formula": "10080 + sum_over_36_confirmation_cards(Q_i*c_method)",
+      "if_confirmation_120_queries_formula": "10080 +18*120*(4+c_R4)",
+      "provisional_upper_estimate_if_all_35703_ticks_120_queries_and_R4_le4": {
+        "ticks": 2142180,
+        "combos": 7200,
+        "components": 27360
+      },
+      "count_rebinding_from_original_spec_already_authorized": true,
+      "no_population_expansion_via_count_rebinding": true,
+      "no_confirmation_retuning_or_second_candidate_reuse": true,
+      "new_manifests_sealed_before_unblinding": true,
+      "excluded_populations": [
+        "critic",
+        "G00",
+        "old reserved cohorts"
+      ]
+    },
+    "task_predicates": {
+      "directional_displacement_mm": 80,
+      "lift_mm": 20,
+      "hold_s": 1
+    },
+    "per_card_execution_window_seconds": 1800,
+    "original_scientific_horizon_unchanged": true,
+    "post_STOP_ticks": 0,
+    "technical_world_retry": "Only new cold qualification after actual defect repair, never replace valid negative condition or resume STOP.",
+    "shared_risk_STOP_or_unknown_action": "Suspend related native; reconcile; unrelated CPU continues."
+  },
+  "orchestration": {
+    "existing_executor_only": true,
+    "original_owner_Journal_onceIO_required": true,
+    "no_second_scheduler": true,
+    "all_mutations_idempotent_identity": true,
+    "START_before_effect_COMPLETE_after_verified_effect": true,
+    "UNKNOWN_requires_independent_reconciliation": true,
+    "no_duplicate_qsub_optimizer_or_World": true,
+    "no_hotpatch_active_capsules": true,
+    "publication_failure_never_reexecutes_experiment": true,
+    "parallel_independent_CPU_allowed": true,
+    "same_failure_without_new_evidence_changes_diagnostic_not_seed": true,
+    "progress_checkpoints_not_approval_gates": true,
+    "final_conditions": [
+      "all authorized useful work terminal",
+      "qualified target reached and evidence settled",
+      "original deadline reached",
+      "user cancels",
+      "all remaining work genuinely blocked with no independent useful ready branch"
+    ],
+    "early_valid_completion_allowed": true
+  },
+  "reporting": {
+    "directory": "reports/SLA_V92_SLA_BASE_FIRST_POLICY/V913",
+    "required_outputs": [
+      "NIGHT_AUTHORIZATION_AND_BINDING_ACTUAL.json",
+      "CPU_REPRESENTATION_AND_WITNESS_RESULT.md",
+      "METHOD_RESULT_INDEX_ACTUAL.json",
+      "NATIVE_PAIRED_RESULT_ACTUAL.json",
+      "NIGHT_TECHNICAL_INCIDENTS_ACTUAL.json",
+      "NIGHT_ROLE_AND_BUDGET_LEDGER_ACTUAL.json",
+      "NIGHT_SCIENCE_RESULT.md",
+      "NIGHT_RESOURCE_AND_CLOSURE_ACTUAL.json"
+    ],
+    "statuses": [
+      "NOT_STARTED",
+      "READY",
+      "RUNNING",
+      "PASS",
+      "SCIENTIFIC_NEGATIVE",
+      "SKIPPED_DEPENDENCY",
+      "BLOCKED_SHARED_RISK",
+      "UNKNOWN",
+      "STOPPED_UNSAFE",
+      "CLOSED"
+    ],
+    "no_unexecuted_ACTUAL_fabrication": true,
+    "all_attempted_denominators_and_unknowns_preserved": true,
+    "no_step_or_window_independence_claim": true,
+    "science_layers_separate": [
+      "engineering",
+      "joint-admitted numerical target",
+      "learned and retained reference",
+      "complete autonomous pilot",
+      "independent confirmation"
+    ],
+    "no_raw_private_vendor_models_uploaded": true,
+    "reporting_only_morning_checkpoint_not_false_closure": true
+  }
+}
