@@ -1,0 +1,53 @@
+{
+  "schema": "V99_A2_APPROVED_COLD_NATIVE_BINDING_ACTUAL",
+  "actual_grant": {
+    "path": "V99/A2_USER_ALLOCATION_ACTUAL.json",
+    "sha256": "5512c3b7561a0f02024d361a044aab4d0bd1661b835f7a3f37254a70a021278b"
+  },
+  "approved_proposal_SHA": "b1705aa452662f331a28ccfd8487cca32cc77c3c",
+  "all_three_native_entry_CPU_pass": true,
+  "T1_actual_boundary_proof_reused": true,
+  "only_new_factor_A2_and_stricter_genuine_selection": true,
+  "frozen_prediction_same_function_object": true,
+  "runtime_files": {
+    "v97_d9_episode.py": "52712a80ba1113de5321d1780d2027b66310391aba18dd3362e5d7cea4beedfe",
+    "v97_d9_native_entry.py": "fe288d212229a4f4df30e2827ec8c1b8c4f9890c0d7de73b786897ef2263e2ca",
+    "v97_d9_prepare.py": "edcf3e606d81fb222b63ae1a2d274aaeefec5d96b2aec37da37a6fdef2a6ec24",
+    "v97_d9_provider.py": "625c4bd81d1cce51979a4eea8155fdc228bfae216f270636230d9ffe06d502d4",
+    "v97_d9_run.py": "5c8fd5cfe563346f6f7964cdfcc1183c1a5c0b544db873179253ce5b0839b6a7",
+    "v99_a2_native_execute.py": "d514cd9df7e9fb02c81134d4c107c6efa7efa901dfe6b865757a4673be4b89b6",
+    "v99_genuine_only_selection.py": "f1c70b901efa1798d960f3e307ab075801a18c169cbba5ed21305b8620fdc416",
+    "v99_handoff_estimator.py": "23e51904c817d3d0be10dc02b7b325eed6b1b411df8ab22bf3004c86833dbb39",
+    "v99_local_timing_candidate.py": "fbaff867b4bcd8b3a3d4f4f2cab49d4154aa209d944d55d2fc6420dfc441da8f",
+    "v99_native_execute.py": "52b69903868d9f6b2b7be6e5a4a50c8ea5b39b9db49a819d013b46270bed6d60"
+  },
+  "cold_proof": {
+    "path": "V99/A2_NATIVE_ENTRY_01/A2_ALL_THREE_COLD_ENTRY_CPU_ACTUAL.json",
+    "sha256": "f1d056f65a35638965b26e8963938961c5b3fa410ba34c6151f39e2957f75f72"
+  },
+  "prepared_entry": {
+    "path": "V99/A2_NATIVE_ENTRY_01/PREPARED_ENTRY.json",
+    "sha256": "004007f74ab76e4f7c60e6308051324ec6ca61804f3908429a9ef85fae42fc61"
+  },
+  "run_script": {
+    "path": "V99/RUN_A2_NATIVE_01.sh",
+    "sha256": "0a9b89f4cfae0eff0c80f91277f0eb97b02242b1dffd1e669fec89c30bf9d71b"
+  },
+  "noise": {
+    "path": "V99/A2_CUDA_NOISE_01.json",
+    "sha256": "3af9d2ff8f2b74844ff89b54e3c50607d21e238e9f4a76ec348871773e52e980"
+  },
+  "noise_GPU_seconds": 0.5249384138733149,
+  "previous_zero_effect_environment_failure": {
+    "path": "V99/A2_NATIVE_ENTRY_01/NOISE_ENVIRONMENT_FAILURE_ACTUAL.json",
+    "sha256": "2d7157f646c9d66c6198a85af9b5f2d6241f7b54264874611104ce548ecc9356"
+  },
+  "max_GPU_seconds_total": 5400,
+  "max_GPU_seconds_each_card": 1800,
+  "no_active_leases_at_seal": true,
+  "model_calls_at_seal": 0,
+  "physics_ticks_at_seal": 0,
+  "optimizer_updates": 0,
+  "no_new_scheduler": true,
+  "no_automatic_F9_without_original_data_admission": true
+}

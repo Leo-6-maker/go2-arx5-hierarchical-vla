@@ -46,13 +46,18 @@ def episode(original,adapter):
     spec=adapter.spec;allocation=read(Path(spec['v97_allocation']['path']))
     assert sha(Path(spec['v97_allocation']['path']))==spec['v97_allocation']['sha256']
     assert allocation['actual_grant']and (allocation.get('approved_plan_SHA')=='f4d3d07643cc294998020aa0e42701ccb366f671'
+        or(allocation.get('V99_A2_actual_scientific_grant')and allocation['approved_proposal_SHA']=='b1705aa452662f331a28ccfd8487cca32cc77c3c')
         or(allocation.get('V99_actual_scientific_grant')and allocation['approved_proposal_SHA']=='0c9dcca668320a3dfdbc4655c1cbb61d5e934ca5'))
     assert spec['v97_role']=='D9_ASSISTED_NOT_NATURAL'and spec['max_ticks']==35703
     t1_sync=None
-    if allocation.get('V99_actual_scientific_grant'):
+    if allocation.get('V99_actual_scientific_grant')or allocation.get('V99_A2_actual_scientific_grant'):
         import v99_handoff_estimator as estimator
         assert sha(Path(estimator.__file__))==allocation['estimator_SHA256']
         t1_sync=estimator.apply
+    if allocation.get('V99_A2_actual_scientific_grant'):
+        import v99_local_timing_candidate as timing
+        assert sha(Path(timing.__file__))==allocation['A2_candidate_SHA256']
+        compile_link=timing.compile_link_candidate
     consume,consumer_binding=bind_consumer(original)
     teacher_module=load_teacher();state=ProposedD9();initial,mount,reference,_,frame=original.initialize(adapter)
     adapter.shift7_fixed_task_frame=frame.copy()
@@ -141,6 +146,11 @@ def episode(original,adapter):
     continuation=[r for r in records if r['teacher_continuation']]
     selected=genuine[:24]
     selected+=continuation[:max(0,10-len(selected))]
+    if allocation.get('V99_A2_actual_scientific_grant'):
+        from v99_genuine_only_selection import select
+        selection=select(adapter.output.parent)
+        selected=selection['selected']
+        write(adapter.output/'GENUINE_ONLY_SELECTION.private.json',selection)
     assert len(selected)<=24
     qualification=any(roles[i:i+4]==['STUDENT','TEACHER','STUDENT','TEACHER']for i in range(max(0,len(roles)-3)))
     write(adapter.output/'V97_D9_DATA_ACTUAL.private.json',dict(roles=roles,selected=selected,

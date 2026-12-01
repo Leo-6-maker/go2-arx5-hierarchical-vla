@@ -18,6 +18,18 @@ def pinned(r):
 def role(reg):
     assert reg['plan']==PLAN and reg['v97_role']=='D9_ASSISTED_NOT_NATURAL'
     r=pinned(reg['v97_roster']);g=pinned(r['actual_grant']);p=pinned(r['approved_proposal'])
+    if r.get('v99_A2_qualification'):
+        assert g['actual_grant']and g['V99_A2_actual_scientific_grant']
+        assert g['approved_proposal_SHA']=='b1705aa452662f331a28ccfd8487cca32cc77c3c'
+        assert not p['actual_grant']and p['chosen_candidate']=='A2_LOCAL_TIMING'
+        old=pinned(r['original_roster'])
+        first=dict(old['cards'][0],id='V99_D9_F1_A2_QUAL_01',policy_seed=531986000,
+            source_unused_V96_slot='V99_ADDITIONAL_A2_NATIVE_01',source_slot_scene='NEW_SCIENTIFIC_SLOT_NOT_CRITIC')
+        assert r['cards']==[first]+old['cards'][1:]
+        assert r['caps']==dict(requests=120,components=360,GPU_seconds=5400)
+        assert [c['id']for c in r['cards']]==[c['id']for c in reg['schedule']]
+        assert all(c['new_World_only']and c['new_scene']!='CHV1-TRAIN-F2-G00'for c in r['cards'])
+        return r
     if r.get('v99_T1_qualification'):
         assert g['actual_grant']and g['V99_actual_scientific_grant']
         assert g['approved_proposal_SHA']=='0c9dcca668320a3dfdbc4655c1cbb61d5e934ca5'
@@ -92,6 +104,9 @@ def validate_case(spec,reg,row,historical):
     if r.get('v99_T1_qualification'):
         assert spec['actual_scientific_role']=='V99_T1_F1_QUAL_ONLY'
         assert spec['new_model_generations_budget']==40
+    if r.get('v99_A2_qualification'):
+        assert spec['actual_scientific_role']=='V99_A2_D9_F1_THEN_F2'
+        assert spec['new_model_generations_budget']==40
 
 
 def entry():
@@ -106,7 +121,7 @@ def entry():
         body=original_scope_source(original)
         before="or spec['new_model_generations_budget']!=(spec['policy_queries'] if student else 0)"
         assert body.count(before)==1
-        return body.replace(before,"or spec['new_model_generations_budget']!=(40 if spec.get('actual_scientific_role')=='V99_T1_F1_QUAL_ONLY' else spec['policy_queries'] if student else 0)")
+        return body.replace(before,"or spec['new_model_generations_budget']!=(40 if spec.get('actual_scientific_role') in ('V99_T1_F1_QUAL_ONLY','V99_A2_D9_F1_THEN_F2') else spec['policy_queries'] if student else 0)")
     m.place_scope_source=scope_source
     original_load=m.load_code
     def load(spec,relative,transform,module):
