@@ -1,0 +1,79 @@
+{
+  "schema": "V912_R1_ACTUAL_AUTHORIZED_COLD_BINDING_PUBLIC",
+  "plan_SHA": "324fa04ad8cdb434f6bae8b752c94e7b7275fb22",
+  "actual_user_allocation_SHA256": "9d0ff2455df26287b54e1dee5cc8a690b0f5f7417d7333f24cb75c31b894a210",
+  "Core_binding": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V912/PREPARED_01/CORE_BINDING.json",
+    "sha256": "99db1b844cd0f01e340ae9093e26d7537d71ca7d2bac4d11298538a550f3eddb"
+  },
+  "Hopper_binding_SHA256": "7ca87239477686f5c8817dfa21d7abce3f03ba986a73068ae9aead1100565ca4",
+  "data_SHA256": "0ee51f7b24c0c6537eb485f1bd17256c808bf3b133173b4a90962df6cd7d30d7",
+  "scorer": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/CODE_F5_EVAL_04/v92_diag_eval.py",
+    "sha256": "6bf014ca9f13337943075fe33f37a5bb97014df06860b0b6be05b47fd0a48da3"
+  },
+  "original_414_data_and_masks_and250_visits_unchanged": true,
+  "formal_authorized": 250,
+  "formal_first": 100,
+  "formal_next150_requires_actual_Core_gate": true,
+  "formal_cap7750_and_remaining_reserve1250_total9000": true,
+  "fixed_R1_cap": 432,
+  "global_fixed_cap": 7032,
+  "full_check_R1_slots_reused": true,
+  "full_check_roster": [
+    {
+      "step": 0,
+      "id": "ROW_061"
+    },
+    {
+      "step": 0,
+      "id": "ROW_006"
+    },
+    {
+      "step": 100,
+      "id": "ROW_029"
+    },
+    {
+      "step": 100,
+      "id": "ROW_402"
+    },
+    {
+      "step": 100,
+      "id": "G02_0020"
+    },
+    {
+      "step": 250,
+      "id": "ROW_018"
+    },
+    {
+      "step": 250,
+      "id": "ROW_360"
+    },
+    {
+      "step": 250,
+      "id": "ROW_381"
+    }
+  ],
+  "full_composite_actual_components": [
+    "CONTROL",
+    "PREFIX",
+    "F7B_JAW",
+    "R1"
+  ],
+  "frozen_components_extra_per_full_check": 3,
+  "evaluation_total": 432,
+  "zero_new_physical_scope": true,
+  "no_GPU_or_formal_result_claim": true,
+  "CPU_qualification_SHA256": "615e19d06754d3a3cdd5516ee438cf53da4c33c1f92e156a23b185fda14d852d",
+  "sources": {
+    "v912_cpu_check.py": "1a0ba8fd922015d13a245b5d411ca3885d10341fa9d54e63a36c37eb3fc024f8",
+    "v912_evaluate.py": "e9b8aed84b586a887b25a17077d1337ab37db1c660a334ffd5abe6583c457eab",
+    "v912_finalize_score.py": "3c38ded625ef0ee564c94c44948e7e9500dabf4d8cecd062940fa9ab78c7c863",
+    "v912_native_score.py": "cfdb1be92857869b421fd8d9c4a347156b30d31623457b8c53d04824abce799a",
+    "v912_prepare.py": "d44d3d0442456b52ba5596f47a462512b4fdfdc1beafa176bcb1c56cb9ef8e59",
+    "v912_r1_contract.py": "84be52f9cc23026302eb4357c82b9841ad3b1e7a5f0606deff962764d2320bf2",
+    "v912_r1_math.py": "aa96e18136a1562c7267a938031a6788d104110910aeda31c1178f34252c99c2",
+    "v912_r1_train.py": "305124d039bc46260fa5b5d311646257f4680f6fb7ca8f27f91cd71b76c1f8bb",
+    "v912_submit.py": "388645586f4bb6f783785d0dbd05bbea5aa431f7c18acc270ca3e75d2f550c06"
+  }
+}
