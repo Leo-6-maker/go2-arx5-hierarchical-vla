@@ -1,0 +1,130 @@
+{
+  "schema": "V99_DATA_COLLECTION_ONLY_TERMINATION_SUCCESSOR_REQUEST",
+  "status": "PROPOSED_NOT_GRANTED_NOT_STARTED",
+  "actual_grant": false,
+  "execution_PR": 531,
+  "parent_execution_SHA": "6646987f1241336d34ec48d025d9aadad933ce26",
+  "parent_failed_card": "V99_D9_F1_A2_QUAL_01",
+  "failed_card_preserved_and_not_admitted": true,
+  "main_new_scientific_factor": "Terminate a correction-collection episode at the first original sticky intervention complete boundary with its next real RGB, instead of continuing Teacher-only through the task tail",
+  "unchanged": [
+    "Student composite weights",
+    "approved A2 timing candidate",
+    "Teacher and T1",
+    "original S/T selector and 40mm rule",
+    "H40/P10 and full gates",
+    "WBC/MPC/RL/PD/driver/G40/physics and all safety thresholds",
+    "original three-episode F9 admission and fit masks"
+  ],
+  "proposed_new_card": {
+    "id": "V99_D9_F1_COLLECT_ONLY_QUAL_01",
+    "scene": "CHV1-TRAIN-F1-G03",
+    "reset": 1721046573,
+    "policy_seed": 531987000,
+    "head_split": "TRAIN",
+    "new_World_only": true,
+    "max_native_ticks": 35703,
+    "max_Student_combos": 40,
+    "max_components": 120,
+    "max_GPU_seconds": 1000,
+    "execution_authorized": false
+  },
+  "termination_contract": {
+    "first_original_sticky_takeover_rule_unchanged": true,
+    "if_previous_consumer_Student": "Execute only the original required Teacher P10; capture its next real RGB at the exact paused boundary, then finish collection",
+    "if_previous_consumer_Teacher": "Finish at the complete paused boundary after the real post RGB; do not execute another Teacher-continuation segment for data",
+    "no_new_Student_after_any_proposal_rejection": true,
+    "below10_eligible_genuine": "Close safely and fail data gate; no Teacher filler, extra sample or retry",
+    "require_original_native_safe_clean_terminal_and_zero_unintended_integrations": true,
+    "require_real_model_reference_consumption_and_controlled_shutdown_evidence": true,
+    "mark_collection_completion_separately_from_task_success": true,
+    "not_a_repair_of_old_unsafe_episode": true
+  },
+  "selection": {
+    "only_real_genuine": true,
+    "minimum_original_genuine": 8,
+    "original_selected_range": [
+      10,
+      24
+    ],
+    "effective_minimum_genuine": 10,
+    "chronological_first_max24": true,
+    "next_real_RGB_required": true,
+    "per_TRAIN_common_fit_min8": true,
+    "Teacher_continuation_for_fit": 0
+  },
+  "retrospective_evidence": {
+    "first10_genuine_post_RGB_tick": 10703,
+    "first_sticky_Teacher_post_RGB_tick": 17203,
+    "original_actual_STOP_tick": 22077,
+    "not_a_new_native_safe_episode_or_shutdown_proof": true,
+    "no_unsafe_prefix_salvage_for_F9": true,
+    "old23_genuine_quarantined": true
+  },
+  "conditional_followups": [
+    "Only after the new Q real admission, original F2-G02 TRAIN under this explicitly approved collection contract",
+    "Then original F2-G01 correction-heldout",
+    "Only all three original safe/data/common-mask gates pass: old approved F9-J250/M250"
+  ],
+  "new_scope_request": {
+    "new_starts": 1,
+    "new_ticks": 35703,
+    "new_combos": 40,
+    "new_components": 120,
+    "existing_F2_starts": 2,
+    "total_conditional_starts": 3,
+    "total_conditional_ticks": 107109,
+    "total_combos": 120,
+    "total_components": 360,
+    "global_caps_before": {
+      "starts": 26,
+      "ticks": 928278,
+      "combos": 2960,
+      "components": 8940
+    },
+    "global_caps_requested": {
+      "starts": 27,
+      "ticks": 963981,
+      "combos": 3000,
+      "components": 9060
+    },
+    "GPU_seconds_from_remaining_D9": 4600,
+    "Q_GPU_cap": 1000,
+    "each_F2_GPU_cap": 1800,
+    "D9_previous_GPU_seconds": 937.6685928674415,
+    "D9_original_cap": 6000,
+    "remaining_after_full_proposed": 462.3314071325585,
+    "new_formal_updates": 0,
+    "new_fixed_offline": 0,
+    "original_GPU_hours_and_deadline_unchanged": true
+  },
+  "no_critic_or_G00_or_heldout_slot_reassignment": true,
+  "no_second_scheduler": true,
+  "no_controller_change": true,
+  "not_executed_or_cold_entry_qualified": true,
+  "only_retrospective_CPU_evidence_available": true,
+  "actual_new_effects": {
+    "physical_starts": 0,
+    "physics_ticks": 0,
+    "model_calls": 0,
+    "optimizer_updates": 0
+  },
+  "actual_previous_scope_used": {
+    "new_GPU_seconds": 356.4638050291687,
+    "noise_GPU_seconds": 0.5249384138733149,
+    "model_resident_seconds": 355.9388666152954,
+    "cumulative_D9_GPU_seconds": 937.6685928674415,
+    "cumulative_experience_GPU_seconds": 4311.791390016675,
+    "cumulative_starts": 12,
+    "cumulative_native_ticks": 249451,
+    "cumulative_combos": 611,
+    "cumulative_components": 1443,
+    "formal_updates_unchanged": 2500,
+    "fixed_START_unchanged": 2364,
+    "fixed_COMPLETE_unchanged": 2362
+  },
+  "evidence": {
+    "file": "A2_NATIVE_SETTLEMENT_ACTUAL.json",
+    "sha256": "69b82ca9c3c321505c8f35f1caeaec34341cd24d863754aefc28e0c0930da65d"
+  }
+}

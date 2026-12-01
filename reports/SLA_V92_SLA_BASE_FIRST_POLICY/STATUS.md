@@ -1,5 +1,13 @@
 # V9.2 SLA-base first — actual execution
 
+## A2新F1已停止：23真实纠正；Teacher-only腕部触块，F2/F9暂停 · 2026-12-01
+
+获批b1705aa4后以6646987f冷绑定运行1卡，22,077tick/23组合/69组件。真实23genuine、22次T1返回，40mm原接管线后Teacher-only。q65 DESCEND中x5_link6–蓝块接触（0.101404mm、8.504094N）触发原STOP，后0积分。A2触发0，不能称其实际加速度救回或归因此碰撞。原F9拒绝unsafe回合及缺最终索引；23段仅隔离诊断，未以19段Teacher延续凑数。原两张F2和F9未启动。
+
+全部native/模型进程退出、三租约CLOSED，service inactive/MainPID0/空cgroup。新增356.463805 GPU秒；累计12启动249451tick/611组合/1443组件/4311.791390 GPU秒，formal2500/fixed2364/2362不变。只登记独立“采集专用终止”提案，不自动补新卡或挪用旧范围，不修改WBC与原保护。
+
+[真实结算](V99/A2_NATIVE_RESULT_20261201.md) · [原生机器证据](V99/A2_NATIVE_SETTLEMENT_ACTUAL.json) · [采集专用后继待批准](V99/COLLECTION_ONLY_SUCCESSOR_REQUEST.json)。下文为历史时点。
+
 ## Student加速度A2已完成CPU机制与后继登记，未启动新卡 · 2026-12-01
 
 固定29个真实Student边界，原完整L1通过28、A1/A2通过29；28个原合法结果wire完全不变，唯一救回是已知q6。峰值在原内部第37点；A2保留全部40点并局部时间展开，完整schedule4.10s、首P10路径1.798mm/原动作推进4间隔；原完整窗口最大平移/角加速度0.213730/0.909246，原阈值0.25/1不变。CPU结果不代替真实保护或自主成功。

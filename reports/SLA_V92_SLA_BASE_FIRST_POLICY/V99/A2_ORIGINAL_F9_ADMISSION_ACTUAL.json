@@ -1,0 +1,112 @@
+{
+  "schema": "SLA_V97_F9_NATIVE_DATA_ADMISSION_CPU_V1",
+  "passed": false,
+  "reasons": [
+    "TWO_TRAIN_ONE_CORRECTION_HELDOUT_REQUIRED",
+    "TRAIN_F1_AND_F2_REQUIRED",
+    "TOTAL30_TO72_REAL_PREFIXES_REQUIRED"
+  ],
+  "episodes": [
+    {
+      "card": "V99_D9_F1_A2_QUAL_01",
+      "passed": false,
+      "reasons": [
+        "ACTUAL_SAFE_CLEAN_NATIVE_TERMINAL_REQUIRED",
+        "REAL_D9_SELECTED_DATA_MISSING"
+      ],
+      "family": "F1",
+      "head_split": "TRAIN",
+      "scene_SHA256": "30ddc30db168df862036b38e72dc0ec1af8188a47d26aa4e0757679a0f1e2e13",
+      "selected": 0,
+      "selected_genuine_accepted": 0,
+      "actual_genuine_seen_in_progress": 23,
+      "actual_roles": [
+        "STUDENT",
+        "TEACHER",
+        "STUDENT",
+        "TEACHER",
+        "STUDENT",
+        "TEACHER",
+        "STUDENT",
+        "TEACHER",
+        "STUDENT",
+        "TEACHER",
+        "STUDENT",
+        "TEACHER",
+        "STUDENT",
+        "TEACHER",
+        "STUDENT",
+        "TEACHER",
+        "STUDENT",
+        "TEACHER",
+        "STUDENT",
+        "TEACHER",
+        "STUDENT",
+        "TEACHER",
+        "STUDENT",
+        "TEACHER",
+        "STUDENT",
+        "TEACHER",
+        "STUDENT",
+        "TEACHER",
+        "STUDENT",
+        "TEACHER",
+        "STUDENT",
+        "TEACHER",
+        "STUDENT",
+        "TEACHER",
+        "STUDENT",
+        "TEACHER",
+        "STUDENT",
+        "TEACHER",
+        "STUDENT",
+        "TEACHER",
+        "STUDENT",
+        "TEACHER",
+        "STUDENT",
+        "TEACHER",
+        "STUDENT",
+        "TEACHER",
+        "TEACHER",
+        "TEACHER",
+        "TEACHER",
+        "TEACHER",
+        "TEACHER",
+        "TEACHER",
+        "TEACHER",
+        "TEACHER",
+        "TEACHER",
+        "TEACHER",
+        "TEACHER",
+        "TEACHER",
+        "TEACHER",
+        "TEACHER",
+        "TEACHER",
+        "TEACHER",
+        "TEACHER",
+        "TEACHER",
+        "TEACHER"
+      ],
+      "real_result_SHA256": "ceb9f9ca0ce6a742efbfe529f895c508651f5c16638ad09e43ccef2f5fe0e4c4",
+      "spec_SHA256": "8692656ac7f7a5390e009260f03e36a9e12d39c242510be3d8c1248b68c0141e"
+    },
+    {
+      "card": "V97_D9_F2_FIT_01",
+      "passed": false,
+      "reasons": [
+        "ACTUAL_SPEC_OR_RESULT_MISSING"
+      ]
+    },
+    {
+      "card": "V97_D9_F2_HEAD_HELD_01",
+      "passed": false,
+      "reasons": [
+        "ACTUAL_SPEC_OR_RESULT_MISSING"
+      ]
+    }
+  ],
+  "new_model_calls": 0,
+  "optimizer_updates": 0,
+  "physics_ticks": 0,
+  "real_result_and_consumption_not_planned_flags": true
+}
