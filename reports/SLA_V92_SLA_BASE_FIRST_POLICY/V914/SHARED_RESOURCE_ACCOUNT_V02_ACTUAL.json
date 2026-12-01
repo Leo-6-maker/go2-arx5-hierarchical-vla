@@ -1,0 +1,91 @@
+{
+  "epoch": 1796160568.4688382,
+  "first_import_failure_preserved": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/SHARED_COMPOSITE_PROBE_01/UNIT01_TERMINAL_ACTUAL.json",
+    "sha256": "640151368e0442076dc87d8cfd7942eef8780d827c83f7de71c802f3d03665e4"
+  },
+  "dependency_repair_native_CPU": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/SHARED_COMPOSITE_PROBE_01/IMPORT_REPAIR_CPU_ACTUAL.json",
+    "sha256": "8c552d7d3cbbe9283897fc5203d4d3ef8aafd0ac3740cce49a540f0c5d9229cf"
+  },
+  "units": [
+    {
+      "MainPID": "0",
+      "Result": "exit-code",
+      "ExecMainStartTimestampMonotonic": "5928755469168",
+      "ExecMainExitTimestampMonotonic": "5928755633971",
+      "ExecMainStatus": "1",
+      "ActiveState": "failed",
+      "unit": "sla-v914-shared-composite01",
+      "wall_seconds": 0.164803
+    },
+    {
+      "MainPID": "0",
+      "Result": "success",
+      "ExecMainStartTimestampMonotonic": "0",
+      "ExecMainExitTimestampMonotonic": "0",
+      "ExecMainStatus": "0",
+      "ActiveState": "inactive",
+      "unit": "sla-v914-shared-composite02",
+      "wall_seconds": null,
+      "timestamp_status": "NOT_RETAINED_AFTER_UNIT_UNLOAD",
+      "component_completion_evidence": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/SHARED_COMPOSITE_PROBE_01/ACTUAL.json",
+        "sha256": "1ad4729831eb034cfba2777c9d320627977253771db1f7d1b4e0bd27a1e0e29a"
+      },
+      "known_started_to_cleanup_wall_s": 24.817891120910645,
+      "submission_to_cleanup_upper_s": 24.998258590698242,
+      "actual_measured_pipeline_seconds": 23.847347642295063
+    },
+    {
+      "MainPID": "0",
+      "Result": "success",
+      "ExecMainStartTimestampMonotonic": "0",
+      "ExecMainExitTimestampMonotonic": "0",
+      "ExecMainStatus": "0",
+      "ActiveState": "inactive",
+      "unit": "sla-v914-shared-composite50-01",
+      "wall_seconds": null,
+      "timestamp_status": "NOT_RETAINED_AFTER_UNIT_UNLOAD",
+      "component_completion_evidence": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/SHARED_COMPOSITE_PROBE_50_01/ACTUAL.json",
+        "sha256": "b97dd923672777b806085c7bac1b0171c9f001dafa1f9b097c53b9714ae5695f"
+      },
+      "known_started_to_cleanup_wall_s": 18.905447959899902,
+      "submission_to_cleanup_upper_s": 19.08781909942627,
+      "actual_measured_pipeline_seconds": 17.990190313197672
+    }
+  ],
+  "diagnostic_components_START": 6,
+  "diagnostic_components_COMPLETE": 6,
+  "diagnostic_cap": 512,
+  "new_fixed_START": 1361,
+  "new_fixed_COMPLETE": 1361,
+  "global_fixed_START": 4557,
+  "global_fixed_COMPLETE": 4553,
+  "global_fixed_cap": 10136,
+  "optimizer_updates": 0,
+  "physics_ticks": 0,
+  "actual_GPU_busy_seconds": "UNKNOWN",
+  "GPU_process_wall_is_not_GPU_busy": true,
+  "cold_dot60_source": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/CODE_SHARED_COMPOSITE_02/v914_shared_composite_probe.py",
+    "sha256": "d22ff88c9c378364e39c082920f033a37214b7b3e6fac871854488c7754c6b38"
+  },
+  "cold_dot50_source": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/CODE_SHARED_COMPOSITE_03/v914_shared_composite_probe.py",
+    "sha256": "df2a781c27e3539284e0073ee63b576344a0bca027c50a2fd9959a84cff868d0"
+  },
+  "zero_effect_waiter_close": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/WAIT02_ZERO_EFFECT_COMPUTE_REBIND_CLOSE_ACTUAL.json",
+    "sha256": "2ef6b16dcd19ec2e85ba551c3686d6cf84c07f259eb2b32bae93aa771dbc0408"
+  },
+  "no_second_scheduler": true,
+  "no_other_users_tasks_interrupted": true,
+  "earlier_zero_placeholder_source": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/SHARED_RESOURCE_ACCOUNT_ACTUAL.json",
+    "sha256": "cfa32c893ef8101b03dbfb63089ffa50f87cc9c1fde46a8542941b1eb5f2fa78"
+  },
+  "correction": "UNLOADED_SYSTEMD_ZERO_TIMESTAMPS_ARE_MISSING_NOT_ZERO_DURATION",
+  "correction_epoch": 1796160602.727236
+}

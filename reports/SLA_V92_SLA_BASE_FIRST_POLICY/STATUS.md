@@ -1,5 +1,14 @@
 # V9.2 SLA-base first — actual execution
 
+## V9.14 共享显存实测通过；已批F1原生任务启动 · 2026-12-02 05:28快照
+
+原已封存B0 query49在冷态.60/.50完整Control→prefix→F7-B链均完成3/3组件，实际噪声不变、输出与历史.75逐字节一致；不是全部输入数值等价。实测.50活跃峰值14,011,418,368 B、池峰值16,897,179,648 B、RSS峰值7,472,541,696 B。新版本计算配置预留完整.50容量17,175,674,880 B及原2GiB余量、32GiB主存准入，24GiB进程组上限；旧.75/36GiB胶囊和旧plain-Control冷态负结果保留，原物理保护不变。6/512诊断组件独立计账，新固定1361/1361、global4557/4553 of10136；正式仍3600/9250。
+
+旧等待PID3175011在零模型/World/积分时核验终态并关闭；沿用原有限执行器、owner、Journal和WorldLock冷绑定原C6→C0两卡，没有第二调度器。两个真实native入口及原site的CLOSED-owner拒绝通过。已启动服务sla-v914-f1-shared50-01（代码24028abf），模型READY PID3201930，C6原生PID3202198。05:28已见20次真实P6选择器记录（19次已出QUERY_ACTUAL），含17次5mm、1次2.5mm非零选择；不能把选择器到达等同实际跟踪收益或任务成功。最新安全评分10453tick，底座94.74mm、尚未抓持；非终态。已结算11启动117383tick，当前另1卡在途，原C0尚未启动；不预填最终tick或成功率。首卡技术/安全失败仍关闭C0，最多原2启动/71406tick/240请求/720组件，无新增训练或物理人口。五头保持失败、条件150不续，FAST/GATE未启动。
+
+[共享资源完整结果](V914/SHARED_COMPOSITE_RESOURCE_RESULT.md) · [.50实测](V914/SHARED_COMPOSITE_DOT50_ACTUAL.json) · [版本化计算配置](V914/SHARED_F1_RESOURCE_PROFILE_01.json) · [实际任务挂载](V914/SHARED_F1_LAUNCH_ACTUAL.json) · [模型READY](V914/SHARED_F1_MODEL_READY_ACTUAL.json) · [有缺测说明的资源结算](V914/SHARED_RESOURCE_ACCOUNT_V02_ACTUAL.json) · [T0+4h完整快照](V914/FOUR_HOUR_CHECKPOINT.md)。以下均为更早时点；旧“等待”描述按当时状态保留。
+
+
 ## V9.14 Task-first：Teacher两族2/2；B0首次自主0/1；F1首卡技术失效、C0未启动 · 2026-12-02
 
 **03:30 SGT更新：** 首个后台等待进程3163762已在零GPU/World/积分状态关闭：补查真实运行环境时发现选择器缺v914_probe_math导入路径，原冷绑定检查未覆盖这一运行依赖。已将原合格NumPy数学依赖完整放入新不可变运行目录，用实际native解释器及未来后台环境确认选择器/数学模块导入，并重新通过两卡入口预检。新等待进程3175011实查存活，路径V914/F1_ONLY_TECH02_WAIT02，每600秒检查原资源门，通过后才新建窗口、取得原owner/WorldLock并执行已批C6→C0；首卡技术/安全失败即不启第二张。等待不持GPU/World租约，不增科学样本，不重开旧World。全局GPU保守上界采用原完整夜间池21600秒作为上界，以覆盖后续合法Hopper作业；实际夜间预约仍为900秒，不把上界冒称实耗或新预约。原11启动117383tick、Teacher2/2、有效B0自主0/1不变。[零副作用关闭](V914/WAIT01_ZERO_EFFECT_DEPENDENCY_CLOSE_ACTUAL.json) · [真实运行依赖与两入口资格](V914/WAIT02_NATIVE_RUNTIME_IMPORT_ACTUAL.json) · [新等待进程回执](V914/WAIT02_RESOURCE_OBSERVED_01.json)。
