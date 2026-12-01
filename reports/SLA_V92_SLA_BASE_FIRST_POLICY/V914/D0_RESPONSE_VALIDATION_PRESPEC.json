@@ -1,0 +1,32 @@
+{
+  "schema": "V914_FROZEN_P0_P6_EXISTING_D0_VALIDATION",
+  "source": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/CODE_D0_RESPONSE_VALIDATION_02/v914_d0_response_validation.py",
+    "sha256": "0943f8d94284fdddea987f8d1e4b3d4fa07b37c5109f0363c85e47c64d7eba36"
+  },
+  "models": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/RESPONSE_01/MODELS_AND_INPUTS.private.npz",
+    "sha256": "7a5e884ad8199fe22b7fa95f5207d9869ea9a425f2f4366691735a8d1f5a73ad"
+  },
+  "case_result": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/D0_03/V914_D0_00_B0/RESULT.private.json",
+    "sha256": "dca0240cfc26552f65d929544a71c94ba26833609c226e082f5d75bd0d6aa390"
+  },
+  "query_population": "ALL_EXISTING_61_QUERIES_IN_ORDER_NO_OUTPUT_FILTERING",
+  "horizons_ms": [
+    50,
+    150,
+    500
+  ],
+  "original_V98_full10_safe_ACK_and_preexecution_wire_mask": true,
+  "compare": [
+    "PERSISTENCE",
+    "IDEAL_REFERENCE",
+    "P0",
+    "P6"
+  ],
+  "refit_or_threshold_change": false,
+  "current_measured_fields_and_first_wire_only_in_X": true,
+  "future_ACK_only_admission_future_actual_TCP_only_labels": true,
+  "no_new_actor_or_training_or_native_qualification": true
+}
