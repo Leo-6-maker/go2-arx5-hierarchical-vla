@@ -1,5 +1,13 @@
 # V9.2 SLA-base first — actual execution
 
+## V9.9真实T1恢复已完成：辅助成功，genuine 3/8，F2/F9未启动 · 2026-12-01
+
+用户批准后完成唯一新鲜F1-G03卡：24,203 tick、4个Student组合/12组件、0训练。真实S→T→S→T→S→T，q3/q5两次T1返回均完整P10 ACK；Teacher辅助底座+x移动112.569mm、抬升25.072mm、保持1.12s，非自主成功。q6第四次Student提案未通过原完整EEF加速度门、未安装；按原协议Teacher-only后仅3 genuine与7 selected continuation，原8 genuine数据门失败，F2/F9不启动、不补卡。
+
+零积分native CPU回放定位q6平移加速度1.709837m/s²（限0.25）、角加速度7.273981rad/s²（限1.0），原16个L1候选耗尽；夹爪速度未超限。单元inactive/dead、MainPID0/空cgroup，三租约CLOSED、全部记录进程退出；无技术/安全STOP。领域退出1仅表示数据门未通过。经验累计11启动227374tick/588组合/1374组件，GPU3955.327585s；formal2500/fixed2364/2362不增。下一单向DAgger方案是未部署新科学因素，不能自动挪用F2或保留槽。
+
+[完整原生结算](V99/T1_NATIVE_RESULT_20261201.md) · [真实机器回执](V99/T1_NATIVE_SETTLEMENT_ACTUAL.json) · [q6原编译器诊断](V99/Q6_EEF_REJECTION_REPLAY_ACTUAL.json)。以下均为历史时点，原失败及消耗保留。
+
 ## Goal服务实际Blocked，未完成：第三次连续STOP/数据阻塞核验完成 · 2026-11-30
 
 Goal API已实际返回blocked、epoch1796052630，objective未修改。本波3卡终态、753组件、5个已退出记录PID、5租约CLOSED及剩余13未启动均再次核对，冻结bundle哈希保持；同一单元inactive/MainPID0/空cgroup，Hopper本用户无live PBS。原16卡及7R4＋9SE槽绑定保持，G00三槽不释放。

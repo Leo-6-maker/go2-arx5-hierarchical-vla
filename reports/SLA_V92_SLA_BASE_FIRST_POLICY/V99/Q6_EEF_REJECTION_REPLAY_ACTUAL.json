@@ -1,0 +1,3389 @@
+{
+  "schema": "V99_REAL_Q6_ORIGINAL_COMPILER_CPU_DIAGNOSTIC",
+  "actual_native_python": true,
+  "rejected_action_SHA256": "1cef79cd2bdfc56125b7e523c4b029113de9b733a6d75b0fed68bed06ff083d3",
+  "query": 6,
+  "native_step": 7203,
+  "original_rejection_reproduced": "BOUNDED_CONTINUITY_EXHAUSTED: MOBILE_ORIGINAL_FULL40_EEF_GATE",
+  "declared_command_geometry": {
+    "xyz_min_m": [
+      0.2904720869598737,
+      -0.005904490795282713,
+      0.7305263001470039
+    ],
+    "xyz_max_m": [
+      0.302920867672962,
+      -0.0007646180810998576,
+      0.7321233411627992
+    ],
+    "max_anchor_distance_m": 0.012723366400158097,
+    "path_length_m": 0.017740148647823525,
+    "max_anchor_rotation_rad": 0.014427071255365341,
+    "gripper_mechanical_fraction_min": 0.9526108200853783,
+    "gripper_mechanical_fraction_max": 0.9545454545454544,
+    "maximum_translation_speed_m_s": 0.04724437023403607,
+    "maximum_angular_speed_rad_s": 0.18568975687320924,
+    "maximum_finger_speed_m_s": 0.0017024783248669004,
+    "maximum_discrete_translation_acceleration_m_s2": 1.709837456223411,
+    "maximum_discrete_angular_acceleration_rad_s2": 7.273980927637463
+  },
+  "limits": {
+    "maximum_translation_speed_m_s": 0.05,
+    "maximum_angular_speed_rad_s": 0.25,
+    "maximum_finger_speed_m_s": 0.04,
+    "maximum_discrete_translation_acceleration_m_s2": 0.25,
+    "maximum_discrete_angular_acceleration_rad_s2": 1.0
+  },
+  "evaluated_EEF_windows": [
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.29015034437179565,
+          -0.006010015495121479,
+          0.7305263001470039
+        ],
+        "xyz_max_m": [
+          0.302920867672962,
+          -0.0007646180810998576,
+          0.7321233411627992
+        ],
+        "max_anchor_distance_m": 0.012723366400158097,
+        "path_length_m": 0.015841304469502063,
+        "max_anchor_rotation_rad": 0.014427071255365341,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454545,
+        "maximum_translation_speed_m_s": 0.04724437023403607,
+        "maximum_angular_speed_rad_s": 0.18568975687320924,
+        "maximum_finger_speed_m_s": 0.0017024783248669004,
+        "maximum_discrete_translation_acceleration_m_s2": 0.9448874046807212,
+        "maximum_discrete_angular_acceleration_rad_s2": 3.7137951374732077
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {
+        "maximum_discrete_translation_acceleration_m_s2": {
+          "observed": 0.9448874046807212,
+          "threshold": 0.25
+        },
+        "maximum_discrete_angular_acceleration_rad_s2": {
+          "observed": 3.7137951374732077,
+          "threshold": 1.0
+        }
+      }
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.29015034437179565,
+          -0.006010015495121479,
+          0.7305263001470039
+        ],
+        "xyz_max_m": [
+          0.3017057071537117,
+          -0.0007646180810998576,
+          0.7321233411627992
+        ],
+        "max_anchor_distance_m": 0.012177446099424206,
+        "path_length_m": 0.0136713417279559,
+        "max_anchor_rotation_rad": 0.007306520732534429,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454545,
+        "maximum_translation_speed_m_s": 0.012867670378007807,
+        "maximum_angular_speed_rad_s": 0.008264386770396695,
+        "maximum_finger_speed_m_s": 0.0017024783248669004,
+        "maximum_discrete_translation_acceleration_m_s2": 0.14797664960307286,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.16528773554914603
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.2904720869598737,
+          -0.005904490795282713,
+          0.7305263001470039
+        ],
+        "xyz_max_m": [
+          0.302920867672962,
+          -0.0007646180810998576,
+          0.7321233411627992
+        ],
+        "max_anchor_distance_m": 0.012723366400158097,
+        "path_length_m": 0.01566361861565002,
+        "max_anchor_rotation_rad": 0.014427071255365341,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454545,
+        "maximum_translation_speed_m_s": 0.04724437023403607,
+        "maximum_angular_speed_rad_s": 0.18568975687320924,
+        "maximum_finger_speed_m_s": 0.0017024783248669004,
+        "maximum_discrete_translation_acceleration_m_s2": 0.9448874046807212,
+        "maximum_discrete_angular_acceleration_rad_s2": 3.7137951374732077
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {
+        "maximum_discrete_translation_acceleration_m_s2": {
+          "observed": 0.9448874046807212,
+          "threshold": 0.25
+        },
+        "maximum_discrete_angular_acceleration_rad_s2": {
+          "observed": 3.7137951374732077,
+          "threshold": 1.0
+        }
+      }
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.29015034437179565,
+          -0.006010015495121479,
+          0.7305477554653234
+        ],
+        "xyz_max_m": [
+          0.30147490095828455,
+          -0.0007646180810998576,
+          0.7321233411627992
+        ],
+        "max_anchor_distance_m": 0.012007547493660072,
+        "path_length_m": 0.013637234438756226,
+        "max_anchor_rotation_rad": 0.007048894215232763,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454545,
+        "maximum_translation_speed_m_s": 0.012867670378007807,
+        "maximum_angular_speed_rad_s": 0.008119639667307596,
+        "maximum_finger_speed_m_s": 0.0017024783248669004,
+        "maximum_discrete_translation_acceleration_m_s2": 0.14797664960307286,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.1518810949864083
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.2904720869598737,
+          -0.005904490795282713,
+          0.7305263001470039
+        ],
+        "xyz_max_m": [
+          0.3017057071537117,
+          -0.0007646180810998576,
+          0.7321233411627992
+        ],
+        "max_anchor_distance_m": 0.012177446099424206,
+        "path_length_m": 0.013526411687491646,
+        "max_anchor_rotation_rad": 0.007306520732534429,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454545,
+        "maximum_translation_speed_m_s": 0.012867670378007807,
+        "maximum_angular_speed_rad_s": 0.008264386770396695,
+        "maximum_finger_speed_m_s": 0.0017024783248669004,
+        "maximum_discrete_translation_acceleration_m_s2": 0.1472064722274893,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.16528773554914603
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.29171791432847494,
+          -0.004718330325874952,
+          0.7305263001470039
+        ],
+        "xyz_max_m": [
+          0.302920867672962,
+          -0.0007646180810998576,
+          0.7321233411627992
+        ],
+        "max_anchor_distance_m": 0.012723366400158097,
+        "path_length_m": 0.01598280350142127,
+        "max_anchor_rotation_rad": 0.014427071255365341,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.04724437023403607,
+        "maximum_angular_speed_rad_s": 0.18568975687320924,
+        "maximum_finger_speed_m_s": 0.0017024783248669004,
+        "maximum_discrete_translation_acceleration_m_s2": 1.709837456223411,
+        "maximum_discrete_angular_acceleration_rad_s2": 7.273980927637471
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {
+        "maximum_discrete_translation_acceleration_m_s2": {
+          "observed": 1.709837456223411,
+          "threshold": 0.25
+        },
+        "maximum_discrete_angular_acceleration_rad_s2": {
+          "observed": 7.273980927637471,
+          "threshold": 1.0
+        }
+      }
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.29015034437179565,
+          -0.006010015495121479,
+          0.7305663548138038
+        ],
+        "xyz_max_m": [
+          0.3013070551719479,
+          -0.0007646180810998576,
+          0.7321233411627992
+        ],
+        "max_anchor_distance_m": 0.011908459658797181,
+        "path_length_m": 0.013527295274680249,
+        "max_anchor_rotation_rad": 0.006817166764172336,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454545,
+        "maximum_translation_speed_m_s": 0.012867670378007807,
+        "maximum_angular_speed_rad_s": 0.008119639667307596,
+        "maximum_finger_speed_m_s": 0.0017024783248669004,
+        "maximum_discrete_translation_acceleration_m_s2": 0.14797664960307286,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.16239279350760197
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.2904720869598737,
+          -0.005904490795282713,
+          0.7305477554653234
+        ],
+        "xyz_max_m": [
+          0.30147490095828455,
+          -0.0007646180810998576,
+          0.7321233411627992
+        ],
+        "max_anchor_distance_m": 0.012007547493660072,
+        "path_length_m": 0.013382118341385864,
+        "max_anchor_rotation_rad": 0.007048894215232763,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454545,
+        "maximum_translation_speed_m_s": 0.012867670378007807,
+        "maximum_angular_speed_rad_s": 0.008119639667307596,
+        "maximum_finger_speed_m_s": 0.0017024783248669004,
+        "maximum_discrete_translation_acceleration_m_s2": 0.12973353920755878,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.13103410466502569
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.2912187438917727,
+          -0.005123752509194227,
+          0.7305263001470039
+        ],
+        "xyz_max_m": [
+          0.302920867672962,
+          -0.0007646180810998576,
+          0.7321233411627992
+        ],
+        "max_anchor_distance_m": 0.012723366400158097,
+        "path_length_m": 0.016626187020321658,
+        "max_anchor_rotation_rad": 0.014427071255365341,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.04724437023403607,
+        "maximum_angular_speed_rad_s": 0.18568975687320924,
+        "maximum_finger_speed_m_s": 0.0017024783248669004,
+        "maximum_discrete_translation_acceleration_m_s2": 1.709837456223411,
+        "maximum_discrete_angular_acceleration_rad_s2": 7.273980927637471
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {
+        "maximum_discrete_translation_acceleration_m_s2": {
+          "observed": 1.709837456223411,
+          "threshold": 0.25
+        },
+        "maximum_discrete_angular_acceleration_rad_s2": {
+          "observed": 7.273980927637471,
+          "threshold": 1.0
+        }
+      }
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.29015034437179565,
+          -0.006010015495121479,
+          0.7305663548138038
+        ],
+        "xyz_max_m": [
+          0.30109119977138055,
+          -0.0007646180810998576,
+          0.7321233411627992
+        ],
+        "max_anchor_distance_m": 0.011756656075073812,
+        "path_length_m": 0.013431494230142643,
+        "max_anchor_rotation_rad": 0.006569914517057352,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454545,
+        "maximum_translation_speed_m_s": 0.012867670378007807,
+        "maximum_angular_speed_rad_s": 0.007069272280121181,
+        "maximum_finger_speed_m_s": 0.0017024783248669004,
+        "maximum_discrete_translation_acceleration_m_s2": 0.14797664960307286,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.12157190899773156
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.2904720869598737,
+          -0.005904490795282713,
+          0.7305663548138038
+        ],
+        "xyz_max_m": [
+          0.3013070551719479,
+          -0.0007646180810998576,
+          0.7321233411627992
+        ],
+        "max_anchor_distance_m": 0.011908459658797181,
+        "path_length_m": 0.013300523874644291,
+        "max_anchor_rotation_rad": 0.006817166764172336,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454545,
+        "maximum_translation_speed_m_s": 0.012867670378007807,
+        "maximum_angular_speed_rad_s": 0.008119639667307596,
+        "maximum_finger_speed_m_s": 0.0017024783248669004,
+        "maximum_discrete_translation_acceleration_m_s2": 0.12049469771779706,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.16239279350760197
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.2908388640489169,
+          -0.005463512639132792,
+          0.7305263001470039
+        ],
+        "xyz_max_m": [
+          0.302920867672962,
+          -0.0007646180810998576,
+          0.7321233411627992
+        ],
+        "max_anchor_distance_m": 0.012723366400158097,
+        "path_length_m": 0.01713899376639531,
+        "max_anchor_rotation_rad": 0.014427071255365341,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.04724437023403607,
+        "maximum_angular_speed_rad_s": 0.18568975687320924,
+        "maximum_finger_speed_m_s": 0.0017024783248669004,
+        "maximum_discrete_translation_acceleration_m_s2": 1.709837456223411,
+        "maximum_discrete_angular_acceleration_rad_s2": 7.273980927637471
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {
+        "maximum_discrete_translation_acceleration_m_s2": {
+          "observed": 1.709837456223411,
+          "threshold": 0.25
+        },
+        "maximum_discrete_angular_acceleration_rad_s2": {
+          "observed": 7.273980927637471,
+          "threshold": 1.0
+        }
+      }
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.29015034437179565,
+          -0.006010015495121479,
+          0.7305914813902009
+        ],
+        "xyz_max_m": [
+          0.3008201649129775,
+          -0.0007646180810998576,
+          0.7321233411627992
+        ],
+        "max_anchor_distance_m": 0.011555494349327596,
+        "path_length_m": 0.013319835666118524,
+        "max_anchor_rotation_rad": 0.006410833709224824,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454545,
+        "maximum_translation_speed_m_s": 0.012867670378007807,
+        "maximum_angular_speed_rad_s": 0.007069272280121181,
+        "maximum_finger_speed_m_s": 0.0017024783248669004,
+        "maximum_discrete_translation_acceleration_m_s2": 0.14797664960307286,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.12157190899773156
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.2904720869598737,
+          -0.005904490795282713,
+          0.7305663548138038
+        ],
+        "xyz_max_m": [
+          0.30109119977138055,
+          -0.0007646180810998576,
+          0.7321233411627992
+        ],
+        "max_anchor_distance_m": 0.011756656075073812,
+        "path_length_m": 0.013241668219259956,
+        "max_anchor_rotation_rad": 0.006569914517057352,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454545,
+        "maximum_translation_speed_m_s": 0.012867670378007807,
+        "maximum_angular_speed_rad_s": 0.007069272280121181,
+        "maximum_finger_speed_m_s": 0.0017024783248669004,
+        "maximum_discrete_translation_acceleration_m_s2": 0.12800559878946385,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.12063166922821686
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.290598608452066,
+          -0.005735341615730485,
+          0.7305263001470039
+        ],
+        "xyz_max_m": [
+          0.302920867672962,
+          -0.0007646180810998576,
+          0.7321233411627992
+        ],
+        "max_anchor_distance_m": 0.012723366400158097,
+        "path_length_m": 0.01750715143902854,
+        "max_anchor_rotation_rad": 0.014427071255365341,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.04724437023403607,
+        "maximum_angular_speed_rad_s": 0.18568975687320924,
+        "maximum_finger_speed_m_s": 0.0017024783248669004,
+        "maximum_discrete_translation_acceleration_m_s2": 1.709837456223411,
+        "maximum_discrete_angular_acceleration_rad_s2": 7.273980927637471
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {
+        "maximum_discrete_translation_acceleration_m_s2": {
+          "observed": 1.709837456223411,
+          "threshold": 0.25
+        },
+        "maximum_discrete_angular_acceleration_rad_s2": {
+          "observed": 7.273980927637471,
+          "threshold": 1.0
+        }
+      }
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.29015034437179565,
+          -0.006010015495121479,
+          0.7306158263402447
+        ],
+        "xyz_max_m": [
+          0.3005832832809088,
+          -0.0007646180810998576,
+          0.7321233411627992
+        ],
+        "max_anchor_distance_m": 0.011373914417002435,
+        "path_length_m": 0.013199826332220197,
+        "max_anchor_rotation_rad": 0.006254136853605701,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454545,
+        "maximum_translation_speed_m_s": 0.012867670378007807,
+        "maximum_angular_speed_rad_s": 0.007069272280121181,
+        "maximum_finger_speed_m_s": 0.0017024783248669004,
+        "maximum_discrete_translation_acceleration_m_s2": 0.14797664960307286,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.14138544603914693
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.2904720869598737,
+          -0.005904490795282713,
+          0.7305914813902009
+        ],
+        "xyz_max_m": [
+          0.3008201649129775,
+          -0.0007646180810998576,
+          0.7321233411627992
+        ],
+        "max_anchor_distance_m": 0.011555494349327596,
+        "path_length_m": 0.013078783846438527,
+        "max_anchor_rotation_rad": 0.006410833709224824,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454545,
+        "maximum_translation_speed_m_s": 0.012867670378007807,
+        "maximum_angular_speed_rad_s": 0.007069272280121181,
+        "maximum_finger_speed_m_s": 0.0017024783248669004,
+        "maximum_discrete_translation_acceleration_m_s2": 0.13283083638824575,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.10721227086244181
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.2904720869598737,
+          -0.005904490795282713,
+          0.7305263001470039
+        ],
+        "xyz_max_m": [
+          0.302920867672962,
+          -0.0007646180810998576,
+          0.7321233411627992
+        ],
+        "max_anchor_distance_m": 0.012723366400158097,
+        "path_length_m": 0.017740148647823525,
+        "max_anchor_rotation_rad": 0.014427071255365341,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.04724437023403607,
+        "maximum_angular_speed_rad_s": 0.18568975687320924,
+        "maximum_finger_speed_m_s": 0.0017024783248669004,
+        "maximum_discrete_translation_acceleration_m_s2": 1.709837456223411,
+        "maximum_discrete_angular_acceleration_rad_s2": 7.273980927637471
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {
+        "maximum_discrete_translation_acceleration_m_s2": {
+          "observed": 1.709837456223411,
+          "threshold": 0.25
+        },
+        "maximum_discrete_angular_acceleration_rad_s2": {
+          "observed": 7.273980927637471,
+          "threshold": 1.0
+        }
+      }
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.29015034437179565,
+          -0.006010015495121479,
+          0.7306712003150616
+        ],
+        "xyz_max_m": [
+          0.3002749095503111,
+          -0.0007646180810998576,
+          0.7321233411627992
+        ],
+        "max_anchor_distance_m": 0.011099976329911778,
+        "path_length_m": 0.013028125475222292,
+        "max_anchor_rotation_rad": 0.0060605735937888615,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454545,
+        "maximum_translation_speed_m_s": 0.012867670378007807,
+        "maximum_angular_speed_rad_s": 0.006791430379321196,
+        "maximum_finger_speed_m_s": 0.0017024783248669004,
+        "maximum_discrete_translation_acceleration_m_s2": 0.14797664960307286,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.12157190899773156
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.2904720869598737,
+          -0.005904490795282713,
+          0.7306158263402447
+        ],
+        "xyz_max_m": [
+          0.3005832832809088,
+          -0.0007646180810998576,
+          0.7321233411627992
+        ],
+        "max_anchor_distance_m": 0.011373914417002435,
+        "path_length_m": 0.012971660725065084,
+        "max_anchor_rotation_rad": 0.006254136853605701,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454545,
+        "maximum_translation_speed_m_s": 0.012867670378007807,
+        "maximum_angular_speed_rad_s": 0.007069272280121181,
+        "maximum_finger_speed_m_s": 0.0017024783248669004,
+        "maximum_discrete_translation_acceleration_m_s2": 0.13610559627360325,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.14138544603914693
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.2904720869598737,
+          -0.005904490795282713,
+          0.7305263001470039
+        ],
+        "xyz_max_m": [
+          0.302920867672962,
+          -0.0007646180810998576,
+          0.7321233411627992
+        ],
+        "max_anchor_distance_m": 0.012723366400158097,
+        "path_length_m": 0.01736440819169136,
+        "max_anchor_rotation_rad": 0.014427071255365341,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.04724437023403607,
+        "maximum_angular_speed_rad_s": 0.18568975687320924,
+        "maximum_finger_speed_m_s": 0.0017024783248669004,
+        "maximum_discrete_translation_acceleration_m_s2": 1.709837456223411,
+        "maximum_discrete_angular_acceleration_rad_s2": 7.273980927637471
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {
+        "maximum_discrete_translation_acceleration_m_s2": {
+          "observed": 1.709837456223411,
+          "threshold": 0.25
+        },
+        "maximum_discrete_angular_acceleration_rad_s2": {
+          "observed": 7.273980927637471,
+          "threshold": 1.0
+        }
+      }
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.29015034437179565,
+          -0.006010015495121479,
+          0.7314182451953637
+        ],
+        "xyz_max_m": [
+          0.2967307176469079,
+          -0.0015972415586178249,
+          0.7321233411627992
+        ],
+        "max_anchor_distance_m": 0.007579676774434831,
+        "path_length_m": 0.00814407896404667,
+        "max_anchor_rotation_rad": 0.0035639279170993424,
+        "gripper_mechanical_fraction_min": 0.9545454545454544,
+        "gripper_mechanical_fraction_max": 0.9545454545454545,
+        "maximum_translation_speed_m_s": 0.007398832480153642,
+        "maximum_angular_speed_rad_s": 0.006078595449751812,
+        "maximum_finger_speed_m_s": 9.769962616701376e-17,
+        "maximum_discrete_translation_acceleration_m_s2": 0.16088403614585525,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.21662155961629828
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.2904720869598737,
+          -0.005904490795282713,
+          0.7313920278240039
+        ],
+        "xyz_max_m": [
+          0.29689173832290594,
+          -0.0015319190544835978,
+          0.7321233411627992
+        ],
+        "max_anchor_distance_m": 0.007750729990241371,
+        "path_length_m": 0.007949870200387444,
+        "max_anchor_rotation_rad": 0.003708074870200792,
+        "gripper_mechanical_fraction_min": 0.9545454545454544,
+        "gripper_mechanical_fraction_max": 0.9545454545454545,
+        "maximum_translation_speed_m_s": 0.006433835189003903,
+        "maximum_angular_speed_rad_s": 0.004893181275045773,
+        "maximum_finger_speed_m_s": 9.769962616701376e-17,
+        "maximum_discrete_translation_acceleration_m_s2": 0.07029314413938281,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.09786362551016793
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.2912187438917727,
+          -0.005123752509194227,
+          0.7311118269410859
+        ],
+        "xyz_max_m": [
+          0.2980916895595004,
+          -0.0011057702454863177,
+          0.7321233411627992
+        ],
+        "max_anchor_distance_m": 0.009005421896095381,
+        "path_length_m": 0.008109651054500705,
+        "max_anchor_rotation_rad": 0.0046094590826931976,
+        "gripper_mechanical_fraction_min": 0.9535781373154164,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.006433835189003903,
+        "maximum_angular_speed_rad_s": 0.0033957151970413694,
+        "maximum_finger_speed_m_s": 0.0008512391624334014,
+        "maximum_discrete_translation_acceleration_m_s2": 0.1286767037800781,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.05557759639890641
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.29189191445851814,
+          -0.004590286437664071,
+          0.7310293358700235
+        ],
+        "xyz_max_m": [
+          0.2985476720430109,
+          -0.00099213420101419,
+          0.7321139845874075
+        ],
+        "max_anchor_distance_m": 0.009458490006761206,
+        "path_length_m": 0.007727436296054824,
+        "max_anchor_rotation_rad": 0.00493764212931835,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.005022883308872532,
+        "maximum_angular_speed_rad_s": 0.0033957151970413694,
+        "maximum_finger_speed_m_s": 0.0008512391624334991,
+        "maximum_discrete_translation_acceleration_m_s2": 0.08649515876974725,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.05643699856753439
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.293211069215244,
+          -0.003629851292612861,
+          0.7308212828241243
+        ],
+        "xyz_max_m": [
+          0.29959738431941,
+          -0.0007889808865357163,
+          0.731967313549915
+        ],
+        "max_anchor_distance_m": 0.01048284297748158,
+        "path_length_m": 0.007181760287212705,
+        "max_anchor_rotation_rad": 0.005599798112507125,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.004400644042293289,
+        "maximum_angular_speed_rad_s": 0.0033957151970413694,
+        "maximum_finger_speed_m_s": 0.0008512391624334991,
+        "maximum_discrete_translation_acceleration_m_s2": 0.08612283760713678,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.0627632187637324
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.29373361348365096,
+          -0.0032486493692871175,
+          0.7307140362449559
+        ],
+        "xyz_max_m": [
+          0.3000119703590951,
+          -0.0007646180810998576,
+          0.7319075380552382
+        ],
+        "max_anchor_distance_m": 0.010867069394760568,
+        "path_length_m": 0.006961965321863309,
+        "max_anchor_rotation_rad": 0.005881847723239472,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.004400644042293044,
+        "maximum_angular_speed_rad_s": 0.0033957151970413694,
+        "maximum_finger_speed_m_s": 0.0008512391624334991,
+        "maximum_discrete_translation_acceleration_m_s2": 0.08801288084586087,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.06464558505602813
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.29486006875545845,
+          -0.0025690039462203038,
+          0.7305789181020024
+        ],
+        "xyz_max_m": [
+          0.300955682342179,
+          -0.0007646180810998576,
+          0.7317657000473278
+        ],
+        "max_anchor_distance_m": 0.011655596201818387,
+        "path_length_m": 0.006609652293830029,
+        "max_anchor_rotation_rad": 0.006489109751167338,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.004251144626893932,
+        "maximum_angular_speed_rad_s": 0.0035346361513882893,
+        "maximum_finger_speed_m_s": 0.0008512391624334991,
+        "maximum_discrete_translation_acceleration_m_s2": 0.08151840187558805,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.0622745436949533
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.29536545364568534,
+          -0.002269454010606917,
+          0.7305663548138038
+        ],
+        "xyz_max_m": [
+          0.3013070551719479,
+          -0.0007646180810998576,
+          0.7316714430042839
+        ],
+        "max_anchor_distance_m": 0.011908459658797181,
+        "path_length_m": 0.0063986421830271555,
+        "max_anchor_rotation_rad": 0.006817166764204907,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.004251144626893932,
+        "maximum_angular_speed_rad_s": 0.004059819840089623,
+        "maximum_finger_speed_m_s": 0.0008512391624334991,
+        "maximum_discrete_translation_acceleration_m_s2": 0.07531058340351755,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.08119639675381585
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.29656969697090985,
+          -0.0032890631418075085,
+          0.7305263001470039
+        ],
+        "xyz_max_m": [
+          0.302920867672962,
+          -0.0007646180810998576,
+          0.7314444625667235
+        ],
+        "max_anchor_distance_m": 0.012723366400158097,
+        "path_length_m": 0.008830238722911905,
+        "max_anchor_rotation_rad": 0.014427071255380734,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.023622185117018035,
+        "maximum_angular_speed_rad_s": 0.09284487843677039,
+        "maximum_finger_speed_m_s": 0.0008512391624334991,
+        "maximum_discrete_translation_acceleration_m_s2": 0.8549187281117012,
+        "maximum_discrete_angular_acceleration_rad_s2": 3.636990463818755
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {
+        "maximum_discrete_translation_acceleration_m_s2": {
+          "observed": 0.8549187281117012,
+          "threshold": 0.25
+        },
+        "maximum_discrete_angular_acceleration_rad_s2": {
+          "observed": 3.636990463818755,
+          "threshold": 1.0
+        }
+      }
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.29015034437179565,
+          -0.006010015495121479,
+          0.7314444625667235
+        ],
+        "xyz_max_m": [
+          0.29656969697090985,
+          -0.0016625640627520519,
+          0.7321233411627992
+        ],
+        "max_anchor_distance_m": 0.00740884260222871,
+        "path_length_m": 0.008160601873853856,
+        "max_anchor_rotation_rad": 0.003421813900644852,
+        "gripper_mechanical_fraction_min": 0.9545454545454544,
+        "gripper_mechanical_fraction_max": 0.9545454545454545,
+        "maximum_translation_speed_m_s": 0.007398832480153642,
+        "maximum_angular_speed_rad_s": 0.006078595449751812,
+        "maximum_finger_speed_m_s": 9.769962616701376e-17,
+        "maximum_discrete_translation_acceleration_m_s2": 0.14797664960307286,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.1309112790923744
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.2904720869598737,
+          -0.005904490795282713,
+          0.7314182451953637
+        ],
+        "xyz_max_m": [
+          0.2967307176469079,
+          -0.0015972415586178249,
+          0.7321233411627992
+        ],
+        "max_anchor_distance_m": 0.007579676774434831,
+        "path_length_m": 0.00796639311019463,
+        "max_anchor_rotation_rad": 0.0035639279170993424,
+        "gripper_mechanical_fraction_min": 0.9545454545454544,
+        "gripper_mechanical_fraction_max": 0.9545454545454545,
+        "maximum_translation_speed_m_s": 0.006433835189003903,
+        "maximum_angular_speed_rad_s": 0.0042906545938652205,
+        "maximum_finger_speed_m_s": 9.769962616701376e-17,
+        "maximum_discrete_translation_acceleration_m_s2": 0.09248540600192053,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.07598244311408851
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.2910288039703448,
+          -0.00529363257416351,
+          0.7311328717284064
+        ],
+        "xyz_max_m": [
+          0.29793919600964935,
+          -0.0011481702882413236,
+          0.7321233411627992
+        ],
+        "max_anchor_distance_m": 0.008852649537375171,
+        "path_length_m": 0.008206383110623196,
+        "max_anchor_rotation_rad": 0.004493133662960383,
+        "gripper_mechanical_fraction_min": 0.9545454545454544,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.006433835189003903,
+        "maximum_angular_speed_rad_s": 0.0033957151970413694,
+        "maximum_finger_speed_m_s": 0.0,
+        "maximum_discrete_translation_acceleration_m_s2": 0.1025613492147303,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.059525059550617196
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.29171791432847494,
+          -0.004718330325874952,
+          0.7310600590118945
+        ],
+        "xyz_max_m": [
+          0.29839592757618116,
+          -0.001027752201872751,
+          0.7321233411627992
+        ],
+        "max_anchor_distance_m": 0.009308313177352841,
+        "path_length_m": 0.00778480652274691,
+        "max_anchor_rotation_rad": 0.004831411928683965,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.005022883308872532,
+        "maximum_angular_speed_rad_s": 0.0033957151970413694,
+        "maximum_finger_speed_m_s": 0.0008512391624334991,
+        "maximum_discrete_translation_acceleration_m_s2": 0.08649515876974725,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.05643699856752491
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.2930175881531257,
+          -0.003769397817419069,
+          0.730874722073412
+        ],
+        "xyz_max_m": [
+          0.2994631141299836,
+          -0.0008036067513528672,
+          0.7319877686014535
+        ],
+        "max_anchor_distance_m": 0.0103540558241693,
+        "path_length_m": 0.007275937916486655,
+        "max_anchor_rotation_rad": 0.0054961067527507105,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.004788593243004186,
+        "maximum_angular_speed_rad_s": 0.0033957151970413694,
+        "maximum_finger_speed_m_s": 0.0008512391624334991,
+        "maximum_discrete_translation_acceleration_m_s2": 0.09577186486008371,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.05144887471956839
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.29354736329985887,
+          -0.003363240373180889,
+          0.7307409399098962
+        ],
+        "xyz_max_m": [
+          0.29987181243396577,
+          -0.0007694865514092115,
+          0.7319319089565646
+        ],
+        "max_anchor_distance_m": 0.010739369902405193,
+        "path_length_m": 0.007039197828015646,
+        "max_anchor_rotation_rad": 0.00579229760807547,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.004400644042293289,
+        "maximum_angular_speed_rad_s": 0.0033957151970413694,
+        "maximum_finger_speed_m_s": 0.0008512391624334991,
+        "maximum_discrete_translation_acceleration_m_s2": 0.0880128808458658,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.06464558505603302
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.2947163859194115,
+          -0.0026506608948636736,
+          0.7305914813902009
+        ],
+        "xyz_max_m": [
+          0.3008201649129775,
+          -0.0007646180810998576,
+          0.7317881425777806
+        ],
+        "max_anchor_distance_m": 0.011555494349327596,
+        "path_length_m": 0.006630547344015473,
+        "max_anchor_rotation_rad": 0.006410833709224824,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.004251144626893932,
+        "maximum_angular_speed_rad_s": 0.0035346361513882893,
+        "maximum_finger_speed_m_s": 0.0008512391624334991,
+        "maximum_discrete_translation_acceleration_m_s2": 0.06671285550400083,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.05817645313992228
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.295208648061401,
+          -0.0023637229914714036,
+          0.7305663548138038
+        ],
+        "xyz_max_m": [
+          0.3011991274716642,
+          -0.0007646180810998576,
+          0.7317158658904198
+        ],
+        "max_anchor_distance_m": 0.011832198018102624,
+        "path_length_m": 0.006467433007281311,
+        "max_anchor_rotation_rad": 0.006691604028930459,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.004251144626893932,
+        "maximum_angular_speed_rad_s": 0.0040598198182123365,
+        "maximum_finger_speed_m_s": 0.0008512391624334991,
+        "maximum_discrete_translation_acceleration_m_s2": 0.07531058340352803,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.08119639675379112
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.2963938614139918,
+          -0.0032890631418075085,
+          0.7305263001470039
+        ],
+        "xyz_max_m": [
+          0.302920867672962,
+          -0.0007646180810998576,
+          0.7314649930391881
+        ],
+        "max_anchor_distance_m": 0.012723366400158097,
+        "path_length_m": 0.008069149007463338,
+        "max_anchor_rotation_rad": 0.014427071255380734,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.023622185117018035,
+        "maximum_angular_speed_rad_s": 0.09284487843677039,
+        "maximum_finger_speed_m_s": 0.0008512391624334991,
+        "maximum_discrete_translation_acceleration_m_s2": 0.4724437023403606,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.8568975687366136
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {
+        "maximum_discrete_translation_acceleration_m_s2": {
+          "observed": 0.4724437023403606,
+          "threshold": 0.25
+        },
+        "maximum_discrete_angular_acceleration_rad_s2": {
+          "observed": 1.8568975687366136,
+          "threshold": 1.0
+        }
+      }
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.29015034437179565,
+          -0.006010015495121479,
+          0.7314649930391881
+        ],
+        "xyz_max_m": [
+          0.2963938614139918,
+          -0.0017471283844159146,
+          0.7321233411627992
+        ],
+        "max_anchor_distance_m": 0.00721540666033657,
+        "path_length_m": 0.008189422815737793,
+        "max_anchor_rotation_rad": 0.003287455254496809,
+        "gripper_mechanical_fraction_min": 0.9545454545454544,
+        "gripper_mechanical_fraction_max": 0.9545454545454545,
+        "maximum_translation_speed_m_s": 0.007398832480153642,
+        "maximum_angular_speed_rad_s": 0.006078595449751812,
+        "maximum_finger_speed_m_s": 9.769962616701376e-17,
+        "maximum_discrete_translation_acceleration_m_s2": 0.14797664960307286,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.1518810949864083
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.2904720869598737,
+          -0.005904490795282713,
+          0.7314444625667235
+        ],
+        "xyz_max_m": [
+          0.29656969697090985,
+          -0.0016625640627520519,
+          0.7321233411627992
+        ],
+        "max_anchor_distance_m": 0.00740884260222871,
+        "path_length_m": 0.0080156718333896,
+        "max_anchor_rotation_rad": 0.003421813900644852,
+        "gripper_mechanical_fraction_min": 0.9545454545454544,
+        "gripper_mechanical_fraction_max": 0.9545454545454545,
+        "maximum_translation_speed_m_s": 0.006433835189003903,
+        "maximum_angular_speed_rad_s": 0.005025415545538838,
+        "maximum_finger_speed_m_s": 9.769962616701376e-17,
+        "maximum_discrete_translation_acceleration_m_s2": 0.1472064722274893,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.1518810949864083
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.2908388640489169,
+          -0.005463512639132792,
+          0.7311624793125022
+        ],
+        "xyz_max_m": [
+          0.2977703914538146,
+          -0.0011938635670795048,
+          0.7321233411627992
+        ],
+        "max_anchor_distance_m": 0.008683986928651017,
+        "path_length_m": 0.008285418327449447,
+        "max_anchor_rotation_rad": 0.004371703675607394,
+        "gripper_mechanical_fraction_min": 0.9545454545454544,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.006433835189003903,
+        "maximum_angular_speed_rad_s": 0.0033957151970413694,
+        "maximum_finger_speed_m_s": 0.0,
+        "maximum_discrete_translation_acceleration_m_s2": 0.1025613492147303,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.0595250595506306
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.2914683291101238,
+          -0.0049210414175345895,
+          0.7310907821537654
+        ],
+        "xyz_max_m": [
+          0.2982441831093514,
+          -0.0010633702027313119,
+          0.7321233411627992
+        ],
+        "max_anchor_distance_m": 0.009158429618698269,
+        "path_length_m": 0.007947630611964846,
+        "max_anchor_rotation_rad": 0.004727006114129988,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.006433835189003903,
+        "maximum_angular_speed_rad_s": 0.0033957151970413694,
+        "maximum_finger_speed_m_s": 0.0008512391624334991,
+        "maximum_discrete_translation_acceleration_m_s2": 0.1286767037800781,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.055577596398906255
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.29282410709100737,
+          -0.003908944342225277,
+          0.7308987428272229
+        ],
+        "xyz_max_m": [
+          0.29931437077357714,
+          -0.0008367327956385808,
+          0.7320082236529921
+        ],
+        "max_anchor_distance_m": 0.010206776633948573,
+        "path_length_m": 0.00736109860087813,
+        "max_anchor_rotation_rad": 0.005423088628002916,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.004788593243004186,
+        "maximum_angular_speed_rad_s": 0.0033957151970413694,
+        "maximum_finger_speed_m_s": 0.0008512391624334991,
+        "maximum_discrete_translation_acceleration_m_s2": 0.09577186486008371,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.05144887471954352
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.2933792162575514,
+          -0.003496545832896875,
+          0.7307678435748365
+        ],
+        "xyz_max_m": [
+          0.29973165450883643,
+          -0.0007743550217185653,
+          0.7319496112532398
+        ],
+        "max_anchor_distance_m": 0.010612055318229598,
+        "path_length_m": 0.007111705226071161,
+        "max_anchor_rotation_rad": 0.005705920483494869,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.004400644042293289,
+        "maximum_angular_speed_rad_s": 0.0033957151970413694,
+        "maximum_finger_speed_m_s": 0.0008512391624334991,
+        "maximum_discrete_translation_acceleration_m_s2": 0.08612283760713678,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.06276321876373216
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.2945727030833646,
+          -0.0027323178435070435,
+          0.7306036538652227
+        ],
+        "xyz_max_m": [
+          0.3007017240969431,
+          -0.0007646180810998576,
+          0.7318105851082335
+        ],
+        "max_anchor_distance_m": 0.011464388414392922,
+        "path_length_m": 0.006672879913662488,
+        "max_anchor_rotation_rad": 0.006331845108217824,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.004251144626893932,
+        "maximum_angular_speed_rad_s": 0.0035346361513882893,
+        "maximum_finger_speed_m_s": 0.0008512391624334991,
+        "maximum_discrete_translation_acceleration_m_s2": 0.06671285550400681,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.05817645313992306
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.29503435840842973,
+          -0.0024663634688458537,
+          0.7305663548138038
+        ],
+        "xyz_max_m": [
+          0.30109119977138055,
+          -0.0007646180810998576,
+          0.7317407829688738
+        ],
+        "max_anchor_distance_m": 0.011756656075073812,
+        "path_length_m": 0.006551743377715616,
+        "max_anchor_rotation_rad": 0.006569914517057352,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.004251144626893932,
+        "maximum_angular_speed_rad_s": 0.0035346361513882893,
+        "maximum_finger_speed_m_s": 0.0008512391624334991,
+        "maximum_discrete_translation_acceleration_m_s2": 0.08151840187558805,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.062274543694954734
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.2962180258570738,
+          -0.0023047077612518025,
+          0.7305263001470039
+        ],
+        "xyz_max_m": [
+          0.30231328741333685,
+          -0.0007646180810998576,
+          0.7314855235116526
+        ],
+        "max_anchor_distance_m": 0.012397261953926368,
+        "path_length_m": 0.007084230393271915,
+        "max_anchor_rotation_rad": 0.010450476442613887,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.023622185117018035,
+        "maximum_angular_speed_rad_s": 0.09284487843581375,
+        "maximum_finger_speed_m_s": 0.0008512391624334991,
+        "maximum_discrete_translation_acceleration_m_s2": 0.4724437023403606,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.8568975687366145
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {
+        "maximum_discrete_translation_acceleration_m_s2": {
+          "observed": 0.4724437023403606,
+          "threshold": 0.25
+        },
+        "maximum_discrete_angular_acceleration_rad_s2": {
+          "observed": 1.8568975687366145,
+          "threshold": 1.0
+        }
+      }
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.29015034437179565,
+          -0.006010015495121479,
+          0.7314855235116526
+        ],
+        "xyz_max_m": [
+          0.2962180258570738,
+          -0.0018316927060797773,
+          0.7321233411627992
+        ],
+        "max_anchor_distance_m": 0.00702212356621622,
+        "path_length_m": 0.008108057700715635,
+        "max_anchor_rotation_rad": 0.003154975749458686,
+        "gripper_mechanical_fraction_min": 0.9545454545454544,
+        "gripper_mechanical_fraction_max": 0.9545454545454545,
+        "maximum_translation_speed_m_s": 0.007398832480153642,
+        "maximum_angular_speed_rad_s": 0.006078595449751812,
+        "maximum_finger_speed_m_s": 9.769962616701376e-17,
+        "maximum_discrete_translation_acceleration_m_s2": 0.14797664960307286,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.13103410466502569
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.2904720869598737,
+          -0.005904490795282713,
+          0.7314649930391881
+        ],
+        "xyz_max_m": [
+          0.2963938614139918,
+          -0.0017471283844159146,
+          0.7321233411627992
+        ],
+        "max_anchor_distance_m": 0.00721540666033657,
+        "path_length_m": 0.007934306718367432,
+        "max_anchor_rotation_rad": 0.003287455254496809,
+        "gripper_mechanical_fraction_min": 0.9545454545454544,
+        "gripper_mechanical_fraction_max": 0.9545454545454545,
+        "maximum_translation_speed_m_s": 0.006433835189003903,
+        "maximum_angular_speed_rad_s": 0.004753061534046623,
+        "maximum_finger_speed_m_s": 9.769962616701376e-17,
+        "maximum_discrete_translation_acceleration_m_s2": 0.12973353920755878,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.13103410466502569
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.29071873625049144,
+          -0.005599427127431639,
+          0.7311920868965982
+        ],
+        "xyz_max_m": [
+          0.2976015868979799,
+          -0.0012395568459176859,
+          0.7321233411627992
+        ],
+        "max_anchor_distance_m": 0.008515678073298071,
+        "path_length_m": 0.008292129007555467,
+        "max_anchor_rotation_rad": 0.004252014384566904,
+        "gripper_mechanical_fraction_min": 0.9545454545454544,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.006433835189003903,
+        "maximum_angular_speed_rad_s": 0.0033957151970413694,
+        "maximum_finger_speed_m_s": 0.0,
+        "maximum_discrete_translation_acceleration_m_s2": 0.07491597267520374,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.06511513735934392
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.2912187438917727,
+          -0.005123752509194227,
+          0.7311118269410859
+        ],
+        "xyz_max_m": [
+          0.2980916895595004,
+          -0.0011057702454863177,
+          0.7321233411627992
+        ],
+        "max_anchor_distance_m": 0.009005421896095381,
+        "path_length_m": 0.008109651054500705,
+        "max_anchor_rotation_rad": 0.0046094590826931976,
+        "gripper_mechanical_fraction_min": 0.9535781373154164,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.006433835189003903,
+        "maximum_angular_speed_rad_s": 0.0033957151970413694,
+        "maximum_finger_speed_m_s": 0.0008512391624334014,
+        "maximum_discrete_translation_acceleration_m_s2": 0.1286767037800781,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.05557759639890641
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.2926205565937108,
+          -0.004052552987019498,
+          0.7309227635810337
+        ],
+        "xyz_max_m": [
+          0.2991656274171707,
+          -0.0008698588399242944,
+          0.7320401163485046
+        ],
+        "max_anchor_distance_m": 0.01005970697066374,
+        "path_length_m": 0.007457973788563041,
+        "max_anchor_rotation_rad": 0.005352165764861777,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.005022883308872532,
+        "maximum_angular_speed_rad_s": 0.0033957151970413694,
+        "maximum_finger_speed_m_s": 0.0008512391624334991,
+        "maximum_discrete_translation_acceleration_m_s2": 0.10045766617745067,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.0503487277172651
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.293211069215244,
+          -0.003629851292612861,
+          0.7308212828241243
+        ],
+        "xyz_max_m": [
+          0.29959738431941,
+          -0.0007889808865357163,
+          0.731967313549915
+        ],
+        "max_anchor_distance_m": 0.01048284297748158,
+        "path_length_m": 0.007181760287212705,
+        "max_anchor_rotation_rad": 0.005599798112507125,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.004400644042293289,
+        "maximum_angular_speed_rad_s": 0.0033957151970413694,
+        "maximum_finger_speed_m_s": 0.0008512391624334991,
+        "maximum_discrete_translation_acceleration_m_s2": 0.08612283760713678,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.0627632187637324
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.2943981224948646,
+          -0.0028428300177782383,
+          0.7306158263402447
+        ],
+        "xyz_max_m": [
+          0.3005832832809088,
+          -0.0007646180810998576,
+          0.7318482654753748
+        ],
+        "max_anchor_distance_m": 0.011373914417002435,
+        "path_length_m": 0.006758456849093696,
+        "max_anchor_rotation_rad": 0.006254136853605701,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.004251144626893932,
+        "maximum_angular_speed_rad_s": 0.0035346361513882893,
+        "maximum_finger_speed_m_s": 0.0008512391624334991,
+        "maximum_discrete_translation_acceleration_m_s2": 0.08401060181768767,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.0706927230195836
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.29486006875545845,
+          -0.0025690039462203038,
+          0.7305789181020024
+        ],
+        "xyz_max_m": [
+          0.300955682342179,
+          -0.0007646180810998576,
+          0.7317657000473278
+        ],
+        "max_anchor_distance_m": 0.011655596201818387,
+        "path_length_m": 0.006609652293830029,
+        "max_anchor_rotation_rad": 0.006489109751167338,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.004251144626893932,
+        "maximum_angular_speed_rad_s": 0.0035346361513882893,
+        "maximum_finger_speed_m_s": 0.0008512391624334991,
+        "maximum_discrete_translation_acceleration_m_s2": 0.08151840187558805,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.0622745436949533
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.29604501336457845,
+          -0.0019201150810781425,
+          0.7305263001470039
+        ],
+        "xyz_max_m": [
+          0.3017057071537117,
+          -0.0007646180810998576,
+          0.7315363400729824
+        ],
+        "max_anchor_distance_m": 0.012177446099424206,
+        "path_length_m": 0.006103954804581645,
+        "max_anchor_rotation_rad": 0.007306520732534429,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.004251144626893932,
+        "maximum_angular_speed_rad_s": 0.004132193406137425,
+        "maximum_finger_speed_m_s": 0.0008512391624334991,
+        "maximum_discrete_translation_acceleration_m_s2": 0.08033346686425263,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.08264386777457708
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.29656969697090985,
+          -0.0032890631418075085,
+          0.7305263001470039
+        ],
+        "xyz_max_m": [
+          0.302920867672962,
+          -0.0007646180810998576,
+          0.7314444625667235
+        ],
+        "max_anchor_distance_m": 0.012723366400158097,
+        "path_length_m": 0.008830238722911905,
+        "max_anchor_rotation_rad": 0.014427071255380734,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.023622185117018035,
+        "maximum_angular_speed_rad_s": 0.09284487843677039,
+        "maximum_finger_speed_m_s": 0.0008512391624334991,
+        "maximum_discrete_translation_acceleration_m_s2": 0.8549187281117012,
+        "maximum_discrete_angular_acceleration_rad_s2": 3.636990463818755
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {
+        "maximum_discrete_translation_acceleration_m_s2": {
+          "observed": 0.8549187281117012,
+          "threshold": 0.25
+        },
+        "maximum_discrete_angular_acceleration_rad_s2": {
+          "observed": 3.636990463818755,
+          "threshold": 1.0
+        }
+      }
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.29015034437179565,
+          -0.006010015495121479,
+          0.7315363400729824
+        ],
+        "xyz_max_m": [
+          0.29604501336457845,
+          -0.0019201150810781425,
+          0.7321233411627992
+        ],
+        "max_anchor_distance_m": 0.0068275581389391025,
+        "path_length_m": 0.008050394257526728,
+        "max_anchor_rotation_rad": 0.0030188475882051164,
+        "gripper_mechanical_fraction_min": 0.9545454545454544,
+        "gripper_mechanical_fraction_max": 0.9545454545454545,
+        "maximum_translation_speed_m_s": 0.007398832480153642,
+        "maximum_angular_speed_rad_s": 0.006078595449751812,
+        "maximum_finger_speed_m_s": 9.769962616701376e-17,
+        "maximum_discrete_translation_acceleration_m_s2": 0.14797664960307286,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.12157190899773156
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.2904720869598737,
+          -0.005904490795282713,
+          0.7314855235116526
+        ],
+        "xyz_max_m": [
+          0.2962180258570738,
+          -0.0018316927060797773,
+          0.7321233411627992
+        ],
+        "max_anchor_distance_m": 0.00702212356621622,
+        "path_length_m": 0.007881286300679677,
+        "max_anchor_rotation_rad": 0.003154975749458686,
+        "gripper_mechanical_fraction_min": 0.9545454545454544,
+        "gripper_mechanical_fraction_max": 0.9545454545454545,
+        "maximum_translation_speed_m_s": 0.006433835189003903,
+        "maximum_angular_speed_rad_s": 0.004711643841918919,
+        "maximum_finger_speed_m_s": 9.769962616701376e-17,
+        "maximum_discrete_translation_acceleration_m_s2": 0.12049469771779706,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.10254425819027806
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.290598608452066,
+          -0.005735341615730485,
+          0.7312246276125857
+        ],
+        "xyz_max_m": [
+          0.29742431631735683,
+          -0.001290485831380651,
+          0.7321233411627992
+        ],
+        "max_anchor_distance_m": 0.008337600143995193,
+        "path_length_m": 0.008288917912184075,
+        "max_anchor_rotation_rad": 0.004116313238099713,
+        "gripper_mechanical_fraction_min": 0.9545454545454544,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.006433835189003903,
+        "maximum_angular_speed_rad_s": 0.0033957151970413694,
+        "maximum_finger_speed_m_s": 0.0,
+        "maximum_discrete_translation_acceleration_m_s2": 0.07491597267520374,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.0651151373593398
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.2910288039703448,
+          -0.00529363257416351,
+          0.7311328717284064
+        ],
+        "xyz_max_m": [
+          0.29793919600964935,
+          -0.0011481702882413236,
+          0.7321233411627992
+        ],
+        "max_anchor_distance_m": 0.008852649537375171,
+        "path_length_m": 0.008206383110623196,
+        "max_anchor_rotation_rad": 0.004493133662960383,
+        "gripper_mechanical_fraction_min": 0.9545454545454544,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.006433835189003903,
+        "maximum_angular_speed_rad_s": 0.0033957151970413694,
+        "maximum_finger_speed_m_s": 0.0,
+        "maximum_discrete_translation_acceleration_m_s2": 0.1025613492147303,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.059525059550617196
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.2924170060964142,
+          -0.00419616163181372,
+          0.730941735166494
+        ],
+        "xyz_max_m": [
+          0.2990189324263411,
+          -0.0008938966854177329,
+          0.7320720090440171
+        ],
+        "max_anchor_distance_m": 0.009919650703650206,
+        "path_length_m": 0.0075592608240283585,
+        "max_anchor_rotation_rad": 0.005243505346255844,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.005022883308872532,
+        "maximum_angular_speed_rad_s": 0.0033957151970413694,
+        "maximum_finger_speed_m_s": 0.0008512391624334991,
+        "maximum_discrete_translation_acceleration_m_s2": 0.10045766617745067,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.05034872771724274
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.2930175881531257,
+          -0.003769397817419069,
+          0.730874722073412
+        ],
+        "xyz_max_m": [
+          0.2994631141299836,
+          -0.0008036067513528672,
+          0.7319877686014535
+        ],
+        "max_anchor_distance_m": 0.0103540558241693,
+        "path_length_m": 0.007275937916486655,
+        "max_anchor_rotation_rad": 0.0054961067527507105,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.004788593243004186,
+        "maximum_angular_speed_rad_s": 0.0033957151970413694,
+        "maximum_finger_speed_m_s": 0.0008512391624334991,
+        "maximum_discrete_translation_acceleration_m_s2": 0.09577186486008371,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.05144887471956839
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.29422354190636457,
+          -0.002953342192049433,
+          0.7306435133276532
+        ],
+        "xyz_max_m": [
+          0.30042909641560994,
+          -0.0007646180810998576,
+          0.7318859458425162
+        ],
+        "max_anchor_distance_m": 0.011236687007625463,
+        "path_length_m": 0.0068117449167126665,
+        "max_anchor_rotation_rad": 0.00615557925557059,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.004251144626893932,
+        "maximum_angular_speed_rad_s": 0.0035346361513882893,
+        "maximum_finger_speed_m_s": 0.0008512391624334991,
+        "maximum_discrete_translation_acceleration_m_s2": 0.08401060181768767,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.07069272301956278
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.2947163859194115,
+          -0.0026506608948636736,
+          0.7305914813902009
+        ],
+        "xyz_max_m": [
+          0.3008201649129775,
+          -0.0007646180810998576,
+          0.7317881425777806
+        ],
+        "max_anchor_distance_m": 0.011555494349327596,
+        "path_length_m": 0.006630547344015473,
+        "max_anchor_rotation_rad": 0.006410833709224824,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.004251144626893932,
+        "maximum_angular_speed_rad_s": 0.0035346361513882893,
+        "maximum_finger_speed_m_s": 0.0008512391624334991,
+        "maximum_discrete_translation_acceleration_m_s2": 0.06671285550400083,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.05817645313992228
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.2958720008720831,
+          -0.0020085374560765076,
+          0.7305370278061636
+        ],
+        "xyz_max_m": [
+          0.3015903040559981,
+          -0.0007646180810998576,
+          0.7315871566343122
+        ],
+        "max_anchor_distance_m": 0.01209210112060304,
+        "path_length_m": 0.00617522903537073,
+        "max_anchor_rotation_rad": 0.007175889491409055,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.004251144626893932,
+        "maximum_angular_speed_rad_s": 0.004132193406137425,
+        "maximum_finger_speed_m_s": 0.0008512391624334991,
+        "maximum_discrete_translation_acceleration_m_s2": 0.08033346686425263,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.08264386777453388
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.2963938614139918,
+          -0.0032890631418075085,
+          0.7305263001470039
+        ],
+        "xyz_max_m": [
+          0.302920867672962,
+          -0.0007646180810998576,
+          0.7314649930391881
+        ],
+        "max_anchor_distance_m": 0.012723366400158097,
+        "path_length_m": 0.008069149007463338,
+        "max_anchor_rotation_rad": 0.014427071255380734,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.023622185117018035,
+        "maximum_angular_speed_rad_s": 0.09284487843677039,
+        "maximum_finger_speed_m_s": 0.0008512391624334991,
+        "maximum_discrete_translation_acceleration_m_s2": 0.4724437023403606,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.8568975687366136
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {
+        "maximum_discrete_translation_acceleration_m_s2": {
+          "observed": 0.4724437023403606,
+          "threshold": 0.25
+        },
+        "maximum_discrete_angular_acceleration_rad_s2": {
+          "observed": 1.8568975687366136,
+          "threshold": 1.0
+        }
+      }
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.29015034437179565,
+          -0.006010015495121479,
+          0.7315871566343122
+        ],
+        "xyz_max_m": [
+          0.2958720008720831,
+          -0.0020085374560765076,
+          0.7321233411627992
+        ],
+        "max_anchor_distance_m": 0.006633366356964491,
+        "path_length_m": 0.008029676203491093,
+        "max_anchor_rotation_rad": 0.00288628895542295,
+        "gripper_mechanical_fraction_min": 0.9545454545454544,
+        "gripper_mechanical_fraction_max": 0.9545454545454545,
+        "maximum_translation_speed_m_s": 0.007398832480153642,
+        "maximum_angular_speed_rad_s": 0.006078595449751812,
+        "maximum_finger_speed_m_s": 9.769962616701376e-17,
+        "maximum_discrete_translation_acceleration_m_s2": 0.14797664960307286,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.12157190899773156
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.2904720869598737,
+          -0.005904490795282713,
+          0.7315363400729824
+        ],
+        "xyz_max_m": [
+          0.29604501336457845,
+          -0.0019201150810781425,
+          0.7321233411627992
+        ],
+        "max_anchor_distance_m": 0.0068275581389391025,
+        "path_length_m": 0.007860568246644042,
+        "max_anchor_rotation_rad": 0.0030188475882051164,
+        "gripper_mechanical_fraction_min": 0.9545454545454544,
+        "gripper_mechanical_fraction_max": 0.9545454545454545,
+        "maximum_translation_speed_m_s": 0.006433835189003903,
+        "maximum_angular_speed_rad_s": 0.005112133425265043,
+        "maximum_finger_speed_m_s": 9.769962616701376e-17,
+        "maximum_discrete_translation_acceleration_m_s2": 0.12800559878946385,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.10224266890127655
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.29053534770596984,
+          -0.005819916205506599,
+          0.7312571683285731
+        ],
+        "xyz_max_m": [
+          0.2972470457367338,
+          -0.0013414148168436162,
+          0.7321233411627992
+        ],
+        "max_anchor_distance_m": 0.008159934700184258,
+        "path_length_m": 0.008218126584893556,
+        "max_anchor_rotation_rad": 0.003982642685744884,
+        "gripper_mechanical_fraction_min": 0.9545454545454544,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.006433835189003903,
+        "maximum_angular_speed_rad_s": 0.0033957151970413694,
+        "maximum_finger_speed_m_s": 0.0,
+        "maximum_discrete_translation_acceleration_m_s2": 0.08502289253787865,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.06771074352144918
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.2908388640489169,
+          -0.005463512639132792,
+          0.7311624793125022
+        ],
+        "xyz_max_m": [
+          0.2977703914538146,
+          -0.0011938635670795048,
+          0.7321233411627992
+        ],
+        "max_anchor_distance_m": 0.008683986928651017,
+        "path_length_m": 0.008285418327449447,
+        "max_anchor_rotation_rad": 0.004371703675607394,
+        "gripper_mechanical_fraction_min": 0.9545454545454544,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.006433835189003903,
+        "maximum_angular_speed_rad_s": 0.0033957151970413694,
+        "maximum_finger_speed_m_s": 0.0,
+        "maximum_discrete_translation_acceleration_m_s2": 0.1025613492147303,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.0595250595506306
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.29224146034248777,
+          -0.004329202090633455,
+          0.7309607067519541
+        ],
+        "xyz_max_m": [
+          0.2988722374355115,
+          -0.0009179345309111714,
+          0.7320883185280165
+        ],
+        "max_anchor_distance_m": 0.009779884976217578,
+        "path_length_m": 0.007630270338595785,
+        "max_anchor_rotation_rad": 0.0051356309903227305,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.005022883308872532,
+        "maximum_angular_speed_rad_s": 0.0033957151970413694,
+        "maximum_finger_speed_m_s": 0.0008512391624334991,
+        "maximum_discrete_translation_acceleration_m_s2": 0.088346657818288,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.055582497878899934
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.29282410709100737,
+          -0.003908944342225277,
+          0.7308987428272229
+        ],
+        "xyz_max_m": [
+          0.29931437077357714,
+          -0.0008367327956385808,
+          0.7320082236529921
+        ],
+        "max_anchor_distance_m": 0.010206776633948573,
+        "path_length_m": 0.00736109860087813,
+        "max_anchor_rotation_rad": 0.005423088628002916,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.004788593243004186,
+        "maximum_angular_speed_rad_s": 0.0033957151970413694,
+        "maximum_finger_speed_m_s": 0.0008512391624334991,
+        "maximum_discrete_translation_acceleration_m_s2": 0.09577186486008371,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.05144887471954352
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.2940717027869038,
+          -0.0030437002787213896,
+          0.7306712003150616
+        ],
+        "xyz_max_m": [
+          0.3002749095503111,
+          -0.0007646180810998576,
+          0.7318859458425162
+        ],
+        "max_anchor_distance_m": 0.011099976329911778,
+        "path_length_m": 0.006831702920903908,
+        "max_anchor_rotation_rad": 0.0060605735937888615,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.004251144626893932,
+        "maximum_angular_speed_rad_s": 0.0033957151970413694,
+        "maximum_finger_speed_m_s": 0.0008512391624334991,
+        "maximum_discrete_translation_acceleration_m_s2": 0.07067857644658768,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.05305797121327418
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.2945727030833646,
+          -0.0027323178435070435,
+          0.7306036538652227
+        ],
+        "xyz_max_m": [
+          0.3007017240969431,
+          -0.0007646180810998576,
+          0.7318105851082335
+        ],
+        "max_anchor_distance_m": 0.011464388414392922,
+        "path_length_m": 0.006672879913662488,
+        "max_anchor_rotation_rad": 0.006331845108217824,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.004251144626893932,
+        "maximum_angular_speed_rad_s": 0.0035346361513882893,
+        "maximum_finger_speed_m_s": 0.0008512391624334991,
+        "maximum_discrete_translation_acceleration_m_s2": 0.06671285550400681,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.05817645313992306
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.2956971300510264,
+          -0.002091861242909469,
+          0.7305477554653234
+        ],
+        "xyz_max_m": [
+          0.30147490095828455,
+          -0.0007646180810998576,
+          0.7316070883762301
+        ],
+        "max_anchor_distance_m": 0.012007547493660072,
+        "path_length_m": 0.006240400007115417,
+        "max_anchor_rotation_rad": 0.007048894215232763,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.004251144626893932,
+        "maximum_angular_speed_rad_s": 0.004059819840089623,
+        "maximum_finger_speed_m_s": 0.0008512391624334991,
+        "maximum_discrete_translation_acceleration_m_s2": 0.07789216324649705,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.06672397974260272
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.2962180258570738,
+          -0.0023047077612518025,
+          0.7305263001470039
+        ],
+        "xyz_max_m": [
+          0.30231328741333685,
+          -0.0007646180810998576,
+          0.7314855235116526
+        ],
+        "max_anchor_distance_m": 0.012397261953926368,
+        "path_length_m": 0.007084230393271915,
+        "max_anchor_rotation_rad": 0.010450476442613887,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.023622185117018035,
+        "maximum_angular_speed_rad_s": 0.09284487843581375,
+        "maximum_finger_speed_m_s": 0.0008512391624334991,
+        "maximum_discrete_translation_acceleration_m_s2": 0.4724437023403606,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.8568975687366145
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {
+        "maximum_discrete_translation_acceleration_m_s2": {
+          "observed": 0.4724437023403606,
+          "threshold": 0.25
+        },
+        "maximum_discrete_angular_acceleration_rad_s2": {
+          "observed": 1.8568975687366145,
+          "threshold": 1.0
+        }
+      }
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.29015034437179565,
+          -0.006010015495121479,
+          0.7316070883762301
+        ],
+        "xyz_max_m": [
+          0.2956971300510264,
+          -0.002091861242909469,
+          0.7321233411627992
+        ],
+        "max_anchor_distance_m": 0.006442217760818485,
+        "path_length_m": 0.007963835599702537,
+        "max_anchor_rotation_rad": 0.002743634208192894,
+        "gripper_mechanical_fraction_min": 0.9545454545454544,
+        "gripper_mechanical_fraction_max": 0.9545454545454545,
+        "maximum_translation_speed_m_s": 0.007398832480153642,
+        "maximum_angular_speed_rad_s": 0.006078595449751812,
+        "maximum_finger_speed_m_s": 9.769962616701376e-17,
+        "maximum_discrete_translation_acceleration_m_s2": 0.14797664960307286,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.12157190899773156
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.2904720869598737,
+          -0.005904490795282713,
+          0.7315871566343122
+        ],
+        "xyz_max_m": [
+          0.2958720008720831,
+          -0.0020085374560765076,
+          0.7321233411627992
+        ],
+        "max_anchor_distance_m": 0.006633366356964491,
+        "path_length_m": 0.007788624383811097,
+        "max_anchor_rotation_rad": 0.00288628895542295,
+        "gripper_mechanical_fraction_min": 0.9545454545454544,
+        "gripper_mechanical_fraction_max": 0.9545454545454545,
+        "maximum_translation_speed_m_s": 0.006641541819412287,
+        "maximum_angular_speed_rad_s": 0.005360613539587699,
+        "maximum_finger_speed_m_s": 9.769962616701376e-17,
+        "maximum_discrete_translation_acceleration_m_s2": 0.13283083638824575,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.10721227086244181
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.2904720869598737,
+          -0.005904490795282713,
+          0.7313245980762886
+        ],
+        "xyz_max_m": [
+          0.29706939202981986,
+          -0.001436666935663607,
+          0.7321233411627992
+        ],
+        "max_anchor_distance_m": 0.007955123774640601,
+        "path_length_m": 0.00812206795794635,
+        "max_anchor_rotation_rad": 0.003844083292528595,
+        "gripper_mechanical_fraction_min": 0.9545454545454544,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.006433835189003903,
+        "maximum_angular_speed_rad_s": 0.0033957151970413694,
+        "maximum_finger_speed_m_s": 0.0,
+        "maximum_discrete_translation_acceleration_m_s2": 0.08502289253786456,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.06771074352145486
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.29071873625049144,
+          -0.005599427127431639,
+          0.7311920868965982
+        ],
+        "xyz_max_m": [
+          0.2976015868979799,
+          -0.0012395568459176859,
+          0.7321233411627992
+        ],
+        "max_anchor_distance_m": 0.008515678073298071,
+        "path_length_m": 0.008292129007555467,
+        "max_anchor_rotation_rad": 0.004252014384566904,
+        "gripper_mechanical_fraction_min": 0.9545454545454544,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.006433835189003903,
+        "maximum_angular_speed_rad_s": 0.0033957151970413694,
+        "maximum_finger_speed_m_s": 0.0,
+        "maximum_discrete_translation_acceleration_m_s2": 0.07491597267520374,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.06511513735934392
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.29206591458856135,
+          -0.0044622425494531895,
+          0.7309950213109888
+        ],
+        "xyz_max_m": [
+          0.2987099547392612,
+          -0.0009550343659626807,
+          0.7321046280120158
+        ],
+        "max_anchor_distance_m": 0.00961902812750847,
+        "path_length_m": 0.007681167691135981,
+        "max_anchor_rotation_rad": 0.005035692496064722,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.005022883308872532,
+        "maximum_angular_speed_rad_s": 0.0033957151970413694,
+        "maximum_finger_speed_m_s": 0.0008512391624334991,
+        "maximum_discrete_translation_acceleration_m_s2": 0.088346657818288,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.05558249787892304
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.2926205565937108,
+          -0.004052552987019498,
+          0.7309227635810337
+        ],
+        "xyz_max_m": [
+          0.2991656274171707,
+          -0.0008698588399242944,
+          0.7320401163485046
+        ],
+        "max_anchor_distance_m": 0.01005970697066374,
+        "path_length_m": 0.007457973788563041,
+        "max_anchor_rotation_rad": 0.005352165764861777,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.005022883308872532,
+        "maximum_angular_speed_rad_s": 0.0033957151970413694,
+        "maximum_finger_speed_m_s": 0.0008512391624334991,
+        "maximum_discrete_translation_acceleration_m_s2": 0.10045766617745067,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.0503487277172651
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.29391986366744305,
+          -0.003134058365393346,
+          0.7306926182800088
+        ],
+        "xyz_max_m": [
+          0.3001434399547031,
+          -0.0007646180810998576,
+          0.7318859458425162
+        ],
+        "max_anchor_distance_m": 0.010983332136150858,
+        "path_length_m": 0.0068751662408845175,
+        "max_anchor_rotation_rad": 0.0059704060008113026,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.004251144626893932,
+        "maximum_angular_speed_rad_s": 0.0033957151970413694,
+        "maximum_finger_speed_m_s": 0.0008512391624334991,
+        "maximum_discrete_translation_acceleration_m_s2": 0.07067857644658804,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.05305797121327603
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.2943981224948646,
+          -0.0028428300177782383,
+          0.7306158263402447
+        ],
+        "xyz_max_m": [
+          0.3005832832809088,
+          -0.0007646180810998576,
+          0.7318482654753748
+        ],
+        "max_anchor_distance_m": 0.011373914417002435,
+        "path_length_m": 0.006758456849093696,
+        "max_anchor_rotation_rad": 0.006254136853605701,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.004251144626893932,
+        "maximum_angular_speed_rad_s": 0.0035346361513882893,
+        "maximum_finger_speed_m_s": 0.0008512391624334991,
+        "maximum_discrete_translation_acceleration_m_s2": 0.08401060181768767,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.0706927230195836
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.29552225922996966,
+          -0.0021751850297424304,
+          0.7305654466638141
+        ],
+        "xyz_max_m": [
+          0.3013909780651162,
+          -0.0007646180810998576,
+          0.7316270201181481
+        ],
+        "max_anchor_distance_m": 0.011957578113368242,
+        "path_length_m": 0.00632274806987501,
+        "max_anchor_rotation_rad": 0.006932074677495903,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.004251144626893932,
+        "maximum_angular_speed_rad_s": 0.004059819840089623,
+        "maximum_finger_speed_m_s": 0.0008512391624334991,
+        "maximum_discrete_translation_acceleration_m_s2": 0.07789216324649705,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.0667239797425946
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.29604501336457845,
+          -0.0019201150810781425,
+          0.7305263001470039
+        ],
+        "xyz_max_m": [
+          0.3017057071537117,
+          -0.0007646180810998576,
+          0.7315363400729824
+        ],
+        "max_anchor_distance_m": 0.012177446099424206,
+        "path_length_m": 0.006103954804581645,
+        "max_anchor_rotation_rad": 0.007306520732534429,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.004251144626893932,
+        "maximum_angular_speed_rad_s": 0.004132193406137425,
+        "maximum_finger_speed_m_s": 0.0008512391624334991,
+        "maximum_discrete_translation_acceleration_m_s2": 0.08033346686425263,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.08264386777457708
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.2972470457367338,
+          -0.0032890631418075085,
+          0.7305263001470039
+        ],
+        "xyz_max_m": [
+          0.302920867672962,
+          -0.0007646180810998576,
+          0.7312571683285731
+        ],
+        "max_anchor_distance_m": 0.012723366400158097,
+        "path_length_m": 0.009405523458532478,
+        "max_anchor_rotation_rad": 0.014427071255380734,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.023622185117018035,
+        "maximum_angular_speed_rad_s": 0.09284487843677039,
+        "maximum_finger_speed_m_s": 0.0008512391624334991,
+        "maximum_discrete_translation_acceleration_m_s2": 0.8549187281117012,
+        "maximum_discrete_angular_acceleration_rad_s2": 3.636990463818755
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {
+        "maximum_discrete_translation_acceleration_m_s2": {
+          "observed": 0.8549187281117012,
+          "threshold": 0.25
+        },
+        "maximum_discrete_angular_acceleration_rad_s2": {
+          "observed": 3.636990463818755,
+          "threshold": 1.0
+        }
+      }
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.29015034437179565,
+          -0.006010015495121479,
+          0.7316270201181481
+        ],
+        "xyz_max_m": [
+          0.29552225922996966,
+          -0.0021751850297424304,
+          0.7321233411627992
+        ],
+        "max_anchor_distance_m": 0.006251290266304401,
+        "path_length_m": 0.007910881208438863,
+        "max_anchor_rotation_rad": 0.002603851860454518,
+        "gripper_mechanical_fraction_min": 0.9545454545454544,
+        "gripper_mechanical_fraction_max": 0.9545454545454545,
+        "maximum_translation_speed_m_s": 0.007398832480153642,
+        "maximum_angular_speed_rad_s": 0.006078595449751812,
+        "maximum_finger_speed_m_s": 9.769962616701376e-17,
+        "maximum_discrete_translation_acceleration_m_s2": 0.14797664960307286,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.12157190899773156
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.2904720869598737,
+          -0.005904490795282713,
+          0.7316070883762301
+        ],
+        "xyz_max_m": [
+          0.2956971300510264,
+          -0.002091861242909469,
+          0.7321233411627992
+        ],
+        "max_anchor_distance_m": 0.006442217760818485,
+        "path_length_m": 0.007735669992547423,
+        "max_anchor_rotation_rad": 0.002743634208192894,
+        "gripper_mechanical_fraction_min": 0.9545454545454544,
+        "gripper_mechanical_fraction_max": 0.9545454545454545,
+        "maximum_translation_speed_m_s": 0.0068052798136801615,
+        "maximum_angular_speed_rad_s": 0.005524813091523815,
+        "maximum_finger_speed_m_s": 9.769962616701376e-17,
+        "maximum_discrete_translation_acceleration_m_s2": 0.13610559627360325,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.11049626224890263
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.2904720869598737,
+          -0.005904490795282713,
+          0.7313920278240039
+        ],
+        "xyz_max_m": [
+          0.29689173832290594,
+          -0.0015319190544835978,
+          0.7321233411627992
+        ],
+        "max_anchor_distance_m": 0.007750729990241371,
+        "path_length_m": 0.00792835483236829,
+        "max_anchor_rotation_rad": 0.003708074870200792,
+        "gripper_mechanical_fraction_min": 0.9545454545454544,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.006433835189003903,
+        "maximum_angular_speed_rad_s": 0.0033957151970413694,
+        "maximum_finger_speed_m_s": 0.0,
+        "maximum_discrete_translation_acceleration_m_s2": 0.07029314413938281,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.06661245103438035
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.290598608452066,
+          -0.005735341615730485,
+          0.7312246276125857
+        ],
+        "xyz_max_m": [
+          0.29742431631735683,
+          -0.001290485831380651,
+          0.7321233411627992
+        ],
+        "max_anchor_distance_m": 0.008337600143995193,
+        "path_length_m": 0.008288917912184075,
+        "max_anchor_rotation_rad": 0.004116313238099713,
+        "gripper_mechanical_fraction_min": 0.9545454545454544,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.006433835189003903,
+        "maximum_angular_speed_rad_s": 0.0033957151970413694,
+        "maximum_finger_speed_m_s": 0.0,
+        "maximum_discrete_translation_acceleration_m_s2": 0.07491597267520374,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.0651151373593398
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.29189191445851814,
+          -0.004590286437664071,
+          0.7310293358700235
+        ],
+        "xyz_max_m": [
+          0.2985476720430109,
+          -0.00099213420101419,
+          0.7321139845874075
+        ],
+        "max_anchor_distance_m": 0.009458490006761206,
+        "path_length_m": 0.007727436296054824,
+        "max_anchor_rotation_rad": 0.00493764212931835,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.005022883308872532,
+        "maximum_angular_speed_rad_s": 0.0033957151970413694,
+        "maximum_finger_speed_m_s": 0.0008512391624334991,
+        "maximum_discrete_translation_acceleration_m_s2": 0.08649515876974725,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.05643699856753439
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.2924170060964142,
+          -0.00419616163181372,
+          0.730941735166494
+        ],
+        "xyz_max_m": [
+          0.2990189324263411,
+          -0.0008938966854177329,
+          0.7320720090440171
+        ],
+        "max_anchor_distance_m": 0.009919650703650206,
+        "path_length_m": 0.0075592608240283585,
+        "max_anchor_rotation_rad": 0.005243505346255844,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.005022883308872532,
+        "maximum_angular_speed_rad_s": 0.0033957151970413694,
+        "maximum_finger_speed_m_s": 0.0008512391624334991,
+        "maximum_discrete_translation_acceleration_m_s2": 0.10045766617745067,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.05034872771724274
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.29373361348365096,
+          -0.0032486493692871175,
+          0.7307140362449559
+        ],
+        "xyz_max_m": [
+          0.3000119703590951,
+          -0.0007646180810998576,
+          0.7319075380552382
+        ],
+        "max_anchor_distance_m": 0.010867069394760568,
+        "path_length_m": 0.006961965321863309,
+        "max_anchor_rotation_rad": 0.005881847723239472,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.004400644042293044,
+        "maximum_angular_speed_rad_s": 0.0033957151970413694,
+        "maximum_finger_speed_m_s": 0.0008512391624334991,
+        "maximum_discrete_translation_acceleration_m_s2": 0.08801288084586087,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.06464558505602813
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.29422354190636457,
+          -0.002953342192049433,
+          0.7306435133276532
+        ],
+        "xyz_max_m": [
+          0.30042909641560994,
+          -0.0007646180810998576,
+          0.7318859458425162
+        ],
+        "max_anchor_distance_m": 0.011236687007625463,
+        "path_length_m": 0.0068117449167126665,
+        "max_anchor_rotation_rad": 0.00615557925557059,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.004251144626893932,
+        "maximum_angular_speed_rad_s": 0.0035346361513882893,
+        "maximum_finger_speed_m_s": 0.0008512391624334991,
+        "maximum_discrete_translation_acceleration_m_s2": 0.08401060181768767,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.07069272301956278
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.29536545364568534,
+          -0.002269454010606917,
+          0.7305663548138038
+        ],
+        "xyz_max_m": [
+          0.3013070551719479,
+          -0.0007646180810998576,
+          0.7316714430042839
+        ],
+        "max_anchor_distance_m": 0.011908459658797181,
+        "path_length_m": 0.0063986421830271555,
+        "max_anchor_rotation_rad": 0.006817166764204907,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.004251144626893932,
+        "maximum_angular_speed_rad_s": 0.004059819840089623,
+        "maximum_finger_speed_m_s": 0.0008512391624334991,
+        "maximum_discrete_translation_acceleration_m_s2": 0.07531058340351755,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.08119639675381585
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.2958720008720831,
+          -0.0020085374560765076,
+          0.7305370278061636
+        ],
+        "xyz_max_m": [
+          0.3015903040559981,
+          -0.0007646180810998576,
+          0.7315871566343122
+        ],
+        "max_anchor_distance_m": 0.01209210112060304,
+        "path_length_m": 0.00617522903537073,
+        "max_anchor_rotation_rad": 0.007175889491409055,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.004251144626893932,
+        "maximum_angular_speed_rad_s": 0.004132193406137425,
+        "maximum_finger_speed_m_s": 0.0008512391624334991,
+        "maximum_discrete_translation_acceleration_m_s2": 0.08033346686425263,
+        "maximum_discrete_angular_acceleration_rad_s2": 0.08264386777453388
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {}
+    },
+    {
+      "observed": {
+        "xyz_min_m": [
+          0.29706939202981986,
+          -0.0032890631418075085,
+          0.7305263001470039
+        ],
+        "xyz_max_m": [
+          0.302920867672962,
+          -0.0007646180810998576,
+          0.7313245980762886
+        ],
+        "max_anchor_distance_m": 0.012723366400158097,
+        "path_length_m": 0.009618080689877174,
+        "max_anchor_rotation_rad": 0.014427071255380734,
+        "gripper_mechanical_fraction_min": 0.9526108200853783,
+        "gripper_mechanical_fraction_max": 0.9545454545454544,
+        "maximum_translation_speed_m_s": 0.023622185117018035,
+        "maximum_angular_speed_rad_s": 0.09284487843677039,
+        "maximum_finger_speed_m_s": 0.0008512391624334991,
+        "maximum_discrete_translation_acceleration_m_s2": 0.8549187281117012,
+        "maximum_discrete_angular_acceleration_rad_s2": 3.636990463818755
+      },
+      "limits": {
+        "maximum_translation_speed_m_s": 0.05,
+        "maximum_angular_speed_rad_s": 0.25,
+        "maximum_finger_speed_m_s": 0.04,
+        "maximum_discrete_translation_acceleration_m_s2": 0.25,
+        "maximum_discrete_angular_acceleration_rad_s2": 1.0
+      },
+      "violations": {
+        "maximum_discrete_translation_acceleration_m_s2": {
+          "observed": 0.8549187281117012,
+          "threshold": 0.25
+        },
+        "maximum_discrete_angular_acceleration_rad_s2": {
+          "observed": 3.636990463818755,
+          "threshold": 1.0
+        }
+      }
+    }
+  ],
+  "original_compiler_unchanged": true,
+  "no_new_policy_or_physics": true,
+  "model_calls": 0,
+  "physics_ticks": 0,
+  "optimizer_updates": 0,
+  "not_a_new_physical_qualification": true
+}

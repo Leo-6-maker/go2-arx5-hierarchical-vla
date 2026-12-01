@@ -1,0 +1,1718 @@
+{
+  "schema": "V99_T1_SINGLE_NATIVE_SETTLEMENT_ACTUAL",
+  "card": "V99_D9_F1_T1_QUAL_01",
+  "recorded_epoch": 1796099751.0104015,
+  "execution_code_SHA": "1c30e8a4f2e5702e0bafa459ba9c04b5d806e83d",
+  "approved_proposal_SHA": "0c9dcca668320a3dfdbc4655c1cbb61d5e934ca5",
+  "native_scope": {
+    "starts": 1,
+    "native_ticks": 24203,
+    "cap_ticks": 35703,
+    "model_combos": 4,
+    "component_START": 12,
+    "component_COMPLETE": 12,
+    "optimizer_updates": 0
+  },
+  "model_components": {
+    "BASE_CONTROL250": 4,
+    "PREFIX_CONTROL250": 4,
+    "HEAD_F7_B250": 4
+  },
+  "interpretation": {
+    "real_T1_return_handoffs_pass": 2,
+    "first_Teacher_initialization_unchanged": true,
+    "real_role_prefix": [
+      "S",
+      "T",
+      "S",
+      "T",
+      "S",
+      "T"
+    ],
+    "full_P10_ACK_integrity": true,
+    "auxiliary_task_success": true,
+    "autonomous_success": false,
+    "data_qualification_pass": false,
+    "failure": "GENUINE_STUDENT_CORRECTION_SUPPORT_INSUFFICIENT",
+    "F2_started": false,
+    "F9_training_started": false,
+    "automatic_replacement": false,
+    "all_lower_control_and_protection_frozen": true
+  },
+  "task_score": {
+    "schema": "SLA_V6_MULTITASK_NATIVE_SCORE",
+    "instruction": "HOLD-blue",
+    "task_success": true,
+    "native_step": 24203,
+    "base_directional_motion_m": 0.11256908375808714,
+    "lift_m": 0.025071666347001753,
+    "inside_selected_region": null,
+    "target_grasp": true,
+    "wrong_object_grasp_ever": false,
+    "wrong_object_contact_ever": false,
+    "released": false,
+    "gripper_open_fraction": 0.43356269246043627,
+    "TCP_retreat_m": 0.018753132008982615,
+    "stable_release_condition": false,
+    "states": 18501,
+    "missing_native_intervals": 0,
+    "unsafe_states": 0,
+    "ever_target_grasp": true,
+    "ever_target_lift20mm": true,
+    "maximum_lift_m": 0.025071666347001753,
+    "longest_grasp_lift_hold_s": 1.1200000000013688,
+    "longest_stable_released_retreat_s": 0.0,
+    "events": {
+      "base80mm": {
+        "native_step": 10731,
+        "native_time_s": 21.461999999998984
+      },
+      "target_grasp": {
+        "native_step": 21268,
+        "native_time_s": 42.53600000000602
+      },
+      "target_lift20mm": {
+        "native_step": 23643,
+        "native_time_s": 47.286000000011825
+      }
+    },
+    "task_privileged_truth_in_student_input": false,
+    "clock": "ACTUAL_2MS_NATIVE_STREAM"
+  },
+  "tracking_reference_errors": {
+    "task_atoms": 740,
+    "task_integrations": 18500,
+    "actual_base_translation_m": [
+      0.11256908375808714,
+      0.035448062150799736,
+      0.003332332500158519
+    ],
+    "actual_base_yaw_rad": 0.0284266188943769,
+    "actual_base_path_m": 0.42355391629895783,
+    "directional_motion": 0.11256908375808714,
+    "movement_demonstrated": true,
+    "movement_observed": true,
+    "EEF_translation_RMS_m": 0.020874293812466162,
+    "EEF_rotation_RMS_rad": 0.07921282972320312,
+    "exact_solver_target_confirmed_atoms": 740,
+    "arm_request_atoms": 740,
+    "base_command_atoms": 740,
+    "all_sampled_contacts_valid": true,
+    "foot_contact_counts": [
+      2,
+      3,
+      4
+    ],
+    "contact_tangent_speed_max_m_s": 0.356295934428208,
+    "grasped_atoms": 118,
+    "task_success": true,
+    "controller_selected_policy_identity": "NOT_EXPORTED_DERIVED_ONLY",
+    "task_and_required_motion_success": true
+  },
+  "recovery_coverage": {
+    "genuine": 3,
+    "required_minimum": 8,
+    "selected_total": 10,
+    "selected_continuation": 7,
+    "all_Teacher_continuation": 68,
+    "Student_consumed_P10": 3,
+    "Student_proposed": 4,
+    "genuine_queries": [
+      1,
+      3,
+      5
+    ],
+    "genuine_all_PREGRASP": true,
+    "genuine_wrist_Oracle_gap_m": [
+      0.10586091832488922,
+      0.1166003905670411,
+      0.11329208766703044
+    ],
+    "near_contact_genuine_support": 0,
+    "privileged_gap_not_Actor_input": true,
+    "Teacher_continuation_not_reclassified_as_genuine": true,
+    "no_F9_dataset_admission": true
+  },
+  "actual_queries": [
+    {
+      "query": 0,
+      "native_step": 5703,
+      "role": "STUDENT",
+      "prestate_origin": "RESET",
+      "Teacher_stage": "PREGRASP",
+      "wrist_Oracle_gap_m": 0.12519466200649204,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": false,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0000/QUERY_ACTUAL.private.json",
+        "sha256": "85abff76a919aa8ab65ec0de6f2774689a007f1cdea389427eb5c333b2149ccd"
+      }
+    },
+    {
+      "query": 1,
+      "native_step": 5953,
+      "role": "TEACHER",
+      "prestate_origin": "STUDENT",
+      "Teacher_stage": "PREGRASP",
+      "wrist_Oracle_gap_m": 0.10586091832488922,
+      "genuine_student_visited_correction": true,
+      "teacher_continuation": false,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0001/QUERY_ACTUAL.private.json",
+        "sha256": "f9546d934fd6dbc0b022cefe3e4bda27ac3598bb2fdeba64b5907df7cb330e95"
+      }
+    },
+    {
+      "query": 2,
+      "native_step": 6203,
+      "role": "STUDENT",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "PREGRASP",
+      "wrist_Oracle_gap_m": 0.11766850398270251,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": false,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0002/QUERY_ACTUAL.private.json",
+        "sha256": "0064545d8bf87facd3b6fea7baa5c815a4cd87ba210a1a57bbf6cc961626825c"
+      }
+    },
+    {
+      "query": 3,
+      "native_step": 6453,
+      "role": "TEACHER",
+      "prestate_origin": "STUDENT",
+      "Teacher_stage": "PREGRASP",
+      "wrist_Oracle_gap_m": 0.1166003905670411,
+      "genuine_student_visited_correction": true,
+      "teacher_continuation": false,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0003/QUERY_ACTUAL.private.json",
+        "sha256": "387e8087f112f6feefb66004abccf591ae715779046d0e238ea1abbac6318369"
+      }
+    },
+    {
+      "query": 4,
+      "native_step": 6703,
+      "role": "STUDENT",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "PREGRASP",
+      "wrist_Oracle_gap_m": 0.11494246025922891,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": false,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0004/QUERY_ACTUAL.private.json",
+        "sha256": "37b438e1bdebd7687dc489702fb4027aafa82e320da70a4d1a96bd8e405b8354"
+      }
+    },
+    {
+      "query": 5,
+      "native_step": 6953,
+      "role": "TEACHER",
+      "prestate_origin": "STUDENT",
+      "Teacher_stage": "PREGRASP",
+      "wrist_Oracle_gap_m": 0.11329208766703044,
+      "genuine_student_visited_correction": true,
+      "teacher_continuation": false,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0005/QUERY_ACTUAL.private.json",
+        "sha256": "d68ad890224ace7bd31f1b35f07772ea186c97cfbfb0bb92cf7a84189207c58d"
+      }
+    },
+    {
+      "query": 6,
+      "native_step": 7203,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "PREGRASP",
+      "wrist_Oracle_gap_m": 0.11095575368658422,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0006/QUERY_ACTUAL.private.json",
+        "sha256": "c31de121c021a46e603d205a03d9e6bce2038777a8373b18676e4e600964fbe1"
+      },
+      "student_rejected": {
+        "reason": "L1_BOUNDED_TRANSPORT_REJECTED: TASK_LEARNING_STUDENT_FULL_PROPOSAL_REJECTED: SLA_DENSE_ORIGINAL_FULL_H40_GATE:TASK_LEARNING_GRASP_ORIGINAL_FULL_PREVIEW_RATE_AND_ACCELERATION_LIMITS: BOUNDED_CONTINUITY_EXHAUSTED: MOBILE_ORIGINAL_FULL40_EEF_GATE",
+        "query": 6,
+        "installed": false,
+        "actual_model_generations": 1,
+        "confirmed_atoms": 0,
+        "native_step": 7203
+      },
+      "rejected_action_SHA256": "1cef79cd2bdfc56125b7e523c4b029113de9b733a6d75b0fed68bed06ff083d3"
+    },
+    {
+      "query": 7,
+      "native_step": 7453,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "PREGRASP",
+      "wrist_Oracle_gap_m": 0.10849375612182185,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0007/QUERY_ACTUAL.private.json",
+        "sha256": "55ad0f600b00e39ed7ebb410a5c8f781e7b1b0ced741f4948d7acba769ce5945"
+      }
+    },
+    {
+      "query": 8,
+      "native_step": 7703,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "PREGRASP",
+      "wrist_Oracle_gap_m": 0.10592666106093485,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0008/QUERY_ACTUAL.private.json",
+        "sha256": "0486b901f3deaa70e466a939fd5939c62fa5e62b0c4599a9049a426a94db9390"
+      }
+    },
+    {
+      "query": 9,
+      "native_step": 7953,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "PREGRASP",
+      "wrist_Oracle_gap_m": 0.10323903014063032,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0009/QUERY_ACTUAL.private.json",
+        "sha256": "f2abbd65df9e3d5132dc3e900c65bade868eb6e5836d04229a743cbdf186a5ad"
+      }
+    },
+    {
+      "query": 10,
+      "native_step": 8203,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "PREGRASP",
+      "wrist_Oracle_gap_m": 0.09878541146087219,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0010/QUERY_ACTUAL.private.json",
+        "sha256": "931712b451622ed686bf03a93955102a33d6c575fc589870ce3bb761ab711d53"
+      }
+    },
+    {
+      "query": 11,
+      "native_step": 8453,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "PREGRASP",
+      "wrist_Oracle_gap_m": 0.08429078773900836,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0011/QUERY_ACTUAL.private.json",
+        "sha256": "d017fdc2ecb25ef31cbeb8db3d02a8399748d0eb07a6e54fe7aff7507ce5d045"
+      }
+    },
+    {
+      "query": 12,
+      "native_step": 8703,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "PREGRASP",
+      "wrist_Oracle_gap_m": 0.09133076449282967,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0012/QUERY_ACTUAL.private.json",
+        "sha256": "7512c7e7de39375c07168149cdffcef5fe15eac76991aaecf6eb9992f9b63fcd"
+      }
+    },
+    {
+      "query": 13,
+      "native_step": 8953,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "PREGRASP",
+      "wrist_Oracle_gap_m": 0.09013964457630903,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0013/QUERY_ACTUAL.private.json",
+        "sha256": "addc8f4bd59c4c92c7d6acb114caac39a178ec5c7138328617e8afa6dc1f4642"
+      }
+    },
+    {
+      "query": 14,
+      "native_step": 9203,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "PREGRASP",
+      "wrist_Oracle_gap_m": 0.08703821434160036,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0014/QUERY_ACTUAL.private.json",
+        "sha256": "557da408912b3199e55ccdc1c57fcf3c55b4554ad45a23a9323ba27ba1413186"
+      }
+    },
+    {
+      "query": 15,
+      "native_step": 9453,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "PREGRASP",
+      "wrist_Oracle_gap_m": 0.0847263802716955,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0015/QUERY_ACTUAL.private.json",
+        "sha256": "145e1476b6af5f12e00acdfd10855b36381edef8fd8f98eed154e296895720ee"
+      }
+    },
+    {
+      "query": 16,
+      "native_step": 9703,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "PREGRASP",
+      "wrist_Oracle_gap_m": 0.07981793264246466,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0016/QUERY_ACTUAL.private.json",
+        "sha256": "588507f788e43e028c96c53e7530358d6d2f68ce81d23c2e8843037025c9d405"
+      }
+    },
+    {
+      "query": 17,
+      "native_step": 9953,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "PREGRASP",
+      "wrist_Oracle_gap_m": 0.07826282315795562,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0017/QUERY_ACTUAL.private.json",
+        "sha256": "81d41acff5e761d27a55279469934b6a52430ca2e718ca027f34bf30ce9761db"
+      }
+    },
+    {
+      "query": 18,
+      "native_step": 10203,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "PREGRASP",
+      "wrist_Oracle_gap_m": 0.0760437677051623,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0018/QUERY_ACTUAL.private.json",
+        "sha256": "acf290eda3fa5f5c6d2ae4324314eb773b5377d9f40b65163c25f3443761ef2b"
+      }
+    },
+    {
+      "query": 19,
+      "native_step": 10453,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "PREGRASP",
+      "wrist_Oracle_gap_m": 0.07197395315113461,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0019/QUERY_ACTUAL.private.json",
+        "sha256": "0bf424520eb78af2e1e59545a4af85fc683e4fb15cd415abfd100eeb6695d7ad"
+      }
+    },
+    {
+      "query": 20,
+      "native_step": 10703,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "PREGRASP",
+      "wrist_Oracle_gap_m": 0.06855519714142806,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0020/QUERY_ACTUAL.private.json",
+        "sha256": "556d2770845161dee3c9fb61639d2d7594784f4cd8b7390e79faef01fca7720b"
+      }
+    },
+    {
+      "query": 21,
+      "native_step": 10953,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "PREGRASP",
+      "wrist_Oracle_gap_m": 0.06651583153847646,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0021/QUERY_ACTUAL.private.json",
+        "sha256": "28b69c70e2027c31d90f18f7a22425fca9f7697ce4e83e7f1a18a1c94ce525c8"
+      }
+    },
+    {
+      "query": 22,
+      "native_step": 11203,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "PREGRASP",
+      "wrist_Oracle_gap_m": 0.06052863915440668,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0022/QUERY_ACTUAL.private.json",
+        "sha256": "49de586b09e69826d8884eb83f1fbd05eaf7d94ae0e103aa7628d160cf983375"
+      }
+    },
+    {
+      "query": 23,
+      "native_step": 11453,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "PREGRASP",
+      "wrist_Oracle_gap_m": 0.05891946203367528,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0023/QUERY_ACTUAL.private.json",
+        "sha256": "d9d07d98f5ac1d307482d9547d83d6062fca64bc6c782fa279ddfbdd63068544"
+      }
+    },
+    {
+      "query": 24,
+      "native_step": 11703,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "PREGRASP",
+      "wrist_Oracle_gap_m": 0.058065441774311485,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0024/QUERY_ACTUAL.private.json",
+        "sha256": "951e9f9a07bbd49dce4c0e2c979c039ffee0dad171f51d6cfd2eb363578fd567"
+      }
+    },
+    {
+      "query": 25,
+      "native_step": 11953,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "PREGRASP",
+      "wrist_Oracle_gap_m": 0.055435469104115676,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0025/QUERY_ACTUAL.private.json",
+        "sha256": "7bd1c392cdc053d5fe0764bc0fc491fa33d26f912e9c13c2077cc90ea54bf577"
+      }
+    },
+    {
+      "query": 26,
+      "native_step": 12203,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "PREGRASP",
+      "wrist_Oracle_gap_m": 0.054730556045259685,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0026/QUERY_ACTUAL.private.json",
+        "sha256": "d654e62b7ac46df2e0cb836b76a625b4b9f55aea5b4c17a688aa0c7617e3f813"
+      }
+    },
+    {
+      "query": 27,
+      "native_step": 12453,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "PREGRASP",
+      "wrist_Oracle_gap_m": 0.05423000207595516,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0027/QUERY_ACTUAL.private.json",
+        "sha256": "32557a23a208d26af56db05f646999bed033c06ce130512828e2795560843bc1"
+      }
+    },
+    {
+      "query": 28,
+      "native_step": 12703,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "PREGRASP",
+      "wrist_Oracle_gap_m": 0.04914279532542519,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0028/QUERY_ACTUAL.private.json",
+        "sha256": "ec498c9606b1e1d9652f0d6a3944ab7fe4fcd3f8df0202b9e86d5235ed807ff3"
+      }
+    },
+    {
+      "query": 29,
+      "native_step": 12953,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "PREGRASP",
+      "wrist_Oracle_gap_m": 0.04898815075056867,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0029/QUERY_ACTUAL.private.json",
+        "sha256": "0c2e68d0aadde28d6f1b90eb30da165c47985257822380d61f08acf50519de94"
+      }
+    },
+    {
+      "query": 30,
+      "native_step": 13203,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "PREGRASP",
+      "wrist_Oracle_gap_m": 0.04899404986948688,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0030/QUERY_ACTUAL.private.json",
+        "sha256": "8ee26717c5f409869c961f2651ab783087350d1351d5997c43d9dc6b856bd5fa"
+      }
+    },
+    {
+      "query": 31,
+      "native_step": 13453,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "PREGRASP",
+      "wrist_Oracle_gap_m": 0.048799622241211635,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0031/QUERY_ACTUAL.private.json",
+        "sha256": "ce566269295380375f10bf0ee61e2a7aae6c703fa339f82148bb0bba2572dd01"
+      }
+    },
+    {
+      "query": 32,
+      "native_step": 13703,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "PREGRASP",
+      "wrist_Oracle_gap_m": 0.04819815170033133,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0032/QUERY_ACTUAL.private.json",
+        "sha256": "2028d5da4fdc19ae69dbc2745e8845c049d290b1b0953f18ded4468edd1e6cc3"
+      }
+    },
+    {
+      "query": 33,
+      "native_step": 13953,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "PREGRASP",
+      "wrist_Oracle_gap_m": 0.04744142973139831,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0033/QUERY_ACTUAL.private.json",
+        "sha256": "f6b1f62c15ea2d02def5c188087d86a543b0961c003af77318ede0877ae32999"
+      }
+    },
+    {
+      "query": 34,
+      "native_step": 14203,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "DESCEND",
+      "wrist_Oracle_gap_m": 0.04685943981326099,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0034/QUERY_ACTUAL.private.json",
+        "sha256": "d63c821a5362b4c9569ca53f61f21b47cc404e515e40607ba1585b8c1efd0b5b"
+      }
+    },
+    {
+      "query": 35,
+      "native_step": 14453,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "DESCEND",
+      "wrist_Oracle_gap_m": 0.04543780449734254,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0035/QUERY_ACTUAL.private.json",
+        "sha256": "f62237ac618ef32abe9879a870f7469286c2b6c8837dedfe72dae9597bc91e23"
+      }
+    },
+    {
+      "query": 36,
+      "native_step": 14703,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "DESCEND",
+      "wrist_Oracle_gap_m": 0.04314453970259295,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0036/QUERY_ACTUAL.private.json",
+        "sha256": "734db4eea89e3fc07f9a3e4515399f29ec87dd6167c4e992a61e4422edfa6236"
+      }
+    },
+    {
+      "query": 37,
+      "native_step": 14953,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "DESCEND",
+      "wrist_Oracle_gap_m": 0.04076419089320325,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0037/QUERY_ACTUAL.private.json",
+        "sha256": "89d6ce0629f868a538f5439724366a478546cc7a15543b53e7d53f580caace94"
+      }
+    },
+    {
+      "query": 38,
+      "native_step": 15203,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "DESCEND",
+      "wrist_Oracle_gap_m": 0.03844839227789197,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0038/QUERY_ACTUAL.private.json",
+        "sha256": "f6b61257f24d25bae443d1259b2c03593ed96689e4d29a59dbc611ba1a95a94c"
+      }
+    },
+    {
+      "query": 39,
+      "native_step": 15453,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "DESCEND",
+      "wrist_Oracle_gap_m": 0.03619281452441463,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0039/QUERY_ACTUAL.private.json",
+        "sha256": "a2e482eb2c9db4d86b07f5f666a4bee5048b286970d0d2b85ef73c779e213a95"
+      }
+    },
+    {
+      "query": 40,
+      "native_step": 15703,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "DESCEND",
+      "wrist_Oracle_gap_m": 0.03376622232228599,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0040/QUERY_ACTUAL.private.json",
+        "sha256": "fce129234ed25888242978187e3fc7beb81b3883ccbfcdf225e3a337d4a77642"
+      }
+    },
+    {
+      "query": 41,
+      "native_step": 15953,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "DESCEND",
+      "wrist_Oracle_gap_m": 0.03157811130902256,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0041/QUERY_ACTUAL.private.json",
+        "sha256": "2237a52572a34181f1533b598b02fc96b7a1b386b49df18e65445f096ab3e2d9"
+      }
+    },
+    {
+      "query": 42,
+      "native_step": 16203,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "DESCEND",
+      "wrist_Oracle_gap_m": 0.029364267552554515,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0042/QUERY_ACTUAL.private.json",
+        "sha256": "89c782506c237f0fbea9b747d71d162328bd57f56726161c6f428c24baddd113"
+      }
+    },
+    {
+      "query": 43,
+      "native_step": 16453,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "DESCEND",
+      "wrist_Oracle_gap_m": 0.027254251266349665,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0043/QUERY_ACTUAL.private.json",
+        "sha256": "d2f8b65ec99e6ee88f638e5dde2354581029aebd3cefe848e375f52502e11a44"
+      }
+    },
+    {
+      "query": 44,
+      "native_step": 16703,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "DESCEND",
+      "wrist_Oracle_gap_m": 0.02088141486644806,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0044/QUERY_ACTUAL.private.json",
+        "sha256": "caf8b34d65a3953ae2984795488edb47c343d1d07037ce27e8c8dc3209a8cd8e"
+      }
+    },
+    {
+      "query": 45,
+      "native_step": 16953,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "DESCEND",
+      "wrist_Oracle_gap_m": 0.020667053991780503,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0045/QUERY_ACTUAL.private.json",
+        "sha256": "a3ec85c04f80c5b36bec033a2bffe25b32356377bb434334a7ed56c1383e82a9"
+      }
+    },
+    {
+      "query": 46,
+      "native_step": 17203,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "DESCEND",
+      "wrist_Oracle_gap_m": 0.021753860643130715,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0046/QUERY_ACTUAL.private.json",
+        "sha256": "a8e8acab38f430b3f77bc0de7fa205522e7931e99f6bfab89dea37e06f06db17"
+      }
+    },
+    {
+      "query": 47,
+      "native_step": 17453,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "DESCEND",
+      "wrist_Oracle_gap_m": 0.019968194199136736,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0047/QUERY_ACTUAL.private.json",
+        "sha256": "df1688b76aadd37c3c4f13e4b00606bbc77f6c5f449e34b3bd65b067ecd26f76"
+      }
+    },
+    {
+      "query": 48,
+      "native_step": 17703,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "DESCEND",
+      "wrist_Oracle_gap_m": 0.008501459448064554,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0048/QUERY_ACTUAL.private.json",
+        "sha256": "102c2437a97961f696b9c04d9d6eea0189e673e285161a40795a4f26b1f23661"
+      }
+    },
+    {
+      "query": 49,
+      "native_step": 17953,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "DESCEND",
+      "wrist_Oracle_gap_m": 0.024498400479431,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0049/QUERY_ACTUAL.private.json",
+        "sha256": "d319944f46fc2b9933eb09bc1a386d9c34978a2187343bc0f4508c6fb0aafe48"
+      }
+    },
+    {
+      "query": 50,
+      "native_step": 18203,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "DESCEND",
+      "wrist_Oracle_gap_m": 0.024350009012349322,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0050/QUERY_ACTUAL.private.json",
+        "sha256": "76200b44b95c582c79afff1fbdfe62e62c25159531d5a5ecfdf91f47b1385d61"
+      }
+    },
+    {
+      "query": 51,
+      "native_step": 18453,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "DESCEND",
+      "wrist_Oracle_gap_m": 0.021177533834587085,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0051/QUERY_ACTUAL.private.json",
+        "sha256": "e593d06c6148464e787299f22b0abdf7c474cb1af3d145c7ae57b87bcfadd7b0"
+      }
+    },
+    {
+      "query": 52,
+      "native_step": 18703,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "DESCEND",
+      "wrist_Oracle_gap_m": 0.019786306183724033,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0052/QUERY_ACTUAL.private.json",
+        "sha256": "82d66cf3ace113e0a9e38f2a5fc5bf87ad05c0d650512773967304bddb89139b"
+      }
+    },
+    {
+      "query": 53,
+      "native_step": 18953,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "DESCEND",
+      "wrist_Oracle_gap_m": 0.018051550654785066,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0053/QUERY_ACTUAL.private.json",
+        "sha256": "52d8c3321b6da8c44787afec65bd6973f454e7381cc4e21197c2a9409b46b9f4"
+      }
+    },
+    {
+      "query": 54,
+      "native_step": 19203,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "DESCEND",
+      "wrist_Oracle_gap_m": 0.01640615446060837,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0054/QUERY_ACTUAL.private.json",
+        "sha256": "55d69712d3996290ebb54bf494bab7f9b3048b965814f44ad0f5994e66ce8f2c"
+      }
+    },
+    {
+      "query": 55,
+      "native_step": 19453,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "DESCEND",
+      "wrist_Oracle_gap_m": 0.01507186140079226,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0055/QUERY_ACTUAL.private.json",
+        "sha256": "34d2ddd2aa17880b7bdb646269e084bba6b4aef3a1f35703dff64dd792885134"
+      }
+    },
+    {
+      "query": 56,
+      "native_step": 19703,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "DESCEND",
+      "wrist_Oracle_gap_m": 0.014038907805763043,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0056/QUERY_ACTUAL.private.json",
+        "sha256": "fc7e9fdf9ac2c74082dd2ac02173d81a5ac964ca971ac5d8b7249459e3d4ee34"
+      }
+    },
+    {
+      "query": 57,
+      "native_step": 19953,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "DESCEND",
+      "wrist_Oracle_gap_m": 0.013315241226088279,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0057/QUERY_ACTUAL.private.json",
+        "sha256": "b648d06e7e856a042c2a5507a2bbe1a2259c6ac68ce9ddae475ff884f6acec18"
+      }
+    },
+    {
+      "query": 58,
+      "native_step": 20203,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "DESCEND",
+      "wrist_Oracle_gap_m": 0.012889793295483065,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0058/QUERY_ACTUAL.private.json",
+        "sha256": "3426b253102678b5efdb07fd3e483a22b697ca37d43914c54e4f1b0c868cfe04"
+      }
+    },
+    {
+      "query": 59,
+      "native_step": 20453,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "DESCEND",
+      "wrist_Oracle_gap_m": 0.012736635082394372,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0059/QUERY_ACTUAL.private.json",
+        "sha256": "edf73036a5509dc3c8602f74ee36cb0d76f48d46041a2c9610a25ae840ad3aaf"
+      }
+    },
+    {
+      "query": 60,
+      "native_step": 20703,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "CLOSE",
+      "wrist_Oracle_gap_m": 0.012837722342399986,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0060/QUERY_ACTUAL.private.json",
+        "sha256": "2c2c7cce9443abe58607ed2e820bd84f03b21318477f64ae14066767ca41b5e3"
+      }
+    },
+    {
+      "query": 61,
+      "native_step": 20953,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "CLOSE",
+      "wrist_Oracle_gap_m": 0.013061161905735183,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0061/QUERY_ACTUAL.private.json",
+        "sha256": "072f556acf804ee44859dced05eae0fc9cdae337e0eb7da8dd357341deed92e4"
+      }
+    },
+    {
+      "query": 62,
+      "native_step": 21203,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "CLOSE",
+      "wrist_Oracle_gap_m": 0.01325723396986208,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0062/QUERY_ACTUAL.private.json",
+        "sha256": "28eaff4b4271fab34e235b4f0ebbe90ce460303d28ddbb796444ca1e743a4346"
+      }
+    },
+    {
+      "query": 63,
+      "native_step": 21453,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "LIFT",
+      "wrist_Oracle_gap_m": 0.013286051616527232,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0063/QUERY_ACTUAL.private.json",
+        "sha256": "867bded64b1ff40771ab922bc67fd1a7256459e9b85005eb5fc6d6a4e35272cd"
+      }
+    },
+    {
+      "query": 64,
+      "native_step": 21703,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "LIFT",
+      "wrist_Oracle_gap_m": 0.013285646539023616,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0064/QUERY_ACTUAL.private.json",
+        "sha256": "67a964f75b9d3ff23e259641f86530732182ab717bcaa10ff6fb78e179757436"
+      }
+    },
+    {
+      "query": 65,
+      "native_step": 21953,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "LIFT",
+      "wrist_Oracle_gap_m": 0.013286011197182146,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0065/QUERY_ACTUAL.private.json",
+        "sha256": "373baeb553294c61e84cbb18a558032e8bffea30a3b62577721d1f31a83b3e4d"
+      }
+    },
+    {
+      "query": 66,
+      "native_step": 22203,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "LIFT",
+      "wrist_Oracle_gap_m": 0.013286737454854751,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0066/QUERY_ACTUAL.private.json",
+        "sha256": "0af9ddf2d364d07221fcc8e3c892639ea5661a85f8ae9fa0933557bfda3d40f4"
+      }
+    },
+    {
+      "query": 67,
+      "native_step": 22453,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "LIFT",
+      "wrist_Oracle_gap_m": 0.013287162953121628,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0067/QUERY_ACTUAL.private.json",
+        "sha256": "88419791e1cedb1fb3b95bc293231688ae5e83a48d4579f37492461907c9b114"
+      }
+    },
+    {
+      "query": 68,
+      "native_step": 22703,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "LIFT",
+      "wrist_Oracle_gap_m": 0.013287577838473869,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0068/QUERY_ACTUAL.private.json",
+        "sha256": "ce71bf5f21cf6876a962ea71ae1f311204864827859be7d11b642b7c3af5022d"
+      }
+    },
+    {
+      "query": 69,
+      "native_step": 22953,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "LIFT",
+      "wrist_Oracle_gap_m": 0.013288093667856611,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0069/QUERY_ACTUAL.private.json",
+        "sha256": "ba1495f2d98f7a0ea04938782d68e6b995c99f96547a1de9730ce33cf0a73d4c"
+      }
+    },
+    {
+      "query": 70,
+      "native_step": 23203,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "LIFT",
+      "wrist_Oracle_gap_m": 0.013288705113491929,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0070/QUERY_ACTUAL.private.json",
+        "sha256": "2b1ce938dab7f5499e0fda0117721f1415aaaa7f7a303021e0f63debf5674b99"
+      }
+    },
+    {
+      "query": 71,
+      "native_step": 23453,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "LIFT",
+      "wrist_Oracle_gap_m": 0.013289335934553705,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0071/QUERY_ACTUAL.private.json",
+        "sha256": "42c7c240cb478b2ff616e4bbc3759de7d5dddda5c99862713e22212856e93309"
+      }
+    },
+    {
+      "query": 72,
+      "native_step": 23703,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "HOLD",
+      "wrist_Oracle_gap_m": 0.013289972687907131,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0072/QUERY_ACTUAL.private.json",
+        "sha256": "50c7e4f40b8e97c2f90121182e0ebbd145fae66b8aa7c27a4c310ecefb9476ca"
+      }
+    },
+    {
+      "query": 73,
+      "native_step": 23953,
+      "role": "TEACHER",
+      "prestate_origin": "TEACHER",
+      "Teacher_stage": "HOLD",
+      "wrist_Oracle_gap_m": 0.013290607690870593,
+      "genuine_student_visited_correction": false,
+      "teacher_continuation": true,
+      "full_P10": true,
+      "confirmed_atoms": 10,
+      "install_ACKs": 2,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0073/QUERY_ACTUAL.private.json",
+        "sha256": "f4589d76c6a48c0376f5476ab16df66bf40c240608dd5c8681a8b29fb22698d4"
+      }
+    }
+  ],
+  "T1_return_syncs": [
+    {
+      "query": 3,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0003/V97_EXTERNAL_CONSUMPTION_SYNC.private.json",
+        "sha256": "96d7d298b0000be6d422a70ccce4fd374facb61d0ce2bee95a15acb7f5109c35"
+      },
+      "state_estimate": {
+        "method": "T1",
+        "actual_velocity_m_s": [
+          0.008527636528015137,
+          0.0004436075687408447,
+          -0.0002193450927734375
+        ],
+        "actual_acceleration_finite_difference_m_s2": [
+          0.009083747863769531,
+          0.006214901804924011,
+          -0.0010013580322265625
+        ],
+        "actual_angular_velocity_rad_s": [
+          2.769787939562633e-05,
+          0.004182531115734434,
+          0.004979889180397399
+        ],
+        "actual_angular_acceleration_finite_difference_rad_s2": [
+          -0.0018582030538875829,
+          0.0160526068906111,
+          0.019595015445288133
+        ],
+        "estimated_inner_velocity": [
+          0.007468196388493175,
+          0.0006845101596317863,
+          -8.653637534800372e-05
+        ],
+        "estimated_inner_angular_velocity": [
+          -0.00020022437083496155,
+          0.002883627965166592,
+          0.008367317625956782
+        ],
+        "phase_and_jaw_clock_preserved": true,
+        "Teacher_commit_not_called": true,
+        "actual_internal_Teacher_state_during_Student_not_observed": true,
+        "explicit_new_filter_estimate_not_historical_fact": true,
+        "acceleration_LS": [
+          0.0040535132090250645,
+          0.0026249140501022335,
+          0.0007565816243489584
+        ],
+        "angular_acceleration_LS": [
+          -0.0007597408341019597,
+          -0.0043296771685594725,
+          0.011291428151864612
+        ],
+        "translation_constraint": {
+          "unconstrained_inner_state": [
+            0.009135663509368896,
+            0.0008373446762561798,
+            -0.00010585784912109375
+          ],
+          "constrained_inner_state": [
+            0.007468196388493175,
+            0.0006845101596317863,
+            -8.653637534800372e-05
+          ],
+          "projection_distance": 0.001674568095964492,
+          "inner_norm": 0.0075,
+          "implied_acceleration_norm": 0.007297139844418408,
+          "incoming_velocity_not_modified": true
+        },
+        "rotation_constraint": {
+          "unconstrained_inner_state": [
+            -0.00020022437083496155,
+            0.002883627965166592,
+            0.008367317625956782
+          ],
+          "constrained_inner_state": [
+            -0.00020022437083496155,
+            0.002883627965166592,
+            0.008367317625956782
+          ],
+          "projection_distance": 0.0,
+          "inner_norm": 0.008852536602229562,
+          "implied_acceleration_norm": 0.012116916283760807,
+          "incoming_velocity_not_modified": true
+        }
+      }
+    },
+    {
+      "query": 5,
+      "receipt": {
+        "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/g7-queries/0005/V97_EXTERNAL_CONSUMPTION_SYNC.private.json",
+        "sha256": "c16f4500f1ea099e0127f0b2c520ae460df2236a2c7bbfc494d3c5c3030a933e"
+      },
+      "state_estimate": {
+        "method": "T1",
+        "actual_velocity_m_s": [
+          0.00692903995513916,
+          0.002085445448756218,
+          -0.0013148784637451172
+        ],
+        "actual_acceleration_finite_difference_m_s2": [
+          -0.01766681671142578,
+          0.002440996468067169,
+          0.004887580871582031
+        ],
+        "actual_angular_velocity_rad_s": [
+          0.0005285200058134298,
+          -0.0017337427601998477,
+          -0.00011381810567397744
+        ],
+        "actual_angular_acceleration_finite_difference_rad_s2": [
+          0.010319274301613708,
+          0.02015782562501144,
+          0.0030593072624538254
+        ],
+        "estimated_inner_velocity": [
+          0.006334841251373291,
+          0.0022224998101592064,
+          -0.0011252164840698242
+        ],
+        "estimated_inner_angular_velocity": [
+          0.001192275106973797,
+          9.257674538091544e-06,
+          0.0007287728292104562
+        ],
+        "phase_and_jaw_clock_preserved": true,
+        "Teacher_commit_not_called": true,
+        "actual_internal_Teacher_state_during_Student_not_observed": true,
+        "explicit_new_filter_estimate_not_historical_fact": true,
+        "acceleration_LS": [
+          -0.00396132469177246,
+          0.0009136957426865894,
+          0.0012644131978352862
+        ],
+        "angular_acceleration_LS": [
+          0.0022125170038678906,
+          0.005810001449126464,
+          0.0028086364496147788
+        ],
+        "translation_constraint": {
+          "unconstrained_inner_state": [
+            0.006334841251373291,
+            0.0022224998101592064,
+            -0.0011252164840698242
+          ],
+          "constrained_inner_state": [
+            0.006334841251373291,
+            0.0022224998101592064,
+            -0.0011252164840698242
+          ],
+          "projection_distance": 0.0,
+          "inner_norm": 0.006807042766303212,
+          "implied_acceleration_norm": 0.004257425743182121,
+          "incoming_velocity_not_modified": true
+        },
+        "rotation_constraint": {
+          "unconstrained_inner_state": [
+            0.001192275106973797,
+            9.257674538091544e-06,
+            0.0007287728292104562
+          ],
+          "constrained_inner_state": [
+            0.001192275106973797,
+            9.257674538091544e-06,
+            0.0007287728292104562
+          ],
+          "projection_distance": 0.0,
+          "inner_norm": 0.0013973959610084198,
+          "implied_acceleration_norm": 0.006822007551839919,
+          "incoming_velocity_not_modified": true
+        }
+      }
+    }
+  ],
+  "reference_velocity_semantics": "ACK-joined consumed receiver knots, not achieved TCP velocity or controller-selected MPC policy",
+  "controller_selected_policy_ID": "UNKNOWN_NOT_EXPORTED",
+  "trace": {
+    "status": "RECORDED_TRACE_CHECKS_PASS",
+    "records": 182129,
+    "native_steps": 24203,
+    "dropped": 0,
+    "full_payloads_not_retained": 0,
+    "applied_mixed_versions": 0,
+    "unmatched_apply_versions": 0,
+    "STOP_observed": false,
+    "STOP_check": "NOT_TESTED_NO_FAULT_INJECTION_THIS_CARD"
+  },
+  "close": {
+    "service": "wm02-V99-T1-QUAL-02.service",
+    "service_state": "inactive/dead",
+    "MainPID": 0,
+    "ExecMainStatus": 0,
+    "empty_cgroup": true,
+    "all_recorded_processes_absent": true,
+    "original_native_process_exits": [
+      {
+        "name": "planner",
+        "exit_code": 0
+      },
+      {
+        "name": "controller",
+        "exit_code": 0
+      },
+      {
+        "name": "solver",
+        "exit_code": 0
+      },
+      {
+        "name": "sim",
+        "exit_code": 0
+      }
+    ],
+    "leases": [
+      {
+        "receipt": {
+          "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/control/LEASE.json",
+          "sha256": "fecf1e5501a47390bbafb14788d6e823e90e33a236bbc533b2dd0253429d59f4"
+        },
+        "status": "CLOSED",
+        "worker_exit_code": 0
+      },
+      {
+        "receipt": {
+          "path": "V99/NATIVE_ENTRY_03/control/LEASE.json",
+          "sha256": "a1150337f0ee38c21b651ea7b411fdf422fa6bca6df2249b913f0dbaba6bddf9"
+        },
+        "status": "CLOSED",
+        "worker_exit_code": 1
+      },
+      {
+        "receipt": {
+          "path": "V99/NATIVE_ENTRY_03/worker/control/LEASE.json",
+          "sha256": "2deedf525df820142f98eed38be388f33f74f27c726b96bdf83143433145314d"
+        },
+        "status": "CLOSED",
+        "worker_exit_code": 0
+      }
+    ],
+    "model_worker_exit": 0,
+    "domain_stage_exit": 1,
+    "domain_stage_exit_reason": "GENUINE_STUDENT_CORRECTION_SUPPORT_INSUFFICIENT",
+    "technical_failure": false,
+    "safety_STOP": false
+  },
+  "resources": {
+    "new_role_GPU_seconds": 378.50247629452497,
+    "model_resident_seconds": 378.27709579467773,
+    "noise_GPU_seconds_charged_once": 0.2253804998472333,
+    "D9_GPU_seconds": 581.2047878382728,
+    "D9_GPU_cap_seconds": 6000,
+    "cumulative_experience": {
+      "starts": 11,
+      "native_ticks": 227374,
+      "combos": 588,
+      "components": 1374,
+      "experience_GPU_seconds": 3955.3275849875063
+    },
+    "cumulative_caps": {
+      "starts": 25,
+      "native_ticks": 892575,
+      "combos": 2920,
+      "components": 8820,
+      "experience_GPU_seconds": 16000
+    },
+    "original_V97_role_counters_not_rewritten": true,
+    "formal_updates_unchanged": 2500,
+    "formal_base_cap_unchanged": 7500,
+    "fixed_offline_START_unchanged": 2364,
+    "fixed_offline_COMPLETE_unchanged": 2362,
+    "fixed_offline_cap_unchanged": 6600,
+    "reserved_critic_DATA06_10_unchanged": true,
+    "G00_quarantine3_unchanged": true,
+    "F2_correction_heldout_unchanged": true,
+    "no_Hopper_submission": true
+  },
+  "receipt_refs": {
+    "STAGE_CLOSE_ACTUAL.json": {
+      "path": "V99/NATIVE_ENTRY_03/STAGE_CLOSE_ACTUAL.json",
+      "sha256": "7e035d9373ca6dff423c70528c7c6440da8b7b5dc34be68b951eda6ee22312bd"
+    },
+    "COMPONENT_CALLS.jsonl": {
+      "path": "V99/NATIVE_ENTRY_03/COMPONENT_CALLS.jsonl",
+      "sha256": "4e11633f8f3d9fd36876405304c2b7175de7e52a08735cbed6323cf2ef10dd23"
+    },
+    "WORKER_EXIT.private.json": {
+      "path": "V99/NATIVE_ENTRY_03/WORKER_EXIT.private.json",
+      "sha256": "ce9ed907ad6f937aedd482ad9086c4b69ed863fb9ba5ba7ae448b2ddea9c7230"
+    },
+    "RESULT.private.json": {
+      "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/RESULT.private.json",
+      "sha256": "7d0a2b8ceb1c71ee3684062f1ca9411527aaea5df917971531d3793f790d54da"
+    },
+    "EXECUTION_SPEC.json": {
+      "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/EXECUTION_SPEC.json",
+      "sha256": "78b49f1e4316eb651cb520d8b987202a70bfcb30dae67181206b0e2cb28e3b7c"
+    },
+    "V97_D9_DATA_ACTUAL.private.json": {
+      "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/V97_D9_DATA_ACTUAL.private.json",
+      "sha256": "6237c49fc67997a236df645040ac17c571e4df04408211f492d0fa35f795180b"
+    },
+    "V97_ROLE_PROGRESS.private.json": {
+      "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/V97_ROLE_PROGRESS.private.json",
+      "sha256": "16a915ef4ca25e5eeb6309f0ad7e39ebfbaba22355aea796d717391753566f71"
+    },
+    "MULTITASK_SCORE_PROGRESS.private.json": {
+      "path": "V99/NATIVE_ENTRY_03/V99_D9_F1_T1_QUAL_01/native-01/MULTITASK_SCORE_PROGRESS.private.json",
+      "sha256": "bc4c8fc0b21971905e9568f453d30ee71805910f3a8ea2598b98b821bc75901f"
+    },
+    "USER_START_ALLOCATION_ACTUAL.json": {
+      "path": "V99/USER_START_ALLOCATION_ACTUAL.json",
+      "sha256": "35637e36d2c168dfe8b0ed1426ac9649330016dcdab598dfc3702d8132f518d5"
+    }
+  }
+}
