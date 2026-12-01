@@ -15,7 +15,7 @@ from v914_probe_entry import entry,validate
 
 
 def run(root):
-    out=root/'V914/D1_04';prepared=read(out/'PREPARED_ENTRY.json');assert read(out/'PORT_CPU_ACTUAL.json')['passed']
+    out=root/'V914/D1_D3_01';prepared=read(out/'PREPARED_ENTRY.json');assert read(out/'PORT_CPU_ACTUAL.json')['passed']
     assert prepared['CPU_membership_passed']and not(out/'EXECUTION_SPEC.json').exists()
     m=entry();_,base,template=historical_ref();m.bind_native(template)
     from scripts.pi0292.durable import OwnerLock,write as update

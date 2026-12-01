@@ -7,11 +7,15 @@ import v914_native_entry as original
 
 
 def role(reg):
-    assert reg['plan']==original.PLAN and reg['v914_role']=='D1_FIXED_NONCONTACT_RESPONSE'
+    assert reg['plan']==original.PLAN and reg['v914_role']in('D1_FIXED_NONCONTACT_RESPONSE','D1_D3_FIXED_NONCONTACT_SUCCESSOR')
     r=original.pinned(reg['v914_roster']);g=original.pinned(r['actual_grant'])
     assert g['actual_grant']and g['plan_SHA']==original.PLAN and g['remaining_discovery_caps']['D1']==4
     assert r['caps']==dict(starts=4,ticks=24812,requests=0,components=0)
     assert len(r['cards'])==4 and [c['id']for c in r['cards']]==[c['id']for c in reg['schedule']]
+    if reg['v914_role']=='D1_D3_FIXED_NONCONTACT_SUCCESSOR':
+        assert [c['scientific_role']for c in r['cards']]==['D3','D1','D1','D1']
+        assert r['accounting']['D1_total_starts_max']==4 and r['accounting']['D3_starts_max']==1
+        assert g['remaining_discovery_caps']['D3']==4
     assert original.pinned(r['risk_review'])['D1_far_field_scope_admitted']
     return r
 

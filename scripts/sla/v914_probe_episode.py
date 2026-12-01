@@ -69,7 +69,7 @@ def episode(adapter):
         atoms.append(dict(atom=atom,end_tick=sample['native_step'],boundary=witness))
         states[str(50*(atom+1))]=dict(native_step=sample['native_step'],TCP=sample['tcp'].tolist(),
             delta_TCP_world_m=(sample['tcp'][:3,3]-initial['tcp'][:3,3]).tolist())
-        write(adapter.output/'D1_CONSUMED_PROGRESS.private.json',dict(atoms=atoms,states=states))
+        write(adapter.output/f'D1_CONSUMED_ATOM_{atom:02d}.private.json',dict(atoms=atoms,states=states))
     return dict(schema='V914_D1_REAL_NONCONTACT_RESPONSE',task_success=False,not_a_task_attempt=True,
         terminal_reason='FIXED_TWENTY_ATOM_PROBE_COMPLETE',terminal_native_step=adapter.observe()['step'],
         actual_SLA_queries=0,expert_queries=0,consumed_task_atoms=20,score={},
