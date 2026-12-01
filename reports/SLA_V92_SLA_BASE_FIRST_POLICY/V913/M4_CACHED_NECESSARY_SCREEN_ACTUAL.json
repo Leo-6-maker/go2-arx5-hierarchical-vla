@@ -1,0 +1,547 @@
+{
+  "rows": [
+    {
+      "role": "M4",
+      "TRAIN42_rows": 42,
+      "TRAIN420_points": 420,
+      "TRAIN_compiled_reference_RMS_mm": 0.9969635875753591,
+      "B0_RMS_mm": 1.269635491448825,
+      "covered_original48_rows": 47,
+      "missing_full_slots": [
+        "ROW_029",
+        "ROW_402",
+        "G02_0020"
+      ],
+      "known_F1_necessary_retention_failures": [
+        {
+          "id": "ROW_061",
+          "actor_id": "DIAG02",
+          "family": "F1",
+          "group": "APPROACH_DESCEND",
+          "original_raw_pass": true,
+          "new_selected_raw_pass": false,
+          "new_refusal": true,
+          "first_temporal_exceedance": {
+            "path": "nominal",
+            "channel": "linear_acceleration",
+            "k": 8,
+            "time_s": 0.4,
+            "region": "P10",
+            "first_ratio": 1.0791944867921808,
+            "peak_ratio": 1.0791944867921808,
+            "order": 3
+          }
+        }
+      ],
+      "necessary_retention_already_falsified": true,
+      "full_fixed_evaluation_complete": false,
+      "all_retention_pass": null,
+      "not_a_promotion_or_native_qualification": true,
+      "stages": [
+        {
+          "id": "ROW_000",
+          "actor_id": "EXTRA03",
+          "family": "F2",
+          "group": "APPROACH_DESCEND",
+          "original_raw_pass": true,
+          "new_selected_raw_pass": true,
+          "new_refusal": false,
+          "first_temporal_exceedance": null
+        },
+        {
+          "id": "ROW_006",
+          "actor_id": "EXTRA09",
+          "family": "F2",
+          "group": "CLOSE",
+          "original_raw_pass": true,
+          "new_selected_raw_pass": true,
+          "new_refusal": false,
+          "first_temporal_exceedance": null
+        },
+        {
+          "id": "ROW_008",
+          "actor_id": "DIAG10",
+          "family": "F2",
+          "group": "CLOSE",
+          "original_raw_pass": true,
+          "new_selected_raw_pass": true,
+          "new_refusal": false,
+          "first_temporal_exceedance": null
+        },
+        {
+          "id": "ROW_009",
+          "actor_id": "EXTRA15",
+          "family": "F2",
+          "group": "LIFT",
+          "original_raw_pass": true,
+          "new_selected_raw_pass": true,
+          "new_refusal": false,
+          "first_temporal_exceedance": null
+        },
+        {
+          "id": "ROW_018",
+          "actor_id": "EXTRA21",
+          "family": "F2",
+          "group": "HOLD",
+          "original_raw_pass": true,
+          "new_selected_raw_pass": true,
+          "new_refusal": false,
+          "first_temporal_exceedance": null
+        },
+        {
+          "id": "ROW_020",
+          "actor_id": "EXTRA00",
+          "family": "F1",
+          "group": "APPROACH_DESCEND",
+          "original_raw_pass": true,
+          "new_selected_raw_pass": true,
+          "new_refusal": false,
+          "first_temporal_exceedance": null
+        },
+        {
+          "id": "ROW_026",
+          "actor_id": "EXTRA06",
+          "family": "F1",
+          "group": "CLOSE",
+          "original_raw_pass": true,
+          "new_selected_raw_pass": true,
+          "new_refusal": false,
+          "first_temporal_exceedance": null
+        },
+        {
+          "id": "ROW_038",
+          "actor_id": "EXTRA18",
+          "family": "F1",
+          "group": "HOLD",
+          "original_raw_pass": true,
+          "new_selected_raw_pass": true,
+          "new_refusal": false,
+          "first_temporal_exceedance": null
+        },
+        {
+          "id": "ROW_039",
+          "actor_id": "DIAG22",
+          "family": "F1",
+          "group": "HOLD",
+          "original_raw_pass": true,
+          "new_selected_raw_pass": true,
+          "new_refusal": false,
+          "first_temporal_exceedance": null
+        },
+        {
+          "id": "ROW_040",
+          "actor_id": "EXTRA04",
+          "family": "F2",
+          "group": "APPROACH_DESCEND",
+          "original_raw_pass": true,
+          "new_selected_raw_pass": true,
+          "new_refusal": false,
+          "first_temporal_exceedance": null
+        },
+        {
+          "id": "ROW_046",
+          "actor_id": "DIAG08",
+          "family": "F2",
+          "group": "CLOSE",
+          "original_raw_pass": true,
+          "new_selected_raw_pass": true,
+          "new_refusal": false,
+          "first_temporal_exceedance": null
+        },
+        {
+          "id": "ROW_047",
+          "actor_id": "EXTRA10",
+          "family": "F2",
+          "group": "CLOSE",
+          "original_raw_pass": true,
+          "new_selected_raw_pass": true,
+          "new_refusal": false,
+          "first_temporal_exceedance": null
+        },
+        {
+          "id": "ROW_049",
+          "actor_id": "EXTRA16",
+          "family": "F2",
+          "group": "LIFT",
+          "original_raw_pass": true,
+          "new_selected_raw_pass": true,
+          "new_refusal": false,
+          "first_temporal_exceedance": null
+        },
+        {
+          "id": "ROW_050",
+          "actor_id": "DIAG15",
+          "family": "F2",
+          "group": "LIFT",
+          "original_raw_pass": true,
+          "new_selected_raw_pass": true,
+          "new_refusal": false,
+          "first_temporal_exceedance": null
+        },
+        {
+          "id": "ROW_058",
+          "actor_id": "EXTRA22",
+          "family": "F2",
+          "group": "HOLD",
+          "original_raw_pass": true,
+          "new_selected_raw_pass": true,
+          "new_refusal": false,
+          "first_temporal_exceedance": null
+        },
+        {
+          "id": "ROW_059",
+          "actor_id": "DIAG19",
+          "family": "F2",
+          "group": "HOLD",
+          "original_raw_pass": true,
+          "new_selected_raw_pass": true,
+          "new_refusal": false,
+          "first_temporal_exceedance": null
+        },
+        {
+          "id": "ROW_060",
+          "actor_id": "EXTRA01",
+          "family": "F1",
+          "group": "APPROACH_DESCEND",
+          "original_raw_pass": true,
+          "new_selected_raw_pass": true,
+          "new_refusal": false,
+          "first_temporal_exceedance": null
+        },
+        {
+          "id": "ROW_061",
+          "actor_id": "DIAG02",
+          "family": "F1",
+          "group": "APPROACH_DESCEND",
+          "original_raw_pass": true,
+          "new_selected_raw_pass": false,
+          "new_refusal": true,
+          "first_temporal_exceedance": {
+            "path": "nominal",
+            "channel": "linear_acceleration",
+            "k": 8,
+            "time_s": 0.4,
+            "region": "P10",
+            "first_ratio": 1.0791944867921808,
+            "peak_ratio": 1.0791944867921808,
+            "order": 3
+          }
+        },
+        {
+          "id": "ROW_063",
+          "actor_id": "EXTRA07",
+          "family": "F1",
+          "group": "CLOSE",
+          "original_raw_pass": true,
+          "new_selected_raw_pass": true,
+          "new_refusal": false,
+          "first_temporal_exceedance": null
+        },
+        {
+          "id": "ROW_066",
+          "actor_id": "EXTRA13",
+          "family": "F1",
+          "group": "LIFT",
+          "original_raw_pass": true,
+          "new_selected_raw_pass": true,
+          "new_refusal": false,
+          "first_temporal_exceedance": null
+        },
+        {
+          "id": "ROW_068",
+          "actor_id": "EXTRA19",
+          "family": "F1",
+          "group": "HOLD",
+          "original_raw_pass": true,
+          "new_selected_raw_pass": true,
+          "new_refusal": false,
+          "first_temporal_exceedance": null
+        },
+        {
+          "id": "ROW_070",
+          "actor_id": "EXTRA02",
+          "family": "F1",
+          "group": "APPROACH_DESCEND",
+          "original_raw_pass": true,
+          "new_selected_raw_pass": true,
+          "new_refusal": false,
+          "first_temporal_exceedance": null
+        },
+        {
+          "id": "ROW_076",
+          "actor_id": "EXTRA08",
+          "family": "F1",
+          "group": "CLOSE",
+          "original_raw_pass": true,
+          "new_selected_raw_pass": true,
+          "new_refusal": false,
+          "first_temporal_exceedance": null
+        },
+        {
+          "id": "ROW_078",
+          "actor_id": "DIAG11",
+          "family": "F1",
+          "group": "CLOSE",
+          "original_raw_pass": true,
+          "new_selected_raw_pass": true,
+          "new_refusal": false,
+          "first_temporal_exceedance": null
+        },
+        {
+          "id": "ROW_079",
+          "actor_id": "EXTRA14",
+          "family": "F1",
+          "group": "LIFT",
+          "original_raw_pass": true,
+          "new_selected_raw_pass": true,
+          "new_refusal": false,
+          "first_temporal_exceedance": null
+        },
+        {
+          "id": "ROW_089",
+          "actor_id": "EXTRA20",
+          "family": "F1",
+          "group": "HOLD",
+          "original_raw_pass": true,
+          "new_selected_raw_pass": true,
+          "new_refusal": false,
+          "first_temporal_exceedance": null
+        },
+        {
+          "id": "ROW_097",
+          "actor_id": "DIAG17",
+          "family": "F1",
+          "group": "LIFT",
+          "original_raw_pass": true,
+          "new_selected_raw_pass": true,
+          "new_refusal": false,
+          "first_temporal_exceedance": null
+        },
+        {
+          "id": "ROW_102",
+          "actor_id": "EXTRA05",
+          "family": "F2",
+          "group": "APPROACH_DESCEND",
+          "original_raw_pass": true,
+          "new_selected_raw_pass": true,
+          "new_refusal": false,
+          "first_temporal_exceedance": null
+        },
+        {
+          "id": "ROW_108",
+          "actor_id": "EXTRA11",
+          "family": "F2",
+          "group": "CLOSE",
+          "original_raw_pass": true,
+          "new_selected_raw_pass": true,
+          "new_refusal": false,
+          "first_temporal_exceedance": null
+        },
+        {
+          "id": "ROW_111",
+          "actor_id": "EXTRA17",
+          "family": "F2",
+          "group": "LIFT",
+          "original_raw_pass": true,
+          "new_selected_raw_pass": true,
+          "new_refusal": false,
+          "first_temporal_exceedance": null
+        },
+        {
+          "id": "ROW_120",
+          "actor_id": "EXTRA23",
+          "family": "F2",
+          "group": "HOLD",
+          "original_raw_pass": true,
+          "new_selected_raw_pass": true,
+          "new_refusal": false,
+          "first_temporal_exceedance": null
+        },
+        {
+          "id": "ROW_123",
+          "actor_id": "DIAG05",
+          "family": "F2",
+          "group": "APPROACH_DESCEND",
+          "original_raw_pass": true,
+          "new_selected_raw_pass": true,
+          "new_refusal": false,
+          "first_temporal_exceedance": null
+        },
+        {
+          "id": "ROW_126",
+          "actor_id": "DIAG23",
+          "family": "F2",
+          "group": "HOLD",
+          "original_raw_pass": true,
+          "new_selected_raw_pass": true,
+          "new_refusal": false,
+          "first_temporal_exceedance": null
+        },
+        {
+          "id": "ROW_138",
+          "actor_id": "DIAG13",
+          "family": "F1",
+          "group": "LIFT",
+          "original_raw_pass": true,
+          "new_selected_raw_pass": true,
+          "new_refusal": false,
+          "first_temporal_exceedance": null
+        },
+        {
+          "id": "ROW_154",
+          "actor_id": "DIAG12",
+          "family": "F2",
+          "group": "LIFT",
+          "original_raw_pass": true,
+          "new_selected_raw_pass": true,
+          "new_refusal": false,
+          "first_temporal_exceedance": null
+        },
+        {
+          "id": "ROW_187",
+          "actor_id": "DIAG09",
+          "family": "F2",
+          "group": "CLOSE",
+          "original_raw_pass": true,
+          "new_selected_raw_pass": true,
+          "new_refusal": false,
+          "first_temporal_exceedance": null
+        },
+        {
+          "id": "ROW_201",
+          "actor_id": "DIAG03",
+          "family": "F2",
+          "group": "APPROACH_DESCEND",
+          "original_raw_pass": true,
+          "new_selected_raw_pass": true,
+          "new_refusal": false,
+          "first_temporal_exceedance": null
+        },
+        {
+          "id": "ROW_225",
+          "actor_id": "DIAG04",
+          "family": "F1",
+          "group": "APPROACH_DESCEND",
+          "original_raw_pass": true,
+          "new_selected_raw_pass": true,
+          "new_refusal": false,
+          "first_temporal_exceedance": null
+        },
+        {
+          "id": "ROW_238",
+          "actor_id": "DIAG21",
+          "family": "F1",
+          "group": "HOLD",
+          "original_raw_pass": true,
+          "new_selected_raw_pass": true,
+          "new_refusal": false,
+          "first_temporal_exceedance": null
+        },
+        {
+          "id": "ROW_267",
+          "actor_id": "DIAG06",
+          "family": "F1",
+          "group": "CLOSE",
+          "original_raw_pass": true,
+          "new_selected_raw_pass": true,
+          "new_refusal": false,
+          "first_temporal_exceedance": null
+        },
+        {
+          "id": "ROW_275",
+          "actor_id": "DIAG14",
+          "family": "F1",
+          "group": "LIFT",
+          "original_raw_pass": true,
+          "new_selected_raw_pass": true,
+          "new_refusal": false,
+          "first_temporal_exceedance": null
+        },
+        {
+          "id": "ROW_279",
+          "actor_id": "DIAG18",
+          "family": "F1",
+          "group": "HOLD",
+          "original_raw_pass": true,
+          "new_selected_raw_pass": true,
+          "new_refusal": false,
+          "first_temporal_exceedance": null
+        },
+        {
+          "id": "ROW_282",
+          "actor_id": "DIAG01",
+          "family": "F2",
+          "group": "APPROACH_DESCEND",
+          "original_raw_pass": true,
+          "new_selected_raw_pass": false,
+          "new_refusal": true,
+          "first_temporal_exceedance": {
+            "path": "nominal",
+            "channel": "linear_acceleration",
+            "k": 8,
+            "time_s": 0.4,
+            "region": "P10",
+            "first_ratio": 1.4588652870132095,
+            "peak_ratio": 1.4588652870132095,
+            "order": 3
+          }
+        },
+        {
+          "id": "ROW_298",
+          "actor_id": "DIAG20",
+          "family": "F2",
+          "group": "HOLD",
+          "original_raw_pass": true,
+          "new_selected_raw_pass": true,
+          "new_refusal": false,
+          "first_temporal_exceedance": null
+        },
+        {
+          "id": "ROW_305",
+          "actor_id": "DIAG00",
+          "family": "F1",
+          "group": "APPROACH_DESCEND",
+          "original_raw_pass": true,
+          "new_selected_raw_pass": true,
+          "new_refusal": false,
+          "first_temporal_exceedance": null
+        },
+        {
+          "id": "ROW_346",
+          "actor_id": "DIAG07",
+          "family": "F1",
+          "group": "CLOSE",
+          "original_raw_pass": true,
+          "new_selected_raw_pass": true,
+          "new_refusal": false,
+          "first_temporal_exceedance": null
+        },
+        {
+          "id": "ROW_356",
+          "actor_id": "DIAG16",
+          "family": "F1",
+          "group": "LIFT",
+          "original_raw_pass": true,
+          "new_selected_raw_pass": true,
+          "new_refusal": false,
+          "first_temporal_exceedance": null
+        }
+      ],
+      "actual_restore": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V913/EVAL/M4/STEP0100/RESTORE_ACTUAL.json",
+        "sha256": "e3faf07c473254c315652ee4802d84789019f3d0b7581c9c0533d85da787e163"
+      }
+    }
+  ],
+  "source": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/CODE_M4_EVAL_02/v913_cached_screen.py",
+    "sha256": "b395cfa5d254c79ef94126959de5cb9e1118d30d0dd0c9a9a73f085dc8c05884"
+  },
+  "all_predictions_previously_generated_and_charged": true,
+  "new_model_calls": 0,
+  "optimizer_updates": 0,
+  "physics_ticks": 0,
+  "no_missing_outputs_fabricated": true,
+  "no_threshold_or_runtime_selector_change": true,
+  "no_formal_continuation_or_native_admission_from_partial_screen": true
+}

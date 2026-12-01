@@ -50,10 +50,10 @@ def necessary(root):
     import v913_cached_screen as original
     source=inspect.getsource(original.run)
     for before,after in [("for role in ['M1','M2','M3']:","for role in ['M4']:"),
-                         ("out=root/'V913/CACHED_NECESSARY_SCREEN_01'","out=root/'V913/CACHED_NECESSARY_SCREEN_M4_01'")]:
+                         ("out=root/'V913/CACHED_NECESSARY_SCREEN_01'","out=root/'V913/CACHED_NECESSARY_SCREEN_M4_02'")]:
         assert source.count(before)==1;source=source.replace(before,after)
     ns=dict(original.__dict__);exec(compile(source,'<original-necessary-screen-M4-role-only>','exec'),ns);ns['run'](root)
-    p=root/'V913/CACHED_NECESSARY_SCREEN_M4_01/ACTUAL.json';result=read(p)['rows'][0]
+    p=root/'V913/CACHED_NECESSARY_SCREEN_M4_02/ACTUAL.json';result=read(p)['rows'][0]
     assert result['role']=='M4'
     if result['necessary_retention_already_falsified']:
         from v97_f9_dataset_contract import sha
@@ -72,6 +72,11 @@ if __name__=='__main__':
     if a.mode=='prepare':prepare(a.root)
     elif a.mode.startswith('cached'):cached(a.root,int(a.mode[6:]))
     else:
+        # The original raw diagnostic scorer imports SciPy. Use its existing
+        # SLA CPU environment, retaining its source and all thresholds; the
+        # separate native feature/entry qualifications remain separate claims.
+        import importlib.util
+        if importlib.util.find_spec('scipy')is None:raise RuntimeError('ORIGINAL_RAW_SCORER_SLA_CPU_ENV_REQUIRED')
         from v97_d9_native_entry import entry
         entry().bind_native(read(a.root/'V910/COLLECTION_ENTRY_01B/EXECUTION_SPEC.json'))
         import mujoco

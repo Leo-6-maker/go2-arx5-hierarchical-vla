@@ -1,0 +1,35 @@
+{
+  "actual_gate_passed": false,
+  "binding_SHA256": "6859b3ae24edd264376a2af5d3608b8a3c6604a8ccf48c992ccfc3af6583d4f7",
+  "checkpoint100_SHA256": "fa92a10161260725c72284ffdaf6edc3133a215bd1384947e9042ec0fb137657",
+  "known_F1_failures": [
+    {
+      "id": "ROW_061",
+      "actor_id": "DIAG02",
+      "family": "F1",
+      "group": "APPROACH_DESCEND",
+      "original_raw_pass": true,
+      "new_selected_raw_pass": false,
+      "new_refusal": true,
+      "first_temporal_exceedance": {
+        "path": "nominal",
+        "channel": "linear_acceleration",
+        "k": 8,
+        "time_s": 0.4,
+        "region": "P10",
+        "first_ratio": 1.0791944867921808,
+        "peak_ratio": 1.0791944867921808,
+        "order": 3
+      }
+    }
+  ],
+  "full_fixed_evaluation_complete": false,
+  "necessary_retention_falsified": true,
+  "source_screen": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V913/CACHED_NECESSARY_SCREEN_M4_02/ACTUAL.json",
+    "sha256": "6b52b67288e775446192f9cc5288452a3d503c1c6c7f9eacb5e507bfef2287a4"
+  },
+  "no_missing_full_composite_outputs_fabricated": true,
+  "conditional150_closed": true,
+  "native_admitted": false
+}

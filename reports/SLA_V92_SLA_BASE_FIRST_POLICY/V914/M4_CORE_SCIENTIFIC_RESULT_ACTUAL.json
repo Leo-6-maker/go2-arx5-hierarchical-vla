@@ -1,0 +1,104 @@
+{
+  "role": "M4_CURRENT_BASE6_MATCHED_M3",
+  "Hopper_job": "744673.hopper-m-02",
+  "formal_updates": 100,
+  "engineering_updates": 2,
+  "Core_full_parameter_Adam_LR_restore": {
+    "0": {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V913/EVAL/M4/STEP0000/RESTORE_ACTUAL.json",
+      "sha256": "6f314117c36f3a4872bfefe4b445ee43a5dd3a52de4c323bfee7425f32367804"
+    },
+    "100": {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V913/EVAL/M4/STEP0100/RESTORE_ACTUAL.json",
+      "sha256": "e3faf07c473254c315652ee4802d84789019f3d0b7581c9c0533d85da787e163"
+    }
+  },
+  "sample_population": {
+    "TRAIN42": 42,
+    "points": 420,
+    "independent_new_TRAIN_episodes": 2,
+    "phase": "PREGRASP"
+  },
+  "B0_reference_RMS_mm": 1.269635491448825,
+  "M3_reference_RMS_mm": 1.0612020245292535,
+  "M4_reference_RMS_mm": 0.9969635875753591,
+  "M4_vs_B0_improvement": 0.21476392689866486,
+  "M4_vs_M3_improvement": 0.06053365473213301,
+  "known_F1_added_refusals_M3": 2,
+  "known_F1_added_refusals_M4": 1,
+  "original_reference_acceleration_threshold_m_s2": 0.25,
+  "observed_from_original_ratio_times_original_threshold_m_s2": 0.2697986216980452,
+  "first_failure": {
+    "id": "ROW_061",
+    "actor_id": "DIAG02",
+    "family": "F1",
+    "group": "APPROACH_DESCEND",
+    "original_raw_pass": true,
+    "new_selected_raw_pass": false,
+    "new_refusal": true,
+    "first_temporal_exceedance": {
+      "path": "nominal",
+      "channel": "linear_acceleration",
+      "k": 8,
+      "time_s": 0.4,
+      "region": "P10",
+      "first_ratio": 1.0791944867921808,
+      "peak_ratio": 1.0791944867921808,
+      "order": 3
+    }
+  },
+  "necessary_retention_gate_passed": false,
+  "conditional150_closed": true,
+  "no_native_deployment": true,
+  "full_fixed_composite_complete": false,
+  "missing_at100": [
+    "ROW_029",
+    "ROW_402",
+    "G02_0020"
+  ],
+  "zero_endpoint_full_composite_also_NOT_STARTED": true,
+  "zero_head_not_claimed_as_full_gpu_identity": true,
+  "comparison_is_reference_intent_not_achieved_TCP_or_task_success": true,
+  "task_neural_requests_new": 0,
+  "native_starts_new": 0,
+  "native_ticks_new": 0,
+  "role_fixed_component_counts": {
+    "START": 267,
+    "COMPLETE": 267
+  },
+  "new_fixed_cumulative": {
+    "START": 1355,
+    "COMPLETE": 1355
+  },
+  "global_fixed_START": 4551,
+  "global_fixed_COMPLETE": 4547,
+  "global_fixed_cap": 10136,
+  "formal_cumulative": 3600,
+  "formal_cap": 9250,
+  "night_formal": 500,
+  "night_formal_cap": 1500,
+  "all_five_discovery_heads_failed_necessary_retention": true,
+  "M6_prerequisite_complete_pilot_absent": true,
+  "unused_formal_and_fixed_not_reassigned": true,
+  "technical": {
+    "CPU_dependency_import_probe_pre_component_repaired": true,
+    "cached0_and100_complete_no_replay": true,
+    "original_native_attempt_scoring_failed_missing_SciPy_after_cache_completion": true,
+    "partial_screen_preserved": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V913/CACHED_NECESSARY_SCREEN_M4_01",
+    "successful_screen_uses_existing_SLA_CPU_environment_and_original_scorer_source": true,
+    "no_scorer_or_threshold_or_physics_runtime_changed": true
+  },
+  "source_screen": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V913/CACHED_NECESSARY_SCREEN_M4_02/ACTUAL.json",
+    "sha256": "6b52b67288e775446192f9cc5288452a3d503c1c6c7f9eacb5e507bfef2287a4"
+  },
+  "gate": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V913/GATES/M4_CORE100_ACTUAL.json",
+    "sha256": "c1d1b61583e1442d2ce25994089362a84aa12becfb295cf3d77cb1160045f3f1"
+  },
+  "code": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/CODE_M4_SCREEN_03/v914_m4_evaluate.py",
+    "sha256": "d3d82c4c0815bed2b1dc1ebafe824540603146f9e58bccbc3c257ff49fa9cda4"
+  },
+  "epoch": 1796155117.1928608
+}
