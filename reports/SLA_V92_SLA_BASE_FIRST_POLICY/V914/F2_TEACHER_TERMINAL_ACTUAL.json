@@ -1,0 +1,103 @@
+{
+  "code": 0,
+  "result": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/D0_F2_TEACHER_01/V914_D0_01_TEACHER/RESULT.private.json",
+    "sha256": "fc4ab05a0d4fd2846fda8d356e9a769fcfc4c1158297b6b79d1365046eaf453c"
+  },
+  "actual_ticks": 23453,
+  "completed": true,
+  "unsafe": false,
+  "technical_failure": false,
+  "detail": {
+    "schema": "MFREE_MULTITASK_TEACHER_ACTUAL_V6",
+    "task_success": true,
+    "score": {
+      "schema": "SLA_V6_MULTITASK_NATIVE_SCORE",
+      "instruction": "HOLD-blue",
+      "task_success": true,
+      "native_step": 23453,
+      "base_directional_motion_m": 0.09154265873192231,
+      "lift_m": 0.025279579421830678,
+      "inside_selected_region": null,
+      "target_grasp": true,
+      "wrong_object_grasp_ever": false,
+      "wrong_object_contact_ever": false,
+      "released": false,
+      "gripper_open_fraction": 0.43367062135210943,
+      "TCP_retreat_m": 0.025543794170178175,
+      "stable_release_condition": false,
+      "states": 17751,
+      "missing_native_intervals": 0,
+      "unsafe_states": 0,
+      "ever_target_grasp": true,
+      "ever_target_lift20mm": true,
+      "maximum_lift_m": 0.025279579421830678,
+      "longest_grasp_lift_hold_s": 1.2460000000015228,
+      "longest_stable_released_retreat_s": 0.0,
+      "events": {
+        "base80mm": {
+          "native_step": 10443,
+          "native_time_s": 20.885999999999303
+        },
+        "target_grasp": {
+          "native_step": 20518,
+          "native_time_s": 41.03600000000419
+        },
+        "target_lift20mm": {
+          "native_step": 22830,
+          "native_time_s": 45.66000000000984
+        }
+      },
+      "task_privileged_truth_in_student_input": false,
+      "clock": "ACTUAL_2MS_NATIVE_STREAM"
+    },
+    "task_instruction": "HOLD-blue",
+    "ever_grasp": true,
+    "maximum_lift_m": 0.025279579421830678,
+    "longest_grasp_lift_hold_s": 1.2460000000015228,
+    "terminal_reason": "TASK_SUCCESS",
+    "valid_expert_proposal_rejection": null,
+    "teacher_placement_failure": null,
+    "terminal_native_step": 23453,
+    "actual_SLA_queries": 0,
+    "expert_queries": 71,
+    "consumed_task_atoms": 710,
+    "stages": [
+      {
+        "stage": "PREGRASP",
+        "native_step": 5703
+      },
+      {
+        "stage": "DESCEND",
+        "native_step": 13703
+      },
+      {
+        "stage": "CLOSE",
+        "native_step": 19953
+      },
+      {
+        "stage": "LIFT",
+        "native_step": 20703
+      },
+      {
+        "stage": "HOLD",
+        "native_step": 22953
+      }
+    ],
+    "label_margin_windows": 71,
+    "label_margin_exclusions": 0,
+    "first_label_margin_exclusion": null,
+    "capture": {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/D0_F2_TEACHER_01/V914_D0_01_TEACHER/native-01/LIVE_DATA/MANIFEST.private.json",
+      "sha256": "14b725d3f2efd3b550a6e4a582daf9140b513824621b2c2bca97ebaca54442ee"
+    },
+    "cancel": {
+      "kind": "operator_cancel",
+      "native_step": 23453,
+      "mode": "HOLD",
+      "physics_stop": "NOT_IMPLIED_BY_MODE_ACK"
+    }
+  },
+  "not_autonomous_student_success": true,
+  "no_teacher_assisted_student": true
+}
