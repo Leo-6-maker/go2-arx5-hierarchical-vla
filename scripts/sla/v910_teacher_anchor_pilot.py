@@ -3,6 +3,7 @@ import argparse
 from collections import Counter
 import hashlib
 import json
+import os
 from pathlib import Path
 import time
 import numpy as np
@@ -87,7 +88,12 @@ def run(root):
     from v97_d9_cpu import load_teacher,packets_for
     from v97_d9_boundary import complete_boundary
     from v99_handoff_estimator import apply
-    out=root/'V910/ANCHOR_PILOT_01';roster=read(out/'ROSTER.private.json');assert not(out/'ACTUAL.json').exists()
+    original=root/'V910/ANCHOR_PILOT_01';roster_path=original/'ROSTER.private.json';roster=read(roster_path)
+    extended=os.environ.get('V910_ANCHOR_FULL_CHECKS')=='1'
+    out=root/'V910/ANCHOR_PILOT_02'if extended else original
+    if extended:out.mkdir(mode=0o700)
+    assert not(out/'ACTUAL.json').exists()
+    prior={(r['episode'],r['query']):r for r in read(original/'ACTUAL.json')['rows']}if extended else{}
     tm=load_teacher();results=[];started=time.monotonic()
     with forbid_integration(mujoco)as effects:
         for case_name in dict.fromkeys(r['case']for r in roster['rows']):
@@ -114,6 +120,35 @@ def run(root):
                     detail=dict(original_Teacher_H40_G7_and_program_pass=True,estimated_phase=teacher.stage,
                         T1_hidden_state_explicitly_estimated=True,velocity_not_clipped=True,
                         nominal_unexecuted_H40_SHA256=hashlib.sha256(program.decoded_H40.tobytes()).hexdigest(),original_margin=margin)
+                    if extended:
+                        from go2arx5_vla.world_model import mobile_wbc_reference_v1 as transport
+                        from go2arx5_vla.world_model.multitask_contact_v6 import preview_permitted
+                        from go2arx5_vla.trajectory.so3 import quat_to_matrix
+                        from scripts.pi0294.task_path_model import certify_chunk
+                        from scripts.pi0294.task_gripper_contract import require_working_target
+                        from scripts.pi0292.eval_contract import matrix10
+                        from types import SimpleNamespace
+                        assert detail['nominal_unexecuted_H40_SHA256']==prior[row['episode'],q]['nominal_unexecuted_H40_SHA256']
+                        program.validate_envelope();wires=[]
+                        for cursor in [0,7]:
+                            view=SimpleNamespace(spec={'mobile_stage':'L1'},mobile_program=program,mobile_program_start_step=sample['native_step'],observe=lambda:dict(step=sample['native_step']+25*cursor))
+                            action=program.preview(cursor);transport.validate_preview(view,action,sample['tcp']);require_working_target(action[:,9])
+                            doc=transport.document(action,mode='M_FREE',base_poses=None)
+                            assert len(doc['ee']['waypoints'])==41 and 'base'not in doc
+                            wires.append(hashlib.sha256(json.dumps(doc,separators=(',',':')).encode()).hexdigest())
+                        history=[]
+                        for interval in consumed['confirmed_intervals'][-2:]:
+                            pose=interval['accepted_boundary']['accepted_pose7'];T=np.eye(4);T[:3,3]=pose[:3];T[:3,:3]=quat_to_matrix(pose[3:])
+                            history.append(dict(pose=T,end_native_step=interval['native_end_step']))
+                        try:
+                            shadow=certify_chunk(model,sample,matrix10(program.preview(0)),
+                                stage='approach'if teacher.stage in ['PREGRASP','DESCEND']else teacher.stage.lower(),history=history,
+                                contact_rule=lambda names,distance,phase:preview_permitted(names[0],names[1],distance,phase,'blue'))
+                            detail['static_fixed_root_shadow_pass']=True
+                        except ValueError as error:
+                            detail['static_fixed_root_shadow_pass']=False;detail['static_fixed_root_shadow_rejection']=str(error)
+                        detail.update(original_world_41point_wire_CPU_pass=True,wire_SHA256=wires,
+                            same_candidate_bytes_as_first_pass=True,shadow_not_original_M_FREE_hard_gate=True)
                 except (ValueError,RuntimeError,KeyError)as error:
                     detail=dict(original_Teacher_H40_G7_and_program_pass=False,rejection_type=type(error).__name__,rejection=str(error))
                 results.append(dict(episode=row['episode'],query=q,bucket=row['bucket'],current_gap_m=row['current_gap_m'],
@@ -121,13 +156,15 @@ def run(root):
                     original_L1_Student_neural_compiler_run=False,real_WBC_state_recovered=False,
                     F9_label_admitted=False,RECAP_transition_admitted=False))
         assert not effects
-    actual=dict(schema='V910_UNEXECUTED_TEACHER_ANCHOR_PILOT_ACTUAL',roster=ref(out/'ROSTER.private.json'),
+    actual=dict(schema='V910_UNEXECUTED_TEACHER_ANCHOR_PILOT_ACTUAL',roster=ref(roster_path),
         source=ref(Path(__file__)),anchors=len(results),rows=results,
         original_Teacher_candidate_pass=sum(r['original_Teacher_H40_G7_and_program_pass']for r in results),
         buckets=dict(Counter(r['bucket']for r in results)),total_wall_seconds=time.monotonic()-started,
         candidate_CPU_wall_seconds=sum(r['CPU_wall_seconds']for r in results),
         phase_hidden_state_not_historical_Teacher_truth=True,only_past_and_current_real_state_used=True,
-        complete_Student_L1_and_geometry_NOT_proven_by_Teacher_program_pass=True,
+        extended_original_native_wire_and_static_shadow=extended,
+        Student_neural_L1_not_used_for_Teacher_world_reference_program=True,
+        actual_native_WBC_selected_policy_and_dynamics_never_recovered=True,
         new_model_calls=0,physics_ticks=0,optimizer_updates=0,executed_labels=0)
     write(out/'ACTUAL.json',actual)
     print('V910_OFFLINE_CANDIDATES',len(results),actual['original_Teacher_candidate_pass'],flush=True)

@@ -1,0 +1,47 @@
+{
+  "schema": "V910_UNIQUE_SUCCESSOR_CPU_MECHANISM_SCOPE",
+  "status": "ENGINEERING_PROPOSAL_NO_NEW_FORMAL_OR_NATIVE_ALLOCATION",
+  "priority": "EXECUTOR_FEASIBLE_FUNCTION_PRESERVING_RESIDUAL_MAP",
+  "question": "Can a zero-output-identity residual preserve existing executable L1/G40 trajectories before learning further corrections?",
+  "evidence": {
+    "M250_L1_heldout": [
+      0,
+      12
+    ],
+    "M_motion_frozen_jaw_L1_heldout": [
+      8,
+      12
+    ],
+    "frozen_F7B_L1_heldout": [
+      12,
+      12
+    ],
+    "M_motion_frozen_jaw_G02": [
+      1,
+      4
+    ],
+    "frozen_F7B_G02": [
+      4,
+      4
+    ],
+    "genuine_phase_coverage": "54_PREGRASP_ZERO_CLOSE_LIFT_HOLD"
+  },
+  "first_stage": {
+    "inputs": "Existing immutable matched predictions, original real past-consumption boundaries and Teacher interval-start labels",
+    "CPU_only": true,
+    "new_model_calls": 0,
+    "new_physics": 0,
+    "new_optimizer_updates": 0,
+    "checks": [
+      "Exact zero-output identity of all old legal references",
+      "Full original L1/G40/working-range/acceleration checks with real past commands",
+      "Inverse-label coverage and absence of silent clipping",
+      "Separate jaw retention and temporal-motion constraints before selecting one new scientific factor"
+    ]
+  },
+  "new_formal_method_allocation": false,
+  "new_native_card_allocation": false,
+  "unassigned1500_not_appropriated": true,
+  "no_automatic_F9_continuation": true,
+  "all_lower_controllers_and_guards_frozen": true
+}

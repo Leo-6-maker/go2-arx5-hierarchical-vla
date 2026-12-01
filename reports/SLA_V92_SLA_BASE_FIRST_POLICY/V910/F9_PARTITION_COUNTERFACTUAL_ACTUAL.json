@@ -1,0 +1,50 @@
+{
+  "schema": "V910_F9_JAW_MOTION_PARTITION_COUNTERFACTUAL",
+  "summaries": [
+    {
+      "variant": "M_MOTION_FROZEN_F7B_JAW",
+      "scope": "CORRECTION_HELDOUT",
+      "n": 12,
+      "original_L1_pass": 8
+    },
+    {
+      "variant": "M_MOTION_FROZEN_F7B_JAW",
+      "scope": "G02_PRIOR_TRAIN_DIAGNOSTIC",
+      "n": 4,
+      "original_L1_pass": 1
+    },
+    {
+      "variant": "CONTROL_MOTION_M_JAW",
+      "scope": "CORRECTION_HELDOUT",
+      "n": 12,
+      "original_L1_pass": 1
+    },
+    {
+      "variant": "CONTROL_MOTION_M_JAW",
+      "scope": "G02_PRIOR_TRAIN_DIAGNOSTIC",
+      "n": 4,
+      "original_L1_pass": 0
+    },
+    {
+      "variant": "FROZEN_F7B",
+      "scope": "CORRECTION_HELDOUT",
+      "n": 12,
+      "original_L1_pass": 12
+    },
+    {
+      "variant": "FROZEN_F7B",
+      "scope": "G02_PRIOR_TRAIN_DIAGNOSTIC",
+      "n": 4,
+      "original_L1_pass": 4
+    }
+  ],
+  "compiled_shadow_sha256": "687539ea54bafe53797002df9a52ad401938d276e1e5c870853880fc70d9b666",
+  "same_original_L1_function": true,
+  "rebound_CPU_runner_SHA256": "eb8f0cf8d54a2270ddc6a0fe76c8f154f30c5912972218a5cf26fb560d49a06a",
+  "original_runner_SHA256": "e4fe380dd0c92eea7ba415a45097682d2251d7549be348a1032df7d92722f6fd",
+  "source_SHA256": "5666b3afe3452b2ce21497538adb09fdaaae95a7d67d40a4483b9e9c64183e13",
+  "new_head_or_SLA_calls": 0,
+  "optimizer_updates": 0,
+  "physics_ticks": 0,
+  "counterfactual_not_a_registered_native_policy_or_promotion": true
+}

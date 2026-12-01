@@ -1,0 +1,63 @@
+{
+  "schema": "V910_COLLECTION_LABEL_TRAIN_NATURAL_VERSION_TABLE",
+  "pinned_plan": "c74b489d9057ae519a71d0b4231a2fd3b0894cbc",
+  "collection_runtime": [
+    {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V910/COLLECTION_ENTRY_01B/V99_D9_F1_COLLECT_ONLY_QUAL_01/EXECUTION_SPEC.json",
+      "sha256": "741da617584b72f3c1c8ca48985dcfed5608cf30a819eb12e7b8008cee6be45d"
+    },
+    {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V910/COLLECTION_ENTRY_02B/V97_D9_F2_FIT_01/EXECUTION_SPEC.json",
+      "sha256": "34b71e502f8b3dbcd30dfd9fc5de72699052155d4596923b91b89bc9d8a0c7b1"
+    },
+    {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V910/COLLECTION_ENTRY_03B/V97_D9_F2_HEAD_HELD_01/EXECUTION_SPEC.json",
+      "sha256": "ac6ec9cbe73c5fc7a4ffd727005e2cba6f125dab67a856c499b0a8c9bd001df9"
+    }
+  ],
+  "actual_consumption": [
+    {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V910/COLLECTION_ENTRY_01B/V99_D9_F1_COLLECT_ONLY_QUAL_01/native-01/MOBILE_SAMPLES.private.jsonl",
+      "sha256": "9f906acb1b2cd4c050c87c600327ca833bb6a7a2ff9fe39018fb27f921df0bf1"
+    },
+    {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V910/COLLECTION_ENTRY_02B/V97_D9_F2_FIT_01/native-01/MOBILE_SAMPLES.private.jsonl",
+      "sha256": "f8eacafbe134ee94640bf0c5128dd75e3ef7b58c7e6b16e06bc701f10cfa3590"
+    },
+    {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V910/COLLECTION_ENTRY_03B/V97_D9_F2_HEAD_HELD_01/native-01/MOBILE_SAMPLES.private.jsonl",
+      "sha256": "0dc350394a5cbbc8841b5b3901de67bbe4b6a82d61e3867b1a2dd520f0c7e661"
+    }
+  ],
+  "label_reader": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V910/CODE_F9_CACHE_01/v910_f9_cache.py",
+    "sha256": "bbe21a2cb2721670c5976bf6ba5b8f1c8e274d20939f245580118524f37112b9"
+  },
+  "data_builder": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V910/CODE_F9_DATA_01/v910_f9_data.py",
+    "sha256": "96ec4683b03b68596c14394269ed09045396a56b583464889d058e20884ebe88"
+  },
+  "training_worker": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V97/CODE_PAIR_PREP_CPU_04/v97_f9_pair_train.py",
+    "sha256": "9f309a72eb49d355a14068f1a4a43ed8b376730305210505e8da9a55c75a6188"
+  },
+  "shared_motion_and_jaw_math": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V97/CODE_PAIR_PREP_CPU_04/v97_pose_math.py",
+    "sha256": "1c46a293e5441e3bff0df394f019a886bb8ea57f14b55c5f3a20d9433cc3935c"
+  },
+  "frozen_parent": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/F4_CONTROL_STEP0250_STAGING/INFERENCE.json",
+    "sha256": "696dde9a3a17c60b05718f8a0ea78dbd8a163b3d7893318c4487efbd0356c9fc"
+  },
+  "collection_only_differences": [
+    "T1_TEACHER_FILTER_ESTIMATE",
+    "A2_ONLY_ON_ORIGINAL_L1_EXHAUSTION",
+    "STOP_AFTER_FIRST_STICKY_AND_REAL_TERMINAL_RGB"
+  ],
+  "natural_evaluation_contract": "ORIGINAL_V97_M250_FULL_TASK_FIXED_FOUR_CARDS",
+  "natural_execution": "ORIGINAL_L1_FULL_H40_P10_G40_NO_A2_NO_T1_NO_TEACHER_NO_COLLECTION_TERMINATION",
+  "natural_controller_and_physical_guards": "SAME_FROZEN_NATIVE_FILES_IN_THE_ORIGINAL_QUALIFIED_CONTRACT",
+  "natural_entry_qualification_required_before_any_new_natural_card": true,
+  "no_silent_collection_timing_factor_in_natural_evaluation": true,
+  "target_domain_post_training_not_zero_shot_transfer": true
+}

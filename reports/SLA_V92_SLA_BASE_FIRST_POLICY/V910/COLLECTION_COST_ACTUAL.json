@@ -1,0 +1,254 @@
+{
+  "schema": "V910_COLLECTION_COST_ACTUAL",
+  "cards": [
+    {
+      "card": "V99_D9_F1_COLLECT_ONLY_QUAL_01",
+      "native_wall_s": 244.19263467378914,
+      "native_CPU_s": 113.49188501399999,
+      "GPU_model_process_resident_s": 261.1781094074249,
+      "noise_GPU_s": 0.5055916719138622,
+      "model_load_to_READY_s": 13.024615049362183,
+      "observed_component_elapsed_s": {
+        "BASE_CONTROL250": 7.745665550231934,
+        "PREFIX_CONTROL250": 1.558838129043579,
+        "HEAD_F7_B250": 0.5049319267272949
+      },
+      "instrumented_spans": {
+        "ros.spin": {
+          "count": 3775,
+          "inclusive_s": 162.362626543,
+          "self_s": 151.154649189
+        },
+        "native.clock_command_handoff": {
+          "count": 649,
+          "inclusive_s": 0.300561505,
+          "self_s": 0.076658546
+        },
+        "native.advance_to": {
+          "count": 649,
+          "inclusive_s": 66.935149508,
+          "self_s": 0.271467177
+        },
+        "v910.initialize": {
+          "count": 1,
+          "inclusive_s": 51.435295004,
+          "self_s": 0.332982183
+        },
+        "v910.capture": {
+          "count": 43,
+          "inclusive_s": 15.327667879,
+          "self_s": 15.292594692
+        },
+        "v910.Teacher_phase_only": {
+          "count": 42,
+          "inclusive_s": 0.003834336,
+          "self_s": 0.003834336
+        },
+        "v910.Student_request": {
+          "count": 21,
+          "inclusive_s": 17.013825984,
+          "self_s": 4.626562413
+        },
+        "v910.Student_compile": {
+          "count": 21,
+          "inclusive_s": 0.042750356,
+          "self_s": 0.042750356
+        },
+        "v910.consume_P10": {
+          "count": 42,
+          "inclusive_s": 147.398569379,
+          "self_s": 9.364439134
+        },
+        "v910.Teacher_generate": {
+          "count": 21,
+          "inclusive_s": 0.049264552,
+          "self_s": 0.049264552
+        },
+        "v910.genuine_index": {
+          "count": 1,
+          "inclusive_s": 0.015033187,
+          "self_s": 0.015033187
+        },
+        "v910.cancel_reference": {
+          "count": 1,
+          "inclusive_s": 0.002078303,
+          "self_s": 0.000142975
+        }
+      },
+      "GPU_busy_s": "UNKNOWN_NOT_SAMPLED",
+      "spans_nested_do_not_sum_inclusive": true,
+      "process_exit_outside_native_trace": true
+    },
+    {
+      "card": "V97_D9_F2_FIT_01",
+      "native_wall_s": 246.61101245414466,
+      "native_CPU_s": 112.80908387,
+      "GPU_model_process_resident_s": 263.1496117115021,
+      "noise_GPU_s": 0.48062222823500633,
+      "model_load_to_READY_s": 13.014736413955688,
+      "observed_component_elapsed_s": {
+        "BASE_CONTROL250": 7.710790634155273,
+        "PREFIX_CONTROL250": 1.5120697021484375,
+        "HEAD_F7_B250": 0.4941267967224121
+      },
+      "instrumented_spans": {
+        "ros.spin": {
+          "count": 3781,
+          "inclusive_s": 162.147158916,
+          "self_s": 150.872299535
+        },
+        "native.clock_command_handoff": {
+          "count": 649,
+          "inclusive_s": 0.282788376,
+          "self_s": 0.080759832
+        },
+        "native.advance_to": {
+          "count": 649,
+          "inclusive_s": 66.942007073,
+          "self_s": 0.312879788
+        },
+        "v910.initialize": {
+          "count": 1,
+          "inclusive_s": 51.447920186,
+          "self_s": 0.368920211
+        },
+        "v910.capture": {
+          "count": 43,
+          "inclusive_s": 15.878182397,
+          "self_s": 15.845523822
+        },
+        "v910.Teacher_phase_only": {
+          "count": 42,
+          "inclusive_s": 0.003872468,
+          "self_s": 0.003872468
+        },
+        "v910.Student_request": {
+          "count": 21,
+          "inclusive_s": 17.083176321,
+          "self_s": 4.818323816
+        },
+        "v910.Student_compile": {
+          "count": 21,
+          "inclusive_s": 0.043703109,
+          "self_s": 0.043703109
+        },
+        "v910.consume_P10": {
+          "count": 42,
+          "inclusive_s": 147.971476469,
+          "self_s": 9.212371751
+        },
+        "v910.Teacher_generate": {
+          "count": 21,
+          "inclusive_s": 0.050096918,
+          "self_s": 0.050096918
+        },
+        "v910.genuine_index": {
+          "count": 1,
+          "inclusive_s": 0.014870395,
+          "self_s": 0.014870395
+        },
+        "v910.cancel_reference": {
+          "count": 1,
+          "inclusive_s": 0.003277451,
+          "self_s": 0.000134609
+        }
+      },
+      "GPU_busy_s": "UNKNOWN_NOT_SAMPLED",
+      "spans_nested_do_not_sum_inclusive": true,
+      "process_exit_outside_native_trace": true
+    },
+    {
+      "card": "V97_D9_F2_HEAD_HELD_01",
+      "native_wall_s": 166.96822859253734,
+      "native_CPU_s": 75.578071886,
+      "GPU_model_process_resident_s": 183.6108274459839,
+      "noise_GPU_s": 0.4824433708563447,
+      "model_load_to_READY_s": 13.018927574157715,
+      "observed_component_elapsed_s": {
+        "BASE_CONTROL250": 5.871314287185669,
+        "PREFIX_CONTROL250": 1.2675223350524902,
+        "HEAD_F7_B250": 0.4330868721008301
+      },
+      "instrumented_spans": {
+        "ros.spin": {
+          "count": 2665,
+          "inclusive_s": 113.515116638,
+          "self_s": 105.594448788
+        },
+        "native.clock_command_handoff": {
+          "count": 469,
+          "inclusive_s": 0.247916759,
+          "self_s": 0.057392099
+        },
+        "native.advance_to": {
+          "count": 469,
+          "inclusive_s": 48.86290176,
+          "self_s": 0.209026522
+        },
+        "v910.initialize": {
+          "count": 1,
+          "inclusive_s": 50.923107311,
+          "self_s": 0.340472356
+        },
+        "v910.capture": {
+          "count": 25,
+          "inclusive_s": 10.011889373,
+          "self_s": 9.991697355
+        },
+        "v910.Teacher_phase_only": {
+          "count": 25,
+          "inclusive_s": 0.002267334,
+          "self_s": 0.002267334
+        },
+        "v910.Student_request": {
+          "count": 12,
+          "inclusive_s": 11.861336667,
+          "self_s": 2.834955273
+        },
+        "v910.Student_compile": {
+          "count": 12,
+          "inclusive_s": 0.022717485,
+          "self_s": 0.022717485
+        },
+        "v910.consume_P10": {
+          "count": 24,
+          "inclusive_s": 84.91654463,
+          "self_s": 4.891551508
+        },
+        "v910.Teacher_generate": {
+          "count": 12,
+          "inclusive_s": 0.028173603,
+          "self_s": 0.028173603
+        },
+        "v910.genuine_index": {
+          "count": 1,
+          "inclusive_s": 0.007091311,
+          "self_s": 0.007091311
+        },
+        "v910.cancel_reference": {
+          "count": 1,
+          "inclusive_s": 0.001759484,
+          "self_s": 0.000157616
+        }
+      },
+      "GPU_busy_s": "UNKNOWN_NOT_SAMPLED",
+      "spans_nested_do_not_sum_inclusive": true,
+      "process_exit_outside_native_trace": true
+    }
+  ],
+  "total_native_wall_s": 657.7718757204711,
+  "total_native_model_process_resident_s": 707.9385485649109,
+  "total_noise_GPU_s": 1.4686572710052133,
+  "admitted_genuine": 54,
+  "admitted_genuine_per_native_wall_hour": 295.54319236752053,
+  "admitted_genuine_per_native_worker_resident_hour": 274.6001053256326,
+  "safe_episode_fraction": [
+    3,
+    3
+  ],
+  "scope": "THREE_EARLY_PREGRASP_COLLECTION_EPISODES_NOT_FULL_TASK_PRODUCTION_RATE",
+  "offline_cache_cost_separate_from_native_denominator": true,
+  "GPU_busy_s": "UNKNOWN",
+  "complete_task_success_rate": "NOT_MEASURED_BY_COLLECTION_CARDS",
+  "original_unsafe_A2_admitted": 0
+}

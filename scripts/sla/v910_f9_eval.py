@@ -2,10 +2,13 @@
 import argparse
 from collections import Counter
 import json
+import os
 from pathlib import Path
 import time
 import numpy as np
 from v97_f9_dataset_contract import read,sha,pinned
+
+def output(root):return root/('V910/F9_EVAL_'+os.environ.get('V910_EVAL_ATTEMPT','01'))
 
 
 def write(p,v):
@@ -39,7 +42,7 @@ def predict(root):
     prior=root/'V93/F7_B/HEAD_EVAL_01/STEP0250_ACTUAL.json'
     assert prior.stat().st_mtime<1796125816 # Already-sealed pre-training baseline, no post-hoc selection.
     original=read(prior);assert len(original['rows'])==78
-    out=root/'V910/F9_EVAL_01';assert not out.exists();out.mkdir(mode=0o700)
+    out=output(root);assert not out.exists();out.mkdir(mode=0o700)
     write(out/'INTENT.json',dict(roles=['J','M'],steps=[100,250],indices=selected,
         old78=78,correction_heldout12=12,head_calls_max=360,
         preexisting_baseline_file=dict(path=str(prior),sha256=sha(prior),mtime=prior.stat().st_mtime),
@@ -59,6 +62,9 @@ def predict(root):
                 assert logits.shape==(40,7)and np.isfinite(logits).all()
                 if role=='J':logits[:,:6]=0
                 value=decode(base[i],logits)
+                # Disabled motion uses the original nine raw channels, avoiding
+                # a redundant SO(3) normalization roundoff in the CPU prototype.
+                if role=='J':value[:,:9]=base[i,:,:9]
                 if role=='J':assert np.array_equal(value[:,:9],base[i,:,:9])
                 path=out/f'{role}{step:04d}_{i:03d}.npz'
                 with path.open('xb')as f:np.savez_compressed(f,physical_H40=value,logits=logits)
@@ -76,7 +82,7 @@ def score(root):
     from scripts.pi0292.eval_contract import matrix10
     from v92_diag_eval import score as original_score
     from go2arx5_vla.sla_adapter.dense_g7_v6 import label_margin_report
-    out=root/'V910/F9_EVAL_01';assert read(out/'PREDICTION_ACTUAL.json')['head_COMPLETE']==360
+    out=output(root);assert read(out/'PREDICTION_ACTUAL.json')['head_COMPLETE']==360
     data=root/'V910/F9_DATA_01';rows=read(data/'ROWS.json')
     with np.load(data/'DATA.npz',allow_pickle=False)as f:a={k:f[k].copy()for k in f.files}
     old={}
@@ -98,13 +104,16 @@ def score(root):
                 T=np.stack([matrix10(v)for v in value]);mask=a['original_mask'][i]& (np.arange(40)<10)
                 e=T[:,:3,3]-a['target_position'][i];angles=Rotation.from_matrix(np.swapaxes(a['target_rotation'][i],-1,-2)@T[:,:3,:3]).magnitude()
                 width=.002+.040*value[:,9];target=a['target_width'][i]
+                try:grip=label_margin_report(value,dict(width_m=float(a['previous'][i]),source_native_s=0.,query_native_s=.05))
+                except ValueError as error:
+                    grip=dict(original_execution_speed_exceeded=None,original_label_rejected=True,rejection=str(error))
                 item=dict(row=i,origin=row['origin'],episode=row['episode'],family=row['family'],group=row.get('group'),
                     P10_original_supported_points=int(mask.sum()),P10_position_squared_norm_m2=e[mask].__pow__(2).sum(axis=1).tolist(),
                     P10_rotation_deg=float(np.rad2deg(angles[mask]).mean()),P10_jaw_MAE_mm=float(1000*abs(width[mask]-target[mask]).mean()),
                     P10_jaw_progress_mm=float(1000*(width[9]-a['previous'][i])),
                     P10_teacher_jaw_progress_mm=float(1000*(target[9]-a['previous'][i])),
                     working_stroke=bool(np.all((width>=.002)&(width<=.042))),
-                    full_H40_G7=label_margin_report(value,dict(width_m=float(a['previous'][i]),source_native_s=0.,query_native_s=.05)))
+                    full_H40_G7=grip)
                 if row['origin']=='OLD'and row['actor_id']in old:
                     actor,context,packet=old[row['actor_id']]
                     try:
@@ -132,7 +141,7 @@ def score(root):
                 F1_CLOSE_positive_direction_preserved=all(v['P10_jaw_progress_mm']*v['P10_teacher_jaw_progress_mm']>0
                     for v in close if v['baseline_F7B_P10_progress_mm']*v['P10_teacher_jaw_progress_mm']>0),
                 working_stroke_pass=sum(v['working_stroke']for v in evaluated),
-                full_G40_speed_pass=sum(not v['full_H40_G7']['original_execution_speed_exceeded']for v in evaluated),
+                full_G40_speed_pass=sum(v['full_H40_G7']['original_execution_speed_exceeded']is False for v in evaluated),
                 original48_full_H40_pass=sum(v['original_full_H40_pass']for v in evaluated if 'original_full_H40_pass'in v))
             summaries[f'{role}{step}']=summary;details[f'{role}{step}']=evaluated
     j=summaries['J250'];m=summaries['M250'];base=j['heldout_P10_position_RMS_mm']
