@@ -1,0 +1,34 @@
+{
+  "status": "INTENDED_C6_TECHNICALLY_INVALID_NOT_C6_TASK_EVIDENCE",
+  "actual_starts": 1,
+  "actual_ticks": 6703,
+  "actual_requests": 5,
+  "components": {
+    "START": 15,
+    "COMPLETE": 15
+  },
+  "actual_confirmed_task_atoms": 40,
+  "actual_selector_invocations": 0,
+  "first_unmet_phase_at_last_safe_score": "BASE80",
+  "base_m": 0.03260690524315812,
+  "original_result": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/F1_ONLY_01/V914_F1_ONLY_C6/RESULT.private.json",
+    "sha256": "dc21ccc0dfd42da203a39031c889bf68a1046489873482df93fbb20510eb5421"
+  },
+  "failure": "Traceback (most recent call last):\n  File \"/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-main3800-core-matched-native-dev6-20261122-01/source/scripts/wm02/mobile_boundary_runner_v1.py\", line 236, in run_case\n    except BaseException:failure=traceback.format_exc()\n                   ^^^^^^^^^^^^^^^^^^^\n  File \"/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-main3800-core-matched-native-dev6-20261122-01/source/src/go2arx5_vla/world_model/multitask_scope_v6.py\", line 179, in episode\n  File \"/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-main3800-core-matched-native-dev6-20261122-01/source/src/go2arx5_vla/world_model/multitask_student_episode_v6.py\", line 100, in episode\n    response = request_policy(adapter,prepared,query)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-main3800-core-matched-native-dev6-20261122-01/source/src/go2arx5_vla/world_model/sim_only_mobile_v51.py\", line 92, in request_policy\n    pause = verify_query_return(adapter,prepared)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-main3800-core-matched-native-dev6-20261122-01/source/src/go2arx5_vla/world_model/shift7_native_input_v5.py\", line 154, in verify_query_return\n    after = _after_pause(adapter, current)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-main3800-core-matched-native-dev6-20261122-01/source/src/go2arx5_vla/world_model/fusion_paused_observation.py\", line 131, in _after_pause\n    _need(adapter.spin(1., fresh), \"FRESH_ACTUAL_NATIVE_PAUSE_ACK_REQUIRED\")\n          ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-main3800-core-matched-native-dev6-20261122-01/source/src/go2arx5_vla/world_model/native_collection_performance_v1.py\", line 113, in call\n    return function(owner, *args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-main3800-core-matched-native-dev6-20261122-01/source/src/go2arx5_vla/world_model/target_sequential.py\", line 145, in spin\n    if predicate and predicate():return True\n                     ^^^^^^^^^^^\n  File \"/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-main3800-core-matched-native-dev6-20261122-01/source/src/go2arx5_vla/world_model/fusion_paused_observation.py\", line 129, in fresh\n    value = _read_live_snapshot(adapter, \"pause_ack.json\", decode_json=True)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/var/tmp/sla-v6-core-uid2009-owned-20261118/sla-main3800-core-matched-native-dev6-20261122-01/source/src/go2arx5_vla/world_model/fusion_paused_observation.py\", line 87, in _read_live_snapshot\n    raw = path.read_bytes()\n          ^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/pathlib.py\", line 1021, in read_bytes\n    with self.open(mode='rb') as f:\n         ^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/pathlib.py\", line 1015, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/F1_ONLY_01/V914_F1_ONLY_C6/native-01/pause_ack.json'\n",
+  "unsafe": false,
+  "shutdown_clean": true,
+  "original_ACK_trace_integrity": true,
+  "original_C0_NOT_STARTED": true,
+  "old_scope_closed": true,
+  "latent_callsite_defect": "The qualified original episode imports compile_link locally; setting module.compile_g7 did not affect the real caller",
+  "new_fix": "Bind actual episode local import and actual source hash; fail closed before consume if selector evidence is missing",
+  "missing_pause_ACK_root_cause": "Not established; original1s outer wait had escaped on inner transient-read exception",
+  "original_physical_safety_unchanged": true,
+  "corrected_complete_callsite_CPU_replay": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/F1_REPAIR_CPU_03/ACTUAL.json",
+    "sha256": "7bfc6f57040f954110b5357c7d0bff4ef67e37b913929d5cbd9d40b1dcb400b8"
+  },
+  "future_physics_not_yet_allocated": true,
+  "not_a_success_or_model_performance_negative": true
+}

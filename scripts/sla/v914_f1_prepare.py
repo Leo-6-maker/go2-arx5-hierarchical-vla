@@ -9,7 +9,7 @@ import time
 from v94_r4_experience_prepare import read,ref,write
 from v94_r4_experience_native import ORIGINAL
 from v94_r4_experience_entry_repair import historical_ref
-from v914_f1_native import entry,fields,validate,manifest,role
+from v914_f1_native import entry,fields,validate,manifest,role,qualified_episode_source
 
 
 def run(root):
@@ -33,6 +33,7 @@ def run(root):
         no_teacher_takeover=True,not_FAST_or_GATE=True,shared_B0_not_rerun=True)
     write(out/'ROSTER.json',roster);prior=read(root/'V914/D0_03/COMPARISON.json')
     reg=dict(prior,v914_role='F1_ONLY_RESPONSE_TASK',v914_roster=ref(out/'ROSTER.json'),
+        episode_sha256=hashlib.sha256(qualified_episode_source((Path(template['source_root'])/m.V6).read_bytes()).encode()).hexdigest(),
         schedule=[dict(id=c['id'],task='HOLD_BLUE',link='L1',policy_seed=c['policy_seed'],max_ticks=35703,policy_queries=120,wall_limit_s=1800)for c in cards])
     identity=manifest(reg)['checkpoint_sha256']
     for row in reg['schedule']:row['checkpoint']=identity

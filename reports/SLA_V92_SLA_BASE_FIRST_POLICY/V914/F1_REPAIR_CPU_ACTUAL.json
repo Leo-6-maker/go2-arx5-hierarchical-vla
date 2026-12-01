@@ -1,0 +1,227 @@
+{
+  "passed": true,
+  "actual_native_interpreter": "/var/cache/users/liuyu-nfs/Projects/go2-arx5/PI0290/runtime/venv/bin/python",
+  "hook_replays": [
+    {
+      "condition": "C6",
+      "archived_query": 1,
+      "native_step": 5953,
+      "actual_episode_local_import_reached_selector": true,
+      "selected_d_m": 0.005,
+      "missing_selector_failed_closed_before_consume": true,
+      "real_two_past_ACK_ticks": [
+        5928,
+        5953
+      ],
+      "no_model_or_physical_consumption": true,
+      "not_native_task_qualification": true
+    },
+    {
+      "condition": "C6",
+      "archived_query": 2,
+      "native_step": 6203,
+      "actual_episode_local_import_reached_selector": true,
+      "selected_d_m": 0.005,
+      "missing_selector_failed_closed_before_consume": true,
+      "real_two_past_ACK_ticks": [
+        6178,
+        6203
+      ],
+      "no_model_or_physical_consumption": true,
+      "not_native_task_qualification": true
+    },
+    {
+      "condition": "C6",
+      "archived_query": 3,
+      "native_step": 6453,
+      "actual_episode_local_import_reached_selector": true,
+      "selected_d_m": 0.005,
+      "missing_selector_failed_closed_before_consume": true,
+      "real_two_past_ACK_ticks": [
+        6428,
+        6453
+      ],
+      "no_model_or_physical_consumption": true,
+      "not_native_task_qualification": true
+    },
+    {
+      "condition": "C6",
+      "archived_query": 4,
+      "native_step": 6703,
+      "actual_episode_local_import_reached_selector": true,
+      "selected_d_m": 0.005,
+      "missing_selector_failed_closed_before_consume": true,
+      "real_two_past_ACK_ticks": [
+        6678,
+        6703
+      ],
+      "no_model_or_physical_consumption": true,
+      "not_native_task_qualification": true
+    },
+    {
+      "condition": "C0",
+      "archived_query": 1,
+      "native_step": 5953,
+      "actual_episode_local_import_reached_selector": true,
+      "selected_d_m": 0.005,
+      "missing_selector_failed_closed_before_consume": true,
+      "real_two_past_ACK_ticks": [
+        5928,
+        5953
+      ],
+      "no_model_or_physical_consumption": true,
+      "not_native_task_qualification": true
+    },
+    {
+      "condition": "C0",
+      "archived_query": 2,
+      "native_step": 6203,
+      "actual_episode_local_import_reached_selector": true,
+      "selected_d_m": 0.005,
+      "missing_selector_failed_closed_before_consume": true,
+      "real_two_past_ACK_ticks": [
+        6178,
+        6203
+      ],
+      "no_model_or_physical_consumption": true,
+      "not_native_task_qualification": true
+    },
+    {
+      "condition": "C0",
+      "archived_query": 3,
+      "native_step": 6453,
+      "actual_episode_local_import_reached_selector": true,
+      "selected_d_m": 0.005,
+      "missing_selector_failed_closed_before_consume": true,
+      "real_two_past_ACK_ticks": [
+        6428,
+        6453
+      ],
+      "no_model_or_physical_consumption": true,
+      "not_native_task_qualification": true
+    },
+    {
+      "condition": "C0",
+      "archived_query": 4,
+      "native_step": 6703,
+      "actual_episode_local_import_reached_selector": true,
+      "selected_d_m": 0.005,
+      "missing_selector_failed_closed_before_consume": true,
+      "real_two_past_ACK_ticks": [
+        6678,
+        6703
+      ],
+      "no_model_or_physical_consumption": true,
+      "not_native_task_qualification": true
+    }
+  ],
+  "ACK_replay": {
+    "patch": {
+      "original_source_SHA256": "e3a4c6c73d49727d378aa7ca69a37d13f1782401366b1d70896cb48a5758c624",
+      "bound_source_SHA256": "337e9fe11d1a1e3b2ca7d4a053625cdeefa76522417fc6a0ea288d9ab178fde7",
+      "outer_wait_s": 1.0,
+      "no_cached_ACK_or_packet": true,
+      "no_reference_or_physics_write": true,
+      "original_same_pause_and_frozen_counters_unchanged": true
+    },
+    "recorded_pause_pair": {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/F1_ONLY_01/V914_F1_ONLY_C6/native-01/g7-queries/0003/INPUT_META.private.json",
+      "sha256": "866bf75b04bc68d890159ba2caed84776e8d41542a88552643da94c7ca259724"
+    },
+    "original_same_pause_checks_called": true,
+    "opaque_packet_hash_marker_not_a_new_sensor_packet": true,
+    "tests": [
+      {
+        "test": "TRANSIENT_ENOENT",
+        "passed_as_expected": true,
+        "accepted": true,
+        "error": null,
+        "wall_s": 0.35180298518389463,
+        "engineering_replay_not_new_native_evidence": true
+      },
+      {
+        "test": "TRANSIENT_JSON",
+        "passed_as_expected": true,
+        "accepted": true,
+        "error": null,
+        "wall_s": 0.3501873891800642,
+        "engineering_replay_not_new_native_evidence": true
+      },
+      {
+        "test": "STALE_ACK",
+        "passed_as_expected": true,
+        "accepted": false,
+        "error": "FUSION_PAUSED_OBSERVATION_FRESH_ACTUAL_NATIVE_PAUSE_ACK_REQUIRED",
+        "wall_s": 1.0015358999371529,
+        "engineering_replay_not_new_native_evidence": true
+      },
+      {
+        "test": "MOTIONTIME_CHANGED",
+        "passed_as_expected": true,
+        "accepted": false,
+        "error": "PHYSICS_FSM_OR_LEG_HISTORY_ADVANCED_WHILE_PAUSED",
+        "wall_s": 1.4862045645713806e-05,
+        "engineering_replay_not_new_native_evidence": true
+      },
+      {
+        "test": "STEP_CHANGED",
+        "passed_as_expected": true,
+        "accepted": false,
+        "error": "PHYSICS_FSM_OR_LEG_HISTORY_ADVANCED_WHILE_PAUSED",
+        "wall_s": 3.7122517824172974e-06,
+        "engineering_replay_not_new_native_evidence": true
+      },
+      {
+        "test": "PACKET_CHANGED",
+        "passed_as_expected": true,
+        "accepted": false,
+        "error": "FUSION_PAUSED_OBSERVATION_MEASURED_PACKET_OR_QUOTA_CHANGED_WHILE_PAUSED",
+        "wall_s": 3.6135315895080566e-06,
+        "engineering_replay_not_new_native_evidence": true
+      },
+      {
+        "test": "QUOTA_CHANGED",
+        "passed_as_expected": true,
+        "accepted": false,
+        "error": "FUSION_PAUSED_OBSERVATION_MEASURED_PACKET_OR_QUOTA_CHANGED_WHILE_PAUSED",
+        "wall_s": 2.0693987607955933e-06,
+        "engineering_replay_not_new_native_evidence": true
+      },
+      {
+        "test": "NOT_PAUSED",
+        "passed_as_expected": true,
+        "accepted": false,
+        "error": "PHYSICS_FSM_OR_LEG_HISTORY_ADVANCED_WHILE_PAUSED",
+        "wall_s": 2.1532177925109863e-06,
+        "engineering_replay_not_new_native_evidence": true
+      },
+      {
+        "test": "PERSISTENT_ENOENT",
+        "passed_as_expected": true,
+        "accepted": false,
+        "error": "FUSION_PAUSED_OBSERVATION_FRESH_ACTUAL_NATIVE_PAUSE_ACK_REQUIRED",
+        "wall_s": 1.0013544065877795,
+        "engineering_replay_not_new_native_evidence": true
+      },
+      {
+        "test": "PERMISSION_ERROR",
+        "passed_as_expected": true,
+        "accepted": false,
+        "error": "CPU guard replay",
+        "wall_s": 7.407739758491516e-06,
+        "engineering_replay_not_new_native_evidence": true
+      }
+    ]
+  },
+  "model_calls": 0,
+  "optimizer_updates": 0,
+  "physics_ticks": 0,
+  "no_old_World_restored": true,
+  "CPU_stubs_never_counted_as_native_or_scientific_pass": true,
+  "original_failed_card_kept": true,
+  "fresh_physical_scope_required": true,
+  "source": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/CODE_F1_REPAIR_03/v914_f1_repair_cpu.py",
+    "sha256": "f1ba968684680b74bcdd72924f66789f5b0b335c3f9f827d5e06bdfde67830aa"
+  }
+}

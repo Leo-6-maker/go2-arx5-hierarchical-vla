@@ -76,6 +76,46 @@ def provider(root,r,ledger):
     return cls(root,r,ledger)
 
 
+def qualified_episode_source(raw):
+    from scripts.sla.m38_native_link_v1 import episode_source
+    source=episode_source(raw)
+    old_import='from scripts.sla.m38_native_link_v1 import compile_link'
+    assert source.count(old_import)==1
+    source=source.replace(old_import,'from v914_f1_native import live_compile_link as compile_link')
+    call='                    program,evidence,speed = compile_link(adapter,prepared,sample,reference,response)'
+    assert source.count(call)==1
+    return source.replace(call,call+'\n                    if "v914_selected_d_m" not in evidence:\n                        raise RuntimeError("ACTUAL_SELECTOR_NOT_REACHED_BEFORE_INSTALL")')
+
+
+def live_compile_link(adapter,prepared,sample,reference,response):
+    from scripts.sla.m38_native_link_v1 import compile_link
+    from v914_live_selector import Selector
+    if not hasattr(adapter,'_v914_live_selector'):
+        r=role(read(Path(adapter.spec['comparison_registration']['path'])))
+        adapter._v914_live_selector=Selector(r['models'],'P6'if adapter.spec['v914_scientific_condition']=='C6'else'P0',compile_link)
+    return adapter._v914_live_selector(adapter,prepared,sample,reference,response)
+
+
+def install_pause_reader():
+    """Keep original1s outer fresh-ACK wait and every original same-pause check."""
+    import go2arx5_vla.world_model.fusion_paused_observation as f
+    if hasattr(f,'_v914_transient_read_patch'):return f._v914_transient_read_patch
+    source=inspect.getsource(f._after_pause)
+    anchor='        value = _read_live_snapshot(adapter, "pause_ack.json", decode_json=True)'
+    assert source.count(anchor)==1 and 'adapter.spin(1., fresh)'in source
+    bound=source.replace(anchor,'        try:\n    '+anchor+'\n        except (FileNotFoundError, json.JSONDecodeError):\n            return False')
+    ns=dict(f.__dict__);exec(compile(bound,'<V914-original-one-second-fresh-ACK-read-repair>','exec'),ns)
+    assert not ns['_after_pause'].__code__.co_freevars
+    # Keep imported aliases pointing at the same function object. Only the
+    # predicate's transient read handling changes, never the physical clock.
+    f._after_pause.__code__=ns['_after_pause'].__code__
+    f._v914_transient_read_patch=dict(original_source_SHA256=hashlib.sha256(source.encode()).hexdigest(),
+        bound_source_SHA256=hashlib.sha256(bound.encode()).hexdigest(),outer_wait_s=1.,
+        no_cached_ACK_or_packet=True,no_reference_or_physics_write=True,
+        original_same_pause_and_frozen_counters_unchanged=True)
+    return f._v914_transient_read_patch
+
+
 def entry():
     m=old.entry();m.comparison_manifest=manifest;m.v4_panel_rows=lambda reg:(role(reg)and reg['schedule']);m.validate_place_case=validate
     def factory(worker):
@@ -83,11 +123,10 @@ def entry():
         return provider(Path(worker['v914_root']),r,Path(worker['campaign_root'])/'COMPONENT_CALLS.jsonl')
     m.v914_provider_factory=factory;load=m.load_code
     def overlay(spec,relative,transform,module):
-        result=load(spec,relative,transform,module)
+        result=load(spec,relative,qualified_episode_source if relative==m.V6 else transform,module)
         if relative==m.V6:
-            from v914_live_selector import Selector
-            r=role(read(Path(spec['comparison_registration']['path'])))
-            module.compile_g7=Selector(r['models'],'P6'if spec['v914_scientific_condition']=='C6'else'P0',module.compile_g7)
+            install_pause_reader()
+            assert 'v914_f1_native'in module.episode.__code__.co_names and 'live_compile_link'in module.episode.__code__.co_names
         return result
     m.load_code=overlay
     return m

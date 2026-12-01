@@ -1,6 +1,6 @@
 {
   "schema": "V914_D0_TASK_PROGRESS_ACTUAL",
-  "snapshot_epoch": 1796147552.837304,
+  "snapshot_epoch": 1796150305.6678407,
   "stage": "TERMINAL",
   "cards": [
     {
@@ -114,8 +114,60 @@
       "id": "V914_D0_01_TEACHER",
       "condition_role": "TEACHER",
       "scene_name": "CHV1-TRAIN-F2-G01",
-      "status": "NOT_STARTED",
-      "recorded_process_confirmed_live": null
+      "family": "F2",
+      "native_ticks": 23453,
+      "model_requests": 0,
+      "safe_clean": true,
+      "task_success": true,
+      "autonomous": false,
+      "Teacher_assisted_student": false,
+      "first_unmet_phase": "COMPLETE",
+      "score": {
+        "schema": "SLA_V6_MULTITASK_NATIVE_SCORE",
+        "instruction": "HOLD-blue",
+        "task_success": true,
+        "native_step": 23453,
+        "base_directional_motion_m": 0.09154265873192231,
+        "lift_m": 0.025279579421830678,
+        "inside_selected_region": null,
+        "target_grasp": true,
+        "wrong_object_grasp_ever": false,
+        "wrong_object_contact_ever": false,
+        "released": false,
+        "gripper_open_fraction": 0.43367062135210943,
+        "TCP_retreat_m": 0.025543794170178175,
+        "stable_release_condition": false,
+        "states": 17751,
+        "missing_native_intervals": 0,
+        "unsafe_states": 0,
+        "ever_target_grasp": true,
+        "ever_target_lift20mm": true,
+        "maximum_lift_m": 0.025279579421830678,
+        "longest_grasp_lift_hold_s": 1.2460000000015228,
+        "longest_stable_released_retreat_s": 0.0,
+        "events": {
+          "base80mm": {
+            "native_step": 10443,
+            "native_time_s": 20.885999999999303
+          },
+          "target_grasp": {
+            "native_step": 20518,
+            "native_time_s": 41.03600000000419
+          },
+          "target_lift20mm": {
+            "native_step": 22830,
+            "native_time_s": 45.66000000000984
+          }
+        },
+        "task_privileged_truth_in_student_input": false,
+        "clock": "ACTUAL_2MS_NATIVE_STREAM"
+      },
+      "score_is_complete_terminal": true,
+      "not_independent_confirmation": true,
+      "result": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/D0_F2_TEACHER_01/V914_D0_01_TEACHER/RESULT.private.json",
+        "sha256": "fc4ab05a0d4fd2846fda8d356e9a769fcfc4c1158297b6b79d1365046eaf453c"
+      }
     },
     {
       "id": "V914_D0_01_B0",
@@ -153,16 +205,18 @@
       "recorded_process_confirmed_live": null
     }
   ],
-  "Teacher_completed": 1,
-  "Teacher_success": 1,
+  "Teacher_completed": 2,
+  "Teacher_success": 2,
   "B0_completed": 1,
   "B0_success": 0,
-  "known_terminal_ticks": 44256,
+  "known_terminal_ticks": 67709,
   "historical_Teacher_not_counted_as_new": true,
   "new_science_pool_max60_not_added": true,
   "old_neural_weights_control_and_safety_unchanged": true,
   "private_progress_SHA256": "0d7389285ca9d765db5565852d1a780fb77443fc0d61745753ebd435c48b9fa0",
   "reporting_version": 2,
   "original_native_results_unchanged": true,
-  "B0_score_is_last_safe_progress_not_final_STOP_score": true
+  "B0_score_is_last_safe_progress_not_final_STOP_score": true,
+  "later_independent_Teacher_arm_included": true,
+  "original_D0_stage_not_reopened": true
 }
