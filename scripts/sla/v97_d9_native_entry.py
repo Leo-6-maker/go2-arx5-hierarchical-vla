@@ -18,6 +18,20 @@ def pinned(r):
 def role(reg):
     assert reg['plan']==PLAN and reg['v97_role']=='D9_ASSISTED_NOT_NATURAL'
     r=pinned(reg['v97_roster']);g=pinned(r['actual_grant']);p=pinned(r['approved_proposal'])
+    if r.get('v910_collection_only'):
+        assert g['actual_grant']and g['V910_actual_task_grant']
+        assert g['approved_proposal_SHA']=='c74b489d9057ae519a71d0b4231a2fd3b0894cbc'
+        assert g['engineering_role']=='V910_ENGINEERING'and g['engineering_aggregate_caps_unbounded']
+        assert p['collection']['current_user_task_is_authorization_source_to_bind']
+        i=r['collection_card_index'];assert i==g['collection_card_index']and i in(0,1,2)
+        old=pinned(r['original_roster'])
+        first=dict(old['cards'][0],id='V99_D9_F1_COLLECT_ONLY_QUAL_01',policy_seed=531987000,
+            source_unused_V96_slot='V910_ADDITIONAL_COLLECTION_QUAL_01',source_slot_scene='NEW_SCIENTIFIC_SLOT_NOT_CRITIC')
+        expected=[first]+old['cards'][1:]
+        assert r['cards']==expected[i:i+1]
+        assert r['caps']==g['finite_callable_caps']==dict(requests=40,components=120,GPU_seconds=p['collection']['card_order'][i]['initial_GPU_window_seconds'])
+        assert [c['id']for c in r['cards']]==[c['id']for c in reg['schedule']]
+        return r
     if r.get('v99_A2_qualification'):
         assert g['actual_grant']and g['V99_A2_actual_scientific_grant']
         assert g['approved_proposal_SHA']=='b1705aa452662f331a28ccfd8487cca32cc77c3c'
@@ -107,6 +121,9 @@ def validate_case(spec,reg,row,historical):
     if r.get('v99_A2_qualification'):
         assert spec['actual_scientific_role']=='V99_A2_D9_F1_THEN_F2'
         assert spec['new_model_generations_budget']==40
+    if r.get('v910_collection_only'):
+        assert spec['actual_scientific_role']=='V910_COLLECTION_ONLY'
+        assert spec['new_model_generations_budget']==40
 
 
 def entry():
@@ -121,7 +138,7 @@ def entry():
         body=original_scope_source(original)
         before="or spec['new_model_generations_budget']!=(spec['policy_queries'] if student else 0)"
         assert body.count(before)==1
-        return body.replace(before,"or spec['new_model_generations_budget']!=(40 if spec.get('actual_scientific_role') in ('V99_T1_F1_QUAL_ONLY','V99_A2_D9_F1_THEN_F2') else spec['policy_queries'] if student else 0)")
+        return body.replace(before,"or spec['new_model_generations_budget']!=(40 if spec.get('actual_scientific_role') in ('V99_T1_F1_QUAL_ONLY','V99_A2_D9_F1_THEN_F2','V910_COLLECTION_ONLY') else spec['policy_queries'] if student else 0)")
     m.place_scope_source=scope_source
     original_load=m.load_code
     def load(spec,relative,transform,module):
