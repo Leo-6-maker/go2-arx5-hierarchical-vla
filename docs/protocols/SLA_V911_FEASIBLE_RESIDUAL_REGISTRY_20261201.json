@@ -1,0 +1,354 @@
+{
+  "schema": "SLA_V911_FEASIBLE_FUNCTION_PRESERVING_RESIDUAL_PLAN_V1",
+  "date_sgt": "2026-12-01",
+  "timezone": "Asia/Singapore",
+  "execution_repository": "Leo-6-maker/go2-arx5-hierarchical-vla",
+  "execution_PR": 531,
+  "evidence_SHA": "87c0869658b8f9c2bd88bdab8a80f738e9609346",
+  "publication_status": "PLAN_ONLY",
+  "runtime_status": "NOT_STARTED_BY_THIS_PUBLICATION",
+  "directly_dispatchable": false,
+  "files": {
+    "plan": "SLA_V911_FEASIBLE_RESIDUAL_PLAN_20261201.md",
+    "codex_start": "SLA_V911_FEASIBLE_RESIDUAL_CODEX_START_20261201.md"
+  },
+  "authority": {
+    "prior_user_engineering_authorization": "授权不设上限的工程预算",
+    "current_user_request": "制定下一步计划",
+    "engineering_aggregate_cap": null,
+    "null_means_unbounded_within_existing_project_scope": true,
+    "repeated_engineering_budget_confirmation_required": false,
+    "existing_single_owner_journal_worldlock_PBS": true,
+    "finite_per_job_endpoints_and_site_permissions_required": true,
+    "new_formal_updates_allocated": 0,
+    "new_fixed_role_allocated": 0,
+    "new_native_cards_allocated": 0,
+    "unassigned1500_appropriated": false,
+    "old_F9_unused_fixed_calls_reassigned": false,
+    "old_F9_four_natural_cards_reassigned": false,
+    "publication_is_not_runtime_grant_or_resource_qualification": true,
+    "original_formal_deadline_sgt": "2026-12-05T12:41:52+08:00"
+  },
+  "actual_baseline": {
+    "data_rows": 414,
+    "old_rows": 360,
+    "old_TRAIN": 282,
+    "old_protected": 78,
+    "new_genuine": 54,
+    "new_TRAIN": 42,
+    "new_CORRECTION_HELDOUT": 12,
+    "new_genuine_executed_points": 540,
+    "new_supported_points": 540,
+    "independent_collection_episodes": 3,
+    "new_stage_counts": {
+      "PREGRASP": 54
+    },
+    "new_gap_at_or_inside40mm": 2,
+    "J250_heldout_position_RMS_mm": 1.133153632754977,
+    "M250_heldout_position_RMS_mm": 1.0351908518707493,
+    "relative_position_improvement": 0.08645145552422207,
+    "original_required_improvement": 0.25,
+    "original_F9_decision": "SCIENTIFIC_NEGATIVE",
+    "original_L1": {
+      "M250": [
+        0,
+        12,
+        0,
+        4
+      ],
+      "M_motion_F7B_jaw": [
+        8,
+        12,
+        1,
+        4
+      ],
+      "Control_motion_M_jaw": [
+        1,
+        12,
+        0,
+        4
+      ],
+      "F7B": [
+        12,
+        12,
+        4,
+        4
+      ]
+    },
+    "L1_array_meaning": [
+      "heldout_pass",
+      "heldout_total",
+      "G02_pass",
+      "G02_total"
+    ],
+    "M250_rejections": {
+      "finite_full40_workspace": 15,
+      "EEF_continuity_acceleration": 1
+    },
+    "cumulative_formal": 3000,
+    "formal_cap": 7500,
+    "fixed_START": 2905,
+    "fixed_COMPLETE": 2902,
+    "fixed_cap": 6600,
+    "cumulative_native_starts": 15,
+    "cumulative_native_ticks": 293560,
+    "cumulative_student_combos": 665,
+    "cumulative_components": 1605,
+    "PBS_Job_ID": "743887.hopper-m-02",
+    "PBS_terminal": "F/Exit0",
+    "original_four_natural_tasks_started": 0,
+    "actual_A2_collection_activations": 0
+  },
+  "scope": {
+    "primary_question": "Does a nonzero motion residual around the executable F7-B composite improve real Teacher interval-start error while retaining original full execution gates and the frozen jaw function?",
+    "initial_work": "Saved-prediction CPU mechanism analysis, reference construction and representation audit",
+    "initial_new_model_calls": 0,
+    "initial_model_optimizer_updates": 0,
+    "initial_new_physics_ticks": 0,
+    "per_state_target_conditioned_numerical_solve": "Allowed bounded engineering search; count iterations separately, not learned model/Actor optimization.",
+    "missing_prediction_policy": "Inventory first. If genuinely necessary, prospectively register finite missing frozen-head CPU calls under engineering scope and count them; never claim they were zero calls.",
+    "no_F9_continuation": true,
+    "no_bulk_same_distribution_collection": true,
+    "no_new_features_loss_weights_A2_or_WBC_factor": true,
+    "frozen": [
+      "WBC",
+      "MPC costs and solver",
+      "leg policy",
+      "PD/gains",
+      "driver",
+      "G40",
+      "physics/STOP thresholds",
+      "H40/P10",
+      "actual interval-start labels and original safety clocks"
+    ],
+    "original_negative_and_usage_preserved": true
+  },
+  "populations": {
+    "fit_or_development": [
+      "old282 TRAIN",
+      "new42 genuine TRAIN",
+      "original4 G02 TRAIN diagnostic anchors"
+    ],
+    "never_fit": [
+      "old78 protected",
+      "new12 F2-G01 CORRECTION_HELDOUT",
+      "critic-heldout",
+      "G00 quarantine"
+    ],
+    "exposed_regression_only": [
+      "old78 protected",
+      "new12 F2-G01 CORRECTION_HELDOUT"
+    ],
+    "fresh_confirmatory_set_available": false,
+    "group_selection_by": "whole episode/scene, not adjacent windows",
+    "saved_predictions_known": "90 nonfit rows at J/M100/250 plus original4 G02 TRAIN at the four endpoints; verify actual hashes",
+    "feature_rows_not_prediction_or_native_context_count": true,
+    "unknown_two_past_ACK_not_synthesized": true,
+    "G02_without_executed_Teacher_labels": "Geometry/feasibility diagnostic only, not ground-truth supervised error",
+    "unsafe_A2_23_and_offline_candidates_32": "Diagnostic-only; never converted into executed supervision",
+    "labels": "Actual consumed interval START command under original inverse reanchor; not receiver END or future achieved pose",
+    "unsupported_suffix_teacher_labels": false
+  },
+  "P0": {
+    "task": "Localize original refusals before new architecture/training",
+    "fields": [
+      "first_failed_knot",
+      "worst_failed_knot",
+      "native_physical_time",
+      "first_seam_or_P10_or_suffix_or_padding",
+      "channel",
+      "actual_value",
+      "original_threshold",
+      "excess",
+      "two_actual_past_consumed_refs",
+      "raw_vs_decoded_vs_reanchored_vs_compiled",
+      "original_supervision_mask"
+    ],
+    "original_15_proposal_rejections_not_assumed_all_jaw_or_suffix": true,
+    "replay_existing_partitions_without_recounting_samples": true,
+    "missing_context_result": "UNKNOWN"
+  },
+  "P1": {
+    "anchor": "Exact qualified frozen F7-B composite at same real causal input",
+    "zero_identity": [
+      "raw channels",
+      "decoder/previous-jaw state",
+      "original compiled wire",
+      "same-time P10 accepted references"
+    ],
+    "baseline_invalid_or_unknown_preserved": true,
+    "frozen_jaw_is_not_constant_open_command": true,
+    "jaw_isolation": [
+      "raw jaw identity",
+      "compiled P10 jaw at identical actual times and real prior command"
+    ],
+    "compiled_jaw_identity_is_new_explicit_scientific_isolation_constraint": true,
+    "alpha_grid": [
+      1,
+      0.5,
+      0.25,
+      0.125,
+      0.0625,
+      0
+    ],
+    "input_motion": "Saved M250 motion; new forwards only if separately declared",
+    "rotation_scaling": "Scale original local SO(3) log vector, never matrix entries",
+    "evaluate_every_grid_point": true,
+    "assume_monotone_feasibility": false,
+    "selection": "Largest actually passed alpha under original full gates plus jaw-isolation, using no Teacher/eval label",
+    "alpha0_exact_B0_bypass": true,
+    "metrics": [
+      "all-grid full-gate status",
+      "alpha distribution",
+      "zero fallback rate",
+      "intended and compiled motion delta",
+      "P10 path/net/source progress",
+      "full valid-label position/rotation error where real label exists",
+      "old-stage retention"
+    ],
+    "fallback_rows_kept_in_denominator": true,
+    "all_baseline_fallback_is_new_learning_success": false
+  },
+  "P2": {
+    "conditional_on": "Remaining evidenced motion temporal/seam limitation after P0/P1",
+    "target_witness": {
+      "population": "Real supported TRAIN labels with complete original native context",
+      "teacher_label_used": true,
+      "deployed_policy": false,
+      "new_executed_label": false,
+      "search_has_finite_declared_solver_iterations": true,
+      "feasible_witness_is_existence_evidence": true,
+      "failed_search_proves_empty_feasible_set": false,
+      "found_error_is_global_optimum_lower_bound": false
+    },
+    "first_structured_candidate": {
+      "basis": "cubic B-spline nominal-point motion generator",
+      "coefficients_per_channel": 8,
+      "channels": 6,
+      "boundary_constraints": "Residual value and first derivative zero at real H40 start/end; remaining full gate checks unchanged",
+      "actual_execution_interpolation": "Original linear position and SLERP, not switched to spline interpolation",
+      "actual_C2_execution_claim": false,
+      "full_H40_and_both_seams_and_padding_checked": true,
+      "position_bound_m": 0.02,
+      "rotation_bound_deg": 5,
+      "bound_checked_after_mapping": true,
+      "raw_head_parameter_count_proposal": 736024,
+      "raw_head_outputs": 280,
+      "jaw_outputs_disabled_both_formal_arms": true,
+      "effective_action_rank_change_is_treatment": true,
+      "basis_clock_matrix_tolerance_hash_locked_before_outputs": true,
+      "multiple_knots_orders_loss_search_in_first_round": false
+    },
+    "mechanism_gates": {
+      "exact_B0_zero_identity": true,
+      "baseline_legal_set_new_rejections": 0,
+      "raw_and_compiled_jaw_retained": true,
+      "nonzero_executable_TRAIN_correction_witness_required": true,
+      "both_new_TRAIN_episodes_report_full_population_error_and_fallback": true,
+      "proposed_development_position_target_relative_to_B0": 0.25,
+      "target_is_not_regrading_F9": true,
+      "old_F1_pass_vector_retention": true,
+      "native_safety_or_task_success_claim": false
+    }
+  },
+  "P3": {
+    "task": "Locked-candidate capability retention and task-stage support audit",
+    "baseline_and_scoring_index_before_new_optimization_or_selection": true,
+    "exposed_G01_78_labeled_regression_not_fresh_blind": true,
+    "separate_raw_jaw_motion_full_L1_geometry_metrics": true,
+    "no_teacher_labels_for_missing_CLOSE_LIFT_HOLD_genuine": true,
+    "targeted_new_data_only_after_specific_stage_gap_and_new_scope": true,
+    "original_40mm_takeover_not_delayed": true
+  },
+  "P4_proposed_only": {
+    "status": "TEMPLATE_REQUIRES_FIXED_CPU_METHOD_AND_SEPARATE_SCIENTIFIC_ALLOCATION",
+    "B0": "Frozen F7-B reference",
+    "R1": "Fresh pointwise motion head, F7-B jaw frozen",
+    "R2": "Fresh structured temporal motion head, same F7-B jaw frozen",
+    "common": [
+      "same frozen features",
+      "same data and original masks",
+      "same initial parameters and optimizer",
+      "same sample visits",
+      "same LR/physical loss",
+      "same full original gates",
+      "same alpha selector",
+      "same compiled-jaw isolation"
+    ],
+    "proposed_formal_updates": {
+      "R1": 250,
+      "R2": 250
+    },
+    "current_actual_formal_allocation": 0,
+    "proposed_checkpoints": [
+      0,
+      100,
+      250
+    ],
+    "candidate_step": 250,
+    "batch": {
+      "total": 64,
+      "old_TRAIN": 48,
+      "new_TRAIN": 16
+    },
+    "primary_development_metric": "RMS_R2 <= 0.75 * RMS_B0 over all original valid P10 points of the 12 exposed G01 rows, including fallback; sqrt(mean squared Euclidean position error)).",
+    "primary_population": "Frozen exact12 G01 CORRECTION_HELDOUT regression rows and original masks; not a fresh blind test.",
+    "population_hashes_locked_before_formal_outputs": true,
+    "training_loss_location": "After each arm motion mapping/decoding, before alpha selection; differentiate R2 fixed basis only.",
+    "discrete_L1_alpha_gradient": "None; runtime-only discrete selector, no implicit straight-through estimator.",
+    "report_pre_and_post_alpha_metrics": true,
+    "R2_vs_R1_effect_reported_separately": true,
+    "original_F9_result_never_regraded": true,
+    "old_M250_plus_F7_jaw_not_a_fresh_R1_control": true,
+    "fixed_forward_role": "To be fixed from actual missing-cache/eval population before allocation; no automatic use of F9 remaining calls",
+    "conditional_reserve1500_reassigned": false,
+    "old_four_F9_native_cards_reassigned": false,
+    "independent_release_requires_new_preregistered_episode_scene_population": true
+  },
+  "execution": {
+    "existing_owner_and_dispatcher_only": true,
+    "current_V911_CLI_exists_or_qualified": false,
+    "no_guessed_host_paths_or_launch_commands": true,
+    "independent_immutable_CPU_inputs_parallel": true,
+    "unknown_effects_reconciled_before_replay": true,
+    "relevant_tests": [
+      "zero byte identity",
+      "raw and compiled jaw retention",
+      "missing past ACK rejects",
+      "selector label independence",
+      "nonmonotone grid fully checked",
+      "full H40 suffix checks",
+      "invalid baseline preserved",
+      "no unsupported label reads"
+    ],
+    "repeated_same_failure_without_information": "Change diagnostic, not unbounded blind reruns",
+    "checkpoints_hours_from_actual_start": [
+      2,
+      6,
+      12
+    ],
+    "checkpoints_are_not_approval_or_required_wait": true
+  },
+  "reporting": {
+    "directory": "reports/SLA_V92_SLA_BASE_FIRST_POLICY/V911",
+    "future_outputs": [
+      "INPUT_AND_SPLIT_AUDIT_ACTUAL.json",
+      "REFERENCE_REJECTION_LOCALIZATION_ACTUAL.json",
+      "F7B_ZERO_IDENTITY_AND_JAW_RETENTION_ACTUAL.json",
+      "RESIDUAL_SCALE_FRONTIER_ACTUAL.json",
+      "FEASIBLE_TARGET_WITNESS_ACTUAL.json",
+      "CAPABILITY_RETENTION_REGRESSION_ACTUAL.json",
+      "NEXT_SCIENTIFIC_DECISION.md",
+      "ENGINEERING_SETTLEMENT_ACTUAL.json"
+    ],
+    "no_fabricated_actual_receipts": true,
+    "public_summaries_and_hashes_only": true
+  },
+  "publication_actual_effects": {
+    "remote_starts": 0,
+    "model_calls": 0,
+    "model_optimizer_updates": 0,
+    "physics_ticks": 0,
+    "PBS_submissions": 0
+  }
+}
