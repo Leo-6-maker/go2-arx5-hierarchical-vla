@@ -354,12 +354,14 @@
     {
       "id": "ROW_094",
       "baseline_status": "PASS",
-      "selected_alpha": 1.0,
+      "selected_alpha": 0.5,
       "selected_status": "PASS",
       "newly_rejected": false,
       "jaw_isolated": true,
       "original_unknown_or_rejected_preserved": false,
-      "new_blind_evaluation": false
+      "new_blind_evaluation": false,
+      "initial_omitted_endpoint_alpha": 1.0,
+      "full_500ms_technical_requalification_applied": true
     },
     {
       "id": "ROW_095",
@@ -2011,5 +2013,6 @@
   "scoring_index_deviation_disclosed_no_retroactive_preseal_claim": true,
   "full_P10_right_endpoint_technical_correction": true,
   "same_exposed_rows_technical_requalification_not_second_independent_sample": true,
-  "all_old_unknown_contexts_remain_UNKNOWN": true
+  "all_old_unknown_contexts_remain_UNKNOWN": true,
+  "all_selected_alpha_indices_match_final_frontier": true
 }
