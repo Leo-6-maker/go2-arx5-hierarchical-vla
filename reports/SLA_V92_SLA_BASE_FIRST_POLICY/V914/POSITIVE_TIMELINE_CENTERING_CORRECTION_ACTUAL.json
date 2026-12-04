@@ -1,0 +1,102 @@
+{
+  "superseded_relative_metrics_sha256": "9869d80c0b41e8ae6e08dc7bc9fbd668c3e87ad8902cef66554e54938866dd17",
+  "forward_actual_sha256": "8d74ca9493a4fb828606827f93741b32d821e45968a3ecbcee22f16b8b910537",
+  "source_sha256": "974dd0439a6ace98f770fb7cf7dca55b1e741343dc5b6f1861c13319546e3b71",
+  "coordinate_check": [
+    {
+      "query": 0,
+      "observation": "HISTORICAL_SUCCESS",
+      "native_tick": 5703,
+      "state_to_policy_actual_mm": 0.0,
+      "actual_TCP_to_object_origin_mm": 140.1729147645828
+    },
+    {
+      "query": 0,
+      "observation": "CURRENT_FAILURE",
+      "native_tick": 5703,
+      "state_to_policy_actual_mm": 5.5619465775679635e-14,
+      "actual_TCP_to_object_origin_mm": 140.16399656747907
+    },
+    {
+      "query": 60,
+      "observation": "HISTORICAL_SUCCESS",
+      "native_tick": 20703,
+      "state_to_policy_actual_mm": 6.938893903907228e-15,
+      "actual_TCP_to_object_origin_mm": 37.3131260265661
+    },
+    {
+      "query": 60,
+      "observation": "CURRENT_FAILURE",
+      "native_tick": 20703,
+      "state_to_policy_actual_mm": 6.938893903907228e-15,
+      "actual_TCP_to_object_origin_mm": 32.73316605144657
+    }
+  ],
+  "comparisons": [
+    {
+      "query": 0,
+      "varied": "NOISE",
+      "held": "HISTORICAL_SUCCESS",
+      "P10_RMS_mm": 1.8397972604284596,
+      "H40_RMS_mm": 4.625160244632655
+    },
+    {
+      "query": 0,
+      "varied": "NOISE",
+      "held": "CURRENT_FAILURE",
+      "P10_RMS_mm": 1.8172537206194692,
+      "H40_RMS_mm": 4.354286486597852
+    },
+    {
+      "query": 0,
+      "varied": "OBSERVATION",
+      "held": "HISTORICAL_SUCCESS",
+      "P10_RMS_mm": 0.16075609077753403,
+      "H40_RMS_mm": 0.3457745944795841
+    },
+    {
+      "query": 0,
+      "varied": "OBSERVATION",
+      "held": "CURRENT_FAILURE",
+      "P10_RMS_mm": 0.1556899867769621,
+      "H40_RMS_mm": 0.5110796650802071
+    },
+    {
+      "query": 60,
+      "varied": "NOISE",
+      "held": "HISTORICAL_SUCCESS",
+      "P10_RMS_mm": 1.758286520979791,
+      "H40_RMS_mm": 4.815095406271317
+    },
+    {
+      "query": 60,
+      "varied": "NOISE",
+      "held": "CURRENT_FAILURE",
+      "P10_RMS_mm": 0.9892324394183855,
+      "H40_RMS_mm": 2.9593979502444236
+    },
+    {
+      "query": 60,
+      "varied": "OBSERVATION",
+      "held": "HISTORICAL_SUCCESS",
+      "P10_RMS_mm": 0.25235272871807674,
+      "H40_RMS_mm": 0.8120710845511757
+    },
+    {
+      "query": 60,
+      "varied": "OBSERVATION",
+      "held": "CURRENT_FAILURE",
+      "P10_RMS_mm": 1.1348464096004671,
+      "H40_RMS_mm": 2.9031301209286937
+    }
+  ],
+  "current_TCP_separation_mm": {
+    "0": 0.8652606349599167,
+    "60": 9.688293130280103
+  },
+  "selected_scope": "Only current TCP separation and position-centered contrast superseded. Eight raw outputs and actual jaw timeline preserved.",
+  "new_forwards": 0,
+  "new_optimizations": 0,
+  "new_Worlds": 0,
+  "new_ticks": 0
+}

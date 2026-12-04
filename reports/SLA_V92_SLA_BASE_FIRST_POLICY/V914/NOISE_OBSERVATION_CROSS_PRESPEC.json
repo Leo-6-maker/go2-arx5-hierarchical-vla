@@ -1,0 +1,283 @@
+{
+  "schema": "FROZEN_COMPOSITE_OBSERVATION_BY_NOISE_CROSS_PRELOCK",
+  "epoch": 1796164506.411655,
+  "authority": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V913/NIGHT_AUTHORIZATION_AND_BINDING_ACTUAL.json",
+    "sha256": "5470a8002fa57f4add3f861d71759beacab4cf2eb4c8f2b2a9dde219e740c462"
+  },
+  "identity": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/F7B_SUCCESS_FAILURE_IDENTITY_ACTUAL.json",
+    "sha256": "49f4fe2b8627cdade61fd78ac1206b1e15c7ad124a23df24d00b611fdf879e4c"
+  },
+  "role": "DIAG_NOISE_OBSERVATION_CROSS_01",
+  "fixed_diag_pool": 512,
+  "max_composite_calls": 8,
+  "max_components": 24,
+  "cells": [
+    {
+      "id": "Q0000_HISTORICAL_SUCCESS_HISTORICAL_SUCCESS_NOISE",
+      "window_query": 0,
+      "observation_id": "HISTORICAL_SUCCESS",
+      "noise_source_id": "HISTORICAL_SUCCESS",
+      "input": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/ENTRY_02/V95X_F7B_DATA_01/native-01/g7-queries/0000/INPUT.npz",
+        "sha256": "c5be7660e55a3bbe8dcb50e89a155cb20d6057f7a54b244b024b5ba212a1191d"
+      },
+      "request": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/ENTRY_02/V95X_F7B_DATA_01/native-01/g7-queries/0000/MODEL_REQUEST.private.json",
+        "sha256": "3a0e5d68a45c543219c56b0cf19a0738af1ce8185af98a7cd299b95d1748790a"
+      },
+      "actual_noise_key": 531952000,
+      "actual_noise_SHA256": "f932b9e7c556c36a583d781586e1d9149c79fef72e6128fefbe6824eccea2e39",
+      "diagonal_historical_output": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/ENTRY_02/V95X_F7B_DATA_01/native-01/g7-queries/0000/model-response/ACTION.npz",
+        "sha256": "d99bcd9d14054e8760efb16ec52174bc566b27d25c9218929b2e08eb8c282b26"
+      }
+    },
+    {
+      "id": "Q0000_HISTORICAL_SUCCESS_CURRENT_FAILURE_NOISE",
+      "window_query": 0,
+      "observation_id": "HISTORICAL_SUCCESS",
+      "noise_source_id": "CURRENT_FAILURE",
+      "input": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/ENTRY_02/V95X_F7B_DATA_01/native-01/g7-queries/0000/INPUT.npz",
+        "sha256": "c5be7660e55a3bbe8dcb50e89a155cb20d6057f7a54b244b024b5ba212a1191d"
+      },
+      "request": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/ENTRY_02/V95X_F7B_DATA_01/native-01/g7-queries/0000/MODEL_REQUEST.private.json",
+        "sha256": "3a0e5d68a45c543219c56b0cf19a0738af1ce8185af98a7cd299b95d1748790a"
+      },
+      "actual_noise_key": 531914000,
+      "actual_noise_SHA256": "8a2df91eabfa0e0187e7ddb7f3f51d01ffda98e84678e34d964dec2872bf2af4",
+      "diagonal_historical_output": null
+    },
+    {
+      "id": "Q0000_CURRENT_FAILURE_HISTORICAL_SUCCESS_NOISE",
+      "window_query": 0,
+      "observation_id": "CURRENT_FAILURE",
+      "noise_source_id": "HISTORICAL_SUCCESS",
+      "input": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/D0_03/V914_D0_00_B0/native-01/g7-queries/0000/INPUT.npz",
+        "sha256": "e215fe304190434221593411ceccc20050249a385453980634349722fbef13ec"
+      },
+      "request": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/D0_03/V914_D0_00_B0/native-01/g7-queries/0000/MODEL_REQUEST.private.json",
+        "sha256": "504113fa842699e7977f1ce63e185db25051b0dfd33b5e541add60e626cc6181"
+      },
+      "actual_noise_key": 531952000,
+      "actual_noise_SHA256": "f932b9e7c556c36a583d781586e1d9149c79fef72e6128fefbe6824eccea2e39",
+      "diagonal_historical_output": null
+    },
+    {
+      "id": "Q0000_CURRENT_FAILURE_CURRENT_FAILURE_NOISE",
+      "window_query": 0,
+      "observation_id": "CURRENT_FAILURE",
+      "noise_source_id": "CURRENT_FAILURE",
+      "input": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/D0_03/V914_D0_00_B0/native-01/g7-queries/0000/INPUT.npz",
+        "sha256": "e215fe304190434221593411ceccc20050249a385453980634349722fbef13ec"
+      },
+      "request": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/D0_03/V914_D0_00_B0/native-01/g7-queries/0000/MODEL_REQUEST.private.json",
+        "sha256": "504113fa842699e7977f1ce63e185db25051b0dfd33b5e541add60e626cc6181"
+      },
+      "actual_noise_key": 531914000,
+      "actual_noise_SHA256": "8a2df91eabfa0e0187e7ddb7f3f51d01ffda98e84678e34d964dec2872bf2af4",
+      "diagonal_historical_output": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/D0_03/V914_D0_00_B0/native-01/g7-queries/0000/model-response/ACTION.npz",
+        "sha256": "2b0927d4d9b1747ff1a669e63f54f624f83eb8c34f0da4ffd73e3ee4329030f6"
+      }
+    },
+    {
+      "id": "Q0060_HISTORICAL_SUCCESS_HISTORICAL_SUCCESS_NOISE",
+      "window_query": 60,
+      "observation_id": "HISTORICAL_SUCCESS",
+      "noise_source_id": "HISTORICAL_SUCCESS",
+      "input": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/ENTRY_02/V95X_F7B_DATA_01/native-01/g7-queries/0060/INPUT.npz",
+        "sha256": "408361be7b1a6f654df69e1c1d1a189b615ee9d110892943f14b1597cb37d0f0"
+      },
+      "request": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/ENTRY_02/V95X_F7B_DATA_01/native-01/g7-queries/0060/MODEL_REQUEST.private.json",
+        "sha256": "68511cb841723b89ef3f765a3beaf2874b15e8f74220e73c4098d4105bb7aefd"
+      },
+      "actual_noise_key": 531952060,
+      "actual_noise_SHA256": "2c8add711fc595780e9883611c77f83f18b6a2be37b59470e94f2e3df6121cba",
+      "diagonal_historical_output": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/ENTRY_02/V95X_F7B_DATA_01/native-01/g7-queries/0060/model-response/ACTION.npz",
+        "sha256": "5c184f42e87ac937063b0665d548e96048e9d6de571b1507f08589be3048b9ac"
+      }
+    },
+    {
+      "id": "Q0060_HISTORICAL_SUCCESS_CURRENT_FAILURE_NOISE",
+      "window_query": 60,
+      "observation_id": "HISTORICAL_SUCCESS",
+      "noise_source_id": "CURRENT_FAILURE",
+      "input": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/ENTRY_02/V95X_F7B_DATA_01/native-01/g7-queries/0060/INPUT.npz",
+        "sha256": "408361be7b1a6f654df69e1c1d1a189b615ee9d110892943f14b1597cb37d0f0"
+      },
+      "request": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/ENTRY_02/V95X_F7B_DATA_01/native-01/g7-queries/0060/MODEL_REQUEST.private.json",
+        "sha256": "68511cb841723b89ef3f765a3beaf2874b15e8f74220e73c4098d4105bb7aefd"
+      },
+      "actual_noise_key": 531914060,
+      "actual_noise_SHA256": "bd3bb3288dcb2a10bc0f85b0f63eb22a766901e358e604990942c83557a36faa",
+      "diagonal_historical_output": null
+    },
+    {
+      "id": "Q0060_CURRENT_FAILURE_HISTORICAL_SUCCESS_NOISE",
+      "window_query": 60,
+      "observation_id": "CURRENT_FAILURE",
+      "noise_source_id": "HISTORICAL_SUCCESS",
+      "input": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/D0_03/V914_D0_00_B0/native-01/g7-queries/0060/INPUT.npz",
+        "sha256": "13bcda04d39b457b1418bb8c5b25424234f2374ece198a109b085271410bd8e0"
+      },
+      "request": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/D0_03/V914_D0_00_B0/native-01/g7-queries/0060/MODEL_REQUEST.private.json",
+        "sha256": "9d6b49d3846243b402b856a6132d7b0e0803ba15ffc85b19ec3992685c2aed27"
+      },
+      "actual_noise_key": 531952060,
+      "actual_noise_SHA256": "2c8add711fc595780e9883611c77f83f18b6a2be37b59470e94f2e3df6121cba",
+      "diagonal_historical_output": null
+    },
+    {
+      "id": "Q0060_CURRENT_FAILURE_CURRENT_FAILURE_NOISE",
+      "window_query": 60,
+      "observation_id": "CURRENT_FAILURE",
+      "noise_source_id": "CURRENT_FAILURE",
+      "input": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/D0_03/V914_D0_00_B0/native-01/g7-queries/0060/INPUT.npz",
+        "sha256": "13bcda04d39b457b1418bb8c5b25424234f2374ece198a109b085271410bd8e0"
+      },
+      "request": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/D0_03/V914_D0_00_B0/native-01/g7-queries/0060/MODEL_REQUEST.private.json",
+        "sha256": "9d6b49d3846243b402b856a6132d7b0e0803ba15ffc85b19ec3992685c2aed27"
+      },
+      "actual_noise_key": 531914060,
+      "actual_noise_SHA256": "bd3bb3288dcb2a10bc0f85b0f63eb22a766901e358e604990942c83557a36faa",
+      "diagonal_historical_output": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/D0_03/V914_D0_00_B0/native-01/g7-queries/0060/model-response/ACTION.npz",
+        "sha256": "676b5b337fe10a1a16b18ccd806660b19bdcb1e75d5cc7a4fcd5944efb34c91e"
+      }
+    }
+  ],
+  "observations": [
+    {
+      "window_query": 0,
+      "observation_id": "HISTORICAL_SUCCESS",
+      "input": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/ENTRY_02/V95X_F7B_DATA_01/native-01/g7-queries/0000/INPUT.npz",
+        "sha256": "c5be7660e55a3bbe8dcb50e89a155cb20d6057f7a54b244b024b5ba212a1191d"
+      },
+      "request": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/ENTRY_02/V95X_F7B_DATA_01/native-01/g7-queries/0000/MODEL_REQUEST.private.json",
+        "sha256": "3a0e5d68a45c543219c56b0cf19a0738af1ce8185af98a7cd299b95d1748790a"
+      },
+      "original_output": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/ENTRY_02/V95X_F7B_DATA_01/native-01/g7-queries/0000/model-response/ACTION.npz",
+        "sha256": "d99bcd9d14054e8760efb16ec52174bc566b27d25c9218929b2e08eb8c282b26"
+      },
+      "actual_noise_key": 531952000,
+      "actual_noise_SHA256": "f932b9e7c556c36a583d781586e1d9149c79fef72e6128fefbe6824eccea2e39"
+    },
+    {
+      "window_query": 0,
+      "observation_id": "CURRENT_FAILURE",
+      "input": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/D0_03/V914_D0_00_B0/native-01/g7-queries/0000/INPUT.npz",
+        "sha256": "e215fe304190434221593411ceccc20050249a385453980634349722fbef13ec"
+      },
+      "request": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/D0_03/V914_D0_00_B0/native-01/g7-queries/0000/MODEL_REQUEST.private.json",
+        "sha256": "504113fa842699e7977f1ce63e185db25051b0dfd33b5e541add60e626cc6181"
+      },
+      "original_output": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/D0_03/V914_D0_00_B0/native-01/g7-queries/0000/model-response/ACTION.npz",
+        "sha256": "2b0927d4d9b1747ff1a669e63f54f624f83eb8c34f0da4ffd73e3ee4329030f6"
+      },
+      "actual_noise_key": 531914000,
+      "actual_noise_SHA256": "8a2df91eabfa0e0187e7ddb7f3f51d01ffda98e84678e34d964dec2872bf2af4"
+    },
+    {
+      "window_query": 60,
+      "observation_id": "HISTORICAL_SUCCESS",
+      "input": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/ENTRY_02/V95X_F7B_DATA_01/native-01/g7-queries/0060/INPUT.npz",
+        "sha256": "408361be7b1a6f654df69e1c1d1a189b615ee9d110892943f14b1597cb37d0f0"
+      },
+      "request": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/ENTRY_02/V95X_F7B_DATA_01/native-01/g7-queries/0060/MODEL_REQUEST.private.json",
+        "sha256": "68511cb841723b89ef3f765a3beaf2874b15e8f74220e73c4098d4105bb7aefd"
+      },
+      "original_output": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/ENTRY_02/V95X_F7B_DATA_01/native-01/g7-queries/0060/model-response/ACTION.npz",
+        "sha256": "5c184f42e87ac937063b0665d548e96048e9d6de571b1507f08589be3048b9ac"
+      },
+      "actual_noise_key": 531952060,
+      "actual_noise_SHA256": "2c8add711fc595780e9883611c77f83f18b6a2be37b59470e94f2e3df6121cba"
+    },
+    {
+      "window_query": 60,
+      "observation_id": "CURRENT_FAILURE",
+      "input": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/D0_03/V914_D0_00_B0/native-01/g7-queries/0060/INPUT.npz",
+        "sha256": "13bcda04d39b457b1418bb8c5b25424234f2374ece198a109b085271410bd8e0"
+      },
+      "request": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/D0_03/V914_D0_00_B0/native-01/g7-queries/0060/MODEL_REQUEST.private.json",
+        "sha256": "9d6b49d3846243b402b856a6132d7b0e0803ba15ffc85b19ec3992685c2aed27"
+      },
+      "original_output": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/D0_03/V914_D0_00_B0/native-01/g7-queries/0060/model-response/ACTION.npz",
+        "sha256": "676b5b337fe10a1a16b18ccd806660b19bdcb1e75d5cc7a4fcd5944efb34c91e"
+      },
+      "actual_noise_key": 531914060,
+      "actual_noise_SHA256": "bd3bb3288dcb2a10bc0f85b0f63eb22a766901e358e604990942c83557a36faa"
+    }
+  ],
+  "behavior": {
+    "name": "F7_B250_DIAGNOSTIC",
+    "head_binding": {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V93/F7_B/HEAD_STATES_01/BINDING.json",
+      "sha256": "bb1d3cea5c2b19cac42860eae452735a21cf472dd3d555fe3539d27a7cb79b48"
+    },
+    "head_complete": {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V93/F7_B/HEAD_STATES_01/STEP0250/COMPLETE.json",
+      "sha256": "ca80ebecbec86dea894590adbbaaa0bf10c4c21c09089d397871eb590dc829c9"
+    },
+    "Control_complete": {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/F4_CONTROL_STEP0250_STAGING/SOURCE_COMPLETE.json",
+      "sha256": "1dee5c67ae7733517464279ba3e0e86cfd281fa49663b0bf0ae5a4cdeda46f48"
+    },
+    "Control_inference": {
+      "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/F4_CONTROL_STEP0250_STAGING/INFERENCE.json",
+      "sha256": "696dde9a3a17c60b05718f8a0ea78dbd8a163b3d7893318c4487efbd0356c9fc"
+    },
+    "decoder_SHA256": "c4e342e4406902c4956a34e48f91043bb88c1729dff495c81e55ac37de6c8002",
+    "old_scientific_gates": "NEGATIVE_NOT_RELABELED",
+    "optimizer_during_collection": 0
+  },
+  "purpose": "Isolate local model-output effects of two actual observations and two actual noise draws; no whole-task causal claim",
+  "query0_initial_and_query60_last_shared_safe_preaction": true,
+  "all_exposed_TRAIN_not_release_or_TRAIN_relabeling": true,
+  "use_one_current_dot50_pipeline_for_all8": true,
+  "original_diagonal_parity_reported_not_assumed": true,
+  "host_minimum_bytes": 34359738368,
+  "allocator_limit_bytes": 17175674880,
+  "preallocate": false,
+  "process_group_MemoryMax_bytes": 25769803776,
+  "walltime_s": 900,
+  "components_per_cell": [
+    "BASE_CONTROL250",
+    "PREFIX_CONTROL250",
+    "F7B_JAW"
+  ],
+  "raw_H40_output_not_compiled_or_consumed": true,
+  "new_optimizer_updates": 0,
+  "new_Worlds": 0,
+  "new_physics_ticks": 0,
+  "no_new_formal_or_physical_role": true,
+  "no_second_scheduler": true
+}

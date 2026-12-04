@@ -1,0 +1,43 @@
+{
+  "source": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/CODE_SCORE_GOAL_AUDIT_01/v914_score_goal_audit.py",
+    "sha256": "1a1c535210f22fe3651bf54d9e2b34e8460ef8b3ecc2a3bc86c7577d9e28b9e4"
+  },
+  "scope": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/REFERENCE_CARRY_CPU_SCOPE.json",
+    "sha256": "9097da8cdfd3f10f3548ed84ae85e64f583b342feafe6921ad50e5633b1c50d4"
+  },
+  "stage": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/F1_ONLY_TECH02_RESOURCE_SHARED50_01/STAGE_CLOSE_ACTUAL.json",
+    "sha256": "bf65cced80c9bc720c101b416b142fad5d4f1b51d813c5d76f93c192728e1ae4"
+  },
+  "population": "ALL240_SEALED_C6_C0_QUERIES; no filtering on new scores",
+  "goal_control": "baseline original L1 compiled world reference at150/500ms",
+  "goal_physical": "same baseline reference plus current actual_TCP minus accepted_reference_TCP",
+  "other_factors": "ARCHIVED_PREDICTIONS_ELIGIBILITY_ACTIVE_GATE_CANDIDATES_MARGIN_TIE_RULE_UNCHANGED",
+  "horizons_ms": [
+    150,
+    500
+  ],
+  "original_gain_margin_mm": 0.5,
+  "actual_ACK_position_tolerance_m": 1e-07,
+  "old_score_reproduction_tolerance_mm": 0.0001,
+  "no_carry_cap_applied": true,
+  "no_refit_no_neural_call_no_optimizer_no_World_no_physics": true,
+  "interpreter": "/var/cache/users/liuyu-nfs/Projects/go2-arx5/PI0290/runtime/venv/bin/python",
+  "thread_environment": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  },
+  "frozen_link_source": {
+    "path": "/var/tmp/sla-interface-v1-e0.zR0vKd/v61-corrected-retention-20261126-01/HOLD-OVERLAY-02/scripts/sla/m38_native_link_v1.py",
+    "sha256": "b9e33038d6a8328120cfa9ffaab73a7242a86b976b1f48dc6c9b9c90c4201804"
+  },
+  "selector_source": {
+    "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/CODE_LIVE_SELECTOR_02/v914_live_selector.py",
+    "sha256": "716d2014aafa894db8433d8ce685322746b62143667d30ecd0bf14ccfe197bc6"
+  },
+  "old_UNKNOWN_mismatch_retained_in_original_audit": true,
+  "future_actual_TCP_used_only_after_shadow_choice_for_executed_action_evaluation": true
+}

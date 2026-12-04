@@ -1,0 +1,67 @@
+{
+  "epoch": 1796164506.328911,
+  "cases": [
+    {
+      "result": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/ENTRY_02/V95X_F7B_DATA_01/RESULT.private.json",
+        "sha256": "4578fc12887f598a4aae35721c188a753d6c61db682c79a1480f0cef2d477c92"
+      },
+      "spec": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V96/ENTRY_02/V95X_F7B_DATA_01/EXECUTION_SPEC.json",
+        "sha256": "7903438dcdd976a718689deebd0295bd5c83f215d7d26409fe7a5673c67525de"
+      },
+      "lease_status": "CLOSED"
+    },
+    {
+      "result": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/D0_03/V914_D0_00_B0/RESULT.private.json",
+        "sha256": "dca0240cfc26552f65d929544a71c94ba26833609c226e082f5d75bd0d6aa390"
+      },
+      "spec": {
+        "path": "/mnt/local/hdd1/UserData/liuyu-nfs/Projects/GR00T-WBC/WM02/sla-v92-sla-base-first-20261129-01/V914/D0_03/V914_D0_00_B0/EXECUTION_SPEC.json",
+        "sha256": "4fc9bd99545bcd3962ac3aaa2aa23a22846d0dcabb8b39f502c0d655dd712b98"
+      },
+      "lease_status": "CLOSED"
+    }
+  ],
+  "exact_behavior_binding_equal": true,
+  "component_pins_reverified": true,
+  "task_matches": {
+    "model_path": true,
+    "policy_from_world": true,
+    "multitask_geometry": true,
+    "task_instruction_id": true,
+    "language": true,
+    "max_ticks": true,
+    "policy_queries": true,
+    "interface_comparison_link": true
+  },
+  "mobile_condition_equal_except_episode_id": true,
+  "frozen_physical_asset_manifest_equal": true,
+  "manifest_comparison_not_new_bulk_asset_rehash": true,
+  "same_scene_reset": 1721046573,
+  "same_instruction": "HOLD-blue",
+  "policy_seeds": [
+    531952000,
+    531914000
+  ],
+  "known_historical_F1_G03_success": {
+    "ticks": 30703,
+    "grasp": true,
+    "lift_mm": 22.609,
+    "hold_s": 1.076,
+    "base_mm": 91.153
+  },
+  "current_F1_G03_B0_failure": {
+    "ticks": 20803,
+    "grasp": false,
+    "reason": "WRIST_BLUE_ILLEGAL_CONTACT"
+  },
+  "same_policy_already_has_specific_TRAIN_success": true,
+  "observations_and_native_seed_differ": true,
+  "no_unique_causal_attribution_to_seed_or_controller": true,
+  "no_new_trial_or_relabeling_of_old_outcome": true,
+  "new_neural_calls": 0,
+  "new_physics_ticks": 0,
+  "new_optimizer_updates": 0
+}
